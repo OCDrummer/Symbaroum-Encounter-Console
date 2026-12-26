@@ -28,9 +28,3 @@ Enable in a Symbaroum 1e v13 test world. Drag **Toggle Encounter Console** to th
 - [JSON Schema](schema/encounter.schema.json)
 
 The release includes a wiki-ready ZIP and creation kit. Native wiki publication is attempted separately; repository docs remain authoritative.
-
-## Development
-
-`npm test` runs pure Node tests and `node --check scripts/*.mjs` checks syntax. CI validates samples against the machine-readable schema, builds the ZIP and publishes a versioned prerelease. No proprietary official content or copied artwork is included. Samples and original generated portraits are AI-assisted homebrew. The native adapter targets the publicly documented Symbaroum system template (github.com/pwatson100/symbaroum, template.json); actual derived values, sheet actions and compatibility require in-world testing.
-
-No third-party license grant is asserted without the repository owner's selection.
