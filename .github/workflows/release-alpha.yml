@@ -26,11 +26,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if gh release view v0.2.0 >/dev/null 2>&1; then
+          if gh release view v0.2.1 >/dev/null 2>&1; then
             echo "Release already exists; existing assets are not overwritten."
             exit 0
           fi
-          gh release create v0.2.0 module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.1.zip --target "$GITHUB_SHA" --prerelease --title "0.2.0 Development Alpha" --notes "Compact phase-aware UI, native Symbaroum sample document data, original portraits and tokens, structured journal pages, SEEF 1.1 ZIP import/export and duplication. Live Foundry testing remains pending; use a disposable test world. See Testing and Limitations for remaining gaps."
+          gh release create v0.2.1 module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.1.zip --target "$GITHUB_SHA" --prerelease --title "0.2.1 Development Alpha" --notes "Compact phase-aware UI, native Symbaroum sample document data, original portraits and tokens, structured journal pages, SEEF 1.1 ZIP import/export and duplication. Foundry v13 compatibility declared verified based on owner’s successful test of the preceding alpha; new workflows still need live acceptance testing. See Testing and Limitations for remaining gaps."
   wiki:
     runs-on: ubuntu-latest
     continue-on-error: true
@@ -50,5 +50,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add *.md
-          git diff --cached --quiet || git commit -m "Update Encounter Console wiki for v0.2.0"
+          git diff --cached --quiet || git commit -m "Update Encounter Console wiki for v0.2.1"
           git push

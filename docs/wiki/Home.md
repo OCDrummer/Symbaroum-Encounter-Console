@@ -1,4 +1,4 @@
-# Symbaroum Encounter Console — 0.2.0 Alpha
+# Symbaroum Encounter Console — 0.2.1 Alpha
 
 A standalone GM tool for multi-phase encounters, with optional Adventure Console context. It is source-neutral and never sends encounter information to any AI service.
 

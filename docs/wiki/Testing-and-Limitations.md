@@ -1,7 +1,7 @@
-# Testing and Limitations — 0.2.0 Alpha
+# Testing and Limitations — 0.2.1 Alpha
 
 ## Release verification
-Node tests cover sample validation, engine state, package round trips, phase scoping, journal links and safe validation. CI validates the JSON schema and JavaScript syntax and packages the release. A running licensed Foundry v13 server is not available in CI. No live UI or native Symbaroum sheet behavior is certified. The adapter uses the publicly visible Symbaroum template.json (https://github.com/pwatson100/symbaroum) and Foundry v13 API (https://foundryvtt.com/api/v13/).
+Node tests cover sample validation, engine state, package round trips, phase scoping, journal links and safe validation. CI validates the JSON schema and JavaScript syntax and packages the release. A running licensed Foundry v13 server is not available in CI. The repository owner successfully ran the preceding alpha in Foundry v13 and authorized the manifest verification declaration. The new 0.2.x actor, editor and UI workflows still need live acceptance testing. The adapter uses the publicly visible Symbaroum template.json (https://github.com/pwatson100/symbaroum) and Foundry v13 API (https://foundryvtt.com/api/v13/).
 
 ## In-world acceptance checklist
 1. Back up a world, install and enable the new module.
