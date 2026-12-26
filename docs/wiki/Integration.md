@@ -25,3 +25,6 @@ Stable day IDs must be unique even after resetting displayed day count.
 Missed-event reconciliation requires a durable Adventure Console event feed,
 not included in alpha. The reverse-launch preference is reserved; a compatible
 Adventure Console opening API must be verified before adding the button.
+
+## 0.2.0 Status
+The integration remains optional and API-based. This release does not edit Adventure Console or add its launcher. Existing hooks must be provided by a compatible release of Adventure Console; test before relying on synchronization.

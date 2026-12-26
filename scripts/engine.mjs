@@ -1,9 +1,9 @@
 export const ID="symbaroum-encounter-console";
 export const clone=x=>JSON.parse(JSON.stringify(x));
 export const statuses=["Pending","Current","Completed","Incomplete","Skipped","Abandoned"];
-export const defaults=()=>({definitions:{},runs:{},active:null,available:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{syncLocation:false,syncRoster:false,syncTime:false,reverseLauncher:false}});
+export const defaults=()=>({definitions:{},runs:{},active:null,available:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{syncLocation:false,syncRoster:false,syncTime:false,reverseLauncher:false,duplicateNaming:"original"}});
 export function newRun(d,ctx,id=globalThis.crypto.randomUUID()){
- return {id,encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",log:[],outcome:null};
+ return {id,encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",phaseNotes:{},log:[],outcome:null};
 }
 export function enter(run,id,{complete=false}={}){
  const phases=run.definition.phases, from=phases.findIndex(p=>p.id===run.phase), to=phases.findIndex(p=>p.id===id);

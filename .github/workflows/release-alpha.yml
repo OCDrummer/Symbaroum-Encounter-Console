@@ -19,15 +19,36 @@ jobs:
           for f in scripts/*.mjs; do node --check "$f"; done
           python -m pip install jsonschema
           python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("encounters").glob("*.json")]'
-          zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters docs README.md
+          zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters assets docs README.md
           (cd docs/wiki && zip -r ../../Symbaroum-Encounter-Console-Wiki.zip .)
-          zip -r SEEF-Creation-Kit-1.0.zip schema encounters docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
+          zip -r SEEF-Creation-Kit-1.1.zip schema encounters assets docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
       - name: Publish prerelease
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if gh release view v0.1.0 >/dev/null 2>&1; then
+          if gh release view v0.2.0 >/dev/null 2>&1; then
             echo "Release already exists; existing assets are not overwritten."
             exit 0
           fi
-          gh release create v0.1.0 module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.0.zip --target "$GITHUB_SHA" --prerelease --title "0.1.0 Development Alpha" --notes "Core engine and sample validation tested. Live Foundry v13 integration, native Symbaroum actors/items and Adventure Console integration remain unverified or incomplete. Use a disposable test world. Includes three original homebrew samples, wiki documentation and the SEEF creation kit."
+          gh release create v0.2.0 module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.1.zip --target "$GITHUB_SHA" --prerelease --title "0.2.0 Development Alpha" --notes "Compact phase-aware UI, native Symbaroum sample document data, original portraits and tokens, structured journal pages, SEEF 1.1 ZIP import/export and duplication. Live Foundry testing remains pending; use a disposable test world. See Testing and Limitations for remaining gaps."
+  wiki:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish managed wiki pages if wiki is initialized
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh auth setup-git
+          if ! git clone "https://github.com/${GITHUB_REPOSITORY}.wiki.git" wiki-checkout; then
+            echo "Native Wiki not initialized or write access unavailable; release wiki ZIP and docs/wiki remain available." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cp docs/wiki/*.md wiki-checkout/
+          cd wiki-checkout
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add *.md
+          git diff --cached --quiet || git commit -m "Update Encounter Console wiki for v0.2.0"
+          git push

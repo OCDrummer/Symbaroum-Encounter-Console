@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/OCDrummer/Symbaroum-Encounter-Console/blob/main/schema/encounter.schema.json",
-  "title": "Standard Extended Encounter Format (SEEF) 1.0",
+  "title": "Standard Extended Encounter Format (SEEF) 1.1",
   "type": "object",
   "properties": {
     "title": {
@@ -58,7 +58,8 @@
     },
     "schemaVersion": {
       "enum": [
-        "1.0"
+        "1.0",
+        "1.1"
       ]
     },
     "id": {
@@ -102,6 +103,42 @@
           "image": {
             "type": "string",
             "minLength": 1
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "enum": [
+                    "Combat",
+                    "Negotiation",
+                    "Investigation",
+                    "Exploration",
+                    "Hazards",
+                    "Survival",
+                    "Moral Dilemma",
+                    "Puzzles",
+                    "Corruption",
+                    "Mystical",
+                    "Stealth",
+                    "Pursuit"
+                  ]
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "potential": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "name",
+                "description"
+              ],
+              "additionalProperties": false
+            }
           }
         },
         "required": [
@@ -435,6 +472,43 @@
           },
           "data": {
             "type": "object"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "generated": {
+            "type": "boolean"
+          },
+          "rollWhen": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frequency": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUuid": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -478,6 +552,43 @@
           },
           "data": {
             "type": "object"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "generated": {
+            "type": "boolean"
+          },
+          "rollWhen": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frequency": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUuid": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -521,6 +632,43 @@
           },
           "data": {
             "type": "object"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "generated": {
+            "type": "boolean"
+          },
+          "rollWhen": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frequency": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUuid": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -572,6 +720,43 @@
               "minLength": 1
             },
             "minItems": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "generated": {
+            "type": "boolean"
+          },
+          "rollWhen": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frequency": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUuid": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -615,6 +800,43 @@
           },
           "data": {
             "type": "object"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "generated": {
+            "type": "boolean"
+          },
+          "rollWhen": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frequency": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUuid": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -638,6 +860,46 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "enum": [
+              "Combat",
+              "Negotiation",
+              "Investigation",
+              "Exploration",
+              "Hazards",
+              "Survival",
+              "Moral Dilemma",
+              "Puzzles",
+              "Corruption",
+              "Mystical",
+              "Stealth",
+              "Pursuit"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "potential": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "name",
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "modifiedFrom": {
+      "type": "string",
+      "minLength": 1
     }
   },
   "required": [

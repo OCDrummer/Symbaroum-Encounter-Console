@@ -1,27 +1,21 @@
-# Testing and limitations — development alpha 0.1
+# Testing and Limitations — 0.2.0 Alpha
 
-Local validation covers the module source syntax, JSON schema and sample
-definitions; Node tests cover skip/resume, threshold receipts, objective triggers,
-day deduplication, reset and validation. Foundry itself has not been launched.
+## Release verification
+Node tests cover sample validation, engine state, package round trips, phase scoping, journal links and safe validation. CI validates the JSON schema and JavaScript syntax and packages the release. A running licensed Foundry v13 server is not available in CI. No live UI or native Symbaroum sheet behavior is certified. The adapter uses the publicly visible Symbaroum template.json (https://github.com/pwatson100/symbaroum) and Foundry v13 API (https://foundryvtt.com/api/v13/).
 
-Before using a live world, verify:
-- Module enables, macro toggles, window layout and closing/reopening.
-- Multiple GMs do not overwrite state or process duplicate events.
-- Actor, item, journal, roll table and scene document schemas match installed
-  system; actors and item powers currently provided as reference stat blocks.
-- Test drag/drop permissions, GM-only content and chat.
-- Test linked combat rounds including reset, rewind and combat removal.
-- Test import failures, duplicate IDs, and document cleanup in a backup world.
-- Test persistence across restart and updates.
+## In-world acceptance checklist
+1. Back up a world, install and enable the new module.
+2. Verify all three sample encounter folders. Open Edrena and the Creditor; compare eight attributes, health, weapons, armor, traits and token images to the journal. Some derived stats and armor state may need review.
+3. Select and jump phases; verify contrast, fixed-width dropdown and content refresh. Complete one objective, leave, return.
+4. Inspect roll tables, draw a result, open the illustrated phase journal; check linked UUIDs.
+5. Duplicate an encounter; modify copied actor and item; confirm the original is unaffected. Export ZIP, import in a separate test world, review images and links.
+6. Suspend/resume; replay completed encounter; verify history is intact. Test day/combat events if configured.
 
-Not implemented: artwork files/maps, verified native actor/item samples and powers,
-ZIP/asset import/export, compendium pack publishing, complete GUI editing, persistent
-window preferences, automatic event replay reconciliation, multi-GM transactional
-locking, native Adventure Console launcher, reverse launcher, advanced timers,
-content version migration, fully portable exports, automated character effects.
-The engine elects a primary GM for hooks, but this is not atomic distributed locking.
-JSON imports with native document data require GM review.
-
-Campaign state is stored in a GM-only world JournalEntry named "Encounter Console —
-Private State (do not share)". Never grant players ownership or observer access
-to that document. Back up before deleting, editing or repairing the world.
+## Remaining limitations (not a production-ready 1.0)
+- Sample NPC abilities and artifact effects use descriptive homebrew implementation; automatic system-specific mechanics and derived values require live confirmation. Some portrait art is reused as context; only the bridge has dedicated location artwork in this release. No complete scene maps or phase-specific art set.
+- Native *world* folders/documents rather than separately installable compendium packs. Full provenance and element filters, rich handout-sharing UI, reward distribution tracking, party scaling, archive/restore/remove workflows and full form-based editor are unfinished.
+- Duplication always copies independent native documents; naming preference is implemented. Optional progress-copy, all nested scene/embedded reference remapping, all file types and lossless ZIP round-trip across arbitrary native data are not assured. Review custom embedded UUIDs and scene tokens.
+- Existing active snapshots retain progress; limited sample migration adds missing metadata/references. Native document edits in linked snapshots can still affect play; no explicit apply-to-active UI.
+- Adventure Console API hooks only, not a tested integration or launcher; no current version changes to Adventure Console.
+- Simple elapsed day/minute/round thresholds only; advanced recurring deadlines, missed event reconciliation and timer corrections are not complete. Multi-GM writes are not fully concurrent-safe.
+- Real application theme/contrast and UI responsiveness still need test-world review. Native Wiki publication depends on GitHub Wiki permissions and initialization; repository documentation is always updated.

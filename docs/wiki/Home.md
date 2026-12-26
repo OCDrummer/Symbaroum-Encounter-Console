@@ -1,17 +1,15 @@
-# Symbaroum Encounter Console
+# Symbaroum Encounter Console — 0.2.0 Alpha
 
-A companion to Adventure Console, not an extension required by it. The engine is
-source-neutral and never calls an AI service. This alpha includes a library with
-status filters, GM-only phase navigation, objectives, event triggers, notes, history,
-an external creation brief and JSON import.
+A standalone GM tool for multi-phase encounters, with optional Adventure Console context. It is source-neutral and never sends encounter information to any AI service.
 
-## Documentation map
-- [Installation](Installation.md)
+## Start here
+
+- [Installation and Upgrade](Installation.md)
 - [User Guide](User-Guide.md)
 - [Encounter Creator Guide](Creator-Guide.md)
 - [Standard Extended Encounter Format](Standard-Encounter-Format.md)
 - [Events and Mechanics](Events-and-Mechanics.md)
-- [Adventure Console Integration](Integration.md)
+- [Integration](Integration.md)
 - [Testing and Limitations](Testing-and-Limitations.md)
 
-Begin with a disposable world. See limitations before running a real session.
+Three original illustrated sample encounters demonstrate investigation, negotiation/survival, and ecological horror/combat. Native documents are generated into world folders, not prebuilt compendium databases. SEEF 1.0 remains readable; new samples use 1.1. Back up your world before testing.

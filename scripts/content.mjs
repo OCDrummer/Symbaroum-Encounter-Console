@@ -1,0 +1,45 @@
+import {ID,clone} from "./engine.mjs";
+export const groups=["actors","items","journals","tables","scenes"];
+export const docType=k=>({actors:"Actor",items:"Item",journals:"JournalEntry",tables:"RollTable",scenes:"Scene"}[k]);
+export const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+export const safePath=p=>typeof p==="string"&&/^(modules|worlds|systems|icons)\/[a-zA-Z0-9_./ -]+$/.test(p)&&!p.includes("..");
+export const phaseRows=(d,k,p)=>(d[k]||[]).filter(x=>p==null?!x.phases?.length:x.phases?.includes(p));
+export const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit"];
+const glyphs=["fa-swords","fa-comments","fa-magnifying-glass","fa-compass","fa-triangle-exclamation","fa-campground","fa-scale-balanced","fa-puzzle-piece","fa-skull","fa-wand-sparkles","fa-eye-slash","fa-shoe-prints"];
+export function elementIcons(elements=[]){return elements.map(e=>{const i=elementNames.indexOf(e.name);return i<0?"":`<i class="fa-solid ${glyphs[i]}" title="${esc(e.name+(e.potential?" (Potential)":""))}" aria-label="${esc(e.name)}"></i>`;}).join(" ");}
+export function elementLabels(elements=[]){return elements.map(e=>e.name+(e.potential?" (Potential)":"")).join(" · ");}
+export function triggerLabel(t,d){return ({manual:"Manual Trigger",phase:"On Phase Entry",objectives:"Objectives Completed",counter:"Counter ≥ "+t.value,round:"Combat Round "+t.value,minutes:t.value+" Minutes Elapsed",day:t.value+" Day(s) · "+({active:"Active Only",suspended:"Suspended Only",always:"Active and Suspended"}[t.when]||"")})[t.kind]||"Custom Trigger";}
+export const refs=d=>groups.flatMap(k=>(d[k]||[]).map(x=>({...x,k})));
+export function linkedText(d,text){const names=refs(d).filter(x=>x.uuid).flatMap(x=>[x.name,...(x.aliases||[])].map(n=>[n,x])).sort((a,b)=>b[0].length-a[0].length);if(!names.length)return esc(text);const lookup=new Map(names.map(([n,x])=>[n.toLowerCase(),x]));const pattern=new RegExp("(?<![\\w])("+names.map(([n])=>n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")(?![\\w])","gi");return String(text??"").split(pattern).map((t,i)=>i%2&&lookup.has(t.toLowerCase())?`@UUID[${lookup.get(t.toLowerCase()).uuid}]{${esc(t)}}`:esc(t)).join("");}
+function image(x,size=96){return safePath(x.image)?`<img src="${esc(x.image)}" alt="${esc(x.name||"Artwork")}" width="${size}" style="float:left;margin:0 10px 5px 0">`:"";}
+function listDocs(d,p){return groups.filter(k=>k!=="journals").map(k=>{const xs=phaseRows(d,k,p);return xs.length?`<h3>${esc(({actors:"Actors and Creatures",items:"Items and Powers",tables:"Roll Tables",scenes:"Scenes"})[k])}</h3>`+xs.map(x=>`<div style="display:flow-root;margin:6px 0">${image(x)}<strong>${x.uuid?`@UUID[${x.uuid}]{${esc(x.name)}}`:esc(x.name)}</strong><p>${linkedText(d,k==="tables"?[x.description,x.rollWhen,x.frequency].filter(Boolean).join(" · "):x.text||x.description||"")}</p></div>`).join(""):"";}).join("");}
+export function journalPages(d){return [{name:"Encounter Overview",type:"text",text:{format:1,content:`<h1>${esc(d.title)}</h1>${image(d,360)}<h2>GM Background</h2><p>${linkedText(d,d.background)}</p><p>${esc(d.synopsis)}</p><p>${esc(elementLabels(d.elements))}</p>`}},...d.phases.map((p,i)=>({name:`${i+1}. ${p.name}`,type:"text",text:{format:1,content:`<h1>${i+1}. ${esc(p.name)}</h1>${image(p,360)}<h2>Read Aloud</h2><blockquote><p>${esc(p.narration)}</p></blockquote><h2>GM Guidance</h2><p>${linkedText(d,p.guidance)}</p>${(p.elements||[]).map(e=>`<p><strong>${esc(e.name)}:</strong> ${esc(e.description)}</p>`).join("")}${phaseRows(d,"objectives",p.id).length?"<h2>Phase Objectives</h2><ul>"+phaseRows(d,"objectives",p.id).map(o=>"<li>"+esc(o.label)+"</li>").join("")+"</ul>":""}${phaseRows(d,"events",p.id).map(e=>`<h3>${esc(e.title)} · ${esc(triggerLabel(e.trigger,d))}</h3><p>${linkedText(d,e.text)}</p>`).join("")}${listDocs(d,p.id)}`}})),{name:"Outcomes and Rewards",type:"text",text:{format:1,content:"<h1>Outcomes and Rewards</h1><ul>"+d.resolutions.map(x=>"<li>"+linkedText(d,x)+"</li>").join("")+"</ul>"+listDocs(d,null)}}];}
+export function sanitizeData(data){const d=clone(data);for(const k of ["_id","folder","flags","ownership","_stats","sort","pack"])delete d[k];return d;}
+async function folderFor(d,k){const type=docType(k),rootName="Symbaroum Encounter Console";let root=game.folders.find(f=>f.type===type&&f.name===rootName&&!f.folder);if(!root)root=await Folder.create({type,name:rootName,flags:{[ID]:{root:true}}});let child=game.folders.find(f=>f.type===type&&f.getFlag(ID,"encounterId")===d.id&&f.folder?.id===root.id);if(!child)child=await Folder.create({type,name:d.title,folder:root.id,flags:{[ID]:{encounterId:d.id}}});return child;}
+const collection=k=>game.collections.get(docType(k));
+export async function importDocs(d,{repair=false}={}){
+ const created=[];const journalQueue=[];
+ try{
+ for(const k of groups){for(const x of d[k]||[]){
+ let doc=x.uuid?await fromUuid(x.uuid):null;if(doc?.documentName!==docType(k))doc=null;
+ const owned=collection(k)?.find(a=>a.getFlag(ID,"encounterId")===d.id&&a.getFlag(ID,"documentId")===x.id);
+ if(!doc&&owned)doc=owned;
+ if(doc){x.uuid=doc.uuid;
+ if(repair&&x.generated&&k==="journals"&&!doc.getFlag(ID,"structuredV2")){const folder=await folderFor(d,k);await doc.update({folder:folder.id,flags:{[ID]:{encounterId:d.id,documentId:x.id}}});journalQueue.push({doc,x,upgrade:true});}continue;}
+ let data=x.data?sanitizeData(x.data):null;
+ if(!data&&k==="journals")data={name:x.name,pages:[{name:x.name,type:"text",text:{content:"<p>"+esc(x.text||"").replace(/\n/g,"<br>")+"</p>",format:1}}]};
+ if(!data&&k==="tables")data={name:x.name,description:[x.description,x.rollWhen,x.frequency].filter(Boolean).join(" · "),formula:"1d"+x.entries.length,replacement:true,results:x.entries.map((v,i)=>({type:"text",name:v,description:v,weight:1,range:[i+1,i+1]}))};
+ if(!data)continue;
+ if(k==="actors"||k==="items"){if(!game.system.documentTypes?.[docType(k)]?.includes(data.type))throw Error("Unsupported "+k+" type: "+data.type);}
+ const folder=await folderFor(d,k);
+ data.name=x.name;data.folder=folder.id;data.ownership={default:0};data.flags={[ID]:{encounterId:d.id,documentId:x.id,structuredV2:!!x.generated}};
+ doc=await CONFIG[docType(k)].documentClass.create(data);if(!doc)throw Error("Could not create "+x.name);created.push(doc);x.uuid=doc.uuid;
+ if(k==="journals"&&x.generated&&!x.data)journalQueue.push({doc,x,upgrade:false});
+ }}
+ for(const {doc,x,upgrade} of journalQueue){const pages=journalPages(d);const missing=pages.filter(p=>!doc.pages.some(q=>q.name===p.name));if(missing.length)await doc.createEmbeddedDocuments("JournalEntryPage",missing);if(!upgrade){const old=doc.pages.filter(p=>p.name===x.name&&!pages.some(n=>n.name===p.name));if(old.length)await doc.deleteEmbeddedDocuments("JournalEntryPage",old.map(p=>p.id));}await doc.setFlag(ID,"structuredV2",true);}
+ return created;
+ }catch(e){for(const doc of created.reverse())try{await doc.delete();}catch{}throw e;}
+}
+export async function snapshot(d){const result=clone(d);for(const k of groups)for(const x of result[k]||[]){if(!x.uuid)continue;const doc=await fromUuid(x.uuid);if(!doc)continue;x.data=sanitizeData(doc.toObject());x.name=doc.name;if(doc.img)x.image=doc.img;}return result;}
+export async function duplicateDefinition(d,id,title,suffix="original"){const copy=await snapshot(d);copy.id=id;copy.title=title;copy.provenance="GM Created";copy.modifiedFrom=d.id;for(const k of groups)for(const x of copy[k]||[]){if(x.uuid&&!x.data)throw Error("Cannot copy missing document "+x.name);delete x.uuid;if(suffix!=="original"){x.aliases=[...new Set([...(x.aliases||[]),x.name])];x.name+=suffix==="copy"?" (Copy)":" ("+title+")";}}return copy;}
+export async function remapDocuments(copy,source){const old=refs(source),fresh=refs(copy);const pairs=old.map(x=>[x.uuid,fresh.find(y=>y.k===x.k&&y.id===x.id)?.uuid]).filter(([a,b])=>a&&b&&a!==b);if(!pairs.length)return;const replace=o=>{if(typeof o==="string"){for(const [a,b] of pairs)o=o.split(a).join(b);return o;}if(Array.isArray(o))return o.map(replace);if(o&&typeof o==="object")for(const k of Object.keys(o))o[k]=replace(o[k]);return o;};for(const k of groups)for(const x of copy[k]||[]){if(!x.uuid)continue;const doc=await fromUuid(x.uuid);if(!doc||doc.getFlag(ID,"encounterId")!==copy.id)continue;if(k==="journals"){for(const p of doc.pages){const c=p.text?.content;if(c&&replace(c)!==c)await p.update({"text.content":replace(c)});}}else if(k==="tables"){for(const r of doc.results){const patch={};for(const f of ["description","documentUuid"])if(r[f]&&replace(r[f])!==r[f])patch[f]=replace(r[f]);if(Object.keys(patch).length)await r.update(patch);}}else if(k==="actors"||k==="items"){const data=doc.toObject();const next=replace(clone(data.system));if(JSON.stringify(next)!==JSON.stringify(data.system))await doc.update({system:next});}}}

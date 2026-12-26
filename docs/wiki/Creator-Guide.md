@@ -1,21 +1,14 @@
-# Creator Guide
+# Encounter Creator Guide
 
-1. Copy docs/CREATION-BRIEF.md and fill out the fields you know.
-2. Supply the brief, schema and SEEF reference with one or more sample encounters
-   to an external human author or AI engine of your choice. No provider is required.
-3. Ask for valid JSON, not executable code. Include phase summaries, separate
-   player narration, GM guidance, complete NPC stats, rewards and events.
-4. Request real artwork separately where appropriate. Verify rights. Upload
-   assets to Foundry and replace image references with actual relative paths.
-5. Validate the definition with a Draft 2020-12 JSON Schema validator. In Console,
-   import JSON and select Validate & Preview. Copy errors to the author to correct.
-6. Verify all native references, and review actual game rules, statistics and
-   homebrew content. Accept only when satisfied.
+Use SEEF 1.1 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.
 
-Examples: bridge (investigation and moral choice), stillroot (combat and counter
-triggers), caravan (social and elapsed time). Begin with these as patterns,
-not as a claim of official mechanics. A human creator can edit and import JSON
-without ever using AI. Duplicate an existing definition for customization, using
-a new ID. The alpha editor is JSON-oriented; a full visual authoring interface is
-not included. For sharing across worlds, use portable native data where verified,
-and distribute authorized assets separately.
+1. Write the premise, player-facing narration, separate GM background and practical phase guidance. Define encounter elements and which are potential; define each phase.
+2. Give each encounter and phase a unique stable ID. Add phase-scoped objectives, events and document references. Omit phases on a record for encounter-wide scope.
+3. Supply original homebrew statistics separately from official references. Only cite official book/page when verified by the author. Do not copy proprietary art or books.
+4. For native actors/items use the actual Symbaroum 1e system template and a verified export from your world as a reference. The bundled examples use monster/weapon/armor/trait/ability/mysticalPower/artifact/equipment types. Check all derived values, armor/weapon state and scripted abilities in a disposable v13 world. Homebrew special effects may require manual GM resolution.
+5. Include art as local paths. For a portable ZIP include encounter.json at the root and image files under assets/ with unique flat filenames. Refer to assets/name.webp. Import validates the definition before uploading assets. Use exported packs as templates. ZIP maximum 40 MiB, 128 files; supported art WebP/PNG/JPEG. No executable imports. A package is not a Foundry module installer.
+6. Include a concise description of every journal and table, plus rollWhen and frequency for every table. Set generated:true on a GM journal to create an illustrated overview, phase pages and outcomes. Other journals can supply native data or plain text.
+7. Import via Encounter Editor, Validate & Preview, then Accept. Review actor sheets and tables in-world. Edit native documents directly, use Export Package to capture latest documents, and share the ZIP with other GMs.
+8. To adapt an existing encounter choose Duplicate; choose a title. Default actor/item names remain unchanged, but their folders and IDs are distinct. The original content/run is unchanged. Supported UUID links in journals, table results and native system data are remapped; inspect links in custom scene tokens, embedded items, macros or unusual system fields manually. Imported content cannot execute arbitrary scripts.
+
+Examples: bridge.json = investigation, stillroot.json = combat/corruption, caravan.json = social/survival. All are original AI-assisted homebrew and not official stat blocks.

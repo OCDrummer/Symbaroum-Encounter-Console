@@ -1,16 +1,15 @@
-# Installation and first use
+# Installation and Upgrade
 
-In Foundry Setup > Add-on Modules > Install Module, use the [alpha manifest](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.1.0/module.json). Alternatively follow the manual installation below.
+1. Back up your Foundry world. Test in a disposable Symbaroum 1e world first.
+2. Setup → Add-on Modules → Install Module: paste https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.2.0/module.json . Existing alpha installations should use this new manifest or manually replace the module directory with the release ZIP.
+3. Enable the module; reload as GM. Drag **Toggle Encounter Console** from Macros to the hotbar.
+4. Open Library and select a sample. Native actors, items, journals and tables are installed at GM startup, rather than waiting for play.
+5. If content is missing, open GM Tools → Reset and Maintenance → Install / Repair Content. Check the library audit and notifications. This uses stable encounter/document IDs, not just names. Missing documents are recreated if the definition provides data. Existing documents are not overwritten.
 
-1. Extract the development ZIP into the Foundry Data/modules directory. The directory
-   must be named symbaroum-encounter-console and contain module.json at its root.
-2. Start Foundry v13, open a disposable Symbaroum 1e world, and enable the module.
-3. Locate the Toggle Encounter Console macro and drag it to the hotbar.
-4. Open Library. Three sample encounter definitions appear on initial GM setup.
-5. Select one and read its preview. Sample actors and items are text stat blocks,
-   not verified native Symbaroum actor/item records. Create or link actual records
-   as needed. Journals and tables are created when the encounter is started.
-6. Keep a world backup before installing a new development version.
+## Folder Structure
 
-Use GM Tools > Install / Repair Samples to restore missing definitions. Existing
-definitions are not overwritten. Closing the console does not suspend an encounter.
+Under each applicable Foundry document directory (Actors, Items, Journals, Roll Tables, Scenes), look for **Symbaroum Encounter Console / Encounter Title**. Folders are created only when a document of that type is made. The private state journal must retain GM-only permissions. Existing earlier-version documents linked by their recorded UUID can be reused; a previous unstructured sample GM journal receives new phase pages without deleting the old page.
+
+## Test migration
+
+An in-progress run retains its phase, objectives, event statuses and notes. Missing sample document associations are filled where possible. Existing 1.0 JSON is readable. Check the actor sheets and journal in-world; older edits may need manual inspection. Before upgrading any production world, test a copy.

@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "id": "ee-001-bridge",
   "title": "The Weight of a Promise",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -11,7 +11,7 @@
   "resistance": "Challenging",
   "duration": "45–90 min",
   "party": "3–5 PCs",
-  "preparation": "Review stat blocks and link or create system actors before play",
+  "preparation": "Review homebrew mechanics and native documents before play.",
   "synopsis": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
   "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
   "phases": [
@@ -20,28 +20,86 @@
       "name": "Approach",
       "summary": "Meet the tollkeeper.",
       "narration": "Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.",
-      "guidance": "Present the toll; no money is required. Ask players to invent their own promise if they wish."
+      "guidance": "Present the toll; no money is required. Ask players to invent their own promise if they wish.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Investigate clues and uncover the cause.",
+          "potential": false
+        },
+        {
+          "name": "Negotiation",
+          "description": "Use dialogue and persuasion to find an alternative.",
+          "potential": false
+        }
+      ]
     },
     {
       "id": "investigate",
       "name": "Investigation",
       "summary": "Examine the bridge and missing travelers.",
       "narration": "Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.",
-      "guidance": "Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test."
+      "guidance": "Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Investigate clues and uncover the cause.",
+          "potential": false
+        },
+        {
+          "name": "Mystical",
+          "description": "Supernatural manifestations shape the encounter.",
+          "potential": false
+        }
+      ]
     },
     {
       "id": "cross",
       "name": "Crossing",
       "summary": "Face echoes and the Creditor.",
       "narration": "Familiar voices call from the river, repeating words you once swore to uphold.",
-      "guidance": "Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened."
+      "guidance": "Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.",
+      "elements": [
+        {
+          "name": "Mystical",
+          "description": "Supernatural manifestations shape the encounter.",
+          "potential": false
+        },
+        {
+          "name": "Corruption",
+          "description": "Resolve corruption using the stated homebrew tests.",
+          "potential": false
+        },
+        {
+          "name": "Combat",
+          "description": "Hostile confrontation may require native Foundry combat.",
+          "potential": true
+        }
+      ]
     },
     {
       "id": "resolve",
       "name": "Resolution",
       "summary": "Free the crossing.",
       "narration": "The voices fall silent as the cords turn toward the submerged stone.",
-      "guidance": "Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours."
+      "guidance": "Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Use dialogue and persuasion to find an alternative.",
+          "potential": false
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Choices have enduring consequences.",
+          "potential": false
+        },
+        {
+          "name": "Mystical",
+          "description": "Supernatural manifestations shape the encounter.",
+          "potential": false
+        }
+      ]
     }
   ],
   "objectives": [
@@ -70,7 +128,7 @@
   "events": [
     {
       "id": "reveal",
-      "title": "The Creditor manifests",
+      "title": "The Creditor Manifests",
       "text": "Introduce the Creditor if the party threatens the stone or refuses resolution.",
       "trigger": {
         "kind": "manual"
@@ -88,7 +146,105 @@
       "phases": [
         "approach",
         "investigate"
-      ]
+      ],
+      "image": "modules/symbaroum-encounter-console/assets/edrena.webp",
+      "disposition": "Non-hostile",
+      "description": "Non-hostile",
+      "abilities": [],
+      "aliases": [
+        "Edrena"
+      ],
+      "data": {
+        "name": "Edrena Vass",
+        "type": "monster",
+        "img": "modules/symbaroum-encounter-console/assets/edrena.webp",
+        "prototypeToken": {
+          "name": "Edrena Vass",
+          "texture": {
+            "src": "modules/symbaroum-encounter-console/assets/edrena-token.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 15,
+              "total": 15,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 15,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 8
+            }
+          },
+          "bio": {
+            "background": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
+            "tactics": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
+            "manner": "Non-hostile",
+            "resistance": "Challenging"
+          },
+          "defense": {
+            "attribute": "quick"
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            }
+          }
+        ]
+      }
     },
     {
       "id": "creditor",
@@ -97,7 +253,156 @@
       "phases": [
         "cross",
         "resolve"
-      ]
+      ],
+      "image": "modules/symbaroum-encounter-console/assets/creditor.webp",
+      "disposition": "Conditional Hostility",
+      "description": "Conditional Hostility",
+      "abilities": [
+        "Binding",
+        "Echo of Debt",
+        "Reformation"
+      ],
+      "aliases": [],
+      "data": {
+        "name": "The Creditor",
+        "type": "monster",
+        "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+        "prototypeToken": {
+          "name": "The Creditor",
+          "texture": {
+            "src": "modules/symbaroum-encounter-console/assets/creditor-token.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 15,
+              "total": 15,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 15,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 8
+            }
+          },
+          "bio": {
+            "background": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
+            "tactics": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
+            "manner": "Conditional Hostility",
+            "resistance": "Challenging"
+          },
+          "defense": {
+            "attribute": "quick"
+          }
+        },
+        "items": [
+          {
+            "name": "Binding Cords",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d10",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            }
+          },
+          {
+            "name": "Encounter Armor",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d6",
+              "state": "active",
+              "description": "Homebrew fixed protection 3; check the GM Guide."
+            }
+          },
+          {
+            "name": "Binding",
+            "type": "trait",
+            "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+            "system": {
+              "description": "Strong -5 to resist binding.",
+              "reference": "Homebrew encounter / licensed rule reference where named",
+              "novice": {
+                "isActive": true,
+                "description": "Strong -5 to resist binding."
+              }
+            }
+          },
+          {
+            "name": "Echo of Debt",
+            "type": "mysticalPower",
+            "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+            "system": {
+              "description": "Resolute -5 or suffer 1D4 temporary Corruption.",
+              "reference": "Homebrew encounter / licensed rule reference where named",
+              "novice": {
+                "isActive": true,
+                "description": "Resolute -5 or suffer 1D4 temporary Corruption."
+              }
+            }
+          },
+          {
+            "name": "Reformation",
+            "type": "trait",
+            "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+            "system": {
+              "description": "Reforms at sunset if the stone remains active.",
+              "reference": "Homebrew encounter / licensed rule reference where named",
+              "novice": {
+                "isActive": true,
+                "description": "Reforms at sunset if the stone remains active."
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
@@ -107,7 +412,24 @@
       "text": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
       "phases": [
         "resolve"
-      ]
+      ],
+      "image": "modules/symbaroum-encounter-console/assets/scales.webp",
+      "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active",
+      "data": {
+        "name": "Scales of Unspoken Debt",
+        "type": "artifact",
+        "img": "modules/symbaroum-encounter-console/assets/scales.webp",
+        "system": {
+          "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+          "reference": "Original Homebrew",
+          "power1": {
+            "name": "Unspoken Debt",
+            "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+            "action": "Active",
+            "corruption": "1D4 temporary"
+          }
+        }
+      }
     }
   ],
   "tables": [
@@ -124,7 +446,10 @@
       ],
       "phases": [
         "cross"
-      ]
+      ],
+      "description": "Supernatural manifestations at the bridge.",
+      "rollWhen": "When the party attempts a crossing or the GM escalates tension.",
+      "frequency": "Once per relevant attempt, at GM discretion."
     }
   ],
   "counters": [],
@@ -138,11 +463,46 @@
     {
       "id": "gm",
       "name": "The Weight of a Promise — GM Guide",
-      "text": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.\n\nApproach: Present the toll; no money is required. Ask players to invent their own promise if they wish.\nRead aloud: Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.\n\nInvestigation: Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.\nRead aloud: Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.\n\nCrossing: Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.\nRead aloud: Familiar voices call from the river, repeating words you once swore to uphold.\n\nResolution: Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.\nRead aloud: The voices fall silent as the cords turn toward the submerged stone.\n\nOutcomes:\nRestitution and deactivation\nDestroy the stone\nSuppress the ritual\nRetreat; bridge remains dangerous."
+      "text": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.\n\nApproach: Present the toll; no money is required. Ask players to invent their own promise if they wish.\nRead aloud: Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.\n\nInvestigation: Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.\nRead aloud: Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.\n\nCrossing: Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.\nRead aloud: Familiar voices call from the river, repeating words you once swore to uphold.\n\nResolution: Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.\nRead aloud: The voices fall silent as the cords turn toward the submerged stone.\n\nOutcomes:\nRestitution and deactivation\nDestroy the stone\nSuppress the ritual\nRetreat; bridge remains dangerous.",
+      "description": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
+      "generated": true
     }
   ],
   "scenes": [],
   "sources": [
     "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
-  ]
+  ],
+  "elements": [
+    {
+      "name": "Investigation",
+      "description": "Investigate clues and uncover the cause.",
+      "potential": false
+    },
+    {
+      "name": "Negotiation",
+      "description": "Use dialogue and persuasion to find an alternative.",
+      "potential": false
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Choices have enduring consequences.",
+      "potential": false
+    },
+    {
+      "name": "Mystical",
+      "description": "Supernatural manifestations shape the encounter.",
+      "potential": false
+    },
+    {
+      "name": "Corruption",
+      "description": "Resolve corruption using the stated homebrew tests.",
+      "potential": false
+    },
+    {
+      "name": "Combat",
+      "description": "Hostile confrontation may require native Foundry combat.",
+      "potential": true
+    }
+  ],
+  "image": "modules/symbaroum-encounter-console/assets/bridge.webp"
 }

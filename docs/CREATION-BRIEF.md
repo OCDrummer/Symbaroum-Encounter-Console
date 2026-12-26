@@ -1,37 +1,5 @@
-# Symbaroum Extended Encounter creation brief
+# SEEF 1.1 Encounter Creation Brief
 
-Complete the fields you care about; leave the rest to the author. Provide this brief,
-schema/encounter.schema.json, docs/wiki/Standard-Encounter-Format.md, and at least
-one example from encounters/ to your external author or AI service.
+Create an original, independently playable Symbaroum 1e encounter for Foundry VTT v13 with dark fantasy tone. Supply encounter.json conforming to schema/encounter.schema.json and optional flat assets/ image files in a ZIP; no executable JS, macros or API keys. Consult the 1.1 Standard Encounter Format, Creator Guide and samples. Label homebrew and verify official citations; never invent them.
 
-- Title:
-- Region:
-- Habitat:
-- Encounter type:
-- Resistance:
-- Party size and experience:
-- Estimated playing time:
-- Premise:
-- Themes and atmosphere:
-- Important NPCs and enemies:
-- Locations:
-- Objectives:
-- Special mechanics and events:
-- Relevant time units (avoid unnecessary clocks; combat rounds are native Foundry rounds):
-- Phase progression (GM controlled by default):
-- Suspended timer behavior:
-- Rewards and powers:
-- Possible outcomes:
-- Campaign context:
-- Artwork (cover, locations, portraits, tokens, items, player handouts, optional map):
-- Additional instructions:
-
-Return one valid SEEF 1.0 JSON file, plus any separately generated actual image files.
-Use the schema exactly; do not invent fields or executable JavaScript. Use stable IDs.
-Every phase needs a concise GM summary, player narration, and GM guidance. Keep GM secrets
-out of player narration. Include complete original homebrew statistics and clearly distinguish
-official rules and references. Do not fabricate page citations. If exact Foundry Symbaroum
-native document data cannot be verified, use text references, not fabricated system data.
-Use only assets the author has rights to distribute. Missing artwork should be omitted,
-not replaced with imaginary URLs. In the 0.1 alpha, import JSON directly, upload assets
-to Foundry separately, and reference safe relative paths. Native ZIP asset import is planned.
+Include unique stable identifiers, provenance, synopsis, region/habitat/challenge/duration/party, classifications (required vs potential), phase summaries, player narration, GM guidance, clues, motivations, objectives, phase-specific events and document references, timers where relevant, consequences, rewards, corruption and scaling guidance. Use native Symbaroum actor/item data from an actual system export; include full stats, portrait and transparent token art, equipment and powers. Create short document descriptions, roll table use context/frequency, concise names and illustrated GM journal pages. All documents should be GM-private initially; handouts separate. Use local rights-cleared assets and UUID-independent stable IDs. Import in a disposable test world and review before publication.

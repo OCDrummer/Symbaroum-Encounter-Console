@@ -5,10 +5,12 @@ const plain=x=>x&&typeof x==="object"&&!Array.isArray(x);
 export function validate(d){
  const errors=[],warnings=[];const err=(path,msg)=>errors.push(path+": "+msg);if(!plain(d))return {errors:["Expected encounter object"],warnings};
  const scan=(o,path="$")=>{if(!o||typeof o!=="object")return;for(const [k,v] of Object.entries(o)){if(["__proto__","prototype","constructor","script","macro","command","eval"].includes(k))err(path+"."+k,"forbidden executable or unsafe key");if(typeof v==="string"&&/<\s*(script|iframe|object|embed)|\bon\w+\s*=|javascript\s*:/i.test(v))err(path+"."+k,"unsafe markup");scan(v,path+"."+k);}};scan(d);
- if(d.schemaVersion!=="1.0")err("schemaVersion","Expected 1.0");if(!key(d.id))err("id","Invalid stable ID");
+ if(!["1.0","1.1"].includes(d.schemaVersion))err("schemaVersion","Expected 1.0 or 1.1");if(!key(d.id))err("id","Invalid stable ID");
  for(const k of ["title","version","author","provenance","synopsis","background","region","habitat","resistance","type","duration","party","preparation"])if(!str(d[k]))err(k,"Required nonempty text");
  if(!["GM Created","Community Created","AI-Assisted","Published Reference","Mixed"].includes(d.provenance))err("provenance","Unsupported origin");
  if(!arr(d.phases)||!d.phases.length)err("phases","At least one phase required");
+ const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit"];
+ const elements=(o,path)=>{if(o.elements===undefined)return;if(!arr(o.elements))return err(path,"Expected element array");const seen=new Set();for(const x of o.elements){if(!plain(x)||!elementNames.includes(x.name)||!str(x.description)||(x.potential!==undefined&&typeof x.potential!=="boolean"))err(path,"Invalid element");else if(seen.has(x.name))err(path,"Duplicate element");else seen.add(x.name);}};elements(d,"elements");for(const p of arr(d.phases)?d.phases:[])if(plain(p))elements(p,"phase."+p.id+".elements");
  const groups={};
  for(const k of ["phases","objectives","counters","events","actors","items","journals","tables","scenes"]){
  if(d[k]!==undefined&&!arr(d[k]))err(k,"Expected array");const ids=new Set();groups[k]=ids;for(const [i,x] of (arr(d[k])?d[k]:[]).entries()){if(!plain(x)||!key(x.id)){err(k+"["+i+"]","Invalid ID");continue;}if(ids.has(x.id))err(k+"."+x.id,"Duplicate ID");ids.add(x.id);}

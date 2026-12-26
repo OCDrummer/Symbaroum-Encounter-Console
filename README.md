@@ -1,45 +1,34 @@
 # Symbaroum Encounter Console
 
-A standalone, GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e.
-Independent of Adventure Console and any AI service. AI-assisted examples are explicitly labeled.
+Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**Status: 0.1.0 development alpha.** Core state engine and sample validation tested
-outside Foundry. Live Foundry and Symbaroum document schemas are not yet verified.
-Do not deploy into a production world without a backup and a disposable test world.
+**0.2.0 development alpha** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.1 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
 
-## Install the alpha
+## Installation
 
-In Foundry Setup > Add-on Modules > Install Module, paste the version-specific
-[manifest URL](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.1.0/module.json).
-Use a disposable test world. This is a prerelease, not a verified production build.
+In Foundry Setup → Add-on Modules → Install Module paste:
 
-## Install locally
+`https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.2.0/module.json`
 
-Download the alpha ZIP, extract its contents into
-`FoundryData/Data/modules/symbaroum-encounter-console/` so module.json is directly
-inside that folder. Restart Foundry if needed to discover the module, enable it in a
-test world, and drag **Toggle Encounter Console** from Macros to the hotbar.
-The three sample definitions are loaded on first GM startup.
+Enable in a Symbaroum 1e v13 test world. Drag **Toggle Encounter Console** to the hotbar. The three bundled original encounters install their documents on first GM startup. For existing worlds use **GM Tools → Reset and Maintenance → Install / Repair Content**. Old journal pages are preserved during migration.
 
 ## Documentation
 
-The wiki-ready documentation is in [docs/wiki](docs/wiki/Home.md), including the
-[User Guide](docs/wiki/User-Guide.md), [Creator Guide](docs/wiki/Creator-Guide.md),
-[SEEF specification](docs/wiki/Standard-Encounter-Format.md), [Integration](docs/wiki/Integration.md),
-and [Testing and Limitations](docs/wiki/Testing-and-Limitations.md). Machine-readable
-schema: [schema/encounter.schema.json](schema/encounter.schema.json).
-[Creation brief](docs/CREATION-BRIEF.md) and three original sample definitions
-in [encounters](encounters/) can be supplied to any external author or AI.
+- [Wiki home](docs/wiki/Home.md)
+- [Installation and Upgrade](docs/wiki/Installation.md)
+- [User Guide](docs/wiki/User-Guide.md)
+- [Creation Guide](docs/wiki/Creator-Guide.md)
+- [Standard Extended Encounter Format (SEEF)](docs/wiki/Standard-Encounter-Format.md)
+- [Events and Mechanics](docs/wiki/Events-and-Mechanics.md)
+- [Adventure Console Integration](docs/wiki/Integration.md)
+- [Testing and Limitations](docs/wiki/Testing-and-Limitations.md)
+- [Creation Brief](docs/CREATION-BRIEF.md)
+- [JSON Schema](schema/encounter.schema.json)
+
+The release includes a wiki-ready ZIP and creation kit. Native wiki publication is attempted separately; repository docs remain authoritative.
 
 ## Development
 
-`npm test` runs pure Node tests; no AI connection, API keys or runtime npm packages.
-GitHub Actions validates JavaScript and builds a draft package artifact.
-No connection to a running Foundry server is included here.
+`npm test` runs pure Node tests and `node --check scripts/*.mjs` checks syntax. CI validates samples against the machine-readable schema, builds the ZIP and publishes a versioned prerelease. No proprietary official content or copied artwork is included. Samples and original generated portraits are AI-assisted homebrew. The native adapter targets the publicly documented Symbaroum system template (github.com/pwatson100/symbaroum, template.json); actual derived values, sheet actions and compatibility require in-world testing.
 
-## Content and licensing
-
-Original homebrew samples are AI-assisted. Official setting references are not official product
-endorsements. No proprietary artwork or copied official stat blocks are bundled. Review applicable
-rights before distributing assets or published references. Source is supplied for the repository owner;
-no third-party license grant is asserted without owner's selection.
+No third-party license grant is asserted without the repository owner's selection.

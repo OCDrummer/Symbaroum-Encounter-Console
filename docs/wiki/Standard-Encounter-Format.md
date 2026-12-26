@@ -1,108 +1,45 @@
-# Standard Extended Encounter Format (SEEF) 1.0
+# Standard Extended Encounter Format (SEEF) 1.1
 
-The canonical authoring format is a UTF-8 JSON object. The machine-readable
-schema is schema/encounter.schema.json. Use that file, the creation brief, this
-reference and validated examples when briefing external AI or human authors.
-The console has no AI provider integration.
+An open structured content convention specific to this console, not an official Symbaroum or Foundry standard. Machine-readable source: `schema/encounter.schema.json`. Version 1.0 is still accepted; 1.1 adds classification and document presentation metadata without changing stable IDs.
 
 ## Required root fields
 
-| Field | Type | Meaning |
-|---|---|---|
-| schemaVersion | string | Exactly "1.0" |
-| id | string | Stable globally unique ID, letters/digits/dot/underscore/hyphen, max 80 characters |
-| title | string | GM-facing encounter name |
-| version | string | Independent content version, e.g. 1.0.0 |
-| author | string | Creator attribution |
-| provenance | enum | GM Created, Community Created, AI-Assisted, Published Reference, Mixed |
-| synopsis | string | Short GM preview |
-| background | string | Secrets, setting and motivations |
-| region, habitat | string | Context filters, e.g. Wild Davokar / Forest |
-| type, resistance | string | Encounter categories and estimated resistance |
-| duration, party, preparation | string | Estimated playing duration, appropriate party, preparation |
-| phases | array | At least one phase |
-| resolutions | array of strings | Possible outcomes |
+`schemaVersion` ("1.1"), `id`, `title`, `version`, `author`, `provenance` (GM Created, Community Created, AI-Assisted, Published Reference, Mixed), `region`, `habitat`, `resistance`, `type`, `duration`, `party`, `preparation`, `synopsis`, `background`, `phases` (nonempty), `resolutions` (nonempty). Optional `image`, `sources`, `modifiedFrom`, `elements`, and arrays described below.
 
-Optional root fields: image (Foundry-relative path), sources (array of attribution
-strings), objectives, counters, events, actors, items, journals, tables, scenes.
-Omit empty content when not needed. See examples for complete files.
+Use stable ASCII IDs, max 80 characters; IDs are unique within their groups. Text must not contain executable script/HTML. Imported native document data must use the target system schema; keep exact authored stats in descriptive text for manual troubleshooting.
+
+## Elements
+`elements: [{ "name": "Negotiation", "description": "Mediate the disagreement.", "potential": false }]`. Supported names: Combat, Negotiation, Investigation, Exploration, Hazards, Survival, Moral Dilemma, Puzzles, Corruption, Mystical, Stealth, Pursuit. Use on root and individual phases. The console displays icons, written labels and guidance. Potential labels indicate avoidable content.
 
 ## Phases
-Each requires id, name, summary, narration and guidance; optional image.
-Summary is a short GM roadmap entry; narration is player-facing; guidance is
-GM-only. Stable IDs must survive content revisions. Phase ordering is suggested
-only. Do not infer success from a phase being entered.
+Each: `id, name, summary, narration, guidance`; optional `image, elements`. A phase row switches the current phase. Narration is player-facing; guidance is private. Nonlinear progression is allowed.
 
-## Scoped components
-Every component has its own stable id. Optional phases is an array of phase IDs.
-Omit or use an empty array for encounter-wide scope. Scope describes presentation,
-not an automatic trigger gate. To fire only upon entering a phase, explicitly use
-a phase trigger. All pending critical events remain visible globally.
+## Scopes
+Records in objectives, counters, events, actors, items, journals, tables and scenes can specify `phases: ["investigate"]`. Omission or empty list means encounter-wide. Documents may be shared by phases without duplicate world records.
 
-| Component | Required fields | Additional fields |
-|---|---|---|
-| objectives | id, label | phases |
-| counters | id, label, initial, min, max | phases |
-| events | id, title, text, trigger | phases, actions |
-| actors/items/journals/scenes | id, name | phases, uuid, text, image, data |
-| tables | id, name | phases, uuid, text, image, data, entries |
+## Objectives, counters, events
+Objective: id, label, phases. Counter: id, label, min, max, initial, phases. Event: id, title, text, trigger, optional phases and actions. Triggers:
+- {"kind":"manual"} — GM sets Triggered.
+- {"kind":"phase","phase":"cross"} — entry of specified phase.
+- {"kind":"objectives","ids":["clue"]} — all true.
+- {"kind":"counter","id":"activity","value":3} — threshold.
+- {"kind":"round","value":3} — linked Foundry combat round.
+- {"kind":"minutes","value":60} — local elapsed time.
+- {"kind":"day","value":2,"when":"always"} — active/suspended days; valid when active, suspended, always.
 
-Counter values must be finite and satisfy min <= initial <= max. Objective state
-starts false. Events begin Pending; their receipts are stored independently of
-the definition. IDs must be unique per component category.
+Safe actions: {"kind":"counter","id":"activity","delta":1}, {"kind":"objective","id":"clue","value":true}. No macros, arbitrary commands or embedded JS.
 
-## Trigger definitions
+## Native Documents
+Each record requires id/name; optional phases, uuid (existing native reference), data (native document source), image, text, description, aliases. For portable content provide data, not only UUID; UUIDs are world-specific. Exported ZIP records use sourceUuid solely to remap source-world references. Actor disposition and abilities are optional quick summaries; native actor items override summaries when available. Supply portrait img and prototypeToken.texture.src. Standard Foundry ownership defaults private.
 
-| kind | Required additional fields |
-|---|---|
-| manual | none |
-| phase | phase (phase ID) |
-| objectives | ids (nonempty objective ID array; all true) |
-| counter | id (counter ID), value (threshold) |
-| round | value (linked Foundry combat round) |
-| minutes | value (encounter elapsed minutes) |
-| day | value (elapsed days), when (active/suspended/always) |
-
-Threshold comparisons are >=. Only one-shot events are supported in alpha.
-Events may have optional actions: { "kind": "counter", "id": "alert", "delta": 1 }
-or { "kind": "objective", "id": "gate", "value": true }. No scripts, executable
-macros, external callbacks or character sheet mutations are permitted. GM chat
-summarizes triggered event text; the GM resolves any described rules manually.
-
-## Native documents
-Use an existing Foundry UUID, or supply native document data only after verifying
-the specific installed system schema. A text-only entry is a reference, not a
-native actor. Journal entries with text and roll tables with entries are
-materialized by the importer. Native artifact powers are system-dependent
-embedded Item data; do not guess the structure. Use plain text and actual image
-paths, never arbitrary HTML or external URLs. Set source provenance explicitly.
-No raw scripts are accepted. The author must have rights to distribute assets.
-
-## Example minimal encounter
-
+Example:
 ```json
-{
-  "schemaVersion":"1.0","id":"gm-example","title":"The Empty Camp",
-  "version":"1.0.0","author":"GM","provenance":"GM Created",
-  "region":"Ambria","habitat":"Road","type":"Investigation","resistance":"Ordinary",
-  "duration":"20 minutes","party":"3–5 PCs","preparation":"None",
-  "synopsis":"A deserted camp contains a still-warm meal.",
-  "background":"The party ahead fled a landslide.",
-  "phases":[{"id":"approach","name":"Approach","summary":"Inspect the empty camp.",
-    "narration":"A pot bubbles beside an abandoned bedroll.",
-    "guidance":"A Vigilant test reveals footprints leading away."}],
-  "objectives":[{"id":"tracks","label":"Find the footprints"}],
-  "events":[{"id":"find","title":"Trail found","text":"Reveal the path.",
-     "trigger":{"kind":"objectives","ids":["tracks"]}}],
-  "resolutions":["Follow the trail","Continue traveling"]
-}
+{"id":"edrena","name":"Edrena Vass","aliases":["Edrena"],"phases":["approach"],"description":"Tollkeeper","disposition":"Non-hostile","image":"assets/edrena.webp","data":{"type":"monster","img":"assets/edrena.webp","prototypeToken":{"name":"Edrena Vass","texture":{"src":"assets/edrena-token.webp"}},"system":{"attributes":{"accurate":{"value":7}}}}}
 ```
+This is abbreviated; include all attributes, equipment, health and custom rule notes in actual content. For journals, `generated:true` creates separate structured GM pages; `text` is a fallback. Use short description for listing. Tables: supply entries as nonempty strings for equal probabilities, or native data for weighted tables. Add description, rollWhen, frequency. Provide item data including powers using actual Symbaroum item schema. For scene data, use a reviewed native export.
 
-## Packaging and validation
-In the alpha a JSON file can be pasted or selected. Upload image assets to Foundry
-separately and use relative paths such as worlds/my-world/encounters/cover.webp.
-No ZIP extraction or compendium database building is implemented yet.
-An external author should return JSON and actual asset files, not fabricated links.
-Run JSON Schema validation plus cross-reference checks; runtime validation is an
-additional defense, not a guarantee of mechanical or lore accuracy. Existing IDs
-are rejected on import. Content migration and portable UUID mapping are planned.
+## Portable Package
+ZIP contains encounter.json and flat assets/ image files. Native source data is captured on export; import assigns new document IDs and rewrites supported UUID links. Do not include executable macros or arbitrary files. Use a unique encounter ID for another import, or Duplicate after loading. Local artwork only; no AI service required. No automatic import of a package as a Foundry compendium database in this alpha.
+
+## Provenance and review
+Use verified official book/page only when known; distinguish homebrew mechanical effects and names from licensed official rules. Never invent citations. Original images should be rights-cleared.

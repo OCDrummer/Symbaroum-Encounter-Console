@@ -17,7 +17,7 @@ jobs:
           for f in scripts/*.mjs; do node --check "$f"; done
           python -m pip install jsonschema
           python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("encounters").glob("*.json")]'
-      - run: zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters docs README.md
+      - run: zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters assets docs README.md
       - uses: actions/upload-artifact@v4
         with:
           name: symbaroum-encounter-console-alpha
