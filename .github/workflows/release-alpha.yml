@@ -2,7 +2,7 @@ name: Publish development alpha
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/release-alpha.yml']
+    paths: ['.github/workflows/release-alpha.yml', 'module.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,12 +26,21 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if gh release view v0.2.1 >/dev/null 2>&1; then
-            gh release edit v0.2.1 --notes "Foundry v13 compatibility metadata update. Compact phase-aware interface, native Symbaroum sample actors and items, original portraits and tokens, illustrated journal pages, SEEF 1.1 package import/export, and encounter duplication. Includes updated documentation and creator kit."
-            echo "Release notes updated; existing assets are not overwritten."
-            exit 0
+          version=$(node -p 'require("./module.json").version')
+          tag="v$version"
+          notes="Foundry v13 compatibility. Stable manifest update channel; automatic update discovery for previous alpha installations. Includes compact phase-aware interface, native Symbaroum sample documents, illustrated journals, SEEF 1.1 import/export and the creator kit."
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.1.zip --target "$GITHUB_SHA" --prerelease --title "$version Development Alpha" --notes "$notes"
+          else
+            gh release edit "$tag" --notes "$notes"
           fi
-          gh release create v0.2.1 module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.1.zip --target "$GITHUB_SHA" --prerelease --title "0.2.1 Development Alpha" --notes "Foundry v13 compatibility metadata update. Compact phase-aware interface, native Symbaroum sample actors and items, original portraits and tokens, illustrated journal pages, SEEF 1.1 package import/export, and encounter duplication. Includes updated documentation and creator kit."
+          # Repair update discovery from the original version-pinned manifest URLs.
+          # Leave historical versioned ZIPs and tags unchanged.
+          for legacy in v0.1.0 v0.2.0 v0.2.1; do
+            if gh release view "$legacy" >/dev/null 2>&1; then
+              gh release upload "$legacy" module.json --clobber
+            fi
+          done
   wiki:
     runs-on: ubuntu-latest
     continue-on-error: true
@@ -51,5 +60,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add *.md
-          git diff --cached --quiet || git commit -m "Update Encounter Console wiki for v0.2.1"
+          git diff --cached --quiet || git commit -m "Update Encounter Console wiki from release"
           git push
