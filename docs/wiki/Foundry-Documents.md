@@ -1,0 +1,57 @@
+# Foundry Documents — Actors, Items, Journals and Tables
+
+[Home](Home.md) · [Active Encounter](Active-Encounter.md) · [Encounter Editor](Encounter-Editor.md)
+
+## Why Use Native Documents?
+
+Actors and items belong to the Foundry world, not just a text stat block. The console provides quick access to them and the journal contains the full GM reference. This avoids copying a character sheet into every phase.
+
+## Document Links
+
+| Document | Click Its Name | Other Actions |
+|---|---|---|
+| Actor | Open character sheet | Drag the row to the scene |
+| Item or power | Open item sheet | Use the native sheet and Foundry drag-and-drop |
+| Roll table | Inspect the native table | Roll draws directly |
+| Journal | Open the GM guide | Use native Foundry journal navigation |
+| Scene | Open the associated native document where supported | Use Foundry scene controls |
+
+![Linked actors and roll table in the crossing phase](images/03-crossing.webp)
+
+*The actor and table references are linked by UUID rather than matched by display name. The Creditor's compact row does not repeat all eight attributes.*
+
+## Illustrated GM Journal
+
+Open the journal directly from the encounter preview or the Overall Encounter document list. The GM Guide contains an overview, a page per phase, and outcomes. Each phase includes prominent headings, read-aloud text separated from GM guidance, relevant images and linked documents. Old sample journal pages are preserved during a repair or upgrade.
+
+![Rendered Approach page with Edrena portrait and linked reference](images/06-journal.webp)
+
+*Example of the generated journal markup with a controlled reference and original NPC artwork. The actual Foundry journal theme may differ.*
+
+## Folder Structure
+
+Each applicable Foundry directory has the same hierarchy. For example:
+
+```text
+Actors
+└── Symbaroum Encounter Console
+    ├── The Weight of a Promise
+    │   ├── Edrena Vass
+    │   └── The Creditor
+    └── The Weight of a Promise — Modified
+        ├── Edrena Vass
+        └── The Creditor
+```
+
+Items, Journals, Roll Tables and Scenes use the same encounter-specific structure when those document types exist. The private state journal stores tracking information; never grant players ownership of it.
+
+## Worked Example — Give the Party an Item
+
+1. Open the relevant phase or Overall Encounter → All Encounter Documents.
+2. Click the item name to inspect its native description and power.
+3. Use Foundry's normal drag-and-drop onto the intended PC sheet.
+4. Record any story consequence in GM Notes. This version does not maintain an automatic reward distribution ledger.
+
+## If an Actor or Item Is Missing
+
+Open **GM Tools → Reset and Maintenance → Install / Repair Content**. The tool uses recorded UUIDs and stable encounter/document IDs to avoid duplicates. Review any warning, run **Validate Library** and inspect the folder and sheet. Repair does not overwrite GM-customized documents. If using a reference-only imported definition, supply native data or an appropriate UUID.

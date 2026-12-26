@@ -1,5 +1,17 @@
 import {ID,clone} from "./engine.mjs";
 export const groups=["actors","items","journals","tables","scenes"];
+// v13 systems can expose document type metadata as an object rather than an array.
+// Support both forms, as well as Set/Map and legacy template types.
+export function supportsDocumentType(system,kind,type){
+ if(typeof type!=="string"||!type.trim())return false;
+ const declared=system?.documentTypes?.[kind]??system?.template?.[kind]?.types;
+ if(Array.isArray(declared))return declared.includes(type);
+ if(declared instanceof Set||declared instanceof Map)return declared.has(type);
+ if(declared&&typeof declared==="object")return Object.hasOwn(declared,type);
+ const models=globalThis.CONFIG?.[kind]?.dataModels;
+ if(models&&typeof models==="object"&&Object.keys(models).length)return Object.hasOwn(models,type);
+ return false;
+}
 export const docType=k=>({actors:"Actor",items:"Item",journals:"JournalEntry",tables:"RollTable",scenes:"Scene"}[k]);
 export const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 export const safePath=p=>typeof p==="string"&&/^(modules|worlds|systems|icons)\/[a-zA-Z0-9_./ -]+$/.test(p)&&!p.includes("..");
@@ -30,7 +42,7 @@ export async function importDocs(d,{repair=false}={}){
  if(!data&&k==="journals")data={name:x.name,pages:[{name:x.name,type:"text",text:{content:"<p>"+esc(x.text||"").replace(/\n/g,"<br>")+"</p>",format:1}}]};
  if(!data&&k==="tables")data={name:x.name,description:[x.description,x.rollWhen,x.frequency].filter(Boolean).join(" · "),formula:"1d"+x.entries.length,replacement:true,results:x.entries.map((v,i)=>({type:"text",name:v,description:v,weight:1,range:[i+1,i+1]}))};
  if(!data)continue;
- if(k==="actors"||k==="items"){if(!game.system.documentTypes?.[docType(k)]?.includes(data.type))throw Error("Unsupported "+k+" type: "+data.type);}
+ if(k==="actors"||k==="items"){if(!supportsDocumentType(game.system,docType(k),data.type))throw Error("Unsupported "+k+" type: "+data.type);}
  const folder=await folderFor(d,k);
  data.name=x.name;data.folder=folder.id;data.ownership={default:0};data.flags={[ID]:{encounterId:d.id,documentId:x.id,structuredV2:!!x.generated}};
  doc=await CONFIG[docType(k)].documentClass.create(data);if(!doc)throw Error("Could not create "+x.name);created.push(doc);x.uuid=doc.uuid;

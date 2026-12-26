@@ -1,0 +1,31 @@
+# History — Suspend, Resume, Complete and Replay
+
+[Home](Home.md) · [Active Encounter](Active-Encounter.md)
+
+## What Gets Recorded?
+
+The console stores a separate run for each play-through. It retains the encounter definition snapshot, phase, objectives, event statuses, elapsed days, notes and final outcome. Completed and abandoned runs do not continue processing time.
+
+![History showing a completed caravan and suspended bridge](images/09-history.webp)
+
+*History: expand a run to review the outcome, elapsed days and phase/event log.*
+
+| Action | Effect | Next Step |
+|---|---|---|
+| Suspend | Leaves the run unfinished and preserves progress | Select Suspended in Library and Resume Encounter |
+| Complete | Records a final GM outcome and archives the run | View in History; Replay creates a new run |
+| Abandon | Records that the GM ended the run prematurely | Review History; reset eligibility if desired |
+| Replay | Creates a fresh run while keeping prior records | Start with initial phase and defaults |
+| Reset eligibility | Makes a resolved encounter available again without deleting documents or history | Use GM Tools → Reset and Maintenance |
+
+## Example — Paused Between Sessions
+
+The group discovers the ledger, but the session ends just before crossing. Click Suspend Encounter. At the next session, open Library → Suspended, select The Weight of a Promise, click Resume Encounter. The ledger objective is still checked.
+
+If you run a different encounter during the pause, its state is independent. Advancing expedition day can increment elapsed suspended days according to day-trigger rules.
+
+## Example — Replay a Completed Encounter
+
+Complete The Last Caravan of Winter with the outcome **All rescued; rivals reconcile**. Later select Completed in Library and use Replay Encounter. The new run begins fresh, while History still shows the original conclusion.
+
+> Resetting eligibility is not a delete or a rewind. Native actor/item edits and previous run history remain.

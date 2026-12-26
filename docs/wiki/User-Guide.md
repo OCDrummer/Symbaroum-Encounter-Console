@@ -1,22 +1,22 @@
-# User Guide
+# User Guide — Run a Session
 
-## Library
-Status counters filter Available, Active, Suspended and Completed encounters. Use region/habitat/challenge filters, search, or Roll Encounter. Random selection opens a preview without starting. An expanded title displays synopsis, classifications, GM background and documents. Element icons and text indicate encounter types (potential elements are not mandatory).
+[Home](Home.md)
 
-## Active Encounter
-Only one encounter is active. Starting a different encounter can suspend the current one. Resume preserves the snapshot and progress. The day counter remains expedition context. Green highlights the current narrative phase; it has no status dropdown. Select a different row or choose Current from that row's status menu. Previous/Next are centered and do not advance Foundry combat. Next completes the leaving phase; a manual jump marks it Incomplete and untouched intermediate phases Skipped. Reopening a phase preserves objective/event state.
+The handbook is organized by tab and task. For a complete session follow this order.
 
-### Current Phase
-The master section expands automatically on phase changes. It contains configured artwork, Read Aloud (Send to Chat), GM Guidance, Phase Objectives, Phase Events, phase counters, actors, items, roll tables, journal pages and Phase Notes. Empty sections are hidden. Event names appear with human-readable trigger labels rather than raw JSON. Actor rows show an image, disposition and notable abilities rather than full stats. Click actor/item/table/journal names or thumbnails to open native sheets; drag actor rows to the scene. Roll draws a table directly. Tables include purpose/when/frequency. Actor abilities are sourced from the live sheet where available. Read-aloud is explicitly sent to chat, not automatic. The GM guide is private.
+1. [Install and start](Installation.md).
+2. [Choose an encounter](Library.md).
+3. [Run a narrative phase](Active-Encounter.md).
+4. [Use native actors, journals and tables](Foundry-Documents.md).
+5. [Track phase events and time](Events-and-Mechanics.md).
+6. [Suspend, finish or replay](History.md).
+7. [Import, edit or duplicate](Encounter-Editor.md).
+8. [Configure and repair](GM-Tools.md).
 
-### Overall Encounter
-Collapse the master section while running a phase. Encounter-wide events/objectives/counters and configured time controls stay independent of phase selection. All Encounter Documents groups the entire encounter, and Rewards and Final Consequences lists the authored outcomes. GM Notes is for the whole run. Subsections remember collapse state. No clocks are duplicated when a combat is linked; Foundry's round is authoritative.
+## Quick Example — The Weight of a Promise
 
-### Finish and replay
-Suspend, Complete or Abandon. Completion records the GM's outcome. History retains runs and final notes. Select a completed encounter in Library and Replay Encounter to make a new run; previous history remains. Reset eligibility in GM Tools does not delete documents or previous run data.
+Find the bridge encounter under Available. Open its GM Guide and start. Read Approach, introduce Edrena, move to Investigation, check discovered objectives, then move to Crossing. If the PCs threaten the ritual stone, trigger The Creditor Manifests. Roll Echoes of the Bridge only when needed. Complete the encounter after resolving the promise or Suspend at the end of the session.
 
-## Encounter Editor
-Opening from the selected Library/Active Encounter loads its SEEF JSON. Select a different definition or New Encounter. Discarding dirty drafts requires confirmation. Validate & Preview then Save Changes or Accept & Add to Library. Definition changes affect future runs; active runs keep their snapshots. Native documents remain separately editable in Foundry. Duplicate clones native documents, places them in the copy's folders and remaps supported references. Set duplicate naming in GM Tools (original, append encounter, or Copy). Export JSON returns the draft; Export Package captures current native document data and bundled local art into a ZIP. Import .json or .zip, validate then accept. See Creator Guide for limitations of document remapping.
+![Crossing phase](images/03-crossing.webp)
 
-## GM Tools
-Edit standalone context/party; synchronization switches are independent; use Install / Repair Content, Validate Library, or Reset eligibility. The editor is intentionally JSON-based. No live AI service is called.
+*The phase-specific controls are automatically presented from the encounter definition.*

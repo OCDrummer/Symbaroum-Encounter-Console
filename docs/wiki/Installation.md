@@ -13,3 +13,9 @@ Under each applicable Foundry document directory (Actors, Items, Journals, Roll 
 ## Test migration
 
 An in-progress run retains its phase, objectives, event statuses and notes. Missing sample document associations are filled where possible. Existing 1.0 JSON is readable. Check the actor sheets and journal in-world; older edits may need manual inspection. Before upgrading any production world, test a copy.
+
+## Installer Warning in 0.2.2
+
+If Foundry displayed amber warnings saying **game.system.documentTypes…includes is not a function**, update to 0.2.3. The installer now accepts the V13 object-based registry. Load the world as GM, then use Install / Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.
+
+![Maintenance controls](images/10-gm-tools.webp)

@@ -1,0 +1,73 @@
+# Active Encounter — Run the Story
+
+[Home](Home.md) · [Library](Library.md) · [Events and Mechanics](Events-and-Mechanics.md)
+
+## Overview
+
+This tab presents the current narrative phase. Phase changes refresh the content without erasing tracked objectives, events or notes. The overall encounter reference remains available separately. Only configured content is presented.
+
+![Investigation phase with read aloud, GM guidance and checked objective](images/02-investigation.webp)
+
+*Investigation: the green row is the current phase. The discovered ledger objective is recorded. Edrena's actor name opens her native Foundry sheet.*
+
+## 1. Read the Phase List
+
+| Status | Meaning |
+|---|---|
+| Pending | Not yet entered |
+| Current | Actively being played — highlighted in green |
+| Completed | GM considers the phase resolved |
+| Incomplete | Previously entered but not finished |
+| Skipped | Bypassed when moving forward |
+| Abandoned | GM intentionally discarded this phase |
+
+Click another phase row or choose **Current** from its status selector. **Next Phase** completes the leaving phase; a manual jump marks an unfinished leaving phase Incomplete and untouched intermediate phases Skipped. The GM can revise non-current statuses. Returning to a phase does not reset its objectives or event state.
+
+> Do not advance a phase simply because combat ended. Advance when the story reaches a new situation.
+
+## 2. Run the Current Phase
+
+| Subsection | GM Action |
+|---|---|
+| Read Aloud | Read the text or select Send to Chat to publish the narration |
+| GM Guidance | Read the private explanation, tests, modifiers and potential outcomes |
+| Phase Objectives | Check the objectives as the characters achieve them |
+| Phase Events | Trigger or review configured events |
+| Phase Trackers | Use plus/minus counters where the encounter defines them |
+| Actors and Creatures | Click a native actor link or drag the actor row to the scene |
+| Items and Powers | Open linked native item sheets |
+| Roll Tables | Read context, click the name to inspect, or press Roll |
+| Journal Entries and Handouts | Open the relevant document |
+| Phase Notes | Enter private notes for this phase |
+
+The console hides unconfigured subsections. Collapse the master Current Phase section when you do not need it; changing phase expands it again.
+
+## Worked Example — Crossing the Bridge
+
+1. Approach: meet Edrena. Ask players to explain their promises if they want.
+2. When the party examines the missing travelers, select **Investigation**. Check **Find Ledger** only when the PCs actually discover it.
+3. The players choose to cross: select **Crossing**.
+4. Read the crossing guidance and apply the Resolute test and failure consequence as written. The console does not automatically apply these player-stat changes.
+5. If the party threatens the stone, set **The Creditor Manifests** to Triggered in Phase Events. This sends a private event message.
+6. Click **The Creditor** to inspect the sheet or drag the actor to the canvas. If the scene can be resolved without combat, leave Foundry combat unused.
+7. Roll **Echoes of the Bridge** when its guidance applies. Record the consequences.
+
+![Crossing phase showing the manual event, actor and roll table](images/03-crossing.webp)
+
+*Crossing: the Creditor event, linked actor, special abilities and contextual roll table replace Investigation-specific content.*
+
+## 3. Overall Encounter
+
+Collapse the phase content and expand **Overall Encounter** to find the encounter-wide events and objectives, configured time controls, the complete document index, authored outcomes and general GM notes. This does not change the current phase.
+
+![Overall encounter documents grouped by type](images/04-overall.webp)
+
+*All Encounter Documents provides a convenient GM reference for the full encounter, regardless of the selected phase.*
+
+## 4. End or Pause
+
+- **Suspend Encounter:** Stop active play without losing progress.
+- **Complete Encounter:** Record an outcome and close the run.
+- **Abandon Encounter:** End the run without completing it.
+
+See [History](History.md) for the effect of each action.

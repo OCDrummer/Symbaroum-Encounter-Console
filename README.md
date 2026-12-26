@@ -2,9 +2,9 @@
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**0.2.2 development alpha** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.1 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
+**0.2.3 development alpha** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.1 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
 
-**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding alpha. This metadata-only patch does not certify every new 0.2.x workflow; test the current release in-world.
+**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding alpha. The 0.2.3 release corrects a Foundry v13 document-type registry compatibility error reported in the live world.
 
 ## Installation
 
@@ -16,9 +16,18 @@ Enable in a Symbaroum 1e v13 test world. Drag **Toggle Encounter Console** to th
 
 ## Documentation
 
+The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instructions, 10 interface examples, a session walkthrough, and worked examples for importing, running encounters, and resolving installer warnings.
+
+
 - [Wiki home](docs/wiki/Home.md)
 - [Installation and Upgrade](docs/wiki/Installation.md)
 - [User Guide](docs/wiki/User-Guide.md)
+- [Library](docs/wiki/Library.md)
+- [Active Encounter](docs/wiki/Active-Encounter.md)
+- [Encounter Editor](docs/wiki/Encounter-Editor.md)
+- [History](docs/wiki/History.md)
+- [GM Tools](docs/wiki/GM-Tools.md)
+- [Foundry Documents](docs/wiki/Foundry-Documents.md)
 - [Creation Guide](docs/wiki/Creator-Guide.md)
 - [Standard Extended Encounter Format (SEEF)](docs/wiki/Standard-Encounter-Format.md)
 - [Events and Mechanics](docs/wiki/Events-and-Mechanics.md)

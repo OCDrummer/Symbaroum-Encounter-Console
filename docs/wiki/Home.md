@@ -1,15 +1,52 @@
-# Symbaroum Encounter Console — 0.2.2 Alpha
+# Symbaroum Encounter Console — GM Handbook
 
-A standalone GM tool for multi-phase encounters, with optional Adventure Console context. It is source-neutral and never sends encounter information to any AI service.
+**Foundry VTT v13 • Symbaroum 1e • Version 0.2.3**
 
-## Start here
+Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.
 
-- [Installation and Upgrade](Installation.md)
-- [User Guide](User-Guide.md)
-- [Encounter Creator Guide](Creator-Guide.md)
-- [Standard Extended Encounter Format](Standard-Encounter-Format.md)
-- [Events and Mechanics](Events-and-Mechanics.md)
-- [Integration](Integration.md)
-- [Testing and Limitations](Testing-and-Limitations.md)
+> **Start here:** Already running Adventure Console? This is a separate module. It does not require Adventure Console or an AI account.
 
-Three original illustrated sample encounters demonstrate investigation, negotiation/survival, and ecological horror/combat. Native documents are generated into world folders, not prebuilt compendium databases. SEEF 1.0 remains readable; new samples use 1.1. Back up your world before testing.
+## Where Should I Start?
+
+| I Want To… | Open |
+|---|---|
+| Install, update or repair existing sample encounters | [Getting Started](Installation.md) |
+| Find an encounter or choose one randomly | [Library](Library.md) |
+| Run the current phase and move through the story | [Active Encounter](Active-Encounter.md) |
+| Use linked actors, tables, items and illustrated journals | [Foundry Documents](Foundry-Documents.md) |
+| Handle events, counters, combat rounds and elapsed time | [Events and Mechanics](Events-and-Mechanics.md) |
+| Suspend, resume, complete or replay encounters | [History](History.md) |
+| Create, import, edit or duplicate encounters | [Encounter Editor](Encounter-Editor.md) |
+| Configure party, context, synchronization or repair content | [GM Tools](GM-Tools.md) |
+| Build a new encounter pack manually or with an external AI | [Creator Guide](Creator-Guide.md) |
+| Understand the file format and JSON fields | [SEEF Specification](Standard-Encounter-Format.md) |
+
+## First Session Checklist
+
+1. Install and enable the module in your Symbaroum 1e world.
+2. Open **Toggle Encounter Console** from your Macro Directory or hotbar.
+3. Set **GM Tools → Expedition Context** and select your party.
+4. Open **Library** and select **The Weight of a Promise**. Read the preview and click its GM Guide.
+5. Select **Start Encounter**. Read the Approach narration and open Edrena's native actor sheet.
+6. Move to Investigation when the PCs examine the bridge. Check discovered objectives. Switch to Crossing when the party crosses.
+7. Suspend the encounter if the session ends early. Resume it later with all recorded progress.
+
+![Library with The Weight of a Promise selected](images/01-library.webp)
+
+*Example: a selected encounter shows its synopsis, classifications, native GM guide and Start Encounter control.*
+
+## Three Included Encounters
+
+| Encounter | Focus | Challenge |
+|---|---|---|
+| The Weight of a Promise | Investigation, negotiation, mystical danger and moral dilemma | Challenging |
+| The Last Caravan of Winter | Negotiation, survival and environmental hazards | Ordinary |
+| The Forest That Holds Its Breath | Exploration, corruption and potential combat | Strong |
+
+Use these as examples, duplicate them as templates, or run them as homebrew encounters. All original sample content and art are labeled AI-assisted; no live AI service is required.
+
+## About These Illustrations
+
+The interface examples are generated from the module's actual HTML renderer, stylesheet and sample encounter data using controlled mock Foundry document references and headless Chromium with representative window styling and mock document data. They are **not screenshots of a running Foundry campaign**. Your installed theme, actors and data may differ. See [Testing and Limitations](Testing-and-Limitations.md) for the current implementation status.
+
+[Repository](https://github.com/OCDrummer/Symbaroum-Encounter-Console) · [Releases](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases)
