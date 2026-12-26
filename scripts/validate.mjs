@@ -1,0 +1,34 @@
+const str=x=>typeof x==="string"&&x.trim().length>0;
+const arr=x=>Array.isArray(x);
+const key=x=>str(x)&&/^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,79}$/.test(x)&&!["__proto__","constructor","prototype"].includes(x);
+const plain=x=>x&&typeof x==="object"&&!Array.isArray(x);
+export function validate(d){
+ const errors=[],warnings=[];const err=(path,msg)=>errors.push(path+": "+msg);if(!plain(d))return {errors:["Expected encounter object"],warnings};
+ const scan=(o,path="$")=>{if(!o||typeof o!=="object")return;for(const [k,v] of Object.entries(o)){if(["__proto__","prototype","constructor","script","macro","command","eval"].includes(k))err(path+"."+k,"forbidden executable or unsafe key");if(typeof v==="string"&&/<\s*(script|iframe|object|embed)|\bon\w+\s*=|javascript\s*:/i.test(v))err(path+"."+k,"unsafe markup");scan(v,path+"."+k);}};scan(d);
+ if(d.schemaVersion!=="1.0")err("schemaVersion","Expected 1.0");if(!key(d.id))err("id","Invalid stable ID");
+ for(const k of ["title","version","author","provenance","synopsis","background","region","habitat","resistance","type","duration","party","preparation"])if(!str(d[k]))err(k,"Required nonempty text");
+ if(!["GM Created","Community Created","AI-Assisted","Published Reference","Mixed"].includes(d.provenance))err("provenance","Unsupported origin");
+ if(!arr(d.phases)||!d.phases.length)err("phases","At least one phase required");
+ const groups={};
+ for(const k of ["phases","objectives","counters","events","actors","items","journals","tables","scenes"]){
+ if(d[k]!==undefined&&!arr(d[k]))err(k,"Expected array");const ids=new Set();groups[k]=ids;for(const [i,x] of (arr(d[k])?d[k]:[]).entries()){if(!plain(x)||!key(x.id)){err(k+"["+i+"]","Invalid ID");continue;}if(ids.has(x.id))err(k+"."+x.id,"Duplicate ID");ids.add(x.id);}
+ }
+ const ref=(k,id,p)=>{if(!groups[k].has(id))err(p,"Unknown "+k+" ID "+id);};
+ for(const p of arr(d.phases)?d.phases:[]){if(!plain(p))continue;for(const k of ["name","summary","narration","guidance"])if(!str(p[k]))err("phase."+p.id+"."+k,"Required text");}
+ for(const k of ["objectives","counters","events","actors","items","journals","tables","scenes"])for(const x of arr(d[k])?d[k]:[]){if(!plain(x))continue;if(x.phases!==undefined){if(!arr(x.phases))err(k+"."+x.id,"phases must be array");else x.phases.forEach(id=>ref("phases",id,k+"."+x.id));}}
+ for(const o of arr(d.objectives)?d.objectives:[])if(!str(o?.label))err("objective","Missing label");
+ for(const c of arr(d.counters)?d.counters:[])if(!str(c?.label)||![c.min,c.max,c.initial].every(Number.isFinite)||c.min>c.initial||c.initial>c.max)err("counter."+c?.id,"Invalid bounds/label");
+ for(const e of arr(d.events)?d.events:[]){if(!plain(e))continue;const t=e.trigger;if(!str(e.title)||!str(e.text)||!plain(t)){err("event."+e.id,"Missing title, text or trigger");continue;}if(!["manual","phase","objectives","counter","round","minutes","day"].includes(t.kind))err("event."+e.id,"Unknown trigger");
+ if(t.kind==="phase")ref("phases",t.phase,e.id);
+ if(t.kind==="objectives"){if(!arr(t.ids)||!t.ids.length)err(e.id,"Requires objectives");else t.ids.forEach(id=>ref("objectives",id,e.id));}
+ if(t.kind==="counter")ref("counters",t.id,e.id);
+ if(["round","minutes","day","counter"].includes(t.kind)&&(!Number.isFinite(t.value)||t.value<0))err(e.id,"Nonnegative threshold required");
+ if(t.kind==="day"&&!["active","suspended","always"].includes(t.when))err(e.id,"Choose day behavior");
+ if(e.actions!==undefined&&!arr(e.actions))err(e.id,"actions must be array");
+ for(const a of arr(e.actions)?e.actions:[]){if(!plain(a)){err(e.id,"Invalid action");continue;}if(a.kind==="counter"){ref("counters",a.id,e.id);if(!Number.isFinite(a.delta))err(e.id,"Invalid delta");}else if(a.kind==="objective"){ref("objectives",a.id,e.id);if(typeof a.value!=="boolean")err(e.id,"Boolean required");}else err(e.id,"Unsupported action");}
+ }
+ for(const k of ["actors","items","journals","tables","scenes"])for(const x of arr(d[k])?d[k]:[]){if(!plain(x))continue;if(!str(x.name))err(k+"."+x.id,"Name required");if(x.uuid&&!str(x.uuid))err(k+"."+x.id,"Invalid UUID");if(x.data&&!plain(x.data))err(k+"."+x.id,"Invalid native data");if(!x.uuid&&!x.data&&k!=="journals"&&k!=="tables")warnings.push(k+"."+x.id+": reference-only; no native document data supplied");if(k==="tables"&&!x.uuid&&!x.data&&(!arr(x.entries)||!x.entries.length||x.entries.some(v=>!str(v))))err(k+"."+x.id,"Nonempty text entries required");}
+ if(!arr(d.resolutions)||!d.resolutions.length||d.resolutions.some(x=>!str(x)))err("resolutions","At least one text resolution required");
+ if(d.provenance==="AI-Assisted")warnings.push("AI-assisted content: review statistics and lore before acceptance.");
+ return {errors,warnings};
+}

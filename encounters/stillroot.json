@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ee-002-stillroot",
+  "title": "The Forest That Holds Its Breath",
+  "version": "1.0.0",
+  "author": "OCDrummer / AI-assisted draft",
+  "provenance": "AI-Assisted",
+  "region": "Wild Davokar",
+  "habitat": "Forest",
+  "type": "Ecological horror / combat",
+  "resistance": "Strong",
+  "duration": "60–120 min",
+  "party": "3–5 PCs",
+  "preparation": "Review stat blocks and link or create system actors before play",
+  "synopsis": "A wounded treasure hunter cannot die; ancient fungi preserve and consume the forest.",
+  "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
+  "phases": [
+    {
+      "id": "approach",
+      "name": "Approach",
+      "summary": "Find the silent forest.",
+      "narration": "The forest is soundless. A dead fox lies untouched by decay; fine white threads run from its nostrils into the earth.",
+      "guidance": "Show evidence of preservation; bare contact requires Strong or infection (track manually)."
+    },
+    {
+      "id": "investigate",
+      "name": "Investigation",
+      "summary": "Question Hadrik and find the roots.",
+      "narration": "A wounded man sits against a tree, a broken spear in his abdomen. 'I cannot seem to die.'",
+      "guidance": "Journal reveals the opened vessel; Medicus identifies supernatural repair. Hadrik has 2 Toughness; healing or successful Medicus Cunning stabilizes before severing."
+    },
+    {
+      "id": "escalate",
+      "name": "Escalation",
+      "summary": "The organism responds.",
+      "narration": "White filaments move beneath the leaves. An enormous stag watches from the trees.",
+      "guidance": "Increase activity when the party disturbs a node, fails an exposure test, uses fire, disconnects Hadrik or spends ten minutes investigating."
+    },
+    {
+      "id": "fight",
+      "name": "Confrontation",
+      "summary": "Defeat or evade the guardian; destroy nodes.",
+      "narration": "White roots tighten around the stag's bones. Every tree shudders as it lowers its head.",
+      "guidance": "Three nodes: Toughness 8 Armor 2. Seed: Toughness 18 Armor 3, protected until all nodes destroyed. Fire ignores node armor. Palehart regenerates one per intact node; fire suppresses it until end of next turn."
+    },
+    {
+      "id": "resolve",
+      "name": "Resolution",
+      "summary": "Neutralize the organism and rescue Hadrik.",
+      "narration": "The tree splits, revealing ivory tissue. For the first time, wind moves through the forest.",
+      "guidance": "If Hadrik is not stabilized, his wound reopens. Failed treatment costs 1 Toughness. Once seed dies husks collapse and infections stop progressing."
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Distribute rewards.",
+      "narration": "A bird begins to sing in the distance.",
+      "guidance": "Record remaining infection and recovery; one successful Strong test or Medicus treatment per day removes one dormant infection level."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "journal",
+      "label": "Recover expedition journal",
+      "phases": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "west",
+      "label": "Destroy west node",
+      "phases": [
+        "fight"
+      ]
+    },
+    {
+      "id": "north",
+      "label": "Destroy north node",
+      "phases": [
+        "fight"
+      ]
+    },
+    {
+      "id": "south",
+      "label": "Destroy south node",
+      "phases": [
+        "fight"
+      ]
+    },
+    {
+      "id": "hadrik",
+      "label": "Stabilize Hadrik",
+      "phases": [
+        "fight",
+        "resolve"
+      ]
+    },
+    {
+      "id": "seed",
+      "label": "Destroy seed mass",
+      "phases": [
+        "resolve"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "guardian",
+      "title": "Palehart attacks",
+      "text": "Introduce guardian; use the linked Foundry combat.",
+      "trigger": {
+        "kind": "counter",
+        "id": "activity",
+        "value": 3
+      }
+    },
+    {
+      "id": "husks",
+      "title": "Husks emerge",
+      "text": "Roll 1D3 Rootbound Husks once.",
+      "trigger": {
+        "kind": "counter",
+        "id": "activity",
+        "value": 4
+      }
+    },
+    {
+      "id": "expose",
+      "title": "Seed exposed",
+      "text": "Seed mass can now be destroyed.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "west",
+          "north",
+          "south"
+        ]
+      }
+    }
+  ],
+  "actors": [
+    {
+      "id": "hadrik-actor",
+      "name": "Hadrik Venn",
+      "text": "Acc 11 Cun 13 Dis 10 Per 7 Quick 9 Res 10 Str 5 Vig 15; Toughness 10 (current 2), Pain Threshold 3, Armor 2, knife 3; Bushcraft and Loremaster novice.",
+      "phases": [
+        "investigate",
+        "resolve"
+      ]
+    },
+    {
+      "id": "palehart",
+      "name": "Palehart",
+      "text": "Acc 15 Cun 5 Dis 7 Per 9 Quick 13 Res 10 Str 15 Vig 11; Toughness 25 (homebrew), Pain 8, Armor 4, Defense -3, antlers 7, PC Defense -5. Charge 9 damage. Once/scene Strong or 1D4 temporary Corruption within 3m.",
+      "phases": [
+        "escalate",
+        "fight"
+      ]
+    },
+    {
+      "id": "husk",
+      "name": "Rootbound Husk",
+      "text": "Acc 11 Cun 5 Dis 9 Per 7 Quick 10 Res 13 Str 15 Vig 10; Toughness 15 Pain 8, Armor 2, Defense 0 claws 5; PC Defense -1; damage triggers Strong -3 or infection.",
+      "phases": [
+        "fight"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "vessel",
+      "name": "Vessel of the Unfading Seed",
+      "text": "Homebrew artifact: bind 1 XP or 1 permanent corruption; preserves nonliving organic material up to 7 days, 1 temporary corruption per use.",
+      "phases": [
+        "aftermath"
+      ]
+    },
+    {
+      "id": "leaf",
+      "name": "An Unfallen Leaf",
+      "text": "Curiosity, no mechanical effect, 2 thaler.",
+      "phases": [
+        "aftermath"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "signs",
+      "name": "Signs of the Stillroot",
+      "entries": [
+        "Warm dead hare",
+        "Motionless butterflies",
+        "Footprint fills with threads",
+        "Sap flows into a wound",
+        "Inactive husk",
+        "Preserved meal: Strong -3 or infection"
+      ],
+      "phases": [
+        "approach",
+        "investigate"
+      ]
+    },
+    {
+      "id": "complications",
+      "name": "The Forest Responds",
+      "entries": [
+        "Quick -3 or entangled",
+        "Strong or infection",
+        "Quick or 1D6 damage before armor",
+        "Node +2 armor for one round",
+        "Stillness",
+        "Palehart armor -2 for one round"
+      ],
+      "phases": [
+        "fight"
+      ]
+    }
+  ],
+  "counters": [
+    {
+      "id": "activity",
+      "label": "Stillroot activity",
+      "min": 0,
+      "max": 4,
+      "initial": 0
+    }
+  ],
+  "resolutions": [
+    "Seed destroyed, Hadrik rescued",
+    "Seed destroyed, Hadrik lost",
+    "Party withdraws; organism persists"
+  ],
+  "journals": [
+    {
+      "id": "gm",
+      "name": "The Forest That Holds Its Breath — GM Guide",
+      "text": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.\n\nApproach: Show evidence of preservation; bare contact requires Strong or infection (track manually).\nRead aloud: The forest is soundless. A dead fox lies untouched by decay; fine white threads run from its nostrils into the earth.\n\nInvestigation: Journal reveals the opened vessel; Medicus identifies supernatural repair. Hadrik has 2 Toughness; healing or successful Medicus Cunning stabilizes before severing.\nRead aloud: A wounded man sits against a tree, a broken spear in his abdomen. 'I cannot seem to die.'\n\nEscalation: Increase activity when the party disturbs a node, fails an exposure test, uses fire, disconnects Hadrik or spends ten minutes investigating.\nRead aloud: White filaments move beneath the leaves. An enormous stag watches from the trees.\n\nConfrontation: Three nodes: Toughness 8 Armor 2. Seed: Toughness 18 Armor 3, protected until all nodes destroyed. Fire ignores node armor. Palehart regenerates one per intact node; fire suppresses it until end of next turn.\nRead aloud: White roots tighten around the stag's bones. Every tree shudders as it lowers its head.\n\nResolution: If Hadrik is not stabilized, his wound reopens. Failed treatment costs 1 Toughness. Once seed dies husks collapse and infections stop progressing.\nRead aloud: The tree splits, revealing ivory tissue. For the first time, wind moves through the forest.\n\nAftermath: Record remaining infection and recovery; one successful Strong test or Medicus treatment per day removes one dormant infection level.\nRead aloud: A bird begins to sing in the distance.\n\nOutcomes:\nSeed destroyed, Hadrik rescued\nSeed destroyed, Hadrik lost\nParty withdraws; organism persists"
+    }
+  ],
+  "scenes": [],
+  "sources": [
+    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+  ]
+}

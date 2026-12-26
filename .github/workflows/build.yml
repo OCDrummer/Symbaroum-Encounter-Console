@@ -1,0 +1,24 @@
+name: Validate and package
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: |
+          for f in scripts/*.mjs; do node --check "$f"; done
+          python -m pip install jsonschema
+          python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("encounters").glob("*.json")]'
+      - run: zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters docs README.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: symbaroum-encounter-console-alpha
+          path: symbaroum-encounter-console.zip

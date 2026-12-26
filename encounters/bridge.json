@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ee-001-bridge",
+  "title": "The Weight of a Promise",
+  "version": "1.0.0",
+  "author": "OCDrummer / AI-assisted draft",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Road",
+  "type": "Investigation / moral dilemma",
+  "resistance": "Challenging",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review stat blocks and link or create system actors before play",
+  "synopsis": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
+  "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
+  "phases": [
+    {
+      "id": "approach",
+      "name": "Approach",
+      "summary": "Meet the tollkeeper.",
+      "narration": "Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.",
+      "guidance": "Present the toll; no money is required. Ask players to invent their own promise if they wish."
+    },
+    {
+      "id": "investigate",
+      "name": "Investigation",
+      "summary": "Examine the bridge and missing travelers.",
+      "narration": "Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.",
+      "guidance": "Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test."
+    },
+    {
+      "id": "cross",
+      "name": "Crossing",
+      "summary": "Face echoes and the Creditor.",
+      "narration": "Familiar voices call from the river, repeating words you once swore to uphold.",
+      "guidance": "Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened."
+    },
+    {
+      "id": "resolve",
+      "name": "Resolution",
+      "summary": "Free the crossing.",
+      "narration": "The voices fall silent as the cords turn toward the submerged stone.",
+      "guidance": "Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "ledger",
+      "label": "Find ledger",
+      "phases": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "confess",
+      "label": "Edrena reveals her history",
+      "phases": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "stone",
+      "label": "Neutralize ritual stone",
+      "phases": [
+        "resolve"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "reveal",
+      "title": "The Creditor manifests",
+      "text": "Introduce the Creditor if the party threatens the stone or refuses resolution.",
+      "trigger": {
+        "kind": "manual"
+      },
+      "phases": [
+        "cross"
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "edrena",
+      "name": "Edrena Vass",
+      "text": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
+      "phases": [
+        "approach",
+        "investigate"
+      ]
+    },
+    {
+      "id": "creditor",
+      "name": "The Creditor",
+      "text": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
+      "phases": [
+        "cross",
+        "resolve"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "scales",
+      "name": "Scales of Unspoken Debt",
+      "text": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+      "phases": [
+        "resolve"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "echo",
+      "name": "Echoes of the Bridge",
+      "entries": [
+        "A former companion calls.",
+        "A childhood promise returns.",
+        "An oath repeats.",
+        "Coins fall into water.",
+        "Someone asks why you never returned.",
+        "A future betrayal echoes."
+      ],
+      "phases": [
+        "cross"
+      ]
+    }
+  ],
+  "counters": [],
+  "resolutions": [
+    "Restitution and deactivation",
+    "Destroy the stone",
+    "Suppress the ritual",
+    "Retreat; bridge remains dangerous."
+  ],
+  "journals": [
+    {
+      "id": "gm",
+      "name": "The Weight of a Promise — GM Guide",
+      "text": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.\n\nApproach: Present the toll; no money is required. Ask players to invent their own promise if they wish.\nRead aloud: Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.\n\nInvestigation: Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.\nRead aloud: Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.\n\nCrossing: Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.\nRead aloud: Familiar voices call from the river, repeating words you once swore to uphold.\n\nResolution: Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.\nRead aloud: The voices fall silent as the cords turn toward the submerged stone.\n\nOutcomes:\nRestitution and deactivation\nDestroy the stone\nSuppress the ritual\nRetreat; bridge remains dangerous."
+    }
+  ],
+  "scenes": [],
+  "sources": [
+    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+  ]
+}

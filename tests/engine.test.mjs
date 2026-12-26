@@ -1,0 +1,12 @@
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";
+import {defaults,start,enter,closeRun,dayEvent,evaluate,reset,getStatus} from "../scripts/engine.mjs";
+import {validate} from "../scripts/validate.mjs";
+const d=JSON.parse(fs.readFileSync(new URL("../encounters/stillroot.json",import.meta.url)));
+const setup=()=>{const s=defaults();s.definitions[d.id]=d;return s;};
+test("all samples validate",()=>{for(const f of fs.readdirSync(new URL("../encounters",import.meta.url))){const x=JSON.parse(fs.readFileSync(new URL("../encounters/"+f,import.meta.url)));assert.deepEqual(validate(x).errors,[]);}});
+test("jump, preserve objectives, suspend and resume",()=>{const s=setup(),r=start(s,d.id,"r1");r.objectives.journal=true;enter(r,"fight");assert.equal(r.phaseStates.investigate,"Skipped");assert.equal(r.phaseStates.approach,"Incomplete");closeRun(s,"Suspended");assert.equal(getStatus(s,d.id),"Suspended");s.context.habitat="Mountain";assert.equal(start(s,d.id,"r2"),r);assert.equal(r.objectives.journal,true);assert.equal(r.phase,"fight");assert.notEqual(r.context.habitat,"Mountain");});
+test("threshold fires once",()=>{const s=setup(),r=start(s,d.id,"r");r.counters.activity=4;assert.equal(evaluate(r).length,2);assert.equal(evaluate(r).length,0);});
+test("objectives unlock seed",()=>{const r=start(setup(),d.id,"r");r.objectives.west=r.objectives.north=r.objectives.south=true;assert.equal(evaluate(r)[0].id,"expose");});
+test("day events idempotent and suspended tracked",()=>{const s=setup(),r=start(s,d.id,"r");closeRun(s,"Suspended");dayEvent(s,{id:"day-1",day:2});dayEvent(s,{id:"day-1",day:2});assert.equal(r.days,1);assert.equal(r.suspendedDays,1);});
+test("completed run preserved on reset",()=>{const s=setup(),r=start(s,d.id,"r");closeRun(s,"Completed","Partial");reset(s,d.id);assert.equal(getStatus(s,d.id),"Available");assert.equal(s.runs[r.id].outcome,"Partial");assert.notEqual(start(s,d.id,"r2").id,r.id);});
+test("invalid reference and executable keys rejected",()=>{const x=structuredClone(d);x.events[0].trigger.id="absent";x.script="alert(1)";assert.equal(validate(x).errors.length,2);});

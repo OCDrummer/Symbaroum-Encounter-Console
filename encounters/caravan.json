@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ee-003-caravan",
+  "title": "The Last Caravan of Winter",
+  "version": "1.0.0",
+  "author": "OCDrummer / AI-assisted draft",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Mountain",
+  "type": "Social / survival",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review stat blocks and link or create system actors before play",
+  "synopsis": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save.",
+  "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
+  "phases": [
+    {
+      "id": "meet",
+      "name": "Approach",
+      "summary": "Discover the stranded caravan.",
+      "narration": "Snow whips around the abandoned wagons. Two figures argue beside a dying fire.",
+      "guidance": "Introduce Varda and Rhen. The storm grows worse in one hour."
+    },
+    {
+      "id": "negotiate",
+      "name": "Negotiation",
+      "summary": "Find a workable agreement.",
+      "narration": "A merchant clutches her ledger. The guide points to the distant silhouette of a stone shelter.",
+      "guidance": "Persuasive opposed by Varda's Resolute 13 (-3) or Rhen's 11 (-1). Successful tests gain trust; roleplaying can substitute. Supplies can be shared or cargo sacrificed."
+    },
+    {
+      "id": "cross",
+      "name": "Crossing",
+      "summary": "Lead the teamsters toward shelter.",
+      "narration": "The wind rises; the trail vanishes in drifting snow.",
+      "guidance": "Quick +0 to cross safely; failure costs 1D4 Toughness before armor or abandon equipment to avoid it. A successful Strong test clears debris."
+    },
+    {
+      "id": "end",
+      "name": "Resolution",
+      "summary": "Secure refuge and settle the dispute.",
+      "narration": "The shelter's stone walls hold against the storm. For the first time, the caravan falls quiet.",
+      "guidance": "If trust and path are secured, all survive. If delayed, supplies diminish. Reward fair solutions with contacts."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "agreement",
+      "label": "Reach an agreement",
+      "phases": [
+        "negotiate"
+      ]
+    },
+    {
+      "id": "path",
+      "label": "Clear route to shelter",
+      "phases": [
+        "cross"
+      ]
+    },
+    {
+      "id": "safe",
+      "label": "Bring survivors to shelter",
+      "phases": [
+        "end"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "storm",
+      "title": "Storm deepens",
+      "text": "Visibility worsens; apply Quick -2 to crossing tests.",
+      "trigger": {
+        "kind": "minutes",
+        "value": 60
+      }
+    }
+  ],
+  "actors": [
+    {
+      "id": "varda",
+      "name": "Varda",
+      "text": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
+      "phases": [
+        "meet",
+        "negotiate"
+      ]
+    },
+    {
+      "id": "rhen",
+      "name": "Rhen",
+      "text": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
+      "phases": [
+        "meet",
+        "negotiate",
+        "cross"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "seal",
+      "name": "Caravan seal",
+      "text": "Homebrew curiosity; provides introduction to Varda's contacts, no mechanical bonus.",
+      "phases": [
+        "end"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "weather",
+      "name": "Mountain Complications",
+      "entries": [
+        "Broken sled",
+        "Wind extinguishes fire",
+        "Fresh tracks",
+        "Loose stone",
+        "Clear skies briefly",
+        "Hidden dry shelter"
+      ],
+      "phases": [
+        "cross"
+      ]
+    }
+  ],
+  "counters": [],
+  "resolutions": [
+    "All rescued; rivals reconcile",
+    "Partial rescue; debt or resentment remains",
+    "Party withdraws"
+  ],
+  "journals": [
+    {
+      "id": "gm",
+      "name": "The Last Caravan of Winter — GM Guide",
+      "text": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.\n\nApproach: Introduce Varda and Rhen. The storm grows worse in one hour.\nRead aloud: Snow whips around the abandoned wagons. Two figures argue beside a dying fire.\n\nNegotiation: Persuasive opposed by Varda's Resolute 13 (-3) or Rhen's 11 (-1). Successful tests gain trust; roleplaying can substitute. Supplies can be shared or cargo sacrificed.\nRead aloud: A merchant clutches her ledger. The guide points to the distant silhouette of a stone shelter.\n\nCrossing: Quick +0 to cross safely; failure costs 1D4 Toughness before armor or abandon equipment to avoid it. A successful Strong test clears debris.\nRead aloud: The wind rises; the trail vanishes in drifting snow.\n\nResolution: If trust and path are secured, all survive. If delayed, supplies diminish. Reward fair solutions with contacts.\nRead aloud: The shelter's stone walls hold against the storm. For the first time, the caravan falls quiet.\n\nOutcomes:\nAll rescued; rivals reconcile\nPartial rescue; debt or resentment remains\nParty withdraws"
+    }
+  ],
+  "scenes": [],
+  "sources": [
+    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+  ]
+}

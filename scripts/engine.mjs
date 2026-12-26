@@ -1,0 +1,70 @@
+export const ID="symbaroum-encounter-console";
+export const clone=x=>JSON.parse(JSON.stringify(x));
+export const statuses=["Pending","Current","Completed","Incomplete","Skipped","Abandoned"];
+export const defaults=()=>({definitions:{},runs:{},active:null,available:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{syncLocation:false,syncRoster:false,syncTime:false,reverseLauncher:false}});
+export function newRun(d,ctx,id=globalThis.crypto.randomUUID()){
+ return {id,encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",log:[],outcome:null};
+}
+export function enter(run,id,{complete=false}={}){
+ const phases=run.definition.phases, from=phases.findIndex(p=>p.id===run.phase), to=phases.findIndex(p=>p.id===id);
+ if(to<0)throw Error("Unknown phase");
+ if(from===to)return;
+ if(from>=0 && run.phaseStates[run.phase]==="Current")run.phaseStates[run.phase]=complete?"Completed":"Incomplete";
+ if(to>from)for(let i=from+1;i<to;i++)if(run.phaseStates[phases[i].id]==="Pending")run.phaseStates[phases[i].id]="Skipped";
+ run.phase=id;run.phaseStates[id]="Current";run.log.push("Entered "+phases[to].name);
+}
+export function setPhaseStatus(run,id,status){
+ if(!statuses.includes(status)||!(id in run.phaseStates))throw Error("Invalid phase status");
+ if(status==="Current")return enter(run,id);
+ if(id===run.phase)throw Error("Enter another phase before changing the current phase status.");
+ run.phaseStates[id]=status;
+}
+export function eligible(e,r){
+ if(r.status!=="Active"&&!(r.status==="Suspended"&&e.trigger.kind==="day"&&["always","suspended"].includes(e.trigger.when)))return false;
+ if(r.events[e.id]!=="Pending")return false;
+ const t=e.trigger;
+ switch(t.kind){
+ case "manual":return false;
+ case "phase":return r.phase===t.phase;
+ case "objectives":return t.ids.every(id=>r.objectives[id]===true);
+ case "counter":return r.counters[t.id]>=t.value;
+ case "round":return !!r.combatId&&r.round>=t.value;
+ case "minutes":return r.minutes>=t.value;
+ case "day":return (t.when==="suspended"?r.suspendedDays:t.when==="active"?r.days-r.suspendedDays:r.days)>=t.value;
+ default:return false;
+ }
+}
+export function fire(r,id,force=false){
+ const e=r.definition.events.find(x=>x.id===id);
+ if(!e||(!force&&!eligible(e,r))||r.events[id]==="Triggered")return null;
+ r.events[id]="Triggered";r.eventFires[id]=(r.eventFires[id]||0)+1;r.log.push("Event: "+e.title);
+ for(const a of e.actions||[]){
+ if(a.kind==="counter")r.counters[a.id]=clampCounter(r,a.id,r.counters[a.id]+a.delta);
+ if(a.kind==="objective")r.objectives[a.id]=a.value;
+ }
+ return e;
+}
+export function evaluate(r){
+ const fired=[];
+ for(let i=0;i<(r.definition.events||[]).length;i++){
+ let change=false;for(const e of r.definition.events||[])if(eligible(e,r)){const x=fire(r,e.id);if(x){fired.push(x);change=true;}}
+ if(!change)break;
+ }return fired;
+}
+export function clampCounter(r,id,v){const c=r.definition.counters.find(x=>x.id===id);if(!c||!Number.isFinite(v))throw Error("Invalid counter");return Math.max(c.min,Math.min(c.max,v));}
+export function dayEvent(state,event){
+ if(!event||typeof event.id!=="string"||!event.id||state.seenDays.includes(event.id))return [];
+ state.seenDays.push(event.id);if(Number.isInteger(event.day))state.context.day=event.day;
+ const fired=[];
+ for(const r of Object.values(state.runs))if(["Active","Suspended"].includes(r.status)){r.days++;if(r.status==="Suspended")r.suspendedDays++;fired.push(...evaluate(r).map(e=>({run:r,event:e})));}return fired;
+}
+export function getStatus(s,id){const runs=Object.values(s.runs).filter(r=>r.encounterId===id);return runs.find(r=>r.status==="Active")?.status||runs.find(r=>r.status==="Suspended")?.status||(s.available[id]?"Available":runs.at(-1)?.status||"Available");}
+export function start(s,id,runId,context){
+ if(s.active)throw Error("Suspend or resolve the active encounter first.");
+ const old=Object.values(s.runs).find(r=>r.encounterId===id&&r.status==="Suspended");
+ if(old){old.status="Active";s.active=old.id;old.log.push("Resumed");return old;}
+ if(!s.definitions[id]||getStatus(s,id)!=="Available")throw Error("Encounter is not available.");
+ const r=newRun(s.definitions[id],context||s.context,runId);s.runs[r.id]=r;s.active=r.id;delete s.available[id];return r;
+}
+export function closeRun(s,status,outcome=""){const r=s.runs[s.active];if(!r)throw Error("No active encounter");if(!["Suspended","Completed","Abandoned"].includes(status))throw Error("Invalid status");r.status=status;r.outcome=outcome;r.log.push(status+(outcome?": "+outcome:""));s.active=null;return r;}
+export function reset(s,id){if(Object.values(s.runs).some(r=>r.encounterId===id&&["Active","Suspended"].includes(r.status)))throw Error("Resolve or abandon active/suspended runs first.");s.available[id]=true;}
