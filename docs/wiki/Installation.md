@@ -1,5 +1,7 @@
 # Installation and first use
 
+In Foundry Setup > Add-on Modules > Install Module, use the [alpha manifest](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.1.0/module.json). Alternatively follow the manual installation below.
+
 1. Extract the development ZIP into the Foundry Data/modules directory. The directory
    must be named symbaroum-encounter-console and contain module.json at its root.
 2. Start Foundry v13, open a disposable Symbaroum 1e world, and enable the module.

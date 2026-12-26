@@ -7,6 +7,12 @@ Independent of Adventure Console and any AI service. AI-assisted examples are ex
 outside Foundry. Live Foundry and Symbaroum document schemas are not yet verified.
 Do not deploy into a production world without a backup and a disposable test world.
 
+## Install the alpha
+
+In Foundry Setup > Add-on Modules > Install Module, paste the version-specific
+[manifest URL](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.1.0/module.json).
+Use a disposable test world. This is a prerelease, not a verified production build.
+
 ## Install locally
 
 Download the alpha ZIP, extract its contents into

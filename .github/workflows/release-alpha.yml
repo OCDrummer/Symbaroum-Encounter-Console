@@ -1,0 +1,33 @@
+name: Publish development alpha
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-alpha.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: |
+          for f in scripts/*.mjs; do node --check "$f"; done
+          python -m pip install jsonschema
+          python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("encounters").glob("*.json")]'
+          zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters docs README.md
+          (cd docs/wiki && zip -r ../../Symbaroum-Encounter-Console-Wiki.zip .)
+          zip -r SEEF-Creation-Kit-1.0.zip schema encounters docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
+      - name: Publish prerelease
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view v0.1.0 >/dev/null 2>&1; then
+            echo "Release already exists; existing assets are not overwritten."
+            exit 0
+          fi
+          gh release create v0.1.0 module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.0.zip --target "$GITHUB_SHA" --prerelease --title "0.1.0 Development Alpha" --notes "Core engine and sample validation tested. Live Foundry v13 integration, native Symbaroum actors/items and Adventure Console integration remain unverified or incomplete. Use a disposable test world. Includes three original homebrew samples, wiki documentation and the SEEF creation kit."

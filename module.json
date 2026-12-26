@@ -3,8 +3,22 @@
   "title": "Symbaroum Encounter Console",
   "description": "GM-only extended encounter library, phase and event manager, and portable SEEF importer.",
   "version": "0.1.0",
-  "compatibility": {"minimum":"13","verified":"13","maximum":"13"},
-  "authors": [{"name":"OCDrummer"}],
-  "esmodules": ["scripts/main.mjs"],
-  "styles":["styles/console.css"]
+  "compatibility": {
+    "minimum": "13",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "OCDrummer"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/console.css"
+  ],
+  "url": "https://github.com/OCDrummer/Symbaroum-Encounter-Console",
+  "manifest": "https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.1.0/module.json",
+  "download": "https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.1.0/symbaroum-encounter-console.zip"
 }
