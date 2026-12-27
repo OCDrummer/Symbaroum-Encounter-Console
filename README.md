@@ -6,6 +6,12 @@ Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. 
 
 **Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.1.2 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
 
+## Download statistics
+
+[![Module ZIP downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOCDrummer%2FSymbaroum-Encounter-Console%2Fmain%2Fstats%2Fdownloads.json&query=%24.total&label=Module%20ZIP%20downloads&color=blue)](stats/README.md) [![Latest release ZIP downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOCDrummer%2FSymbaroum-Encounter-Console%2Fmain%2Fstats%2Fdownloads.json&query=%24.latest_downloads&label=Latest%20release%20ZIP%20downloads&color=brightgreen)](stats/README.md) [![GitHub stars](https://img.shields.io/github/stars/OCDrummer/Symbaroum-Encounter-Console?label=GitHub%20stars)](https://github.com/OCDrummer/Symbaroum-Encounter-Console/stargazers)
+
+[View downloads by version, latest counts, and seven-day trends](stats/README.md). Statistics are refreshed daily via GitHub Actions and count only installable module ZIP files, not manifests or supplementary files. Downloads include updates and repeat downloads; they are not unique users.
+
 ## Installation
 
 In Foundry Setup → Add-on Modules → Install Module paste:
