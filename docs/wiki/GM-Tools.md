@@ -44,6 +44,6 @@ Keep original names is recommended; separate encounter folders and UUIDs disting
 
 The optional settings request integration through the public API. They do not establish a connection by themselves. See [Integration](Integration.md) for current supported hooks and restrictions.
 
-## Upgrade to 0.2.4
+## Sample and State Migration (0.2.4 and Later)
 
 The primary GM moves the existing Private State journal into the root Encounter Console journal folder without changing permissions or flags. Sample upgrades add missing embedded inventory/abilities by name and type; existing custom items and run progress are retained. Open the native sheet to inspect newly added content. The Echo of Debt placeholder is upgraded only if its original text remains unchanged. Repair is explicit after the initial upgrade; routine startup no longer reinstalls known content. Select an encounter from the reset menu rather than scrolling dozens of individual reset buttons.

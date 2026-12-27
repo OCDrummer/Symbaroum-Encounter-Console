@@ -1,7 +1,7 @@
-# Testing and Limitations — 0.2.4 Alpha
+# Testing and Limitations — 1.0.0
 
 ## Release Verification
-19 Node tests cover sample validation, engine state, package round trips, phase scoping, journal links and safe validation. CI validates the JSON schema and JavaScript syntax and packages the release. A running licensed Foundry v13 server is not available in CI. The repository owner successfully ran the preceding alpha in Foundry v13 and authorized the manifest verification declaration. The new 0.2.x actor, editor and UI workflows still need live acceptance testing. The adapter uses the publicly visible Symbaroum template.json (https://github.com/pwatson100/symbaroum) and Foundry v13 API (https://foundryvtt.com/api/v13/).
+20 Node tests cover sample validation, engine state, package round trips, phase scoping, journal links and safe validation. CI validates the JSON schema and JavaScript syntax and packages the release. A running licensed Foundry v13 server is not available in CI. The repository owner successfully ran an earlier release in Foundry v13 and authorized the manifest verification declaration. The actor, editor and UI workflows introduced in 0.2.x still need live acceptance testing. Version 1.0.0 is the first regular release; this promotion does not constitute new live Foundry testing. The adapter uses the publicly visible Symbaroum template.json (https://github.com/pwatson100/symbaroum) and Foundry v13 API (https://foundryvtt.com/api/v13/).
 
 ## In-world acceptance checklist
 1. Back up a world, install and enable the new module.
@@ -11,7 +11,7 @@
 5. Duplicate an encounter; modify copied actor and item; confirm the original is unaffected. Export ZIP, import in a separate test world, review images and links.
 6. Suspend/resume; replay completed encounter; verify history is intact. Test day/combat events if configured.
 
-## Remaining limitations (not a production-ready 1.0)
+## Remaining limitations
 - Sample NPC abilities and artifact effects use descriptive homebrew implementation; automatic system-specific mechanics and derived values require live confirmation. All 43 definitions include location artwork; portraits also serve as matching token art. Ordinary equipment uses stock Foundry icon artwork. No complete scene maps or phase-specific art set.
 - Native *world* folders/documents rather than separately installable compendium packs. Provenance filtering is implemented; element filtering, rich handout-sharing UI, reward distribution tracking, automated party scaling, archive/restore/remove workflows and full form-based editor are unfinished.
 - Duplication always copies independent native documents; naming preference is implemented. Optional progress-copy, all nested scene/embedded reference remapping, all file types and lossless ZIP round-trip across arbitrary native data are not assured. Review custom embedded UUIDs and scene tokens.
@@ -23,6 +23,6 @@
 ## 0.2.3 Regression Fix
 The owner reported an object-shaped registry causing the installer to abort. A test now exercises an object-shaped Actor/Item registry and verifies unsupported types are rejected. The production world should confirm that repair creates the missing actors and items.
 
-## 0.2.4 Validation
+## Collection and Performance Validation (0.2.4+, retained in 1.0.0)
 
 Local tests exercise all 43 validated definitions and ZIPs, image references, status filtering, migration of the private journal, missing artwork rejection, and state delta writes. Status indexing scans history once instead of once per definition. Rendering coalesces duplicate updates, caches state and inline link patterns, lazy-loads artwork, and skips idle sample repair after successful upgrade. Core content remains small; 40 optional encounters are distributed separately. The benchmark is local Node, not a measured Foundry frame rate. Live Foundry actor calculations and cross-module launcher/API compatibility require a disposable world test. Advanced recurring timers, missed day event reconciliation, full form builder and Adventure Console-side launcher remain outside this release.

@@ -25,5 +25,5 @@ jobs:
       - run: zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters assets docs README.md
       - uses: actions/upload-artifact@v4
         with:
-          name: symbaroum-encounter-console-alpha
+          name: symbaroum-encounter-console
           path: symbaroum-encounter-console.zip

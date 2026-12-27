@@ -1,6 +1,6 @@
 <h1 id="symbaroum-encounter-console--gm-handbook">Symbaroum Encounter
 Console — GM Handbook</h1>
-<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 0.2.4</strong></p>
+<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.0.0</strong></p>
 <p>Run extended, multi-phase encounters without leaving Foundry. The
 console keeps the narrative, objectives, events, native Foundry
 documents and encounter history together in one place. You decide what
@@ -137,12 +137,14 @@ href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases">Release
 <li>Back up your Foundry world. Test in a disposable Symbaroum 1e world
 first.</li>
 <li>Setup → Add-on Modules → Install Module: paste <a
-href="https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/module.json">https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/module.json</a>
-. Existing installations can use Update All. The stable main-branch
-manifest tracks current releases; earlier version-pinned manifest URLs
-are redirected by replacing only their manifest assets. Historical ZIPs
-are unchanged. If Foundry caches the old manifest, paste the stable
-manifest URL again in Install Module; do not remove world data.</li>
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json">https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json</a>
+. Existing installations can use Update All. The latest-release manifest
+tracks published regular releases, not unreleased branch changes. The
+former main-branch URL remains an upgrade bridge; earlier version-pinned
+manifest URLs are redirected by replacing only their manifest assets.
+Historical ZIPs are unchanged. If Foundry caches the old manifest, paste
+the stable manifest URL again in Install Module; do not remove world
+data.</li>
 <li>Enable the module; reload as GM. Drag <strong>Toggle Encounter
 Console</strong> from Macros to the hotbar.</li>
 <li>Open Library and select a sample. Native actors, items, journals and
@@ -151,9 +153,10 @@ tables are installed at GM startup, rather than waiting for play.</li>
 Install / Repair Content. Check the library audit and notifications.
 This uses stable encounter/document IDs, not just names. Missing
 documents are recreated if the definition provides data. Existing
-documents are retained; 0.2.4 adds missing embedded items to owned core
-actors and upgrades the original unchanged Echo of Debt placeholder. The
-Private State journal is moved, not recreated.</li>
+documents are retained; 1.0.0 retains the 0.2.4 migration that adds
+missing embedded items to owned core actors and upgrades the original
+unchanged Echo of Debt placeholder. The Private State journal is moved,
+not recreated.</li>
 </ol>
 <h2 id="folder-structure">Folder Structure</h2>
 <p>Under each applicable Foundry document directory (Actors, Items,
@@ -175,10 +178,11 @@ copy.</p>
 <h2 id="installer-warning-in-022">Installer Warning in 0.2.2</h2>
 <p>If Foundry displayed amber warnings saying
 <strong>game.system.documentTypes…includes is not a function</strong>,
-update to 0.2.3. The installer now accepts the V13 object-based
-registry. Load the world as GM, then use Install / Repair Content.
-Existing sample definitions and progress remain. Blue Token Variant Art
-caching messages belong to another module and are unrelated.</p>
+update to 1.0.0 or later (the fix was introduced in 0.2.3). The
+installer now accepts the V13 object-based registry. Load the world as
+GM, then use Install / Repair Content. Existing sample definitions and
+progress remain. Blue Token Variant Art caching messages belong to
+another module and are unrelated.</p>
 <p><img src="modules/symbaroum-encounter-console/docs/wiki/images/10-gm-tools.webp" alt="Maintenance controls" /></p>
 <h2 id="import-the-separate-collection">Import the Separate
 Collection</h2>
@@ -969,7 +973,8 @@ documents remain independently owned by the new encounter.</p>
 They do not establish a connection by themselves. See <a
 href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Integration</a> for current supported hooks and
 restrictions.</p>
-<h2 id="upgrade-to-024">Upgrade to 0.2.4</h2>
+<h2 id="sample-and-state-migration-024-and-later">Sample and State
+Migration (0.2.4 and Later)</h2>
 <p>The primary GM moves the existing Private State journal into the root
 Encounter Console journal folder without changing permissions or flags.
 Sample upgrades add missing embedded inventory/abilities by name and
@@ -993,7 +998,7 @@ account is necessary.</p>
 <h2 id="install">Install</h2>
 <ol type="1">
 <li>Download <a
-href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.2.4/Symbaroum-Encounter-Collection.zip">the
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v1.0.0/Symbaroum-Encounter-Collection.zip">the
 cumulative collection</a>.</li>
 <li>Extract the outer ZIP. In Library choose <strong>Import
 Packages</strong> and select individual ZIP files in
@@ -1527,7 +1532,7 @@ rewrites supported UUID links. Do not include executable macros or
 arbitrary files. Use a unique encounter ID for another import, or
 Duplicate after loading. Local artwork only; no AI service required. No
 automatic import of a package as a Foundry compendium database in this
-alpha.</p>
+release.</p>
 <h2 id="provenance-and-review">Provenance and review</h2>
 <p>Use verified official book/page only when known; distinguish homebrew
 mechanical effects and names from licensed official rules. Never invent
@@ -1579,28 +1584,33 @@ elected active GM. Context is read-only with respect to Adventure
 Console. Existing run context is snapshotted; changes cannot rewrite it.
 No polling is used. Stable day IDs must be unique even after resetting
 displayed day count. Missed-event reconciliation requires a durable
-Adventure Console event feed, not included in alpha. The optional
+Adventure Console event feed, not included in this release. The optional
 reverse launcher appears immediately before GM Tools only when the
 installed Adventure Console exposes a compatible api.open or api.launch
 function (Adventure Console 1.1.26 publicly exposes launch). No phantom
 button is shown.</p>
-<h2 id="024-status">0.2.4 Status</h2>
+<h2 id="100-status">1.0.0 Status</h2>
 <p>The integration remains optional and API-based. This release does not
-edit Adventure Console or add its launcher. Manual Advance Day remains available until a compatible day source connects. Existing hooks must be
+edit Adventure Console or add its launcher. Existing hooks must be
 provided by a compatible release of Adventure Console; test before
 relying on synchronization.</p>
+<p>Manual Advance Day stays available until a compatible integration
+declares API version 1 (via api.encounterConsoleIntegrationVersion) or
+provides a valid day or context event in this world session.</p>
 <hr />
-<h1 id="testing-and-limitations--024-alpha">Testing and Limitations —
-0.2.4 Alpha</h1>
+<h1 id="testing-and-limitations--100">Testing and Limitations —
+1.0.0</h1>
 <h2 id="release-verification">Release Verification</h2>
-<p>19 Node tests cover sample validation, engine state, package round
+<p>20 Node tests cover sample validation, engine state, package round
 trips, phase scoping, journal links and safe validation. CI validates
 the JSON schema and JavaScript syntax and packages the release. A
 running licensed Foundry v13 server is not available in CI. The
-repository owner successfully ran the preceding alpha in Foundry v13 and
-authorized the manifest verification declaration. The new 0.2.x actor,
-editor and UI workflows still need live acceptance testing. The adapter
-uses the publicly visible Symbaroum template.json (<a
+repository owner successfully ran an earlier release in Foundry v13 and
+authorized the manifest verification declaration. The actor, editor and
+UI workflows introduced in 0.2.x still need live acceptance testing.
+Version 1.0.0 is the first regular release; this promotion does not
+constitute new live Foundry testing. The adapter uses the publicly
+visible Symbaroum template.json (<a
 href="https://github.com/pwatson100/symbaroum">https://github.com/pwatson100/symbaroum</a>)
 and Foundry v13 API (<a
 href="https://foundryvtt.com/api/v13/">https://foundryvtt.com/api/v13/</a>).</p>
@@ -1622,14 +1632,19 @@ review images and links.</li>
 <li>Suspend/resume; replay completed encounter; verify history is
 intact. Test day/combat events if configured.</li>
 </ol>
-<h2 id="remaining-limitations-not-a-production-ready-10">Remaining
-limitations (not a production-ready 1.0)</h2>
+<h2 id="remaining-limitations">Remaining limitations</h2>
 <ul>
 <li>Sample NPC abilities and artifact effects use descriptive homebrew
 implementation; automatic system-specific mechanics and derived values
-require live confirmation. All 43 definitions include location artwork; portraits also serve as matching token art. Ordinary equipment uses stock Foundry icon artwork. No complete scene maps or phase-specific art set.</li>
+require live confirmation. All 43 definitions include location artwork;
+portraits also serve as matching token art. Ordinary equipment uses
+stock Foundry icon artwork. No complete scene maps or phase-specific art
+set.</li>
 <li>Native <em>world</em> folders/documents rather than separately
-installable compendium packs. Provenance filtering is implemented; element filtering, rich handout-sharing UI, reward distribution tracking, automated party scaling, archive/restore/remove workflows and full form-based editor are unfinished.</li>
+installable compendium packs. Provenance filtering is implemented;
+element filtering, rich handout-sharing UI, reward distribution
+tracking, automated party scaling, archive/restore/remove workflows and
+full form-based editor are unfinished.</li>
 <li>Duplication always copies independent native documents; naming
 preference is implemented. Optional progress-copy, all nested
 scene/embedded reference remapping, all file types and lossless ZIP
@@ -1638,7 +1653,9 @@ embedded UUIDs and scene tokens.</li>
 <li>Existing active snapshots retain progress; limited sample migration
 adds missing metadata/references. Native document edits in linked
 snapshots can still affect play; no explicit apply-to-active UI.</li>
-<li>Adventure Console API hooks and optional reverse launcher are implemented; integration is not live-tested. No changes to Adventure Console itself.</li>
+<li>Adventure Console API hooks and optional reverse launcher are
+implemented; the integration is not live-tested. No changes to Adventure
+Console itself.</li>
 <li>Simple elapsed day/minute/round thresholds only; advanced recurring
 deadlines, missed event reconciliation and timer corrections are not
 complete. Multi-GM writes are not fully concurrent-safe.</li>
@@ -1652,7 +1669,9 @@ updated.</li>
 abort. A test now exercises an object-shaped Actor/Item registry and
 verifies unsupported types are rejected. The production world should
 confirm that repair creates the missing actors and items.</p>
-<h2 id="024-validation">0.2.4 Validation</h2>
+<h2
+id="collection-and-performance-validation-024-retained-in-100">Collection
+and Performance Validation (0.2.4+, retained in 1.0.0)</h2>
 <p>Local tests exercise all 43 validated definitions and ZIPs, image
 references, status filtering, migration of the private journal, missing
 artwork rejection, and state delta writes. Status indexing scans history
@@ -1665,4 +1684,3 @@ calculations and cross-module launcher/API compatibility require a
 disposable world test. Advanced recurring timers, missed day event
 reconciliation, full form builder and Adventure Console-side launcher
 remain outside this release.</p>
-<hr />

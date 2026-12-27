@@ -1,10 +1,10 @@
 # Installation and Upgrade
 
 1. Back up your Foundry world. Test in a disposable Symbaroum 1e world first.
-2. Setup → Add-on Modules → Install Module: paste https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/module.json . Existing installations can use Update All. The stable main-branch manifest tracks current releases; earlier version-pinned manifest URLs are redirected by replacing only their manifest assets. Historical ZIPs are unchanged. If Foundry caches the old manifest, paste the stable manifest URL again in Install Module; do not remove world data.
+2. Setup → Add-on Modules → Install Module: paste https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json . Existing installations can use Update All. The latest-release manifest tracks published regular releases, not unreleased branch changes. The former main-branch URL remains an upgrade bridge; earlier version-pinned manifest URLs are redirected by replacing only their manifest assets. Historical ZIPs are unchanged. If Foundry caches the old manifest, paste the stable manifest URL again in Install Module; do not remove world data.
 3. Enable the module; reload as GM. Drag **Toggle Encounter Console** from Macros to the hotbar.
 4. Open Library and select a sample. Native actors, items, journals and tables are installed at GM startup, rather than waiting for play.
-5. If content is missing, open GM Tools → Reset and Maintenance → Install / Repair Content. Check the library audit and notifications. This uses stable encounter/document IDs, not just names. Missing documents are recreated if the definition provides data. Existing documents are retained; 0.2.4 adds missing embedded items to owned core actors and upgrades the original unchanged Echo of Debt placeholder. The Private State journal is moved, not recreated.
+5. If content is missing, open GM Tools → Reset and Maintenance → Install / Repair Content. Check the library audit and notifications. This uses stable encounter/document IDs, not just names. Missing documents are recreated if the definition provides data. Existing documents are retained; 1.0.0 retains the 0.2.4 migration that adds missing embedded items to owned core actors and upgrades the original unchanged Echo of Debt placeholder. The Private State journal is moved, not recreated.
 
 ## Folder Structure
 
@@ -16,7 +16,7 @@ An in-progress run retains its phase, objectives, event statuses and notes. Miss
 
 ## Installer Warning in 0.2.2
 
-If Foundry displayed amber warnings saying **game.system.documentTypes…includes is not a function**, update to 0.2.3. The installer now accepts the V13 object-based registry. Load the world as GM, then use Install / Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.
+If Foundry displayed amber warnings saying **game.system.documentTypes…includes is not a function**, update to 1.0.0 or later (the fix was introduced in 0.2.3). The installer now accepts the V13 object-based registry. Load the world as GM, then use Install / Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.
 
 ![Maintenance controls](images/10-gm-tools.webp)
 

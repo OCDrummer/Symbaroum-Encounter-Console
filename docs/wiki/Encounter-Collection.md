@@ -5,7 +5,7 @@
 The engine includes three core sample encounters. The optional collection contains those updated three and 40 new original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
 
 ## Install
-1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.2.4/Symbaroum-Encounter-Collection.zip).
+1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v1.0.0/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library choose **Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
 3. Confirm the selected packs. Existing IDs are skipped; visit GM chat for import results. Keep the core samples unless you want to review their separate packs.
 4. Filter by Region, Habitat, Resistance and Provenance. Open the GM Guide and actor sheets before starting.

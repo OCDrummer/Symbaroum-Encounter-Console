@@ -1,8 +1,8 @@
-name: Publish development alpha
+name: Publish regular release
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/release-alpha.yml', 'module.json']
+    paths: ['.github/workflows/release.yml', 'module.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -28,25 +28,37 @@ jobs:
           (cd docs/wiki && zip -r ../../Symbaroum-Encounter-Console-Wiki.zip .)
           zip -r SEEF-Creation-Kit-1.2.zip schema encounters assets docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
           (cd collection && zip -r ../Symbaroum-Encounter-Collection.zip encounters packages artwork index.json Symbaroum-Encounter-Collection.xlsx)
-      - name: Publish prerelease
+      - name: Publish regular release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
-          notes="All-status Library with provenance filters and bulk package import; private state journal migration; compact GM background and guidance; expanded native sample inventories and complete Echo of Debt mechanics. SEEF 1.2, 40 new original encounters plus three upgraded samples, individual packages, cumulative collection and illustrated XLSX. Performance improvements: state deltas, coalesced rendering, status index, lazy assets, no repeat startup repairs. Illustrated handbook and creation kit updated."
+          notes="First regular release. Standard Foundry latest-release manifest and streamlined update discovery. Includes the compact phase-aware Encounter Console, native Foundry documents, SEEF 1.2 imports and exports, independent document duplication, 43 illustrated extended encounters, master workbook, creation kit and illustrated handbook."
+          assets=(module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip)
           if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip --target "$GITHUB_SHA" --prerelease --title "$version Development Alpha" --notes "$notes"
-          else
-            gh release edit "$tag" --notes "$notes"
+            gh release create "$tag" "${assets[@]}" --target "$GITHUB_SHA" --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
+          elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
+            gh release upload "$tag" "${assets[@]}" --clobber
+            gh release edit "$tag" --draft=false --prerelease=false --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
           fi
-          # Repair update discovery from the original version-pinned manifest URLs.
-          # Leave historical versioned ZIPs and tags unchanged.
-          for legacy in v0.1.0 v0.2.0 v0.2.1 v0.2.2 v0.2.3; do
+          # Verify the regular release and all the expected assets before migrating older manifest URLs.
+          test "$(gh release view "$tag" --json isDraft,isPrerelease --jq '(.isDraft or .isPrerelease)')" = false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$tag"
+          gh release view "$tag" --json assets --jq '.assets[].name' | sort > /tmp/published-assets.txt
+          printf '%s\n' "${assets[@]##*/}" | sort > /tmp/expected-assets.txt
+          diff -u /tmp/expected-assets.txt /tmp/published-assets.txt
+          verification=$(mktemp -d)
+          gh release download "$tag" --pattern module.json --dir "$verification"
+          cmp module.json "$verification/module.json"
+          unzip -p symbaroum-encounter-console.zip module.json | cmp module.json -
+          # Keep earlier installations working without replacing their archived module ZIPs or tags.
+          for legacy in v0.1.0 v0.2.0 v0.2.1 v0.2.2 v0.2.3 v0.2.4; do
             if gh release view "$legacy" >/dev/null 2>&1; then
               gh release upload "$legacy" module.json --clobber
             fi
           done
+          echo "Verified $tag as latest regular release with all ${#assets[@]} assets and matching manifest." >> "$GITHUB_STEP_SUMMARY"
   wiki:
     runs-on: ubuntu-latest
     steps:

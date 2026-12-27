@@ -39,7 +39,7 @@ Example:
 This is abbreviated; include all attributes, equipment, health and custom rule notes in actual content. For journals, `generated:true` creates separate structured GM pages; `text` is a fallback. Use short description for listing. Tables: supply entries as nonempty strings for equal probabilities, or native data for weighted tables. Add description, rollWhen, frequency. Provide item data including powers using actual Symbaroum item schema. For scene data, use a reviewed native export.
 
 ## Portable Package
-ZIP contains encounter.json and flat assets/ image files. Native source data is captured on export; import assigns new document IDs and rewrites supported UUID links. Do not include executable macros or arbitrary files. Use a unique encounter ID for another import, or Duplicate after loading. Local artwork only; no AI service required. No automatic import of a package as a Foundry compendium database in this alpha.
+ZIP contains encounter.json and flat assets/ image files. Native source data is captured on export; import assigns new document IDs and rewrites supported UUID links. Do not include executable macros or arbitrary files. Use a unique encounter ID for another import, or Duplicate after loading. Local artwork only; no AI service required. No automatic import of a package as a Foundry compendium database in this release.
 
 ## Provenance and review
 Use verified official book/page only when known; distinguish homebrew mechanical effects and names from licensed official rules. Never invent citations. Original images should be rights-cleared.
