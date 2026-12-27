@@ -48,4 +48,15 @@ Enable Integration to synchronize with the primary GM’s Adventure Console 1.1.
 
 The primary GM moves the existing Private State journal into the root Encounter Console journal folder without changing permissions or flags. Sample upgrades add missing embedded inventory/abilities by name and type; existing custom items and run progress are retained. Open the native sheet to inspect newly added content. The Echo of Debt placeholder is upgraded only if its original text remains unchanged. Repair is explicit after the initial upgrade; routine startup no longer reinstalls known content. Select an encounter from the reset menu rather than scrolling dozens of individual reset buttons.
 
-> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.
+
+## History Management
+
+Open History to archive, search, export or delete resolved run records. The oldest 50 resolved records automatically archive when the current resolved history exceeds 100. Active and suspended encounters remain in current history. See [History](History.md) for the controls and example.
+
+## Card Management and Item Recovery
+
+![Card Management and distribution controls](images/v113-gm-tools.png)
+
+The Remember option keeps collapse and expansion choices for the same card type. Change the default for a card body or its artwork, or expand/collapse all. The companion Adventure Console shares these preferences.
+
+Use the distribution dropdown to choose GM assigns, GM approval or Players claim. The clock icon opens recovery history.

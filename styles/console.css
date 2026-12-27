@@ -23,3 +23,10 @@
 .sec-import-progress {min-width:330px;max-width:480px;padding:18px;background:#eeefe5;color:#30352e;border:1px solid #aeb2a3;border-radius:5px}
 .sec-import-progress progress {width:100%;accent-color:#2d553e}
 .sec-import-progress::backdrop {background:#0007}
+
+/* Compact history controls: no extra rows for collapsed run actions. */
+.symbaroum-encounter-console .history-toolbar{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:3px 0;flex-wrap:wrap}
+.symbaroum-encounter-console .history-toolbar input[type=search]{flex:1;min-width:100px;width:auto}
+.symbaroum-encounter-console .history-actions{display:inline-flex;align-items:center;gap:3px;flex-shrink:0}
+.symbaroum-encounter-console .history-icon{width:25px;min-width:25px;height:25px;min-height:25px;padding:0;line-height:1;margin:0;display:inline-flex;align-items:center;justify-content:center}
+.symbaroum-encounter-console .history-title{flex:1;min-width:0;overflow-wrap:anywhere}

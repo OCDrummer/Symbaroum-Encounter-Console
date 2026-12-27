@@ -24,4 +24,3 @@ If Foundry displayed amber warnings saying **game.system.documentTypes…include
 
 Download the cumulative collection ZIP, extract it locally, and use **Library → Import Packages** to select one or more files from `packages/`. Do not select the outer collection ZIP in the single-pack importer. Existing stable IDs are skipped. Version 1.1.0 automatically attempts a non-destructive reward and action migration on already imported publisher-owned encounters; altered sheets are left for review. The three bundled core encounters need not be reimported. See [Encounter Collection](Encounter-Collection.md).
 
-> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.

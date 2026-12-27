@@ -57,4 +57,3 @@ Approval rechecks ownership, the party roster and remaining quantity. Denial doe
 
 ## Test in a backup world
 
-Sign in with a real non-GM account before campaign use. Verify that the Items directory hides the unrevealed sources, reveal one item, try GM-only rejection, approve one claim, deny another, test free claims and attempt two claims for the final copy. Refresh both browser clients, inspect actor inventory and the original card, and check the recovery history. The local automated tests use mock Foundry documents; the live player-account/sheet-drop test remains a GM acceptance step.

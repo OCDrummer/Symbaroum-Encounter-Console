@@ -1,7 +1,7 @@
 export const ID="symbaroum-encounter-console";
 export const clone=x=>JSON.parse(JSON.stringify(x));
 export const statuses=["Pending","Current","Completed","Incomplete","Skipped","Abandoned"];
-export const defaults=()=>({definitions:{},runs:{},active:null,available:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{integration:false,duplicateNaming:"original"}});
+export const defaults=()=>({definitions:{},runs:{},active:null,available:{},resolvedStatus:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{integration:false,duplicateNaming:"original"}});
 export function newRun(d,ctx,id=globalThis.crypto.randomUUID()){
  return {id,updatedAt:Date.now(),encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},findDraws:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",phaseNotes:{},log:[],outcome:null};
 }
@@ -62,7 +62,7 @@ export function tickDays(state,delta){
  const fired=[];
  for(const r of Object.values(state.runs))if(["Active","Suspended"].includes(r.status)){r.days+=delta;if(r.status==="Suspended")r.suspendedDays+=delta;fired.push(...evaluate(r).map(e=>({run:r,event:e})));}return fired;
 }
-export function getStatus(s,id){const runs=Object.values(s.runs).filter(r=>r.encounterId===id);return runs.find(r=>r.status==="Active")?.status||runs.find(r=>r.status==="Suspended")?.status||(s.available[id]?"Available":runs.at(-1)?.status||"Available");}
+export function getStatus(s,id){const runs=Object.values(s.runs).filter(r=>r.encounterId===id);return runs.find(r=>r.status==="Active")?.status||runs.find(r=>r.status==="Suspended")?.status||(s.available[id]?"Available":s.resolvedStatus?.[id]||runs.at(-1)?.status||"Available");}
 export function start(s,id,runId,context){
  if(s.active)throw Error("Suspend or resolve the active encounter first.");
  const old=Object.values(s.runs).find(r=>r.encounterId===id&&r.status==="Suspended");
@@ -70,15 +70,15 @@ export function start(s,id,runId,context){
  if(!s.definitions[id]||getStatus(s,id)!=="Available")throw Error("Encounter is not available.");
  const r=newRun(s.definitions[id],context||s.context,runId);s.runs[r.id]=r;s.active=r.id;delete s.available[id];return r;
 }
-export function closeRun(s,status,outcome=""){const r=s.runs[s.active];if(!r)throw Error("No active encounter");if(!["Suspended","Completed","Abandoned"].includes(status))throw Error("Invalid status");r.status=status;r.updatedAt=Date.now();r.outcome=outcome;r.log.push(status+(outcome?": "+outcome:""));s.active=null;return r;}
+export function closeRun(s,status,outcome=""){const r=s.runs[s.active];if(!r)throw Error("No active encounter");if(!["Suspended","Completed","Abandoned"].includes(status))throw Error("Invalid status");r.status=status;r.updatedAt=Date.now();r.outcome=outcome;r.log.push(status+(outcome?": "+outcome:""));s.active=null;if(status==="Completed"||status==="Abandoned")(s.resolvedStatus??={})[r.encounterId]=status;return r;}
 export function reset(s,id){if(Object.values(s.runs).some(r=>r.encounterId===id&&["Active","Suspended"].includes(r.status)))throw Error("Resolve or abandon active/suspended runs first.");s.available[id]=true;}
 
 // One pass through history; no repeated run-array scans per library row.
-export function statusIndex(s){const result=Object.fromEntries(Object.keys(s.definitions).map(id=>[id,"Available"])), latest={}, live={};for(const r of Object.values(s.runs)){latest[r.encounterId]=r.status;if(r.status==="Active"||r.status==="Suspended"){if(live[r.encounterId]!=="Active")live[r.encounterId]=r.status;}}for(const id of Object.keys(result))result[id]=live[id]||(s.available[id]?"Available":latest[id]||"Available");return result;}
+export function statusIndex(s){const result=Object.fromEntries(Object.keys(s.definitions).map(id=>[id,"Available"])), latest={}, live={};for(const r of Object.values(s.runs)){latest[r.encounterId]=r.status;if(r.status==="Active"||r.status==="Suspended"){if(live[r.encounterId]!=="Active")live[r.encounterId]=r.status;}}for(const id of Object.keys(result))result[id]=live[id]||(s.available[id]?"Available":s.resolvedStatus?.[id]||latest[id]||"Available");return result;}
 export function libraryMatches(d,status,f={}){return (!f.filter||status===f.filter)&&(!f.region||d.region===f.region)&&(!f.habitat||d.habitat===f.habitat||f.habitat==="Water"&&["River","Lake","Wetland","Flooded Ruin"].includes(d.habitat)||f.habitat==="Underworld"&&["Mine","Cavern","Ruin","Flooded Ruin"].includes(d.habitat)||f.habitat==="Forest"&&d.habitat==="Forest Edge")&&(!f.resistance||d.resistance===f.resistance)&&(!f.search||[d.title,d.type,d.synopsis].join(" ").toLowerCase().includes(f.search.trim().toLowerCase()));}
 // Send changed state records only. Foundry deletes keys using -= syntax.
 // Reject dotted record keys for granular updates and fall back to replacing that map.
-export function statePatch(before,after,prefix=`flags.${ID}.state`){const out={};const equal=(a,b)=>a===b||JSON.stringify(a)===JSON.stringify(b);for(const k of new Set([...Object.keys(before),...Object.keys(after)])){const parent=prefix+"."+k;const a=before[k],b=after[k];if(k==='runs'||k==='definitions'||k==='available'){if(!a||!b||Object.keys(a).concat(Object.keys(b)).some(x=>x.includes('.'))){if(!equal(a,b))out[parent]=b;continue;}for(const id of new Set([...Object.keys(a),...Object.keys(b)])){if(!(id in b))out[parent+'.-='+id]=null;else if(!equal(a[id],b[id]))out[parent+'.'+id]=b[id];}}else if(!equal(a,b))out[parent]=b;}return out;}
+export function statePatch(before,after,prefix=`flags.${ID}.state`){const out={};const equal=(a,b)=>a===b||JSON.stringify(a)===JSON.stringify(b);for(const k of new Set([...Object.keys(before),...Object.keys(after)])){const parent=prefix+"."+k;const a=before[k],b=after[k];if(k==='runs'||k==='definitions'||k==='available'||k==='resolvedStatus'){if(!a||!b||Object.keys(a).concat(Object.keys(b)).some(x=>x.includes('.'))){if(!equal(a,b))out[parent]=b;continue;}for(const id of new Set([...Object.keys(a),...Object.keys(b)])){if(!(id in b))out[parent+'.-='+id]=null;else if(!equal(a[id],b[id]))out[parent+'.'+id]=b[id];}}else if(!equal(a,b))out[parent]=b;}return out;}
 
 export const stateOrder=["Active","Suspended","Available","Completed","Abandoned"];
 export const sortLibrary=(all,index)=>[...all].sort((a,b)=>stateOrder.indexOf(index[a.id])-stateOrder.indexOf(index[b.id])||a.title.localeCompare(b.title));
@@ -86,3 +86,22 @@ export const sortHistory=all=>[...all].reverse().sort((a,b)=>stateOrder.indexOf(
 
 export function canFind(r,t){return !!(r&&r.status==="Active"&&t.findCategory&&t.phases?.includes(r.phase)&&!r.findDraws?.[t.id]);}
 export function markFind(r,t){if(!canFind(r,t))throw Error("Find already used or not available in this phase.");(r.findDraws??={})[t.id]=true;r.log.push("Find Rolled: "+t.name);r.updatedAt=Date.now();}
+
+
+// Preserve the latest resolved eligibility independently of retained history.
+export const isResolved=r=>!!r&&["Completed","Abandoned"].includes(r.status);
+export function migrateResolvedStatus(s){
+ const previous=s.resolvedStatus||{}, inferred={};
+ for(const r of Object.values(s.runs))if(isResolved(r))inferred[r.encounterId]=r.status;
+ s.resolvedStatus={...inferred,...previous};return s;
+}
+export function removeResolvedRun(s,id){
+ const r=s.runs[id];
+ if(!isResolved(r)||s.active===id)throw Error("Only completed or abandoned encounters may be removed.");
+ migrateResolvedStatus(s);delete s.runs[id];return r;
+}
+export const HISTORY_LIMIT=100,HISTORY_BATCH=50;
+export function autoArchiveIds(s){
+ const resolved=Object.values(s.runs).filter(r=>isResolved(r)&&r.id!==s.active).sort((a,b)=>(a.updatedAt||0)-(b.updatedAt||0));
+ return resolved.length>HISTORY_LIMIT?resolved.slice(0,HISTORY_BATCH).map(r=>r.id):[];
+}

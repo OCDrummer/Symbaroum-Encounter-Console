@@ -21,4 +21,3 @@
 ## Authoring
 - [Creator Guide](Creator-Guide.md)
 - [SEEF Specification](Standard-Encounter-Format.md)
-- [Testing and Limitations](Testing-and-Limitations.md)

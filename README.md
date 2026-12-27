@@ -4,7 +4,7 @@ Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. 
 
 **1.1.2 — Private Rewards and Compact Chat Cards** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.2 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
 
-**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.1.2 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
+**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.1.3 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
 
 ## Download statistics
 
@@ -44,7 +44,6 @@ The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instruc
 - [Standard Extended Encounter Format (SEEF)](docs/wiki/Standard-Encounter-Format.md)
 - [Events and Mechanics](docs/wiki/Events-and-Mechanics.md)
 - [Adventure Console Integration](docs/wiki/Integration.md)
-- [Testing and Limitations](docs/wiki/Testing-and-Limitations.md)
 - [Creation Brief](docs/CREATION-BRIEF.md)
 - [JSON Schema](schema/encounter.schema.json)
 
@@ -53,3 +52,4 @@ The release includes a wiki-ready ZIP and creation kit. Native wiki publication 
 Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md) and [optional background integration](docs/wiki/Integration.md).
 
 **New:** [Item Recovery and Distribution](docs/wiki/Item-Recovery-and-Distribution.md) — reveal items explicitly, assign or claim without source permissions, review remaining quantities, and keep your independent encounter reward ledger. Phase and lifecycle cards remain GM-only; read-aloud and revealed items are separate player-facing cards.
+

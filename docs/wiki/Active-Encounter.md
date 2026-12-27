@@ -83,3 +83,9 @@ The Library and Editor combine background and guidance in GM Overview. The activ
 ## Chat cards and recovery
 
 Start/resume, suspend, complete and abandon create concise GM lifecycle cards. Each visited phase has a private expandable card that updates with objectives, triggered events and table results; returning to a phase updates that card. Send to Chat under Read Aloud generates a separate player-facing narration card. Mechanics remain GM-adjudicated. Reveal actual recovered items from Items and Powers rather than granting rewards on phase entry. See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md).
+
+## During the encounter
+
+![Active encounter and compact phase controls](images/v113-active.png)
+
+Expand the phase to read the scene, check objectives and track events. The phase card in GM chat updates as the phase progresses. Expand or collapse artwork, objectives, events, read aloud and GM guidance independently. Drag linked Actors to the scene. A world reward Item link is protected: dropping it onto a party sheet asks the GM to reveal and assign the item, or uses its existing recovery record.

@@ -13,7 +13,7 @@ The console stores a separate run for each play-through. It retains the encounte
 | Action | Effect | Next Step |
 |---|---|---|
 | Suspend | Leaves the run unfinished and preserves progress | Select the suspended run in History or Library and Resume Encounter |
-| Complete | Records a final GM outcome and archives the run | View in History; Replay creates a new run |
+| Complete | Records a final GM outcome and retains the resolved run | View in History; Replay creates a new run |
 | Abandon | Records that the GM ended the run prematurely | Review History; reset eligibility if desired |
 | Replay | Creates a fresh run while keeping prior records | Start with initial phase and defaults |
 | Reset eligibility | Makes a resolved encounter available again without deleting documents or history | Use GM Tools → Reset and Maintenance |
@@ -34,4 +34,31 @@ Complete The Last Caravan of Winter with the outcome **All rescued; rivals recon
 
 Active and Suspended runs appear first, followed by Completed and Abandoned; newest activity first within each status. Expand Activity Log only when needed. Journals open directly from encounter titles. Resuming a suspended run will ask to suspend any different active encounter.
 
-> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.
+## History Management and Archives
+
+The History toolbar shows current and archived counts. Current history includes active, suspended, completed and abandoned runs. Only completed and abandoned records can be archived or deleted.
+
+| Control (hover for its full name) | What it does |
+|---|---|
+| Archive box | Archive all resolved records, or just the selected row |
+| Export | Download all current and archived records as JSON |
+| Trash | Delete a resolved current history record (or all resolved current history from the toolbar) |
+| Archive trash | Permanently delete archived history only |
+| Search / Include archived | Find an earlier run by encounter, status, outcome, notes or activity |
+
+When resolved current history exceeds 100 records, the next successful state update automatically moves the oldest 50 at a time to separate GM-only Encounter History Archive journals. Archived records are searchable when **Include archived** is selected. Each archive page contains a verified full encounter snapshot, and the journal itself is readable by the GM. Archive failures retain current records and display a warning.
+
+### Example — Clear a test run
+
+1. Open History and find your abandoned test run.
+2. Expand **Activity Log** and use its trash icon to clear the log only, retaining the outcome and notes.
+3. Alternatively use the archive icon beside the collapsed run title to move the entire record into the archive.
+4. Select **Include archived** to review the archived run. Export first if you intend to delete it permanently.
+
+Archive, clear and delete actions ask for confirmation. Active and suspended runs, installed documents, granted rewards, character sheets and item recovery records are never deleted by these controls. Removing history does not make an encounter available again; use **GM Tools → Reset and Maintenance → Reset Eligibility** for that separate action.
+
+## Find and review an archived run
+
+![Current and archived encounters in History](images/v113-history.png)
+
+The status and archive controls remain visible with a collapsed record. Expand only the run you need. For example, archive a completed run of The Weight of a Promise, then select Include archived and search by its title. Reset eligibility separately if you plan to replay it.

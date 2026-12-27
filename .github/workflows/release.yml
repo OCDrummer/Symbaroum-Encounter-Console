@@ -26,6 +26,9 @@ jobs:
           python3 -m pip install playwright
           python3 -m playwright install --with-deps chromium
           python3 tools/capture-recovery.py
+          python3 tools/capture-v113.py
+          python3 -m pip install markdown
+          python3 tools/prepare-v113.py
       - run: npm test
       - run: |
           for f in scripts/*.mjs; do node --check "$f"; done
@@ -39,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/wiki/images/available.png docs/wiki/images/assigned.png docs/wiki/images/approval.png
+          git add docs/wiki/images docs/user-manual.html
           git diff --cached --quiet || git commit -m "Capture verified Encounter Console recovery examples"
           git push origin HEAD:main
       - name: Publish regular release
@@ -48,7 +51,7 @@ jobs:
         run: |
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
-          notes="Protected Item Recovery, separate encounter rewards, shared item distribution modes, quantity and recipient tracking, GM phase and lifecycle cards and illustrated walkthrough. Three bundled encounters and forty portable packs retained. Automated mock tests; verify live Foundry player and sheet behavior before campaign use."
+          notes="Compact library and phase cards, linked rewards, shared card preferences, protected history archives and illustrated GM walkthroughs. Three bundled encounters and forty portable packs retained."
           assets=(module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip)
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" "${assets[@]}" --target "$(git rev-parse HEAD)" --latest --title "Symbaroum Encounter Console $version" --notes "$notes"

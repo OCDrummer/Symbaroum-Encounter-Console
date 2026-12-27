@@ -54,3 +54,9 @@ Start The Weight of a Promise, then select Library. It remains listed with **Act
 ## Status order
 
 Active, Suspended, Available, Completed, Abandoned; alphabetically within each status. Click the title to open the journal, the chevron to expand the preview.
+
+## Roll, review and activate in one flow
+
+![Rolled encounter highlighted in the Library](images/v113-library.png)
+
+Choose the region and habitat, then click Roll Encounter. The selected encounter expands and scrolls into view. Click its title to open the GM journal. Activate starts the encounter even if the preview is collapsed; rolling itself does not start a run.
