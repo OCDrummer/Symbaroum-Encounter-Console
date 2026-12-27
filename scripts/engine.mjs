@@ -3,7 +3,7 @@ export const clone=x=>JSON.parse(JSON.stringify(x));
 export const statuses=["Pending","Current","Completed","Incomplete","Skipped","Abandoned"];
 export const defaults=()=>({definitions:{},runs:{},active:null,available:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{integration:false,duplicateNaming:"original"}});
 export function newRun(d,ctx,id=globalThis.crypto.randomUUID()){
- return {id,updatedAt:Date.now(),encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",phaseNotes:{},log:[],outcome:null};
+ return {id,updatedAt:Date.now(),encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},findDraws:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",phaseNotes:{},log:[],outcome:null};
 }
 export function enter(run,id,{complete=false}={}){
  const phases=run.definition.phases, from=phases.findIndex(p=>p.id===run.phase), to=phases.findIndex(p=>p.id===id);
@@ -83,3 +83,6 @@ export function statePatch(before,after,prefix=`flags.${ID}.state`){const out={}
 export const stateOrder=["Active","Suspended","Available","Completed","Abandoned"];
 export const sortLibrary=(all,index)=>[...all].sort((a,b)=>stateOrder.indexOf(index[a.id])-stateOrder.indexOf(index[b.id])||a.title.localeCompare(b.title));
 export const sortHistory=all=>[...all].reverse().sort((a,b)=>stateOrder.indexOf(a.status)-stateOrder.indexOf(b.status)||(b.updatedAt||0)-(a.updatedAt||0));
+
+export function canFind(r,t){return !!(r&&r.status==="Active"&&t.findCategory&&t.phases?.includes(r.phase)&&!r.findDraws?.[t.id]);}
+export function markFind(r,t){if(!canFind(r,t))throw Error("Find already used or not available in this phase.");(r.findDraws??={})[t.id]=true;r.log.push("Find Rolled: "+t.name);r.updatedAt=Date.now();}

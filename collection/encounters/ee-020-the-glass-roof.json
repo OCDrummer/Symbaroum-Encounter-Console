@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-020-the-glass-roof",
   "title": "The Glass Roof",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -89,7 +89,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The echoes fade behind you.",
-      "guidance": "If successful, grant Quartz of the Quiet Step (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The creature hunts vibration, not reflected light. Deliberate noise can redirect it. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene.",
+      "guidance": "If successful, the party may search for Quartz of the Quiet Step (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The creature hunts vibration, not reflected light. Deliberate noise can redirect it. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. After securing a stable retreat from the crystal chamber, examine the loose crystal at the exit. Use the Recoverable Relic table once; do not award the relic separately.",
       "code": "EE-020-THE-GLASS-ROOF-PHASES-AFTERMATH"
     }
   ],
@@ -374,6 +374,23 @@
         "search"
       ],
       "code": "EE-020-THE-GLASS-ROOF-TABLES-DETAIL"
+    },
+    {
+      "id": "local-find",
+      "name": "The Glass Roof — Recoverable Relic",
+      "description": "A finite, optional local find; this is not an additional award.",
+      "rollWhen": "After securing a stable retreat from the crystal chamber, examine the loose crystal at the exit.",
+      "frequency": "Once per encounter run, after a successful safe resolution.",
+      "entries": [
+        "The party recovers Quartz of the Quiet Step. Award only if the GM confirms the search was safe.",
+        "The relic is too damaged or inaccessible to recover. No magical reward."
+      ],
+      "phases": [
+        "aftermath"
+      ],
+      "findCategory": "Artifact",
+      "findItem": "reward",
+      "code": "EE-020-THE-GLASS-ROOF-TABLES-LOCAL-FIND"
     }
   ],
   "journals": [
@@ -388,7 +405,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Reward: Quartz of the Quiet Step (5 thaler), if earned.",
+    "Success: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Potential Find: Quartz of the Quiet Step (5 thaler), if earned.",
     "Failure or retreat: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

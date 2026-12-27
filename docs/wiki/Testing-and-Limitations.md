@@ -10,6 +10,7 @@ The release pipeline validates all 43 definitions against SEEF 1.2, tests portab
 4. In Editor, duplicate an encounter using the native dialog; inspect copied actor and item sheets and cancel a second duplication.
 5. Try a valid individual ZIP and a malformed ZIP in one batch; review per-package status.
 6. With Adventure Console 1.1.27 enabled, connect, change region and roster, and complete one day. Check both open and closed window cases.
-7. Open the updated workbook in Excel; compare SEEF contents and artwork against the collection.
+7. In The Glass Roof, resolve Aftermath and test Find Artifact, then suspend and resume to confirm the one-use limit persists.
+8. Open the updated workbook in Excel; compare SEEF contents and artwork against the collection.
 
 Automated checks exercise the implementation but do not substitute for testing a live Foundry VTT world or opening the workbook in desktop Excel. Updated interface illustrations use example state; they are not screenshots from a running Foundry server. GM adjudication remains required for native sheet effects, artifacts, time reversal, corruption and rewards. Existing GM-edited content is not overwritten automatically when a conflict is recognized.

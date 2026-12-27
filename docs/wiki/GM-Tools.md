@@ -6,7 +6,7 @@
 
 This tab controls Encounter Console preferences and maintenance. Adventure Console remains independent. Changes made here do not alter the Adventure Console expedition data.
 
-![GM Tools with context, party, naming preferences and content repair](images/10-gm-tools.webp)
+![Compact integration controls in GM Tools](images/13-integration.webp)
 
 *GM Tools: choose independent context, configure optional synchronization, select party members, set duplicate naming and repair content.*
 
@@ -29,7 +29,7 @@ This tab controls Encounter Console preferences and maintenance. Adventure Conso
 ## Repair Sample Content After Updating
 
 1. Expand Reset and Maintenance.
-2. Click **Install / Repair Content**. Wait for the operation to finish.
+2. Click **Install / Repair Content**. Wait for the progress window to finish.
 3. Click **Validate Library** to generate a private diagnostic message.
 4. Open the Actors, Items, Journals and Roll Tables directories. Check **Symbaroum Encounter Console → The Weight of a Promise**.
 5. Open Edrena and the Creditor. Inspect their artwork and sheets before play.

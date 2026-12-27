@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-023-the-chapel-below-the-flood",
   "title": "The Chapel Below the Flood",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The chapel falls quiet.",
-      "guidance": "If successful, grant Medallion of the Drowned Dawn (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene.",
+      "guidance": "If successful, the party may search for Medallion of the Drowned Dawn (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. After sealing the dangerous opening, search the exposed landing from a secured position. Use the Recoverable Relic table once; do not award the relic separately.",
       "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-AFTERMATH"
     }
   ],
@@ -404,6 +404,23 @@
         "search"
       ],
       "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-TABLES-DETAIL"
+    },
+    {
+      "id": "local-find",
+      "name": "The Chapel Below the Flood — Recoverable Relic",
+      "description": "A finite, optional local find; this is not an additional award.",
+      "rollWhen": "After sealing the dangerous opening, search the exposed landing from a secured position.",
+      "frequency": "Once per encounter run, after a successful safe resolution.",
+      "entries": [
+        "The party recovers Medallion of the Drowned Dawn. Award only if the GM confirms the search was safe.",
+        "The relic is too damaged or inaccessible to recover. No magical reward."
+      ],
+      "phases": [
+        "aftermath"
+      ],
+      "findCategory": "Artifact",
+      "findItem": "reward",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-TABLES-LOCAL-FIND"
     }
   ],
   "journals": [
@@ -418,7 +435,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. Reward: Medallion of the Drowned Dawn (4 thaler), if earned.",
+    "Success: Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. Potential Find: Medallion of the Drowned Dawn (4 thaler), if earned.",
     "Failure or retreat: While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

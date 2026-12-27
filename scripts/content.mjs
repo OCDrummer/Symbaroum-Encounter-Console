@@ -43,7 +43,7 @@ export async function importDocs(d,{repair=false}={}){
  if(repair&&x.generated&&k==="journals"&&!doc.getFlag(ID,"structuredV2")){const folder=await folderFor(d,k);await doc.update({folder:folder.id,flags:{[ID]:{encounterId:d.id,documentId:x.id}}});journalQueue.push({doc,x,upgrade:true});}continue;}
  let data=x.data?sanitizeData(x.data):null;
  if(!data&&k==="journals")data={name:x.name,pages:[{name:x.name,type:"text",text:{content:"<p>"+esc(x.text||"").replace(/\n/g,"<br>")+"</p>",format:1}}]};
- if(!data&&k==="tables")data={name:x.name,description:[x.description,x.rollWhen,x.frequency].filter(Boolean).join(" · "),formula:"1d"+x.entries.length,replacement:true,results:x.entries.map((v,i)=>({type:"text",name:v,description:v,weight:1,range:[i+1,i+1]}))};
+ if(!data&&k==="tables")data={name:x.name,description:[x.description,x.rollWhen,x.frequency].filter(Boolean).join(" · "),formula:"1d"+x.entries.length,replacement:true,results:x.entries.map((v,i)=>({type:"text",name:v,description:linkedText(d,v),weight:1,range:[i+1,i+1]}))};
  if(!data)continue;
  if(k==="actors"||k==="items"){if(!supportsDocumentType(game.system,docType(k),data.type))throw Error("Unsupported "+k+" type: "+data.type);if(k==="actors")for(const item of data.items||[])if(!supportsDocumentType(game.system,"Item",item.type))throw Error("Unsupported embedded item type: "+item.type+" in "+x.name);}
  const folder=await folderFor(d,k);

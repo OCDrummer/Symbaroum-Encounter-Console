@@ -1,6 +1,6 @@
 <h1 id="symbaroum-encounter-console--gm-handbook">Symbaroum Encounter
 Console — GM Handbook</h1>
-<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.1.0</strong></p>
+<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.1.1</strong></p>
 <p>Run extended, multi-phase encounters without leaving Foundry. The
 console keeps the narrative, objectives, events, native Foundry
 documents and encounter history together in one place. You decide what
@@ -24,6 +24,17 @@ account.</p>
 <td><a
 href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter
 Collection</a></td>
+</tr>
+<tr class="even">
+<td>Run one of the three bundled encounters</td>
+<td><a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Bundled-Encounters">Bundled
+Encounters</a></td>
+</tr>
+<tr class="odd">
+<td>Connect to Adventure Console</td>
+<td><a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Integration</a></td>
 </tr>
 <tr class="even">
 <td>Install, update or repair existing sample encounters</td>
@@ -888,7 +899,7 @@ uses Foundry built-in icons. No unverified rulebook pages or published
 stat blocks are asserted. The two historical weekly encounters (The
 Weight of a Promise and The Forest That Holds Its Breath) are already
 present, together with the caravan sample.</p>
-<h2 id="rewards-in-110">Rewards in 1.1.0</h2>
+<h2 id="contextual-rewards-and-finds">Contextual Rewards and Finds</h2>
 <p>All 40 additional encounters have a contextual mystical treasure,
 artifact or greater artifact that is possible to earn at resolution. The
 original art and stable item IDs are retained. Greater relics include
@@ -898,6 +909,11 @@ fields. They are not automatic awards. If you already imported 1.0.0
 content, update the module; it attempts to repair unchanged
 publisher-owned reward and ability data in place. Keep GM-edited cards
 rather than reinstalling or deleting them.</p>
+<p>The Glass Roof, The Chapel Below the Flood and The Niche of Quiet
+Bones include a one-use, phase-scoped <strong>Find Artifact</strong>
+table. Follow the Aftermath guidance first. The result may reveal a
+particular native item or no recoverable relic; it is not an unlimited
+generic artifact roll. The rolls work without Adventure Console.</p>
 <h3 id="import-example">Import example</h3>
 <p>Download the collection ZIP, extract it, open its packages directory,
 select EE-004 through EE-043 ZIPs, and submit them through Library →
@@ -1057,13 +1073,23 @@ contextual roll table replace Investigation-specific content.</em></p>
 <h2 id="3-overall-encounter">3. Overall Encounter</h2>
 <p>Collapse the phase content and expand <strong>Overall
 Encounter</strong> to find the encounter-wide events and objectives,
-configured time controls, the complete document index, authored outcomes
-and general GM notes. This does not change the current phase.</p>
-<p><img
-src="modules/symbaroum-encounter-console/docs/wiki/images/04-overall.webp"
-alt="Overall encounter documents grouped by type" /></p>
-<p><em>All Encounter Documents provides a convenient GM reference for
-the full encounter, regardless of the selected phase.</em></p>
+configured time controls, encounter-wide document references, authored
+outcomes and general GM notes. This does not change the current
+phase.</p>
+<p>Phase-specific items, actors and tables are not repeated under
+Overall Encounter. The encounter title opens the complete illustrated GM
+Guide.</p>
+<h3 id="contextual-finds--the-glass-roof">Contextual Finds — The Glass
+Roof</h3>
+<p>After resolving the cavern danger and reaching Aftermath, check the
+guidance on recovering the relic. Click <strong>Find Artifact</strong>
+to roll the local recoverable-relic table once for this run. The result
+is sent privately to the GM; a successful result links the actual native
+item. The button is unavailable outside its defined phase and cannot be
+used again on the same run, even after suspension. The GM confirms
+whether the party obtains the item; it is not automatically added to a
+character sheet. Other encounters may award a specific item without a
+random roll.</p>
 <h2 id="4-end-or-pause">4. End or Pause</h2>
 <ul>
 <li><strong>Suspend Encounter:</strong> Stop active play without losing
@@ -1078,9 +1104,11 @@ href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">His
 for the effect of each action.</p>
 <h2 id="compact-gm-background-and-guidance">Compact GM Background and
 Guidance</h2>
-<p>The GM Background and GM Guidance sections are separate collapsible
-blocks. Actor names are links within sentences, not separate rows.
-Classifications use consistent Title Case such as Potential Combat.</p>
+<p>The Library and Editor combine background and guidance in GM
+Overview. The active encounter presents GM background and current phase
+guidance in context. Actor names are links within sentences, not
+separate rows. Classifications use consistent Title Case such as
+Potential Combat.</p>
 <p><img
 src="modules/symbaroum-encounter-console/docs/wiki/images/12-compact-background.webp"
 alt="Compact GM Background and GM Guidance" /></p>
@@ -1099,8 +1127,8 @@ Format</strong>. It is a structured JSON definition containing the
 encounter's identity, narrative phases, mechanics and associated
 document data. SEEF separates content from the console software.</p>
 <p><img
-src="modules/symbaroum-encounter-console/docs/wiki/images/05-editor.webp"
-alt="Encounter Editor showing selected encounter&#39;s JSON and validation controls" /></p>
+src="modules/symbaroum-encounter-console/docs/wiki/images/15-editor-review.webp"
+alt="Illustrative editor showing validation and compact review sections" /></p>
 <p><em>Editor: selected encounter, editable definition, file import,
 validation and export. Use New Encounter to start a separate
 draft.</em></p>
@@ -1292,8 +1320,8 @@ href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration"
 Adventure Console remains independent. Changes made here do not alter
 the Adventure Console expedition data.</p>
 <p><img
-src="modules/symbaroum-encounter-console/docs/wiki/images/10-gm-tools.webp"
-alt="GM Tools with context, party, naming preferences and content repair" /></p>
+src="modules/symbaroum-encounter-console/docs/wiki/images/13-integration.webp"
+alt="Compact integration controls in GM Tools" /></p>
 <p><em>GM Tools: choose independent context, configure optional
 synchronization, select party members, set duplicate naming and repair
 content.</em></p>
@@ -1349,7 +1377,7 @@ After Updating</h2>
 <ol type="1">
 <li>Expand Reset and Maintenance.</li>
 <li>Click <strong>Install / Repair Content</strong>. Wait for the
-operation to finish.</li>
+progress window to finish.</li>
 <li>Click <strong>Validate Library</strong> to generate a private
 diagnostic message.</li>
 <li>Open the Actors, Items, Journals and Roll Tables directories. Check
@@ -1618,10 +1646,13 @@ Encounter Time and Timers. Click <strong>+60 min</strong> once. Review
 the storm event (the threshold is 60 minutes), apply the stated crossing
 modifier in play, and continue. Do not advance the expedition day for
 the same hour.</p>
-<p>Simple elapsed thresholds are implemented; recurrence,
-correction/rollback and missed-event reconciliation remain future work.
-Player health/corruption effects are adjudicated using the native
-character sheets, not automatically modified by the console.</p>
+<p>Simple elapsed thresholds are implemented. With integration enabled,
+persisted elapsed-day changes reconcile eligible deadlines, including
+days completed while the Encounter Console window was closed.
+Display-counter corrections do not undo events. Recurrence and automatic
+rollback are not implemented. Player health/corruption effects are
+adjudicated using the native character sheets, not automatically
+modified by the console.</p>
 <h1 id="adventure-console-integration">Adventure Console
 Integration</h1>
 <p><a
@@ -1798,6 +1829,14 @@ artifact may have multiple stronger powers, including GM-adjudicated
 time effects, never an automatic world rollback. Do not duplicate phase
 rewards in the overall section. Keep provenance in SEEF and exports, not
 as a Library filter.</p>
+<p>For a finite contextual discovery, add a phase-scoped roll table with
+<code>findCategory</code> (Curiosity, Mystical Treasure, Artifact or
+Greater Artifact) and <code>findItem</code> (stable ID of an item
+assigned to the same phase). The console exposes a once-per-run Find
+button during that phase. Include at least one no-find or consequence
+result when appropriate; link the actual native reward using its name,
+and tell the GM when it is appropriate to roll. See EE-020, EE-023 and
+EE-040 in the collection.</p>
 <h1 id="standard-extended-encounter-format-seef-12">Standard Extended
 Encounter Format (SEEF) 1.2</h1>
 <p>An open structured content convention specific to this console, not
@@ -1867,7 +1906,7 @@ Supply portrait img and prototypeToken.texture.src. Standard Foundry
 ownership defaults private.</p>
 <p>Example:</p>
 <div class="sourceCode" id="cb2"><pre
-class="sourceCode json"><code class="sourceCode json"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span><span class="dt">&quot;id&quot;</span><span class="fu">:</span><span class="st">&quot;edrena&quot;</span><span class="fu">,</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;Edrena Vass&quot;</span><span class="fu">,</span><span class="dt">&quot;aliases&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;Edrena&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;phases&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;approach&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;description&quot;</span><span class="fu">:</span><span class="st">&quot;Tollkeeper&quot;</span><span class="fu">,</span><span class="dt">&quot;disposition&quot;</span><span class="fu">:</span><span class="st">&quot;Non-hostile&quot;</span><span class="fu">,</span><span class="dt">&quot;image&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena.webp&quot;</span><span class="fu">,</span><span class="dt">&quot;data&quot;</span><span class="fu">:{</span><span class="dt">&quot;type&quot;</span><span class="fu">:</span><span class="st">&quot;monster&quot;</span><span class="fu">,</span><span class="dt">&quot;img&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena.webp&quot;</span><span class="fu">,</span><span class="dt">&quot;prototypeToken&quot;</span><span class="fu">:{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;Edrena Vass&quot;</span><span class="fu">,</span><span class="dt">&quot;texture&quot;</span><span class="fu">:{</span><span class="dt">&quot;src&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena-token.webp&quot;</span><span class="fu">}},</span><span class="dt">&quot;system&quot;</span><span class="fu">:{</span><span class="dt">&quot;attributes&quot;</span><span class="fu">:{</span><span class="dt">&quot;accurate&quot;</span><span class="fu">:{</span><span class="dt">&quot;value&quot;</span><span class="fu">:</span><span class="dv">7</span><span class="fu">}}}}}</span></span></code></pre></div>
+class="sourceCode json"><code class="sourceCode json"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span><span class="dt">&quot;id&quot;</span><span class="fu">:</span><span class="st">&quot;edrena&quot;</span><span class="fu">,</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;Edrena&quot;</span><span class="fu">,</span><span class="dt">&quot;aliases&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;Edrena&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;phases&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;approach&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;description&quot;</span><span class="fu">:</span><span class="st">&quot;Tollkeeper&quot;</span><span class="fu">,</span><span class="dt">&quot;disposition&quot;</span><span class="fu">:</span><span class="st">&quot;Non-hostile&quot;</span><span class="fu">,</span><span class="dt">&quot;image&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena.webp&quot;</span><span class="fu">,</span><span class="dt">&quot;data&quot;</span><span class="fu">:{</span><span class="dt">&quot;type&quot;</span><span class="fu">:</span><span class="st">&quot;monster&quot;</span><span class="fu">,</span><span class="dt">&quot;img&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena.webp&quot;</span><span class="fu">,</span><span class="dt">&quot;prototypeToken&quot;</span><span class="fu">:{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;Edrena&quot;</span><span class="fu">,</span><span class="dt">&quot;texture&quot;</span><span class="fu">:{</span><span class="dt">&quot;src&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena-token.webp&quot;</span><span class="fu">}},</span><span class="dt">&quot;system&quot;</span><span class="fu">:{</span><span class="dt">&quot;attributes&quot;</span><span class="fu">:{</span><span class="dt">&quot;accurate&quot;</span><span class="fu">:{</span><span class="dt">&quot;value&quot;</span><span class="fu">:</span><span class="dv">7</span><span class="fu">}}}}}</span></span></code></pre></div>
 <p>This is abbreviated; include all attributes, equipment, health and
 custom rule notes in actual content. For journals,
 <code>generated:true</code> creates separate structured GM pages;
@@ -1929,6 +1968,14 @@ artifact may have multiple stronger powers, including GM-adjudicated
 time effects, never an automatic world rollback. Do not duplicate phase
 rewards in the overall section. Keep provenance in SEEF and exports, not
 as a Library filter.</p>
+<p>For a finite contextual discovery, add a phase-scoped roll table with
+<code>findCategory</code> (Curiosity, Mystical Treasure, Artifact or
+Greater Artifact) and <code>findItem</code> (stable ID of an item
+assigned to the same phase). The console exposes a once-per-run Find
+button during that phase. Include at least one no-find or consequence
+result when appropriate; link the actual native reward using its name,
+and tell the GM when it is appropriate to roll. See EE-020, EE-023 and
+EE-040 in the collection.</p>
 <h1 id="testing-and-limitations">Testing and Limitations</h1>
 <p>The release pipeline validates all 43 definitions against SEEF 1.2,
 tests portable ZIP files and artwork, tests the state engine and
@@ -1951,6 +1998,8 @@ per-package status.</li>
 <li>With Adventure Console 1.1.27 enabled, connect, change region and
 roster, and complete one day. Check both open and closed window
 cases.</li>
+<li>In The Glass Roof, resolve Aftermath and test Find Artifact, then
+suspend and resume to confirm the one-use limit persists.</li>
 <li>Open the updated workbook in Excel; compare SEEF contents and
 artwork against the collection.</li>
 </ol>

@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console — GM Handbook
 
-**Foundry VTT v13 • Symbaroum 1e • Version 1.1.0**
+**Foundry VTT v13 • Symbaroum 1e • Version 1.1.1**
 
 Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.
 
@@ -11,6 +11,8 @@ Run extended, multi-phase encounters without leaving Foundry. The console keeps 
 | I Want To… | Open |
 |---|---|
 | Import the 40 new encounters or browse the 43-entry collection | [Encounter Collection](Encounter-Collection.md) |
+| Run one of the three bundled encounters | [Bundled Encounters](Bundled-Encounters.md) |
+| Connect to Adventure Console | [Integration](Integration.md) |
 | Install, update or repair existing sample encounters | [Getting Started](Installation.md) |
 | Find an encounter or choose one randomly | [Library](Library.md) |
 | Run the current phase and move through the story | [Active Encounter](Active-Encounter.md) |

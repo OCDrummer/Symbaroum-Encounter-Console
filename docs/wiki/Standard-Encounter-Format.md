@@ -34,7 +34,7 @@ Each record requires id/name; optional phases, uuid (existing native reference),
 
 Example:
 ```json
-{"id":"edrena","name":"Edrena Vass","aliases":["Edrena"],"phases":["approach"],"description":"Tollkeeper","disposition":"Non-hostile","image":"assets/edrena.webp","data":{"type":"monster","img":"assets/edrena.webp","prototypeToken":{"name":"Edrena Vass","texture":{"src":"assets/edrena-token.webp"}},"system":{"attributes":{"accurate":{"value":7}}}}}
+{"id":"edrena","name":"Edrena","aliases":["Edrena"],"phases":["approach"],"description":"Tollkeeper","disposition":"Non-hostile","image":"assets/edrena.webp","data":{"type":"monster","img":"assets/edrena.webp","prototypeToken":{"name":"Edrena","texture":{"src":"assets/edrena-token.webp"}},"system":{"attributes":{"accurate":{"value":7}}}}}
 ```
 This is abbreviated; include all attributes, equipment, health and custom rule notes in actual content. For journals, `generated:true` creates separate structured GM pages; `text` is a fallback. Use short description for listing. Tables: supply entries as nonempty strings for equal probabilities, or native data for weighted tables. Add description, rollWhen, frequency. Provide item data including powers using actual Symbaroum item schema. For scene data, use a reviewed native export.
 
@@ -53,3 +53,6 @@ Original NPC names follow broad cultural conventions (ordinary Ambrian names gen
 ## Contextual Rewards and Native Actions
 
 Use an earned, phase-scoped reward with optional `rewardClass`: Curiosity, Mystical Treasure, Artifact, Greater Artifact or Mundane. Major encounters should offer a narratively justified magical reward; never guarantee it. Use original artwork and give appearance separately from power mechanics. For Symbaroum native equipment set `system.isArtifact:true` and `system.power` with numeric string keys starting at zero; powers have name, description, action and corruption. Use A (Active), M (Movement), T (Full Turn), F (Free), P (Passive), R (Reaction), S (Special); active learned ability levels need the correct code. Include binding, tests, effects, duration, limits and meaningful cost. A greater artifact may have multiple stronger powers, including GM-adjudicated time effects, never an automatic world rollback. Do not duplicate phase rewards in the overall section. Keep provenance in SEEF and exports, not as a Library filter.
+
+
+For a finite contextual discovery, add a phase-scoped roll table with `findCategory` (Curiosity, Mystical Treasure, Artifact or Greater Artifact) and `findItem` (stable ID of an item assigned to the same phase). The console exposes a once-per-run Find button during that phase. Include at least one no-find or consequence result when appropriate; link the actual native reward using its name, and tell the GM when it is appropriate to roll. See EE-020, EE-023 and EE-040 in the collection.

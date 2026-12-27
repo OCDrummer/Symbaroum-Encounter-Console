@@ -58,11 +58,13 @@ The console hides unconfigured subsections. Collapse the master Current Phase se
 
 ## 3. Overall Encounter
 
-Collapse the phase content and expand **Overall Encounter** to find the encounter-wide events and objectives, configured time controls, the complete document index, authored outcomes and general GM notes. This does not change the current phase.
+Collapse the phase content and expand **Overall Encounter** to find the encounter-wide events and objectives, configured time controls, encounter-wide document references, authored outcomes and general GM notes. This does not change the current phase.
 
-![Overall encounter documents grouped by type](images/04-overall.webp)
+Phase-specific items, actors and tables are not repeated under Overall Encounter. The encounter title opens the complete illustrated GM Guide.
 
-*All Encounter Documents provides a convenient GM reference for the full encounter, regardless of the selected phase.*
+### Contextual Finds — The Glass Roof
+
+After resolving the cavern danger and reaching Aftermath, check the guidance on recovering the relic. Click **Find Artifact** to roll the local recoverable-relic table once for this run. The result is sent privately to the GM; a successful result links the actual native item. The button is unavailable outside its defined phase and cannot be used again on the same run, even after suspension. The GM confirms whether the party obtains the item; it is not automatically added to a character sheet. Other encounters may award a specific item without a random roll.
 
 ## 4. End or Pause
 
@@ -74,6 +76,6 @@ See [History](History.md) for the effect of each action.
 
 ## Compact GM Background and Guidance
 
-The GM Background and GM Guidance sections are separate collapsible blocks. Actor names are links within sentences, not separate rows. Classifications use consistent Title Case such as Potential Combat.
+The Library and Editor combine background and guidance in GM Overview. The active encounter presents GM background and current phase guidance in context. Actor names are links within sentences, not separate rows. Classifications use consistent Title Case such as Potential Combat.
 
 ![Compact GM Background and GM Guidance](images/12-compact-background.webp)

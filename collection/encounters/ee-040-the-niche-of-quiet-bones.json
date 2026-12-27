@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-040-the-niche-of-quiet-bones",
   "title": "The Niche of Quiet Bones",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -93,7 +93,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The passage bends into quiet darkness.",
-      "guidance": "If successful, grant Toggle of the Quiet Passage (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Bones are small animals; nesting behavior is natural rather than undead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene.",
+      "guidance": "If successful, the party may search for Toggle of the Quiet Passage (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Bones are small animals; nesting behavior is natural rather than undead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Once the party reaches the exit without disturbing the nesting animals, examine the loose stone by the passage. Use the Recoverable Relic table once; do not award the relic separately.",
       "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-AFTERMATH"
     }
   ],
@@ -378,6 +378,23 @@
         "search"
       ],
       "code": "EE-040-THE-NICHE-OF-QUIET-BONES-TABLES-DETAIL"
+    },
+    {
+      "id": "local-find",
+      "name": "The Niche of Quiet Bones — Recoverable Relic",
+      "description": "A finite, optional local find; this is not an additional award.",
+      "rollWhen": "Once the party reaches the exit without disturbing the nesting animals, examine the loose stone by the passage.",
+      "frequency": "Once per encounter run, after a successful safe resolution.",
+      "entries": [
+        "The party recovers Toggle of the Quiet Passage. Award only if the GM confirms the search was safe.",
+        "The relic is too damaged or inaccessible to recover. No magical reward."
+      ],
+      "phases": [
+        "aftermath"
+      ],
+      "findCategory": "Artifact",
+      "findItem": "reward",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-TABLES-LOCAL-FIND"
     }
   ],
   "journals": [
@@ -392,7 +409,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Follow exit without disturbing bones or shield a retreat if attacked. Reward: Toggle of the Quiet Passage (3 thaler), if earned.",
+    "Success: Follow exit without disturbing bones or shield a retreat if attacked. Potential Find: Toggle of the Quiet Passage (3 thaler), if earned.",
     "Failure or retreat: Defense -2 or 5 damage before armor; crawler does not chase beyond chamber. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-002-stillroot",
   "title": "The Forest That Holds Its Breath",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -545,7 +545,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Charge inflicts 9 damage.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -564,7 +564,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Regenerates one Toughness per intact node; fire suppresses regeneration until the end of the next turn.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -583,7 +583,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Once per scene: Strong test or 1D4 temporary Corruption within 3 m.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -749,7 +749,7 @@
               "novice": {
                 "isActive": true,
                 "description": "On damage, Strong -3 or infection; track infection manually.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {

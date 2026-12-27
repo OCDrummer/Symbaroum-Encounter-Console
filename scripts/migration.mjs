@@ -1,5 +1,5 @@
 import {ID,clone} from "./engine.mjs";
-import {journalPages} from "./content.mjs";
+import {journalPages,importDocs} from "./content.mjs";
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 export const actionCodes={Active:"A",Movement:"M","Full Turn":"T",Free:"F",Passive:"P",Reaction:"R",Special:"S",Manual:"A",None:"-"};
 export function normalizeActionData(d){
@@ -13,7 +13,7 @@ export async function migrateDefinition(d,patch){
  for(const a of d.actors||[]){
  const doc=a.uuid&&await fromUuid(a.uuid);
  for(const it of a.data?.items||[])for(const level of ["novice","adept","master"]){
- const l=it.system?.[level],next=l?.isActive&&actionCodes[l.action];if(!next)continue;
+ const l=it.system?.[level],next=l?.isActive&&(l.action==="-"||l.action==="None"?({Charge:"A","Rootbound Regeneration":"P","Corrupting Presence":"S","Infectious Claws":"P"}[it.name]||actionCodes[l.action]):actionCodes[l.action]);if(!next)continue;
  const native=doc?.getFlag(ID,"encounterId")===d.id&&doc.items?.find(x=>x.name===it.name&&x.type===it.type);
  if(native){const cur=native.system?.[level];if(cur?.isActive&&(cur.action===l.action||cur.action===""||cur.action==="-"||cur.action==="none")&&cur.description===l.description)await native.update({["system."+level+".action"]:next});}
  l.action=next;changed++;
@@ -37,6 +37,7 @@ export async function migrateDefinition(d,patch){
  }
  if(!conflicts)for(const q of patch.phases){const p=d.phases.find(x=>x.id===q.id);if(p?.guidance===q.old)p.guidance=q.next;}
  if(!conflicts&&eq(d.resolutions,patch.oldResolutions))d.resolutions=clone(patch.nextResolutions);
+ if(!conflicts&&patch.tables?.length){const added=patch.tables.filter(t=>!d.tables.some(x=>x.id===t.id));if(added.length){d.tables.push(...clone(added));await importDocs(d);changed+=added.length;}}
  if(!conflicts)d.version=patch.to;
  // Refresh only journal pages still exactly matching the former generated text.
  for(const j of d.journals||[]){if(!j.generated||!j.uuid)continue;const doc=await fromUuid(j.uuid);if(doc?.getFlag(ID,"encounterId")!==d.id)continue;const before=journalPages(previous),after=journalPages(d);for(const page of doc.pages||[]){const old=before.find(p=>p.name===page.name),next=after.find(p=>p.name===page.name);if(old&&next&&page.text?.content===old.text.content&&next.text.content!==old.text.content)await page.update({"text.content":next.text.content});}}

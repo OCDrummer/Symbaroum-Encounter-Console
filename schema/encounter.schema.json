@@ -799,6 +799,18 @@
           "code": {
             "type": "string",
             "minLength": 1
+          },
+          "findCategory": {
+            "enum": [
+              "Curiosity",
+              "Mystical Treasure",
+              "Artifact",
+              "Greater Artifact"
+            ]
+          },
+          "findItem": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [

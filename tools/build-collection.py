@@ -30,6 +30,7 @@ def normalize(d):
     if level and level.get('isActive'):
      level['action']=ACTIONS.get(level.get('action'),level.get('action') or '-')
      if level['action']=='-' and 'passive' in level.get('description','').lower():level['action']='P'
+     if level['action']=='-':level['action']={'Charge':'A','Rootbound Regeneration':'P','Corrupting Presence':'S','Infectious Claws':'P'}.get(it['name'],'-')
    if 'description' in sys:sys['description']=sentence(sys['description'])
  for it in d.get('items',[]):
   sys=it['data']['system']
@@ -65,6 +66,11 @@ def magical_reward(d,idx):
  for p in d['phases']:
   if p['id']=='aftermath':p['guidance']=p['guidance'].replace(old,name)+' '+acquisition+' '+rarity+': '+power
  d['resolutions']=[x.replace(old,name) for x in d['resolutions']]
+ if idx in (20,23,40):
+  hook={20:'After securing a stable retreat from the crystal chamber, examine the loose crystal at the exit.',23:'After sealing the dangerous opening, search the exposed landing from a secured position.',40:'Once the party reaches the exit without disturbing the nesting animals, examine the loose stone by the passage.'}[idx]
+  d['tables'].append({'id':'local-find','name':d['title']+' — Recoverable Relic','description':'A finite, optional local find; this is not an additional award.','rollWhen':hook,'frequency':'Once per encounter run, after a successful safe resolution.','entries':['The party recovers '+name+'. Award only if the GM confirms the search was safe.','The relic is too damaged or inaccessible to recover. No magical reward.'],'phases':['aftermath'],'findCategory':rarity,'findItem':'reward'})
+  d['phases'][-1]['guidance']=d['phases'][-1]['guidance'].replace('If successful, grant '+name,'If successful, the party may search for '+name)+' '+hook+' Use the Recoverable Relic table once; do not award the relic separately.'
+  d['resolutions']=[x.replace('Reward: '+name,'Potential Find: '+name) for x in d['resolutions']]
  return d
 # Upgrade sample inventory with role-appropriate gear; keep name/ID to preserve UUIDs.
 extra={
@@ -73,7 +79,7 @@ extra={
 'palehart':[], 'husk':[], 'varda':[('Trade Ledger','Records prices, cargo and payments.'),('Coin Purse','Ordinary trade change, not an additional reward.')], 'rhen':[('Travel Rope','20 meters of hemp rope.'),('Winter Blanket','Ordinary protection from cold.'),('Trail Map','Marks the shepherd shelter and pass.')]
 }
 for f in [root/'encounters'/n for n in ('bridge.json','stillroot.json','caravan.json')]:
- d=json.loads(f.read_text()); d['version']='1.3.0';d['schemaVersion']='1.2'; d['scaling']='For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.'
+ d=json.loads(f.read_text()); d['version']='1.3.1';d['schemaVersion']='1.2'; d['scaling']='For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.'
  for a in d['actors']:
   aid=a['id'];data=a['data'];gear=data['items']; already={x['name'] for x in gear};
   for nm,desc in extra.get(aid,[]):
@@ -133,7 +139,9 @@ for idx,row in enumerate(rows,4):
  objectives=[{'id':'clue','label':'Establish the key evidence: '+twist,'phases':['search']},{'id':'safe','label':'Agree on or execute the chosen approach.','phases':['decision']},{'id':'record','label':'Record outcome, reward and any lasting consequence.','phases':['aftermath']}]
  table={'id':'detail','name':title+' — Situation Details','description':'Optional scene detail; never removes a required clue.','rollWhen':'When the PCs stall or ask what changes during Search.','frequency':'Once per encounter, or choose a fitting result.','entries':['An opening: '+checks[0]+'. Give the first clue without rolling, then let a PC act.','Pressure: '+b[1]+' Advance '+tracker+' by 1 only if the party delays or fails an attempt.','Alternative: '+solution+' Reveal a safe opportunity without forcing this decision.'],'phases':['search']}
  d={'schemaVersion':'1.2','id':eid,'title':title,'version':'1.1.0','author':'OCDrummer — AI-assisted original content','provenance':'AI-Assisted','region':region,'habitat':habitat,'type':', '.join(tags),'resistance':resistance,'duration':'30–60 min' if lvl<2 else '45–90 min','party':'3–5 PCs','preparation':'Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.','synopsis':premise,'background':premise+' '+motivation+' GM-only truth: '+twist,'scaling':f'For 2–3 inexperienced PCs, give one clue free, start {tracker} at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.','image':cover,'elements':elements,'phases':phases,'objectives':objectives,'counters':[{'id':'pressure','label':tracker,'min':0,'max':3,'initial':0}],'events':[{'id':'pressure-peaks','title':tracker+' Peaks','text':fail+' GM resolves once; no automatic sheet changes.','trigger':{'kind':'counter','id':'pressure','value':3},'phases':['decision']},{'id':'evidence','title':'Evidence Secured','text':'GM truth: '+twist+' Let the players act on the evidence, without automatically advancing the phase.','trigger':{'kind':'objectives','ids':['clue']},'phases':['search']}], 'actors':[actor],'items':[{'id':'reward','name':reward,'text':rewarddesc+'; mundane homebrew, '+value+' thaler.','description':rewarddesc+'; mundane, no supernatural power.','image':prize,'phases':['aftermath'],'data':equip(reward,rewarddesc+'; value '+value+' thaler. No supernatural effect.',prize)}],'tables':[table],'journals':[{'id':'guide','name':title+' — GM Guide','description':'Illustrated GM guide with phases, mechanics and outcomes.','text':premise+' '+twist,'generated':True}],'scenes':[],'resolutions':['Success: '+solution+' Reward: '+reward+' ('+value+' thaler), if earned.','Failure or retreat: '+fail+' Record the consequence; allow later return if appropriate.','Corruption: only as specifically described above; otherwise none.'],'sources':['Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted.']}
- magical_reward(d,idx);normalize(d);codes(d);(out/(eid+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+ magical_reward(d,idx);
+ if idx in (20,23,40):d['version']='1.1.1'
+ normalize(d);codes(d);(out/(eid+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 # Individual ZIPs include each asset in portable paths; JSON is standalone definition with relative artwork (ZIP recommended).
 packdir=collection/'packages';packdir.mkdir(exist_ok=True);index=[]
 for f in sorted(out.glob('*.json')):

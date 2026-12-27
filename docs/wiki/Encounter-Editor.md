@@ -6,7 +6,7 @@
 
 The editor works with SEEF, the **Standard Extended Encounter Format**. It is a structured JSON definition containing the encounter's identity, narrative phases, mechanics and associated document data. SEEF separates content from the console software.
 
-![Encounter Editor showing selected encounter's JSON and validation controls](images/05-editor.webp)
+![Illustrative editor showing validation and compact review sections](images/15-editor-review.webp)
 
 *Editor: selected encounter, editable definition, file import, validation and export. Use New Encounter to start a separate draft.*
 

@@ -49,4 +49,4 @@ For Stillroot, increase Activity when the PCs disturb a node or otherwise escala
 
 The party spends one hour negotiating. Open Overall Encounter → Encounter Time and Timers. Click **+60 min** once. Review the storm event (the threshold is 60 minutes), apply the stated crossing modifier in play, and continue. Do not advance the expedition day for the same hour.
 
-Simple elapsed thresholds are implemented; recurrence, correction/rollback and missed-event reconciliation remain future work. Player health/corruption effects are adjudicated using the native character sheets, not automatically modified by the console.
+Simple elapsed thresholds are implemented. With integration enabled, persisted elapsed-day changes reconcile eligible deadlines, including days completed while the Encounter Console window was closed. Display-counter corrections do not undo events. Recurrence and automatic rollback are not implemented. Player health/corruption effects are adjudicated using the native character sheets, not automatically modified by the console.
