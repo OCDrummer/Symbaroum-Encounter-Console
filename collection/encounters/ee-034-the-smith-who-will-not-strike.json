@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-034-the-smith-who-will-not-strike",
+  "title": "The Smith Who Will Not Strike",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Bright Davokar",
+  "habitat": "Forest Edge",
+  "type": "Investigation, Negotiation, Hazards",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A remote smith refuses his forge after blows seem to answer from the ground.",
+  "background": "A remote smith refuses his forge after blows seem to answer from the ground. Vedrano remembers a roof collapse and needs proof the floor is stable. GM-only truth: A hollow under the foundation causes the sound, not a buried prisoner.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Cracking at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/034-covers.webp",
+  "elements": [
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Negotiation",
+      "description": "Vedrano remembers a roof collapse and needs proof the floor is stable."
+    },
+    {
+      "name": "Hazards",
+      "description": "Use the Cracking tracker; apply the stated consequence at 3."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A remote smith refuses his forge after blows seem to answer from the ground.",
+      "narration": "A hammer lies beside glowing coals. Under the anvil comes a second knock, though nobody moves.",
+      "guidance": "Vedrano remembers a roof collapse and needs proof the floor is stable. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Cracking by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/034-covers.webp",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A chip of stone moves beneath the anvil.",
+      "guidance": "Find loose foundation (Vigilant +1); test floor from outside (Cunning +0); wedge platform (Strong +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: A hollow under the foundation causes the sound, not a buried prisoner.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The forge answers with a hollow knock.",
+      "guidance": "Brace the platform and test with a light hammer, or move the work to an outside anvil. If Cracking reaches 3, resolve the pressure event once: Anvil shifts; Quick +0 or 1d4 damage. The forge must be rebuilt. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Negotiation",
+          "description": "Vedrano remembers a roof collapse and needs proof the floor is stable."
+        },
+        {
+          "name": "Hazards",
+          "description": "Use the Cracking tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "A hammer rings cleanly on the platform.",
+      "guidance": "If successful, grant Journeyman Hammer (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. A hollow under the foundation causes the sound, not a buried prisoner.",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: A hollow under the foundation causes the sound, not a buried prisoner.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Cracking",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Cracking Peaks",
+      "text": "Anvil shifts; Quick +0 or 1d4 damage. The forge must be rebuilt. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: A hollow under the foundation causes the sound, not a buried prisoner. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Vedrano",
+      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Hammer 3 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Smith",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Smith Expertise"
+      ],
+      "image": "assets/034-portraits.webp",
+      "data": {
+        "name": "Vedrano",
+        "type": "monster",
+        "img": "assets/034-portraits.webp",
+        "prototypeToken": {
+          "name": "Vedrano",
+          "texture": {
+            "src": "assets/034-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "smith",
+            "resistance": "Ordinary",
+            "background": "A remote smith refuses his forge after blows seem to answer from the ground. A hollow under the foundation causes the sound, not a buried prisoner.",
+            "personalGoal": "Vedrano remembers a roof collapse and needs proof the floor is stable.",
+            "manner": "Non-hostile",
+            "tactics": "Vedrano remembers a roof collapse and needs proof the floor is stable. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Hammer 3 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Hammer",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Apron",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Forge Wedge",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the smith.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Tongs",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the smith.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Smith Expertise",
+            "type": "ability",
+            "img": "assets/034-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Vedrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Vedrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Journeyman Hammer",
+      "text": "well-balanced small forge hammer; mundane homebrew, 3 thaler.",
+      "description": "well-balanced small forge hammer; mundane, no supernatural power.",
+      "image": "assets/034-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Journeyman Hammer",
+        "type": "equipment",
+        "img": "assets/034-rewards.webp",
+        "system": {
+          "description": "well-balanced small forge hammer; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Smith Who Will Not Strike — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Find loose foundation (Vigilant +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The forge answers with a hollow knock. Advance Cracking by 1 only if the party delays or fails an attempt.",
+        "Alternative: Brace the platform and test with a light hammer, or move the work to an outside anvil. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Smith Who Will Not Strike — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A remote smith refuses his forge after blows seem to answer from the ground. A hollow under the foundation causes the sound, not a buried prisoner.",
+      "generated": true,
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Brace the platform and test with a light hammer, or move the work to an outside anvil. Reward: Journeyman Hammer (3 thaler), if earned.",
+    "Failure or retreat: Anvil shifts; Quick +0 or 1d4 damage. The forge must be rebuilt. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE"
+}

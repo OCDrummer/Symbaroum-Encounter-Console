@@ -55,3 +55,9 @@ Items, Journals, Roll Tables and Scenes use the same encounter-specific structur
 ## If an Actor or Item Is Missing
 
 Open **GM Tools → Reset and Maintenance → Install / Repair Content**. The tool uses recorded UUIDs and stable encounter/document IDs to avoid duplicates. Review any warning, run **Validate Library** and inspect the folder and sheet. Repair does not overwrite GM-customized documents. If using a reference-only imported definition, supply native data or an appropriate UUID.
+
+## Complete Native Character Sheets (0.2.4)
+
+Inspect the actor’s inventory, weapons, armor, powers and abilities on the native sheet. Edrena has a Staff, Tollhouse Keys, Refugee Ledger, Hooded Lantern and original homebrew Tollkeeper’s Records. She has no mystical powers or armor. The Creditor has Binding Cords, armor, Binding, Echo of Debt and Reformation. Echo of Debt is an active original homebrew power, range 10 m, one visible target, once per combat round; Resolute −5 or 1d4 temporary Corruption. The GM applies results manually. Other sample NPCs have appropriate equipment and original or reviewed abilities. Creatures need not wear clothing or carry possessions. The new 40 packs use native equipment and custom abilities/traits, named homebrew rather than pretending to automate official mechanics.
+
+A PC-facing mechanical effect is not automatically applied merely because it appears on an item card. Verify dice and active weapon/armor states in the native sheet.

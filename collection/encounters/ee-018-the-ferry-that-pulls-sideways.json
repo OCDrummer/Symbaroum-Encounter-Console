@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-018-the-ferry-that-pulls-sideways",
+  "title": "The Ferry That Pulls Sideways",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "River",
+  "type": "Hazards, Exploration, Survival",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar.",
+  "background": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar. Mavria wants passengers saved before cargo and knows where to cut the cable. GM-only truth: The main rope was intact; an improvised anchor hooked the flooded snag.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start List at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/018-covers.webp",
+  "elements": [
+    {
+      "name": "Hazards",
+      "description": "Use the List tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    },
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar.",
+      "narration": "The ferry tilts and the ropes sing. A chest slides across the deck as the river pushes hard against the hull.",
+      "guidance": "Mavria wants passengers saved before cargo and knows where to cut the cable. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances List by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/018-covers.webp",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the List tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A rope draws tight beneath the ferry.",
+      "guidance": "Find the spare tow rope (Vigilant +1), attach it to the upstream post (Strong -1), redistribute passengers (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The main rope was intact; an improvised anchor hooked the flooded snag.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The deck tilts toward the bar.",
+      "guidance": "Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. If List reaches 3, resolve the pressure event once: The ferry grounds; each passenger who remained unsecured tests Quick -1 or suffers 1d4 damage, and bulky cargo is lost. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the List tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        }
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The ferry steadies against the bank.",
+      "guidance": "If successful, grant Ferry Rope (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The main rope was intact; an improvised anchor hooked the flooded snag.",
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The main rope was intact; an improvised anchor hooked the flooded snag.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "List",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "List Peaks",
+      "text": "The ferry grounds; each passenger who remained unsecured tests Quick -1 or suffers 1d4 damage, and bulky cargo is lost. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The main rope was intact; an improvised anchor hooked the flooded snag. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Mavria",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Ferry Master",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Ferry Master Expertise"
+      ],
+      "image": "assets/018-portraits.webp",
+      "data": {
+        "name": "Mavria",
+        "type": "monster",
+        "img": "assets/018-portraits.webp",
+        "prototypeToken": {
+          "name": "Mavria",
+          "texture": {
+            "src": "assets/018-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "ferry master",
+            "resistance": "Challenging",
+            "background": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar. The main rope was intact; an improvised anchor hooked the flooded snag.",
+            "personalGoal": "Mavria wants passengers saved before cargo and knows where to cut the cable.",
+            "manner": "Non-hostile",
+            "tactics": "Mavria wants passengers saved before cargo and knows where to cut the cable. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Knife",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d4",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Coat",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Tow Rope",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the ferry master.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Boat Hook",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the ferry master.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Ferry Master Expertise",
+            "type": "ability",
+            "img": "assets/018-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Mavria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Mavria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Ferry Rope",
+      "text": "braided 20-meter rope salvaged from the spare tackle; mundane homebrew, 4 thaler.",
+      "description": "braided 20-meter rope salvaged from the spare tackle; mundane, no supernatural power.",
+      "image": "assets/018-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Ferry Rope",
+        "type": "equipment",
+        "img": "assets/018-rewards.webp",
+        "system": {
+          "description": "braided 20-meter rope salvaged from the spare tackle; value 4 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Ferry That Pulls Sideways — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Find the spare tow rope (Vigilant +1), attach it to the upstream post (Strong -1), redistribute passengers (Persuasive +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The deck tilts toward the bar. Advance List by 1 only if the party delays or fails an attempt.",
+        "Alternative: Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Ferry That Pulls Sideways — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar. The main rope was intact; an improvised anchor hooked the flooded snag.",
+      "generated": true,
+      "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. Reward: Ferry Rope (4 thaler), if earned.",
+    "Failure or retreat: The ferry grounds; each passenger who remained unsecured tests Quick -1 or suffers 1d4 damage, and bulky cargo is lost. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS"
+}

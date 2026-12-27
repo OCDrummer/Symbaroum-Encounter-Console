@@ -1,10 +1,10 @@
-# Standard Extended Encounter Format (SEEF) 1.1
+# Standard Extended Encounter Format (SEEF) 1.2
 
-An open structured content convention specific to this console, not an official Symbaroum or Foundry standard. Machine-readable source: `schema/encounter.schema.json`. Version 1.0 is still accepted; 1.1 adds classification and document presentation metadata without changing stable IDs.
+An open structured content convention specific to this console, not an official Symbaroum or Foundry standard. Machine-readable source: `schema/encounter.schema.json`. Versions 1.0 and 1.1 are accepted for backward compatibility. 1.2 adds stable codes, required scaling guidance and native actor completeness checks.
 
 ## Required root fields
 
-`schemaVersion` ("1.1"), `id`, `title`, `version`, `author`, `provenance` (GM Created, Community Created, AI-Assisted, Published Reference, Mixed), `region`, `habitat`, `resistance`, `type`, `duration`, `party`, `preparation`, `synopsis`, `background`, `phases` (nonempty), `resolutions` (nonempty). Optional `image`, `sources`, `modifiedFrom`, `elements`, and arrays described below.
+`schemaVersion` ("1.2"), `id`, `title`, `version`, `author`, `provenance` (GM Created, Community Created, AI-Assisted, Published Reference, Mixed), `region`, `habitat`, `resistance`, `type`, `duration`, `party`, `preparation`, `synopsis`, `background`, `phases` (nonempty), `resolutions` (nonempty). For 1.2, provide `code` and `scaling`, and a unique `code` on each record in each group. Optional `image`, `sources`, `modifiedFrom`, `elements`, and arrays described below.
 
 Use stable ASCII IDs, max 80 characters; IDs are unique within their groups. Text must not contain executable script/HTML. Imported native document data must use the target system schema; keep exact authored stats in descriptive text for manual troubleshooting.
 
@@ -43,3 +43,9 @@ ZIP contains encounter.json and flat assets/ image files. Native source data is 
 
 ## Provenance and review
 Use verified official book/page only when known; distinguish homebrew mechanical effects and names from licensed official rules. Never invent citations. Original images should be rights-cleared.
+
+## SEEF 1.2 Native Actor Completeness
+
+Every created actor has eight native attribute values, health/toughness and corruption thresholds, `img`, `prototypeToken.texture.src`, and a native `data.items` array. Use the actual `monster`/`player`, `weapon`, `armor`, `equipment`, `ability`, `trait`, `mysticalPower`, `ritual`, `artifact`, `boon` and `burden` types as applicable. Weapons specify `baseDamage` and active state; armor `baseProtection` and appropriate state. Powers and traits specify active proficiency and all rule details. `data.items[].flags["symbaroum-encounter-console"].code` supplies stable embedded-item codes. Codes are technical metadata, not gameplay UI labels. Inventory is not required for a creature that genuinely carries none, but explain appropriate attack/defense and natural traits. No false official citations.
+
+Original NPC names follow broad cultural conventions (ordinary Ambrian names generally without surnames on new content; use clan references only when verified). Existing sample names are retained to preserve associations. A public technical template reference is [Symbaroum System](https://github.com/pwatson100/symbaroum). It is not an official rulebook citation.

@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-031-the-road-of-mourning-poles",
+  "title": "The Road of Mourning Poles",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Titans",
+  "habitat": "Mountain",
+  "type": "Negotiation, Moral Dilemma, Exploration",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "Two groups dispute where a fallen traveler belongs.",
+  "background": "Two groups dispute where a fallen traveler belongs. Thara seeks a burial site that honors both groups. GM-only truth: The traveler used two names by custom and affection; neither group owns the remains.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Disagreement at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/031-covers.webp",
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Thara seeks a burial site that honors both groups."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    },
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "Two groups dispute where a fallen traveler belongs.",
+      "narration": "Cloth strips flutter from gray poles. A figure holds two stones, each engraved with a different name.",
+      "guidance": "Thara seeks a burial site that honors both groups. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Disagreement by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/031-covers.webp",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Thara seeks a burial site that honors both groups."
+        }
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The two stones rest in the snow.",
+      "guidance": "Identify belongings (Vigilant +0); listen to both accounts (Persuasive +0); locate a common cairn (Cunning +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The traveler used two names by custom and affection; neither group owns the remains.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "Voices rise beneath the mourning poles.",
+      "guidance": "Arrange a joint memorial or transport the remains with a neutral escort. If Disagreement reaches 3, resolve the pressure event once: Neither group opens the sheltered route until mediation; wait or take the exposed pass. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Thara seeks a burial site that honors both groups."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "A cloth strip flutters over the sheltered cairn.",
+      "guidance": "If successful, grant Mourning Bead (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The traveler used two names by custom and affection; neither group owns the remains.",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The traveler used two names by custom and affection; neither group owns the remains.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Disagreement",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Disagreement Peaks",
+      "text": "Neither group opens the sheltered route until mediation; wait or take the exposed pass. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The traveler used two names by custom and affection; neither group owns the remains. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Thara",
+      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Mourner",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Mourner Expertise"
+      ],
+      "image": "assets/031-portraits.webp",
+      "data": {
+        "name": "Thara",
+        "type": "monster",
+        "img": "assets/031-portraits.webp",
+        "prototypeToken": {
+          "name": "Thara",
+          "texture": {
+            "src": "assets/031-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "mourner",
+            "resistance": "Ordinary",
+            "background": "Two groups dispute where a fallen traveler belongs. The traveler used two names by custom and affection; neither group owns the remains.",
+            "personalGoal": "Thara seeks a burial site that honors both groups.",
+            "manner": "Non-hostile",
+            "tactics": "Thara seeks a burial site that honors both groups. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Wool Cloak",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Memorial Cloth",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the mourner.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Travel Rations",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the mourner.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Mourner Expertise",
+            "type": "ability",
+            "img": "assets/031-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Thara reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Thara reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Mourning Bead",
+      "text": "polished engraved bead given as thanks; mundane homebrew, 1 thaler.",
+      "description": "polished engraved bead given as thanks; mundane, no supernatural power.",
+      "image": "assets/031-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Mourning Bead",
+        "type": "equipment",
+        "img": "assets/031-rewards.webp",
+        "system": {
+          "description": "polished engraved bead given as thanks; value 1 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Road of Mourning Poles — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Identify belongings (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: Voices rise beneath the mourning poles. Advance Disagreement by 1 only if the party delays or fails an attempt.",
+        "Alternative: Arrange a joint memorial or transport the remains with a neutral escort. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Road of Mourning Poles — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "Two groups dispute where a fallen traveler belongs. The traveler used two names by custom and affection; neither group owns the remains.",
+      "generated": true,
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Arrange a joint memorial or transport the remains with a neutral escort. Reward: Mourning Bead (1 thaler), if earned.",
+    "Failure or retreat: Neither group opens the sheltered route until mediation; wait or take the exposed pass. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-031-THE-ROAD-OF-MOURNING-POLES"
+}

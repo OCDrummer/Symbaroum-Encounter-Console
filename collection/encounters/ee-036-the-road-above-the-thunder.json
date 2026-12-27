@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-036-the-road-above-the-thunder",
+  "title": "The Road Above the Thunder",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Titans",
+  "habitat": "Mountain",
+  "type": "Hazards, Survival, Negotiation",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A storm damages a suspension bridge; only enough iron remains for one repair.",
+  "background": "A storm damages a suspension bridge; only enough iron remains for one repair. Orelio prioritizes people before cargo, but both sides insist their wagons are essential. GM-only truth: The pin was lost during repair, not taken by thieves.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Wind at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/036-covers.webp",
+  "elements": [
+    {
+      "name": "Hazards",
+      "description": "Use the Wind tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    },
+    {
+      "name": "Negotiation",
+      "description": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A storm damages a suspension bridge; only enough iron remains for one repair.",
+      "narration": "Thunder rolls below your feet. Wooden slats twist as travelers wait on both sides.",
+      "guidance": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Wind by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/036-covers.webp",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Wind tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The bridge pin lies beside an empty hole.",
+      "guidance": "Inspect pin (Vigilant +0); choose dry anchor (Cunning +0); persuade travelers to unload (Persuasive -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The pin was lost during repair, not taken by thieves.",
+      "elements": [],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "Wind catches the loaded wagon.",
+      "guidance": "Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. If Wind reaches 3, resolve the pressure event once: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Wind tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        },
+        {
+          "name": "Negotiation",
+          "description": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential."
+        }
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The far bank lies within reach.",
+      "guidance": "If successful, grant Bridge Pin (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The pin was lost during repair, not taken by thieves.",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The pin was lost during repair, not taken by thieves.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Wind",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Wind Peaks",
+      "text": "A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The pin was lost during repair, not taken by thieves. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Orelio",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Bridge Warden",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Bridge Warden Expertise"
+      ],
+      "image": "assets/036-portraits.webp",
+      "data": {
+        "name": "Orelio",
+        "type": "monster",
+        "img": "assets/036-portraits.webp",
+        "prototypeToken": {
+          "name": "Orelio",
+          "texture": {
+            "src": "assets/036-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "bridge warden",
+            "resistance": "Challenging",
+            "background": "A storm damages a suspension bridge; only enough iron remains for one repair. The pin was lost during repair, not taken by thieves.",
+            "personalGoal": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential.",
+            "manner": "Non-hostile",
+            "tactics": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Spear",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Coat",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Spare Rope",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the bridge warden.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Pin Hammer",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the bridge warden.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Bridge Warden Expertise",
+            "type": "ability",
+            "img": "assets/036-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Orelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Orelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Bridge Pin",
+      "text": "forged spare pin offered after repairs; mundane homebrew, 2 thaler.",
+      "description": "forged spare pin offered after repairs; mundane, no supernatural power.",
+      "image": "assets/036-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Bridge Pin",
+        "type": "equipment",
+        "img": "assets/036-rewards.webp",
+        "system": {
+          "description": "forged spare pin offered after repairs; value 2 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Road Above the Thunder — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Inspect pin (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: Wind catches the loaded wagon. Advance Wind by 1 only if the party delays or fails an attempt.",
+        "Alternative: Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Road Above the Thunder — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A storm damages a suspension bridge; only enough iron remains for one repair. The pin was lost during repair, not taken by thieves.",
+      "generated": true,
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. Reward: Bridge Pin (2 thaler), if earned.",
+    "Failure or retreat: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER"
+}

@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-008-a-ration-for-the-enemy",
+  "title": "A Ration for the Enemy",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Road",
+  "type": "Negotiation, Moral Dilemma, Stealth",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household.",
+  "background": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household. Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe. GM-only truth: The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Delay at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/008-covers.webp",
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    },
+    {
+      "name": "Stealth",
+      "description": "Avoid notice or disruption by using the indicated routes."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household.",
+      "narration": "The sacks smell of damp wheat. A child reaches through the fence and the guard gently pushes the hand away.",
+      "guidance": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Delay by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/008-covers.webp",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe."
+        }
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "An ink blot covers a name on the manifest.",
+      "guidance": "Compare wagon weights (Cunning +0), ask who amended the manifest (Persuasive -1), locate a lawful alternative recipient (Vigilant +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "elements": [
+        {
+          "name": "Stealth",
+          "description": "Avoid notice or disruption by using the indicated routes."
+        }
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The gate hinges groan.",
+      "guidance": "Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. If Delay reaches 3, resolve the pressure event once: The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        },
+        {
+          "name": "Stealth",
+          "description": "Avoid notice or disruption by using the indicated routes."
+        }
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Hands gather around the sacks.",
+      "guidance": "If successful, grant Ration Pouch (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Delay",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Delay Peaks",
+      "text": "The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The condemned name was copied from a dead man's register; the guards can be convinced with proof. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Tobelo",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Sword 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Quartermaster",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Quartermaster Expertise"
+      ],
+      "image": "assets/008-portraits.webp",
+      "data": {
+        "name": "Tobelo",
+        "type": "monster",
+        "img": "assets/008-portraits.webp",
+        "prototypeToken": {
+          "name": "Tobelo",
+          "texture": {
+            "src": "assets/008-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "quartermaster",
+            "resistance": "Challenging",
+            "background": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household. The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+            "personalGoal": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe.",
+            "manner": "Non-hostile",
+            "tactics": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Sword 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Sword",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-008-A-RATION-FOR-THE-ENEMY-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Coat",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-008-A-RATION-FOR-THE-ENEMY-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Grain Tally",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the quartermaster.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-008-A-RATION-FOR-THE-ENEMY-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Key Ring",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the quartermaster.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-008-A-RATION-FOR-THE-ENEMY-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Quartermaster Expertise",
+            "type": "ability",
+            "img": "assets/008-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Tobelo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Tobelo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-008-A-RATION-FOR-THE-ENEMY-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Ration Pouch",
+      "text": "sealed travel pouch containing three meals; mundane homebrew, 2 thaler.",
+      "description": "sealed travel pouch containing three meals; mundane, no supernatural power.",
+      "image": "assets/008-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Ration Pouch",
+        "type": "equipment",
+        "img": "assets/008-rewards.webp",
+        "system": {
+          "description": "sealed travel pouch containing three meals; value 2 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "A Ration for the Enemy — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Compare wagon weights (Cunning +0), ask who amended the manifest (Persuasive -1), locate a lawful alternative recipient (Vigilant +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The gate hinges groan. Advance Delay by 1 only if the party delays or fails an attempt.",
+        "Alternative: Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "A Ration for the Enemy — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household. The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "generated": true,
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. Reward: Ration Pouch (2 thaler), if earned.",
+    "Failure or retreat: The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-008-A-RATION-FOR-THE-ENEMY"
+}

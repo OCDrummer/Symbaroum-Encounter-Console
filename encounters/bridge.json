@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "1.1",
+  "schemaVersion": "1.2",
   "id": "ee-001-bridge",
   "title": "The Weight of a Promise",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -32,7 +32,8 @@
           "description": "Use dialogue and persuasion to find an alternative.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-001-BRIDGE-PHASES-APPROACH"
     },
     {
       "id": "investigate",
@@ -51,7 +52,8 @@
           "description": "Supernatural manifestations shape the encounter.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-001-BRIDGE-PHASES-INVESTIGATE"
     },
     {
       "id": "cross",
@@ -75,7 +77,8 @@
           "description": "Hostile confrontation may require native Foundry combat.",
           "potential": true
         }
-      ]
+      ],
+      "code": "EE-001-BRIDGE-PHASES-CROSS"
     },
     {
       "id": "resolve",
@@ -99,7 +102,8 @@
           "description": "Supernatural manifestations shape the encounter.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-001-BRIDGE-PHASES-RESOLVE"
     }
   ],
   "objectives": [
@@ -108,21 +112,24 @@
       "label": "Find ledger",
       "phases": [
         "investigate"
-      ]
+      ],
+      "code": "EE-001-BRIDGE-OBJECTIVES-LEDGER"
     },
     {
       "id": "confess",
       "label": "Edrena reveals her history",
       "phases": [
         "investigate"
-      ]
+      ],
+      "code": "EE-001-BRIDGE-OBJECTIVES-CONFESS"
     },
     {
       "id": "stone",
       "label": "Neutralize ritual stone",
       "phases": [
         "resolve"
-      ]
+      ],
+      "code": "EE-001-BRIDGE-OBJECTIVES-STONE"
     }
   ],
   "events": [
@@ -135,7 +142,8 @@
       },
       "phases": [
         "cross"
-      ]
+      ],
+      "code": "EE-001-BRIDGE-EVENTS-REVEAL"
     }
   ],
   "actors": [
@@ -149,8 +157,10 @@
       ],
       "image": "modules/symbaroum-encounter-console/assets/edrena.webp",
       "disposition": "Non-hostile",
-      "description": "Non-hostile",
-      "abilities": [],
+      "description": "Non-hostile; Tollkeeper’s Records",
+      "abilities": [
+        "Tollkeeper’s Records"
+      ],
       "aliases": [
         "Edrena"
       ],
@@ -225,7 +235,9 @@
             "background": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
             "tactics": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
             "manner": "Non-hostile",
-            "resistance": "Challenging"
+            "resistance": "Challenging",
+            "occupation": "Edrena Vass",
+            "personalGoal": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing."
           },
           "defense": {
             "attribute": "quick"
@@ -241,10 +253,93 @@
               "state": "active",
               "attribute": "accurate",
               "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Tollhouse Keys",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "A ring of keys to the tollhouse and its ledger chest.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Refugee Ledger",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Records names and unpaid promises; inspect to reveal clues.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Hooded Lantern",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Provides ordinary light while fueled.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Tollkeeper’s Records",
+            "type": "ability",
+            "img": "modules/symbaroum-encounter-console/assets/edrena.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When Edrena willingly consults her ledger, disclose a recorded promise without a roll. Does not reveal unrecorded secrets.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When Edrena willingly consults her ledger, disclose a recorded promise without a roll. Does not reveal unrecorded secrets.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-05"
+              }
             }
           }
         ]
-      }
+      },
+      "code": "EE-001-BRIDGE-ACTORS-EDRENA"
     },
     {
       "id": "creditor",
@@ -256,7 +351,7 @@
       ],
       "image": "modules/symbaroum-encounter-console/assets/creditor.webp",
       "disposition": "Conditional Hostility",
-      "description": "Conditional Hostility",
+      "description": "Conditional Hostility; Binding, Echo of Debt, Reformation",
       "abilities": [
         "Binding",
         "Echo of Debt",
@@ -334,7 +429,9 @@
             "background": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
             "tactics": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
             "manner": "Conditional Hostility",
-            "resistance": "Challenging"
+            "resistance": "Challenging",
+            "occupation": "The Creditor",
+            "personalGoal": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing."
           },
           "defense": {
             "attribute": "quick"
@@ -350,6 +447,11 @@
               "state": "active",
               "attribute": "accurate",
               "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-01"
+              }
             }
           },
           {
@@ -360,6 +462,11 @@
               "baseProtection": "1d6",
               "state": "active",
               "description": "Homebrew fixed protection 3; check the GM Guide."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-02"
+              }
             }
           },
           {
@@ -367,11 +474,17 @@
             "type": "trait",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Strong -5 to resist binding.",
+              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.",
               "reference": "Homebrew encounter / licensed rule reference where named",
               "novice": {
                 "isActive": true,
-                "description": "Strong -5 to resist binding."
+                "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.",
+                "action": "Active"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-03"
               }
             }
           },
@@ -380,11 +493,17 @@
             "type": "mysticalPower",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Resolute -5 or suffer 1D4 temporary Corruption.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "novice": {
                 "isActive": true,
-                "description": "Resolute -5 or suffer 1D4 temporary Corruption."
+                "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.",
+                "action": "Active"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-04"
               }
             }
           },
@@ -393,16 +512,23 @@
             "type": "trait",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Reforms at sunset if the stone remains active.",
+              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.",
               "reference": "Homebrew encounter / licensed rule reference where named",
               "novice": {
                 "isActive": true,
-                "description": "Reforms at sunset if the stone remains active."
+                "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.",
+                "action": "Passive"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-05"
               }
             }
           }
         ]
-      }
+      },
+      "code": "EE-001-BRIDGE-ACTORS-CREDITOR"
     }
   ],
   "items": [
@@ -429,7 +555,8 @@
             "corruption": "1D4 temporary"
           }
         }
-      }
+      },
+      "code": "EE-001-BRIDGE-ITEMS-SCALES"
     }
   ],
   "tables": [
@@ -449,7 +576,8 @@
       ],
       "description": "Supernatural manifestations at the bridge.",
       "rollWhen": "When the party attempts a crossing or the GM escalates tension.",
-      "frequency": "Once per relevant attempt, at GM discretion."
+      "frequency": "Once per relevant attempt, at GM discretion.",
+      "code": "EE-001-BRIDGE-TABLES-ECHO"
     }
   ],
   "counters": [],
@@ -465,7 +593,8 @@
       "name": "The Weight of a Promise — GM Guide",
       "text": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.\n\nApproach: Present the toll; no money is required. Ask players to invent their own promise if they wish.\nRead aloud: Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.\n\nInvestigation: Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.\nRead aloud: Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.\n\nCrossing: Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.\nRead aloud: Familiar voices call from the river, repeating words you once swore to uphold.\n\nResolution: Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.\nRead aloud: The voices fall silent as the cords turn toward the submerged stone.\n\nOutcomes:\nRestitution and deactivation\nDestroy the stone\nSuppress the ritual\nRetreat; bridge remains dangerous.",
       "description": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
-      "generated": true
+      "generated": true,
+      "code": "EE-001-BRIDGE-JOURNALS-GM"
     }
   ],
   "scenes": [],
@@ -504,5 +633,7 @@
       "potential": true
     }
   ],
-  "image": "modules/symbaroum-encounter-console/assets/bridge.webp"
+  "image": "modules/symbaroum-encounter-console/assets/bridge.webp",
+  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.",
+  "code": "EE-001-BRIDGE"
 }

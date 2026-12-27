@@ -23,8 +23,9 @@ active GM. Context is read-only with respect to Adventure Console. Existing
 run context is snapshotted; changes cannot rewrite it. No polling is used.
 Stable day IDs must be unique even after resetting displayed day count.
 Missed-event reconciliation requires a durable Adventure Console event feed,
-not included in alpha. The reverse-launch preference is reserved; a compatible
-Adventure Console opening API must be verified before adding the button.
+not included in alpha. The optional reverse launcher appears immediately before GM Tools only when the installed Adventure Console exposes a compatible api.open or api.launch function (Adventure Console 1.1.26 publicly exposes launch). No phantom button is shown.
 
-## 0.2.0 Status
+## 0.2.4 Status
 The integration remains optional and API-based. This release does not edit Adventure Console or add its launcher. Existing hooks must be provided by a compatible release of Adventure Console; test before relying on synchronization.
+
+Manual Advance Day stays available until a compatible integration declares API version 1 (via api.encounterConsoleIntegrationVersion) or provides a valid day or context event in this world session.

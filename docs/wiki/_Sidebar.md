@@ -5,6 +5,7 @@
 
 ## Console Tabs
 - [Library](Library.md)
+- [Encounter Collection](Encounter-Collection.md)
 - [Active Encounter](Active-Encounter.md)
 - [Encounter Editor](Encounter-Editor.md)
 - [History](History.md)

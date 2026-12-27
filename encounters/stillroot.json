@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "1.1",
+  "schemaVersion": "1.2",
   "id": "ee-002-stillroot",
   "title": "The Forest That Holds Its Breath",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -32,7 +32,8 @@
           "description": "Explore the affected terrain.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-002-STILLROOT-PHASES-APPROACH"
     },
     {
       "id": "investigate",
@@ -46,7 +47,8 @@
           "description": "Investigate clues and uncover the cause.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-002-STILLROOT-PHASES-INVESTIGATE"
     },
     {
       "id": "escalate",
@@ -65,7 +67,8 @@
           "description": "Manage environmental danger.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-002-STILLROOT-PHASES-ESCALATE"
     },
     {
       "id": "fight",
@@ -84,7 +87,8 @@
           "description": "Resolve corruption using the stated homebrew tests.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-002-STILLROOT-PHASES-FIGHT"
     },
     {
       "id": "resolve",
@@ -92,7 +96,8 @@
       "summary": "Neutralize the organism and rescue Hadrik.",
       "narration": "The tree splits, revealing ivory tissue. For the first time, wind moves through the forest.",
       "guidance": "If Hadrik is not stabilized, his wound reopens. Failed treatment costs 1 Toughness. Once seed dies husks collapse and infections stop progressing.",
-      "elements": []
+      "elements": [],
+      "code": "EE-002-STILLROOT-PHASES-RESOLVE"
     },
     {
       "id": "aftermath",
@@ -106,7 +111,8 @@
           "description": "Resolve corruption using the stated homebrew tests.",
           "potential": false
         }
-      ]
+      ],
+      "code": "EE-002-STILLROOT-PHASES-AFTERMATH"
     }
   ],
   "objectives": [
@@ -115,28 +121,32 @@
       "label": "Recover expedition journal",
       "phases": [
         "investigate"
-      ]
+      ],
+      "code": "EE-002-STILLROOT-OBJECTIVES-JOURNAL"
     },
     {
       "id": "west",
       "label": "Destroy west node",
       "phases": [
         "fight"
-      ]
+      ],
+      "code": "EE-002-STILLROOT-OBJECTIVES-WEST"
     },
     {
       "id": "north",
       "label": "Destroy north node",
       "phases": [
         "fight"
-      ]
+      ],
+      "code": "EE-002-STILLROOT-OBJECTIVES-NORTH"
     },
     {
       "id": "south",
       "label": "Destroy south node",
       "phases": [
         "fight"
-      ]
+      ],
+      "code": "EE-002-STILLROOT-OBJECTIVES-SOUTH"
     },
     {
       "id": "hadrik",
@@ -144,14 +154,16 @@
       "phases": [
         "fight",
         "resolve"
-      ]
+      ],
+      "code": "EE-002-STILLROOT-OBJECTIVES-HADRIK"
     },
     {
       "id": "seed",
       "label": "Destroy seed mass",
       "phases": [
         "resolve"
-      ]
+      ],
+      "code": "EE-002-STILLROOT-OBJECTIVES-SEED"
     }
   ],
   "events": [
@@ -163,7 +175,8 @@
         "kind": "counter",
         "id": "activity",
         "value": 3
-      }
+      },
+      "code": "EE-002-STILLROOT-EVENTS-GUARDIAN"
     },
     {
       "id": "husks",
@@ -173,7 +186,8 @@
         "kind": "counter",
         "id": "activity",
         "value": 4
-      }
+      },
+      "code": "EE-002-STILLROOT-EVENTS-HUSKS"
     },
     {
       "id": "expose",
@@ -186,7 +200,8 @@
           "north",
           "south"
         ]
-      }
+      },
+      "code": "EE-002-STILLROOT-EVENTS-EXPOSE"
     }
   ],
   "actors": [
@@ -200,7 +215,7 @@
       ],
       "image": "modules/symbaroum-encounter-console/assets/hadrik-actor.webp",
       "disposition": "Injured",
-      "description": "Injured",
+      "description": "Injured; Bushcraft, Loremaster",
       "abilities": [
         "Bushcraft",
         "Loremaster"
@@ -277,7 +292,9 @@
             "background": "Acc 11 Cun 13 Dis 10 Per 7 Quick 9 Res 10 Str 5 Vig 15; Toughness 10 (current 2), Pain Threshold 3, Armor 2, knife 3; Bushcraft and Loremaster novice.",
             "tactics": "Acc 11 Cun 13 Dis 10 Per 7 Quick 9 Res 10 Str 5 Vig 15; Toughness 10 (current 2), Pain Threshold 3, Armor 2, knife 3; Bushcraft and Loremaster novice.",
             "manner": "Injured",
-            "resistance": "Strong"
+            "resistance": "Strong",
+            "occupation": "Hadrik Venn",
+            "personalGoal": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass."
           },
           "defense": {
             "attribute": "quick"
@@ -293,6 +310,11 @@
               "state": "active",
               "attribute": "accurate",
               "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-01"
+              }
             }
           },
           {
@@ -303,6 +325,11 @@
               "baseProtection": "1d4",
               "state": "active",
               "description": "Homebrew fixed protection 2; check the GM Guide."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-02"
+              }
             }
           },
           {
@@ -315,6 +342,11 @@
               "novice": {
                 "isActive": true,
                 "description": "Use the licensed rule or adjudicate manually."
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-03"
               }
             }
           },
@@ -329,10 +361,48 @@
                 "isActive": true,
                 "description": "Use the licensed rule or adjudicate manually."
               }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Field Notes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Notes on local plants and forest clues.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Foraging Pouch",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane food and identification samples.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-06"
+              }
             }
           }
         ]
-      }
+      },
+      "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR"
     },
     {
       "id": "palehart",
@@ -344,11 +414,12 @@
       ],
       "image": "modules/symbaroum-encounter-console/assets/palehart.webp",
       "disposition": "Hostile",
-      "description": "Hostile",
+      "description": "Hostile; Charge, Rootbound Regeneration, Corrupting Presence, Homebrew Toughness",
       "abilities": [
         "Charge",
         "Rootbound Regeneration",
-        "Corrupting Presence"
+        "Corrupting Presence",
+        "Homebrew Toughness"
       ],
       "aliases": [],
       "data": {
@@ -422,7 +493,9 @@
             "background": "Acc 15 Cun 5 Dis 7 Per 9 Quick 13 Res 10 Str 15 Vig 11; Toughness 25 (homebrew), Pain 8, Armor 4, Defense -3, antlers 7, PC Defense -5. Charge 9 damage. Once/scene Strong or 1D4 temporary Corruption within 3m.",
             "tactics": "Acc 15 Cun 5 Dis 7 Per 9 Quick 13 Res 10 Str 15 Vig 11; Toughness 25 (homebrew), Pain 8, Armor 4, Defense -3, antlers 7, PC Defense -5. Charge 9 damage. Once/scene Strong or 1D4 temporary Corruption within 3m.",
             "manner": "Hostile",
-            "resistance": "Strong"
+            "resistance": "Strong",
+            "occupation": "Palehart",
+            "personalGoal": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass."
           },
           "defense": {
             "attribute": "quick"
@@ -438,6 +511,11 @@
               "state": "active",
               "attribute": "accurate",
               "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-01"
+              }
             }
           },
           {
@@ -448,6 +526,11 @@
               "baseProtection": "1d8",
               "state": "active",
               "description": "Homebrew fixed protection 4; check the GM Guide."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-02"
+              }
             }
           },
           {
@@ -460,6 +543,11 @@
               "novice": {
                 "isActive": true,
                 "description": "Charge inflicts 9 damage."
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-03"
               }
             }
           },
@@ -474,6 +562,11 @@
                 "isActive": true,
                 "description": "Regenerates one Toughness per intact node; fire suppresses regeneration until the end of the next turn."
               }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-04"
+              }
             }
           },
           {
@@ -486,6 +579,11 @@
               "novice": {
                 "isActive": true,
                 "description": "Once per scene: Strong test or 1D4 temporary Corruption within 3 m."
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-05"
               }
             }
           },
@@ -500,10 +598,16 @@
                   "max": 10
                 }
               }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-06"
+              }
             }
           }
         ]
-      }
+      },
+      "code": "EE-002-STILLROOT-ACTORS-PALEHART"
     },
     {
       "id": "husk",
@@ -514,7 +618,7 @@
       ],
       "image": "modules/symbaroum-encounter-console/assets/husk.webp",
       "disposition": "Hostile",
-      "description": "Hostile",
+      "description": "Hostile; Infectious Claws",
       "abilities": [
         "Infectious Claws"
       ],
@@ -590,7 +694,9 @@
             "background": "Acc 11 Cun 5 Dis 9 Per 7 Quick 10 Res 13 Str 15 Vig 10; Toughness 15 Pain 8, Armor 2, Defense 0 claws 5; PC Defense -1; damage triggers Strong -3 or infection.",
             "tactics": "Acc 11 Cun 5 Dis 9 Per 7 Quick 10 Res 13 Str 15 Vig 10; Toughness 15 Pain 8, Armor 2, Defense 0 claws 5; PC Defense -1; damage triggers Strong -3 or infection.",
             "manner": "Hostile",
-            "resistance": "Strong"
+            "resistance": "Strong",
+            "occupation": "Rootbound Husk",
+            "personalGoal": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass."
           },
           "defense": {
             "attribute": "quick"
@@ -606,6 +712,11 @@
               "state": "active",
               "attribute": "accurate",
               "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HUSK-ITEM-01"
+              }
             }
           },
           {
@@ -616,6 +727,11 @@
               "baseProtection": "1d4",
               "state": "active",
               "description": "Homebrew fixed protection 2; check the GM Guide."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HUSK-ITEM-02"
+              }
             }
           },
           {
@@ -629,10 +745,16 @@
                 "isActive": true,
                 "description": "On damage, Strong -3 or infection; track infection manually."
               }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HUSK-ITEM-03"
+              }
             }
           }
         ]
-      }
+      },
+      "code": "EE-002-STILLROOT-ACTORS-HUSK"
     }
   ],
   "items": [
@@ -659,7 +781,8 @@
             "corruption": "1 temporary"
           }
         }
-      }
+      },
+      "code": "EE-002-STILLROOT-ITEMS-VESSEL"
     },
     {
       "id": "leaf",
@@ -678,7 +801,8 @@
           "description": "Curiosity, no mechanical effect, 2 thaler.",
           "reference": "Original Homebrew"
         }
-      }
+      },
+      "code": "EE-002-STILLROOT-ITEMS-LEAF"
     }
   ],
   "tables": [
@@ -699,7 +823,8 @@
       ],
       "description": "Signs of unnatural preservation.",
       "rollWhen": "When the party examines the affected forest.",
-      "frequency": "Once per relevant attempt, at GM discretion."
+      "frequency": "Once per relevant attempt, at GM discretion.",
+      "code": "EE-002-STILLROOT-TABLES-SIGNS"
     },
     {
       "id": "complications",
@@ -717,7 +842,8 @@
       ],
       "description": "The forest’s reaction to interference.",
       "rollWhen": "When the party disturbs a node or the GM escalates activity.",
-      "frequency": "Once per relevant attempt, at GM discretion."
+      "frequency": "Once per relevant attempt, at GM discretion.",
+      "code": "EE-002-STILLROOT-TABLES-COMPLICATIONS"
     }
   ],
   "counters": [
@@ -726,7 +852,8 @@
       "label": "Stillroot activity",
       "min": 0,
       "max": 4,
-      "initial": 0
+      "initial": 0,
+      "code": "EE-002-STILLROOT-COUNTERS-ACTIVITY"
     }
   ],
   "resolutions": [
@@ -740,7 +867,8 @@
       "name": "The Forest That Holds Its Breath — GM Guide",
       "text": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.\n\nApproach: Show evidence of preservation; bare contact requires Strong or infection (track manually).\nRead aloud: The forest is soundless. A dead fox lies untouched by decay; fine white threads run from its nostrils into the earth.\n\nInvestigation: Journal reveals the opened vessel; Medicus identifies supernatural repair. Hadrik has 2 Toughness; healing or successful Medicus Cunning stabilizes before severing.\nRead aloud: A wounded man sits against a tree, a broken spear in his abdomen. 'I cannot seem to die.'\n\nEscalation: Increase activity when the party disturbs a node, fails an exposure test, uses fire, disconnects Hadrik or spends ten minutes investigating.\nRead aloud: White filaments move beneath the leaves. An enormous stag watches from the trees.\n\nConfrontation: Three nodes: Toughness 8 Armor 2. Seed: Toughness 18 Armor 3, protected until all nodes destroyed. Fire ignores node armor. Palehart regenerates one per intact node; fire suppresses it until end of next turn.\nRead aloud: White roots tighten around the stag's bones. Every tree shudders as it lowers its head.\n\nResolution: If Hadrik is not stabilized, his wound reopens. Failed treatment costs 1 Toughness. Once seed dies husks collapse and infections stop progressing.\nRead aloud: The tree splits, revealing ivory tissue. For the first time, wind moves through the forest.\n\nAftermath: Record remaining infection and recovery; one successful Strong test or Medicus treatment per day removes one dormant infection level.\nRead aloud: A bird begins to sing in the distance.\n\nOutcomes:\nSeed destroyed, Hadrik rescued\nSeed destroyed, Hadrik lost\nParty withdraws; organism persists",
       "description": "A wounded treasure hunter cannot die; ancient fungi preserve and consume the forest.",
-      "generated": true
+      "generated": true,
+      "code": "EE-002-STILLROOT-JOURNALS-GM"
     }
   ],
   "scenes": [],
@@ -773,5 +901,8 @@
       "description": "Manage environmental danger.",
       "potential": false
     }
-  ]
+  ],
+  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.",
+  "code": "EE-002-STILLROOT",
+  "image": "modules/symbaroum-encounter-console/assets/stillroot-cover.webp"
 }

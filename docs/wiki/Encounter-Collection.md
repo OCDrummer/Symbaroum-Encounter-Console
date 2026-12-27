@@ -1,0 +1,64 @@
+# Encounter Collection — 43 Extended Encounters
+
+[Home](Home.md) · [Library](Library.md) · [Encounter Editor](Encounter-Editor.md)
+
+The engine includes three core sample encounters. The optional collection contains those updated three and 40 new original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
+
+## Install
+1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.2.4/Symbaroum-Encounter-Collection.zip).
+2. Extract the outer ZIP. In Library choose **Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
+3. Confirm the selected packs. Existing IDs are skipped; visit GM chat for import results. Keep the core samples unless you want to review their separate packs.
+4. Filter by Region, Habitat, Resistance and Provenance. Open the GM Guide and actor sheets before starting.
+
+## Workbook
+The workbook includes all encounters, phases, stats, embedded items, rewards, classifications, events, objectives, trackers, native roll table results, journals, outcomes, complete SEEF JSON (ordered chunks), artwork relationships and QA. Download independently from the release page.
+
+## Cumulative Index
+
+| ID | Title | Region | Habitat | Resistance | Types |
+|---|---|---|---|---|---|
+| 001 | The Weight of a Promise | Ambria | Road | Challenging | Investigation / moral dilemma |
+| 002 | The Forest That Holds Its Breath | Wild Davokar | Forest | Strong | Ecological horror / combat |
+| 003 | The Last Caravan of Winter | Ambria | Mountain | Ordinary | Social / survival |
+| 004 | The Verdict at First Light | Ambria | Settlement | Ordinary | Negotiation, Investigation, Moral Dilemma |
+| 005 | The Trees That Count | Bright Davokar | Forest | Challenging | Exploration, Investigation, Stealth |
+| 006 | The Rail That Groans | Underworld | Mine | Strong | Hazards, Exploration, Combat |
+| 007 | Salt on the Tongue | Ambria | Wetland | Ordinary | Exploration, Hazards, Investigation |
+| 008 | A Ration for the Enemy | Ambria | Road | Challenging | Negotiation, Moral Dilemma, Stealth |
+| 009 | The Bells Without Tongues | Underworld | Cavern | Strong | Puzzles, Mystical, Exploration |
+| 010 | The Orchard of Pale Fruit | Bright Davokar | Forest Edge | Ordinary | Investigation, Survival, Moral Dilemma |
+| 011 | The Black Kiln | Titans | Mountain | Challenging | Hazards, Negotiation, Survival |
+| 012 | The Lanterns Under Reedwater | Wild Davokar | Wetland | Challenging | Investigation, Mystical, Exploration |
+| 013 | The Lens at Noon | Ambria | Ruin | Challenging | Puzzles, Investigation, Hazards |
+| 014 | The Watch That Was Never Relieved | Ambria | Road | Ordinary | Negotiation, Investigation, Moral Dilemma |
+| 015 | The Spring of Black Petals | Dark Davokar | Forest | Mighty | Corruption, Mystical, Combat |
+| 016 | A Shrine at the Edge | Titans | Mountain | Challenging | Exploration, Moral Dilemma, Hazards |
+| 017 | The Locked Catalogue | Ambria | Settlement | Challenging | Investigation, Stealth, Negotiation |
+| 018 | The Ferry That Pulls Sideways | Ambria | River | Challenging | Hazards, Exploration, Survival |
+| 019 | The Sheep That Face North | Ambria | Grassland | Ordinary | Exploration, Investigation, Survival |
+| 020 | The Glass Roof | Underworld | Cavern | Strong | Exploration, Hazards, Combat |
+| 021 | The Hospice With No Beds | Ambria | Settlement | Ordinary | Negotiation, Survival, Moral Dilemma |
+| 022 | A Gate of Borrowed Wood | Bright Davokar | Forest Edge | Challenging | Negotiation, Investigation, Stealth |
+| 023 | The Chapel Below the Flood | Dark Davokar | Wetland | Strong | Mystical, Exploration, Corruption |
+| 024 | The Nest Without Eggs | Dark Davokar | Forest | Mighty | Combat, Exploration, Corruption |
+| 025 | The Well That Knows Your Name | Ambria | Ruined Farm | Challenging | Investigation, Moral Dilemma, Mystical |
+| 026 | The Stone That Does Not Reflect | Underworld | Ruin | Strong | Puzzles, Mystical, Combat |
+| 027 | The Bridge of Ice Teeth | Titans | Mountain | Strong | Hazards, Survival, Exploration |
+| 028 | The Market of Quiet Knives | Ambria | Settlement | Challenging | Investigation, Negotiation, Stealth |
+| 029 | A Harvest of Spores | Wild Davokar | Forest | Strong | Hazards, Investigation, Corruption |
+| 030 | The Valve Beneath the Steps | Underworld | Flooded Ruin | Challenging | Puzzles, Exploration, Hazards |
+| 031 | The Road of Mourning Poles | Titans | Mountain | Ordinary | Negotiation, Moral Dilemma, Exploration |
+| 032 | The Barge of Reed Names | Wild Davokar | Wetland | Challenging | Exploration, Investigation, Stealth |
+| 033 | The Granary of Saintless Bread | Ambria | Settlement | Challenging | Negotiation, Moral Dilemma, Investigation |
+| 034 | The Smith Who Will Not Strike | Bright Davokar | Forest Edge | Ordinary | Investigation, Negotiation, Hazards |
+| 035 | The Statues That Turn Away | Wild Davokar | Ruin | Strong | Puzzles, Mystical, Combat |
+| 036 | The Road Above the Thunder | Titans | Mountain | Challenging | Hazards, Survival, Negotiation |
+| 037 | The Unmarked Third Grave | Ambria | Settlement | Challenging | Investigation, Moral Dilemma, Negotiation |
+| 038 | The Red Sap Bargain | Dark Davokar | Forest | Mighty | Corruption, Survival, Combat |
+| 039 | The Mill That Turns Uphill | Ambria | River | Ordinary | Investigation, Puzzles, Hazards |
+| 040 | The Niche of Quiet Bones | Underworld | Cavern | Strong | Exploration, Stealth, Combat |
+| 041 | The Refuge of Last Warmth | Titans | Mountain | Strong | Survival, Hazards, Moral Dilemma |
+| 042 | The Boundary That Moves | Bright Davokar | Forest | Challenging | Exploration, Investigation, Moral Dilemma |
+| 043 | The Sunken Mile | Wild Davokar | Lake | Challenging | Exploration, Mystical, Hazards |
+
+All new encounters and original mechanics are AI-assisted homebrew. Original artwork is supplied in the packages; generic everyday inventory uses Foundry built-in icons. No unverified rulebook pages or published stat blocks are asserted. The two historical weekly encounters (The Weight of a Promise and The Forest That Holds Its Breath) are already present, together with the caravan sample.

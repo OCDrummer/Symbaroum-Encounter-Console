@@ -1,0 +1,1668 @@
+<h1 id="symbaroum-encounter-console--gm-handbook">Symbaroum Encounter
+Console — GM Handbook</h1>
+<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 0.2.4</strong></p>
+<p>Run extended, multi-phase encounters without leaving Foundry. The
+console keeps the narrative, objectives, events, native Foundry
+documents and encounter history together in one place. You decide what
+happens in the story; the console records the progress.</p>
+<blockquote>
+<p><strong>Start here:</strong> Already running Adventure Console? This
+is a separate module. It does not require Adventure Console or an AI
+account.</p>
+</blockquote>
+<h2 id="where-should-i-start">Where Should I Start?</h2>
+<table>
+<thead>
+<tr class="header">
+<th>I Want To…</th>
+<th>Open</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Import the 40 new encounters or browse the 43-entry collection</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter Collection</a></td>
+</tr>
+<tr class="even">
+<td>Install, update or repair existing sample encounters</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Installation">Getting Started</a></td>
+</tr>
+<tr class="odd">
+<td>Find an encounter or choose one randomly</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">Library</a></td>
+</tr>
+<tr class="even">
+<td>Run the current phase and move through the story</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a></td>
+</tr>
+<tr class="odd">
+<td>Use linked actors, tables, items and illustrated journals</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents">Foundry Documents</a></td>
+</tr>
+<tr class="even">
+<td>Handle events, counters, combat rounds and elapsed time</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Events and Mechanics</a></td>
+</tr>
+<tr class="odd">
+<td>Suspend, resume, complete or replay encounters</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a></td>
+</tr>
+<tr class="even">
+<td>Create, import, edit or duplicate encounters</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></td>
+</tr>
+<tr class="odd">
+<td>Configure party, context, synchronization or repair content</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">GM Tools</a></td>
+</tr>
+<tr class="even">
+<td>Build a new encounter pack manually or with an external AI</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Creator-Guide">Creator Guide</a></td>
+</tr>
+<tr class="odd">
+<td>Understand the file format and JSON fields</td>
+<td><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Standard-Encounter-Format">SEEF Specification</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="first-session-checklist">First Session Checklist</h2>
+<ol type="1">
+<li>Install and enable the module in your Symbaroum 1e world.</li>
+<li>Open <strong>Toggle Encounter Console</strong> from your Macro
+Directory or hotbar.</li>
+<li>Set <strong>GM Tools → Expedition Context</strong> and select your
+party.</li>
+<li>Open <strong>Library</strong> and select <strong>The Weight of a
+Promise</strong>. Read the preview and click its GM Guide.</li>
+<li>Select <strong>Start Encounter</strong>. Read the Approach narration
+and open Edrena's native actor sheet.</li>
+<li>Move to Investigation when the PCs examine the bridge. Check
+discovered objectives. Switch to Crossing when the party crosses.</li>
+<li>Suspend the encounter if the session ends early. Resume it later
+with all recorded progress.</li>
+</ol>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/01-library.webp"
+alt="Library with The Weight of a Promise selected" /></p>
+<p><em>Example: a selected encounter shows its synopsis,
+classifications, native GM guide and Start Encounter control.</em></p>
+<h2 id="three-core-samples-and-the-separate-collection">Three Core
+Samples and the Separate Collection</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Encounter</th>
+<th>Focus</th>
+<th>Challenge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The Weight of a Promise</td>
+<td>Investigation, negotiation, mystical danger and moral dilemma</td>
+<td>Challenging</td>
+</tr>
+<tr class="even">
+<td>The Last Caravan of Winter</td>
+<td>Negotiation, survival and environmental hazards</td>
+<td>Ordinary</td>
+</tr>
+<tr class="odd">
+<td>The Forest That Holds Its Breath</td>
+<td>Exploration, corruption and potential combat</td>
+<td>Strong</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">43-entry collection</a>
+contains these three improved samples and 40 additional independently
+importable packs. Install only the encounters you need. Use the core
+samples as examples, duplicate them as templates, or run them as
+homebrew encounters. All original sample content and art are labeled
+AI-assisted; no live AI service is required.</p>
+<h2 id="about-these-illustrations">About These Illustrations</h2>
+<p>The interface examples are generated from the module's actual HTML
+renderer, stylesheet and sample encounter data using controlled mock
+Foundry document references and headless Chromium with representative
+window styling and mock document data. They are <strong>not screenshots
+of a running Foundry campaign</strong>. Your installed theme, actors and
+data may differ. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Testing-and-Limitations">Testing and
+Limitations</a> for the current implementation status.</p>
+<p><a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console">Repository</a>
+· <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases">Releases</a></p>
+<hr />
+<h1 id="installation-and-upgrade">Installation and Upgrade</h1>
+<ol type="1">
+<li>Back up your Foundry world. Test in a disposable Symbaroum 1e world
+first.</li>
+<li>Setup → Add-on Modules → Install Module: paste <a
+href="https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/module.json">https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/module.json</a>
+. Existing installations can use Update All. The stable main-branch
+manifest tracks current releases; earlier version-pinned manifest URLs
+are redirected by replacing only their manifest assets. Historical ZIPs
+are unchanged. If Foundry caches the old manifest, paste the stable
+manifest URL again in Install Module; do not remove world data.</li>
+<li>Enable the module; reload as GM. Drag <strong>Toggle Encounter
+Console</strong> from Macros to the hotbar.</li>
+<li>Open Library and select a sample. Native actors, items, journals and
+tables are installed at GM startup, rather than waiting for play.</li>
+<li>If content is missing, open GM Tools → Reset and Maintenance →
+Install / Repair Content. Check the library audit and notifications.
+This uses stable encounter/document IDs, not just names. Missing
+documents are recreated if the definition provides data. Existing
+documents are retained; 0.2.4 adds missing embedded items to owned core
+actors and upgrades the original unchanged Echo of Debt placeholder. The
+Private State journal is moved, not recreated.</li>
+</ol>
+<h2 id="folder-structure">Folder Structure</h2>
+<p>Under each applicable Foundry document directory (Actors, Items,
+Journals, Roll Tables, Scenes), look for <strong>Symbaroum Encounter
+Console / Encounter Title</strong>. Folders are created only when a
+document of that type is made. The private state journal lives in the
+root Symbaroum Encounter Console Journal folder, not an encounter
+subfolder. It must retain GM-only permissions. Existing earlier-version
+documents linked by their recorded UUID can be reused; a previous
+unstructured sample GM journal receives new phase pages without deleting
+the old page.</p>
+<h2 id="test-migration">Test migration</h2>
+<p>An in-progress run retains its phase, objectives, event statuses and
+notes. Missing sample document associations are filled where possible.
+Existing 1.0 and 1.1 JSON remain readable. New collection content uses
+SEEF 1.2. Check the actor sheets and journal in-world; older edits may
+need manual inspection. Before upgrading any production world, test a
+copy.</p>
+<h2 id="installer-warning-in-022">Installer Warning in 0.2.2</h2>
+<p>If Foundry displayed amber warnings saying
+<strong>game.system.documentTypes…includes is not a function</strong>,
+update to 0.2.3. The installer now accepts the V13 object-based
+registry. Load the world as GM, then use Install / Repair Content.
+Existing sample definitions and progress remain. Blue Token Variant Art
+caching messages belong to another module and are unrelated.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/10-gm-tools.webp" alt="Maintenance controls" /></p>
+<h2 id="import-the-separate-collection">Import the Separate
+Collection</h2>
+<p>Download the cumulative collection ZIP, extract it locally, and use
+<strong>Library → Import Packages</strong> to select one or more files
+from <code>packages/</code>. Do not select the outer collection ZIP in
+the single-pack importer. Existing stable IDs are skipped. The three
+bundled core encounters need not be reimported. See <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter Collection</a>.</p>
+<hr />
+<h1 id="library--find-and-start-an-encounter">Library — Find and Start
+an Encounter</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active
+Encounter</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a></p>
+<h2 id="overview">Overview</h2>
+<p>The Library holds the encounter definitions you can select, preview,
+play and replay. All encounters are shown by default, including active
+and completed ones. Click a counter to filter; click it again to clear
+the status filter. Search and region/habitat/challenge/provenance
+filters narrow the results. A count is not a second tracker.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/01-library.webp"
+alt="Library with selected bridge encounter and Start Encounter button" /></p>
+<p><em>Library: a selected encounter displays art, a summary, type
+labels, counts and a link to the GM guide.</em></p>
+<h2 id="what-you-can-do">What You Can Do</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>What It Does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Available</td>
+<td>Encounters ready to start</td>
+</tr>
+<tr class="even">
+<td>Active</td>
+<td>The single run currently being played</td>
+</tr>
+<tr class="odd">
+<td>Suspended</td>
+<td>Unfinished runs that can be resumed</td>
+</tr>
+<tr class="even">
+<td>Completed</td>
+<td>Previous completed encounters</td>
+</tr>
+<tr class="odd">
+<td>Search</td>
+<td>Searches title, classification and synopsis</td>
+</tr>
+<tr class="even">
+<td>Filter Menus</td>
+<td>Region, habitat, challenge and provenance</td>
+</tr>
+<tr class="odd">
+<td>Abandoned</td>
+<td>Shown when at least one abandoned encounter exists</td>
+</tr>
+<tr class="even">
+<td>Import Packages</td>
+<td>Select one or many individual encounter ZIPs; validate, confirm and
+import, skipping existing IDs</td>
+</tr>
+<tr class="odd">
+<td>Use Current Context</td>
+<td>Sets region and habitat from the console's expedition context</td>
+</tr>
+<tr class="even">
+<td>Roll Encounter</td>
+<td>Randomly selects an eligible available encounter; it does not start
+it</td>
+</tr>
+<tr class="odd">
+<td>Import Encounter</td>
+<td>Opens the Encounter Editor for importing a new definition</td>
+</tr>
+</tbody>
+</table>
+<h2 id="worked-example--choose-the-bridge-encounter">Worked Example —
+Choose the Bridge Encounter</h2>
+<ol type="1">
+<li>With no status filter, all entries are visible. Choose
+<strong>Available</strong> if you want only encounters ready to
+start.</li>
+<li>Enter <strong>Promise</strong> in Search, or choose
+<strong>Ambria</strong> from the first filter.</li>
+<li>Click <strong>The Weight of a Promise</strong> to open its
+preview.</li>
+<li>Expand <strong>GM Background</strong> to review the hidden premise,
+and <strong>GM Guidance</strong> for classifications.</li>
+<li>Click <strong>The Weight of a Promise — GM Guide</strong> to open
+the native journal.</li>
+<li>Select <strong>Start Encounter</strong> when you are ready.</li>
+</ol>
+<blockquote>
+<p><strong>GM tip:</strong> Roll Encounter is a suggestion, not an
+automatic event. Read the preview first and select Start Encounter only
+if it fits the story. A different available encounter can be selected
+instead.</p>
+</blockquote>
+<h2 id="reading-encounter-classifications">Reading Encounter
+Classifications</h2>
+<p>The icons next to a title provide a quick scan; the expanded preview
+lists their names. A <em>Potential</em> label means the corresponding
+element can occur but is not required. For example, a potential combat
+encounter may end peacefully if the PCs negotiate.</p>
+<h2 id="if-another-encounter-is-active">If Another Encounter Is
+Active</h2>
+<p>Starting another encounter prompts you to suspend the current one.
+Resume it later instead of creating a duplicate. To run a completed
+encounter again, choose its entry under Completed, expand it and use
+<strong>Replay Encounter</strong>. See <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a>.</p>
+<h2 id="worked-example--an-active-encounter-in-the-library">Worked
+Example — An Active Encounter in the Library</h2>
+<p>Start The Weight of a Promise, then select Library. It remains listed
+with <strong>Active</strong> at the right. Select Active in the counters
+to isolate it, then click Active again to show all encounters. Roll
+Encounter only selects Available entries and respects
+context/provenance/search filters.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/11-library-status.webp"
+alt="All-status Library, with an active bridge encounter" /></p>
+<hr />
+<h1 id="active-encounter--run-the-story">Active Encounter — Run the
+Story</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">Library</a> · <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Events and Mechanics</a></p>
+<h2 id="overview-1">Overview</h2>
+<p>This tab presents the current narrative phase. Phase changes refresh
+the content without erasing tracked objectives, events or notes. The
+overall encounter reference remains available separately. Only
+configured content is presented.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/02-investigation.webp"
+alt="Investigation phase with read aloud, GM guidance and checked objective" /></p>
+<p><em>Investigation: the green row is the current phase. The discovered
+ledger objective is recorded. Edrena's actor name opens her native
+Foundry sheet.</em></p>
+<h2 id="1-read-the-phase-list">1. Read the Phase List</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pending</td>
+<td>Not yet entered</td>
+</tr>
+<tr class="even">
+<td>Current</td>
+<td>Actively being played — highlighted in green</td>
+</tr>
+<tr class="odd">
+<td>Completed</td>
+<td>GM considers the phase resolved</td>
+</tr>
+<tr class="even">
+<td>Incomplete</td>
+<td>Previously entered but not finished</td>
+</tr>
+<tr class="odd">
+<td>Skipped</td>
+<td>Bypassed when moving forward</td>
+</tr>
+<tr class="even">
+<td>Abandoned</td>
+<td>GM intentionally discarded this phase</td>
+</tr>
+</tbody>
+</table>
+<p>Click another phase row or choose <strong>Current</strong> from its
+status selector. <strong>Next Phase</strong> completes the leaving
+phase; a manual jump marks an unfinished leaving phase Incomplete and
+untouched intermediate phases Skipped. The GM can revise non-current
+statuses. Returning to a phase does not reset its objectives or event
+state.</p>
+<blockquote>
+<p>Do not advance a phase simply because combat ended. Advance when the
+story reaches a new situation.</p>
+</blockquote>
+<h2 id="2-run-the-current-phase">2. Run the Current Phase</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Subsection</th>
+<th>GM Action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Read Aloud</td>
+<td>Read the text or select Send to Chat to publish the narration</td>
+</tr>
+<tr class="even">
+<td>GM Guidance</td>
+<td>Read the private explanation, tests, modifiers and potential
+outcomes</td>
+</tr>
+<tr class="odd">
+<td>Phase Objectives</td>
+<td>Check the objectives as the characters achieve them</td>
+</tr>
+<tr class="even">
+<td>Phase Events</td>
+<td>Trigger or review configured events</td>
+</tr>
+<tr class="odd">
+<td>Phase Trackers</td>
+<td>Use plus/minus counters where the encounter defines them</td>
+</tr>
+<tr class="even">
+<td>Actors and Creatures</td>
+<td>Click a native actor link or drag the actor row to the scene</td>
+</tr>
+<tr class="odd">
+<td>Items and Powers</td>
+<td>Open linked native item sheets</td>
+</tr>
+<tr class="even">
+<td>Roll Tables</td>
+<td>Read context, click the name to inspect, or press Roll</td>
+</tr>
+<tr class="odd">
+<td>Journal Entries and Handouts</td>
+<td>Open the relevant document</td>
+</tr>
+<tr class="even">
+<td>Phase Notes</td>
+<td>Enter private notes for this phase</td>
+</tr>
+</tbody>
+</table>
+<p>The console hides unconfigured subsections. Collapse the master
+Current Phase section when you do not need it; changing phase expands it
+again.</p>
+<h2 id="worked-example--crossing-the-bridge">Worked Example — Crossing
+the Bridge</h2>
+<ol type="1">
+<li>Approach: meet Edrena. Ask players to explain their promises if they
+want.</li>
+<li>When the party examines the missing travelers, select
+<strong>Investigation</strong>. Check <strong>Find Ledger</strong> only
+when the PCs actually discover it.</li>
+<li>The players choose to cross: select <strong>Crossing</strong>.</li>
+<li>Read the crossing guidance and apply the Resolute test and failure
+consequence as written. The console does not automatically apply these
+player-stat changes.</li>
+<li>If the party threatens the stone, set <strong>The Creditor
+Manifests</strong> to Triggered in Phase Events. This sends a private
+event message.</li>
+<li>Click <strong>The Creditor</strong> to inspect the sheet or drag the
+actor to the canvas. If the scene can be resolved without combat, leave
+Foundry combat unused.</li>
+<li>Roll <strong>Echoes of the Bridge</strong> when its guidance
+applies. Record the consequences.</li>
+</ol>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/03-crossing.webp"
+alt="Crossing phase showing the manual event, actor and roll table" /></p>
+<p><em>Crossing: the Creditor event, linked actor, special abilities and
+contextual roll table replace Investigation-specific content.</em></p>
+<h2 id="3-overall-encounter">3. Overall Encounter</h2>
+<p>Collapse the phase content and expand <strong>Overall
+Encounter</strong> to find the encounter-wide events and objectives,
+configured time controls, the complete document index, authored outcomes
+and general GM notes. This does not change the current phase.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/04-overall.webp"
+alt="Overall encounter documents grouped by type" /></p>
+<p><em>All Encounter Documents provides a convenient GM reference for
+the full encounter, regardless of the selected phase.</em></p>
+<h2 id="4-end-or-pause">4. End or Pause</h2>
+<ul>
+<li><strong>Suspend Encounter:</strong> Stop active play without losing
+progress.</li>
+<li><strong>Complete Encounter:</strong> Record an outcome and close the
+run.</li>
+<li><strong>Abandon Encounter:</strong> End the run without completing
+it.</li>
+</ul>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a> for the effect of each
+action.</p>
+<h2 id="compact-gm-background-and-guidance">Compact GM Background and
+Guidance</h2>
+<p>The GM Background and GM Guidance sections are separate collapsible
+blocks. Actor names are links within sentences, not separate rows.
+Classifications use consistent Title Case such as Potential Combat.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/12-compact-background.webp"
+alt="Compact GM Background and GM Guidance" /></p>
+<hr />
+<h1 id="foundry-documents--actors-items-journals-and-tables">Foundry
+Documents — Actors, Items, Journals and Tables</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active
+Encounter</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></p>
+<h2 id="why-use-native-documents">Why Use Native Documents?</h2>
+<p>Actors and items belong to the Foundry world, not just a text stat
+block. The console provides quick access to them and the journal
+contains the full GM reference. This avoids copying a character sheet
+into every phase.</p>
+<h2 id="document-links">Document Links</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Document</th>
+<th>Click Its Name</th>
+<th>Other Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Actor</td>
+<td>Open character sheet</td>
+<td>Drag the row to the scene</td>
+</tr>
+<tr class="even">
+<td>Item or power</td>
+<td>Open item sheet</td>
+<td>Use the native sheet and Foundry drag-and-drop</td>
+</tr>
+<tr class="odd">
+<td>Roll table</td>
+<td>Inspect the native table</td>
+<td>Roll draws directly</td>
+</tr>
+<tr class="even">
+<td>Journal</td>
+<td>Open the GM guide</td>
+<td>Use native Foundry journal navigation</td>
+</tr>
+<tr class="odd">
+<td>Scene</td>
+<td>Open the associated native document where supported</td>
+<td>Use Foundry scene controls</td>
+</tr>
+</tbody>
+</table>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/03-crossing.webp"
+alt="Linked actors and roll table in the crossing phase" /></p>
+<p><em>The actor and table references are linked by UUID rather than
+matched by display name. The Creditor's compact row does not repeat all
+eight attributes.</em></p>
+<h2 id="illustrated-gm-journal">Illustrated GM Journal</h2>
+<p>Open the journal directly from the encounter preview or the Overall
+Encounter document list. The GM Guide contains an overview, a page per
+phase, and outcomes. Each phase includes prominent headings, read-aloud
+text separated from GM guidance, relevant images and linked documents.
+Old sample journal pages are preserved during a repair or upgrade.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/06-journal.webp"
+alt="Rendered Approach page with Edrena portrait and linked reference" /></p>
+<p><em>Example of the generated journal markup with a controlled
+reference and original NPC artwork. The actual Foundry journal theme may
+differ.</em></p>
+<h2 id="folder-structure-1">Folder Structure</h2>
+<p>Each applicable Foundry directory has the same hierarchy. For
+example:</p>
+<pre class="text"><code>Actors
+└── Symbaroum Encounter Console
+    ├── The Weight of a Promise
+    │   ├── Edrena Vass
+    │   └── The Creditor
+    └── The Weight of a Promise — Modified
+        ├── Edrena Vass
+        └── The Creditor</code></pre>
+<p>Items, Journals, Roll Tables and Scenes use the same
+encounter-specific structure when those document types exist. The
+private state journal stores tracking information; never grant players
+ownership of it.</p>
+<h2 id="worked-example--give-the-party-an-item">Worked Example — Give
+the Party an Item</h2>
+<ol type="1">
+<li>Open the relevant phase or Overall Encounter → All Encounter
+Documents.</li>
+<li>Click the item name to inspect its native description and
+power.</li>
+<li>Use Foundry's normal drag-and-drop onto the intended PC sheet.</li>
+<li>Record any story consequence in GM Notes. This version does not
+maintain an automatic reward distribution ledger.</li>
+</ol>
+<h2 id="if-an-actor-or-item-is-missing">If an Actor or Item Is
+Missing</h2>
+<p>Open <strong>GM Tools → Reset and Maintenance → Install / Repair
+Content</strong>. The tool uses recorded UUIDs and stable
+encounter/document IDs to avoid duplicates. Review any warning, run
+<strong>Validate Library</strong> and inspect the folder and sheet.
+Repair does not overwrite GM-customized documents. If using a
+reference-only imported definition, supply native data or an appropriate
+UUID.</p>
+<h2 id="complete-native-character-sheets-024">Complete Native Character
+Sheets (0.2.4)</h2>
+<p>Inspect the actor’s inventory, weapons, armor, powers and abilities
+on the native sheet. Edrena has a Staff, Tollhouse Keys, Refugee Ledger,
+Hooded Lantern and original homebrew Tollkeeper’s Records. She has no
+mystical powers or armor. The Creditor has Binding Cords, armor,
+Binding, Echo of Debt and Reformation. Echo of Debt is an active
+original homebrew power, range 10 m, one visible target, once per combat
+round; Resolute −5 or 1d4 temporary Corruption. The GM applies results
+manually. Other sample NPCs have appropriate equipment and original or
+reviewed abilities. Creatures need not wear clothing or carry
+possessions. The new 40 packs use native equipment and custom
+abilities/traits, named homebrew rather than pretending to automate
+official mechanics.</p>
+<p>A PC-facing mechanical effect is not automatically applied merely
+because it appears on an item card. Verify dice and active weapon/armor
+states in the native sheet.</p>
+<hr />
+<h1 id="events-trackers-and-time">Events, Trackers and Time</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active
+Encounter</a></p>
+<h2 id="events">Events</h2>
+<p>A phase event is displayed in a phase, while an unscoped event is
+shown under Overall Encounter. Events have a human-readable trigger
+label. The GM can trigger a manual event when the situation calls for
+it; explicit automated thresholds fire once and whisper a private event
+message. Merely changing phases does not fire manual events.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Trigger</th>
+<th>When It Fires</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Manual Trigger</td>
+<td>GM chooses Triggered</td>
+</tr>
+<tr class="even">
+<td>On Phase Entry</td>
+<td>The configured phase becomes current</td>
+</tr>
+<tr class="odd">
+<td>Objectives Completed</td>
+<td>All named objectives are checked</td>
+</tr>
+<tr class="even">
+<td>Counter Threshold</td>
+<td>The configured value is reached</td>
+</tr>
+<tr class="odd">
+<td>Combat Round</td>
+<td>The linked Foundry combat reaches the round</td>
+</tr>
+<tr class="even">
+<td>Minutes Elapsed</td>
+<td>Manually advanced encounter minutes reach the threshold</td>
+</tr>
+<tr class="odd">
+<td>Day Threshold</td>
+<td>Eligible expedition day events reach the threshold</td>
+</tr>
+</tbody>
+</table>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/03-crossing.webp"
+alt="Crossing phase with manual event and roll table" /></p>
+<p>The status menu includes Pending, Triggered, Postponed and Prevented.
+A triggered event cannot be rearmed. Postponed/Prevented events do not
+fire automatically. Review the situation before manually changing a
+status.</p>
+<h3 id="worked-example--the-creditor">Worked Example — The Creditor</h3>
+<p>The Creditor Manifests is manual and belongs to Crossing. When the
+PCs threaten the stone or refuse resolution, change Pending to
+Triggered. The console records the event and sends a GM-only message. It
+does not start combat automatically.</p>
+<h2 id="counters-and-objectives">Counters and Objectives</h2>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/08-trackers.webp"
+alt="Stillroot encounter with activity counter and triggered event context" /></p>
+<p><em>The Stillroot encounter uses activity and objectives. The GM
+increases a counter when the fiction warrants it; configured event
+thresholds are evaluated.</em></p>
+<p>For Stillroot, increase Activity when the PCs disturb a node or
+otherwise escalate the scene as described in GM Guidance. Do not advance
+the counter solely because the GM switched phases.</p>
+<h2 id="time">Time</h2>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/07-time.webp"
+alt="Caravan example with 60 minutes elapsed" /></p>
+<p><em>Caravan: advancing local minutes evaluates the storm threshold.
+The expedition day remains separate.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Clock</th>
+<th>Authority</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Expedition day</td>
+<td>Standalone Advance Day or compatible Adventure Console event</td>
+</tr>
+<tr class="even">
+<td>Combat rounds</td>
+<td>Foundry's linked combat, if the encounter includes a round
+trigger</td>
+</tr>
+<tr class="odd">
+<td>Local elapsed minutes</td>
+<td>GM uses +5, +15, +30 or +60 controls, when configured</td>
+</tr>
+<tr class="even">
+<td>Suspended days</td>
+<td>Recorded separately when expedition days advance</td>
+</tr>
+</tbody>
+</table>
+<h3 id="worked-example--the-last-caravan-of-winter">Worked Example — The
+Last Caravan of Winter</h3>
+<p>The party spends one hour negotiating. Open Overall Encounter →
+Encounter Time and Timers. Click <strong>+60 min</strong> once. Review
+the storm event (the threshold is 60 minutes), apply the stated crossing
+modifier in play, and continue. Do not advance the expedition day for
+the same hour.</p>
+<p>Simple elapsed thresholds are implemented; recurrence,
+correction/rollback and missed-event reconciliation remain future work.
+Player health/corruption effects are adjudicated using the native
+character sheets, not automatically modified by the console.</p>
+<hr />
+<h1 id="encounter-editor--import-edit-duplicate-and-export">Encounter
+Editor — Import, Edit, Duplicate and Export</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Creator-Guide">Creator
+Guide</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Standard-Encounter-Format">SEEF
+Specification</a></p>
+<h2 id="overview-2">Overview</h2>
+<p>The editor works with SEEF, the <strong>Standard Extended Encounter
+Format</strong>. It is a structured JSON definition containing the
+encounter's identity, narrative phases, mechanics and associated
+document data. SEEF separates content from the console software.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/05-editor.webp"
+alt="Encounter Editor showing selected encounter&#39;s JSON and validation controls" /></p>
+<p><em>Editor: selected encounter, editable definition, file import,
+validation and export. Use New Encounter to start a separate
+draft.</em></p>
+<h2 id="existing-encounter">Existing Encounter</h2>
+<ol type="1">
+<li>Select an encounter in Library or open an active encounter.</li>
+<li>Click <strong>Encounter Editor</strong>. Its definition loads
+automatically. Alternatively, choose the named encounter from the
+Editing menu.</li>
+<li>Make changes in the JSON text area.</li>
+<li>Click <strong>Validate &amp; Preview</strong>. Resolve errors;
+review warnings and preview.</li>
+<li>Select <strong>Save Changes</strong> to update the library
+definition. Running encounters preserve their original structural
+snapshot and tracked progress.</li>
+</ol>
+<p>For native actor/item changes, open the actual Foundry sheet and edit
+it normally. Export Package captures current native document data,
+whereas Export JSON captures the draft with current linked native
+documents. Do not maintain the same sheet data in two places.</p>
+<h2 id="worked-example--duplicate-and-modify">Worked Example — Duplicate
+and Modify</h2>
+<ol type="1">
+<li>Load The Weight of a Promise.</li>
+<li>Click <strong>Duplicate</strong>, enter <strong>The Weight of a
+Promise — Modified</strong>, then confirm.</li>
+<li>Open the copied actor folder, click the copied Creditor and change
+its Toughness or traits.</li>
+<li>Return to the editor and modify the phase guidance as desired.
+Validate and save.</li>
+<li>Open the original encounter to confirm its actor and item were not
+changed.</li>
+</ol>
+<p>Each copy has a new encounter ID and independent native documents.
+Names remain unchanged by default; set suffix policy in GM Tools. Review
+custom embedded reference links and scene tokens before sharing an
+adapted pack.</p>
+<h2 id="import-a-new-encounter">Import a New Encounter</h2>
+<ul>
+<li><strong>JSON:</strong> choose a .json file or paste the definition.
+The schema accepts SEEF 1.0, 1.1 and 1.2.</li>
+<li><strong>ZIP:</strong> select a portable encounter pack with
+encounter.json and flat assets/ image files. The importer checks file
+limits and validates the definition. Assets are uploaded only when the
+GM accepts the pack.</li>
+<li>Select <strong>Validate &amp; Preview</strong>, check
+errors/warnings, then <strong>Accept &amp; Add to Library</strong>.</li>
+</ul>
+<p>Do not run untrusted native data without reviewing it. The validator
+rejects executable content and unsafe keys.</p>
+<h2 id="export-and-share">Export and Share</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Button</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Export JSON</td>
+<td>Encounter definition, including current linked native document
+data</td>
+</tr>
+<tr class="even">
+<td>Export Package</td>
+<td>ZIP including current native document data and referenced local
+artwork</td>
+</tr>
+<tr class="odd">
+<td>Copy Creation Template</td>
+<td>Authoring brief for a GM or external AI</td>
+</tr>
+<tr class="even">
+<td>Open Creation Kit</td>
+<td>Links to specification, schema and sample definitions</td>
+</tr>
+</tbody>
+</table>
+<p>Use a new, empty test world to verify a portable pack before sharing.
+The editor is currently a JSON-based tool; it is not yet a full
+form-based authoring environment.</p>
+<h3 id="artwork-and-collection-imports">Artwork and Collection
+Imports</h3>
+<p>The individual ZIP contains <code>encounter.json</code> plus flat
+<code>assets/</code> images. An accept uploads the packed images to
+<code>worlds/&lt;world-id&gt;/encounter-console/&lt;encounter-id&gt;/</code>
+and rewrites references. Images remain after restart. Bare JSON with
+relative <code>assets/</code> references requires the matching ZIP; the
+application reports missing art instead of silently installing broken
+references. Existing <code>modules/</code>, <code>worlds/</code>,
+<code>systems/</code> and <code>icons/</code> paths are local to the
+target installation. Export Package collects local artwork; inspect
+custom journal HTML, scene thumbnails and manually linked references
+before sharing. Bulk import validates all selected ZIPs before
+confirmation, skips existing IDs and reports individual failures in GM
+chat.</p>
+<hr />
+<h1 id="history--suspend-resume-complete-and-replay">History — Suspend,
+Resume, Complete and Replay</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active
+Encounter</a></p>
+<h2 id="what-gets-recorded">What Gets Recorded?</h2>
+<p>The console stores a separate run for each play-through. It retains
+the encounter definition snapshot, phase, objectives, event statuses,
+elapsed days, notes and final outcome. Completed and abandoned runs do
+not continue processing time.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/09-history.webp"
+alt="History showing a completed caravan and suspended bridge" /></p>
+<p><em>History: expand a run to review the outcome, elapsed days and
+phase/event log.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Effect</th>
+<th>Next Step</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Suspend</td>
+<td>Leaves the run unfinished and preserves progress</td>
+<td>Select Suspended in Library and Resume Encounter</td>
+</tr>
+<tr class="even">
+<td>Complete</td>
+<td>Records a final GM outcome and archives the run</td>
+<td>View in History; Replay creates a new run</td>
+</tr>
+<tr class="odd">
+<td>Abandon</td>
+<td>Records that the GM ended the run prematurely</td>
+<td>Review History; reset eligibility if desired</td>
+</tr>
+<tr class="even">
+<td>Replay</td>
+<td>Creates a fresh run while keeping prior records</td>
+<td>Start with initial phase and defaults</td>
+</tr>
+<tr class="odd">
+<td>Reset eligibility</td>
+<td>Makes a resolved encounter available again without deleting
+documents or history</td>
+<td>Use GM Tools → Reset and Maintenance</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example--paused-between-sessions">Example — Paused Between
+Sessions</h2>
+<p>The group discovers the ledger, but the session ends just before
+crossing. Click Suspend Encounter. At the next session, open Library →
+Suspended, select The Weight of a Promise, click Resume Encounter. The
+ledger objective is still checked.</p>
+<p>If you run a different encounter during the pause, its state is
+independent. Advancing expedition day can increment elapsed suspended
+days according to day-trigger rules.</p>
+<h2 id="example--replay-a-completed-encounter">Example — Replay a
+Completed Encounter</h2>
+<p>Complete The Last Caravan of Winter with the outcome <strong>All
+rescued; rivals reconcile</strong>. Later select Completed in Library
+and use Replay Encounter. The new run begins fresh, while History still
+shows the original conclusion.</p>
+<blockquote>
+<p>Resetting eligibility is not a delete or a rewind. Native actor/item
+edits and previous run history remain.</p>
+</blockquote>
+<hr />
+<h1 id="gm-tools--configure-repair-and-maintain">GM Tools — Configure,
+Repair and Maintain</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Installation">Installation</a> · <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Integration</a></p>
+<h2 id="overview-3">Overview</h2>
+<p>This tab controls Encounter Console preferences and maintenance.
+Adventure Console remains independent. Changes made here do not alter
+the Adventure Console expedition data.</p>
+<p><img src="modules/symbaroum-encounter-console/docs/wiki/images/10-gm-tools.webp"
+alt="GM Tools with context, party, naming preferences and content repair" /></p>
+<p><em>GM Tools: choose independent context, configure optional
+synchronization, select party members, set duplicate naming and repair
+content.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Expedition Context</td>
+<td>Set region and habitat in standalone mode</td>
+</tr>
+<tr class="even">
+<td>Adventure Console Integration</td>
+<td>Enable separate context, roster and time synchronization
+requests</td>
+</tr>
+<tr class="odd">
+<td>Party Management</td>
+<td>Select PC actors with player ownership from the world</td>
+</tr>
+<tr class="even">
+<td>Encounter Duplication</td>
+<td>Keep original names, append encounter name or append Copy
+suffix</td>
+</tr>
+<tr class="odd">
+<td>Reset and Maintenance</td>
+<td>Install / Repair Content, Validate Library and reset selected
+encounter eligibility</td>
+</tr>
+<tr class="even">
+<td>Help and Documentation</td>
+<td>Open Creation Kit or install/open the user manual</td>
+</tr>
+</tbody>
+</table>
+<h2 id="first-time-setup">First-Time Setup</h2>
+<ol type="1">
+<li>Expand Expedition Context.</li>
+<li>Enter <strong>Ambria</strong> and <strong>Road</strong>, for
+example.</li>
+<li>Expand Party Management and select the PC actors you want
+included.</li>
+<li>Return to Library and click Use Current Context if you want those
+filters applied.</li>
+</ol>
+<h2 id="repair-sample-content-after-updating">Repair Sample Content
+After Updating</h2>
+<ol type="1">
+<li>Expand Reset and Maintenance.</li>
+<li>Click <strong>Install / Repair Content</strong>. Wait for the
+operation to finish.</li>
+<li>Click <strong>Validate Library</strong> to generate a private
+diagnostic message.</li>
+<li>Open the Actors, Items, Journals and Roll Tables directories. Check
+<strong>Symbaroum Encounter Console → The Weight of a
+Promise</strong>.</li>
+<li>Open Edrena and the Creditor. Inspect their artwork and sheets
+before play.</li>
+</ol>
+<p><strong>Version 0.2.3 correction (retained):</strong> the installer
+now accepts the object-shaped documentTypes registry used by Foundry v13
+as well as array-shaped registries. The earlier "includes is not a
+function" warning prevented native sample creation. Updating and running
+repair should retry missing documents without overwriting existing
+customizations.</p>
+<h2 id="duplicate-naming-options">Duplicate Naming Options</h2>
+<p>Keep original names is recommended; separate encounter folders and
+UUIDs distinguish copies. Append Encounter Name or Copy can help
+distinguish documents in a global Foundry search. Native copied
+documents remain independently owned by the new encounter.</p>
+<h2 id="synchronization">Synchronization</h2>
+<p>The optional settings request integration through the public API.
+They do not establish a connection by themselves. See <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Integration</a> for current supported hooks and
+restrictions.</p>
+<h2 id="upgrade-to-024">Upgrade to 0.2.4</h2>
+<p>The primary GM moves the existing Private State journal into the root
+Encounter Console journal folder without changing permissions or flags.
+Sample upgrades add missing embedded inventory/abilities by name and
+type; existing custom items and run progress are retained. Open the
+native sheet to inspect newly added content. The Echo of Debt
+placeholder is upgraded only if its original text remains unchanged.
+Repair is explicit after the initial upgrade; routine startup no longer
+reinstalls known content. Select an encounter from the reset menu rather
+than scrolling dozens of individual reset buttons.</p>
+<hr />
+<h1 id="encounter-collection--43-extended-encounters">Encounter
+Collection — 43 Extended Encounters</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">Library</a> · <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></p>
+<p>The engine includes three core sample encounters. The optional
+collection contains those updated three and 40 new original, homebrew
+extended encounters. Each package contains the complete definition,
+three or more original art assets (location, portrait/token, reward),
+native actor/item sources and generated GM journal definitions. No AI
+account is necessary.</p>
+<h2 id="install">Install</h2>
+<ol type="1">
+<li>Download <a
+href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v0.2.4/Symbaroum-Encounter-Collection.zip">the
+cumulative collection</a>.</li>
+<li>Extract the outer ZIP. In Library choose <strong>Import
+Packages</strong> and select individual ZIP files in
+<code>packages/</code>, or open one in the Editor to validate and
+preview it.</li>
+<li>Confirm the selected packs. Existing IDs are skipped; visit GM chat
+for import results. Keep the core samples unless you want to review
+their separate packs.</li>
+<li>Filter by Region, Habitat, Resistance and Provenance. Open the GM
+Guide and actor sheets before starting.</li>
+</ol>
+<h2 id="workbook">Workbook</h2>
+<p>The workbook includes all encounters, phases, stats, embedded items,
+rewards, classifications, events, objectives, trackers, native roll
+table results, journals, outcomes, complete SEEF JSON (ordered chunks),
+artwork relationships and QA. Download independently from the release
+page.</p>
+<h2 id="cumulative-index">Cumulative Index</h2>
+<table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Title</th>
+<th>Region</th>
+<th>Habitat</th>
+<th>Resistance</th>
+<th>Types</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>001</td>
+<td>The Weight of a Promise</td>
+<td>Ambria</td>
+<td>Road</td>
+<td>Challenging</td>
+<td>Investigation / moral dilemma</td>
+</tr>
+<tr class="even">
+<td>002</td>
+<td>The Forest That Holds Its Breath</td>
+<td>Wild Davokar</td>
+<td>Forest</td>
+<td>Strong</td>
+<td>Ecological horror / combat</td>
+</tr>
+<tr class="odd">
+<td>003</td>
+<td>The Last Caravan of Winter</td>
+<td>Ambria</td>
+<td>Mountain</td>
+<td>Ordinary</td>
+<td>Social / survival</td>
+</tr>
+<tr class="even">
+<td>004</td>
+<td>The Verdict at First Light</td>
+<td>Ambria</td>
+<td>Settlement</td>
+<td>Ordinary</td>
+<td>Negotiation, Investigation, Moral Dilemma</td>
+</tr>
+<tr class="odd">
+<td>005</td>
+<td>The Trees That Count</td>
+<td>Bright Davokar</td>
+<td>Forest</td>
+<td>Challenging</td>
+<td>Exploration, Investigation, Stealth</td>
+</tr>
+<tr class="even">
+<td>006</td>
+<td>The Rail That Groans</td>
+<td>Underworld</td>
+<td>Mine</td>
+<td>Strong</td>
+<td>Hazards, Exploration, Combat</td>
+</tr>
+<tr class="odd">
+<td>007</td>
+<td>Salt on the Tongue</td>
+<td>Ambria</td>
+<td>Wetland</td>
+<td>Ordinary</td>
+<td>Exploration, Hazards, Investigation</td>
+</tr>
+<tr class="even">
+<td>008</td>
+<td>A Ration for the Enemy</td>
+<td>Ambria</td>
+<td>Road</td>
+<td>Challenging</td>
+<td>Negotiation, Moral Dilemma, Stealth</td>
+</tr>
+<tr class="odd">
+<td>009</td>
+<td>The Bells Without Tongues</td>
+<td>Underworld</td>
+<td>Cavern</td>
+<td>Strong</td>
+<td>Puzzles, Mystical, Exploration</td>
+</tr>
+<tr class="even">
+<td>010</td>
+<td>The Orchard of Pale Fruit</td>
+<td>Bright Davokar</td>
+<td>Forest Edge</td>
+<td>Ordinary</td>
+<td>Investigation, Survival, Moral Dilemma</td>
+</tr>
+<tr class="odd">
+<td>011</td>
+<td>The Black Kiln</td>
+<td>Titans</td>
+<td>Mountain</td>
+<td>Challenging</td>
+<td>Hazards, Negotiation, Survival</td>
+</tr>
+<tr class="even">
+<td>012</td>
+<td>The Lanterns Under Reedwater</td>
+<td>Wild Davokar</td>
+<td>Wetland</td>
+<td>Challenging</td>
+<td>Investigation, Mystical, Exploration</td>
+</tr>
+<tr class="odd">
+<td>013</td>
+<td>The Lens at Noon</td>
+<td>Ambria</td>
+<td>Ruin</td>
+<td>Challenging</td>
+<td>Puzzles, Investigation, Hazards</td>
+</tr>
+<tr class="even">
+<td>014</td>
+<td>The Watch That Was Never Relieved</td>
+<td>Ambria</td>
+<td>Road</td>
+<td>Ordinary</td>
+<td>Negotiation, Investigation, Moral Dilemma</td>
+</tr>
+<tr class="odd">
+<td>015</td>
+<td>The Spring of Black Petals</td>
+<td>Dark Davokar</td>
+<td>Forest</td>
+<td>Mighty</td>
+<td>Corruption, Mystical, Combat</td>
+</tr>
+<tr class="even">
+<td>016</td>
+<td>A Shrine at the Edge</td>
+<td>Titans</td>
+<td>Mountain</td>
+<td>Challenging</td>
+<td>Exploration, Moral Dilemma, Hazards</td>
+</tr>
+<tr class="odd">
+<td>017</td>
+<td>The Locked Catalogue</td>
+<td>Ambria</td>
+<td>Settlement</td>
+<td>Challenging</td>
+<td>Investigation, Stealth, Negotiation</td>
+</tr>
+<tr class="even">
+<td>018</td>
+<td>The Ferry That Pulls Sideways</td>
+<td>Ambria</td>
+<td>River</td>
+<td>Challenging</td>
+<td>Hazards, Exploration, Survival</td>
+</tr>
+<tr class="odd">
+<td>019</td>
+<td>The Sheep That Face North</td>
+<td>Ambria</td>
+<td>Grassland</td>
+<td>Ordinary</td>
+<td>Exploration, Investigation, Survival</td>
+</tr>
+<tr class="even">
+<td>020</td>
+<td>The Glass Roof</td>
+<td>Underworld</td>
+<td>Cavern</td>
+<td>Strong</td>
+<td>Exploration, Hazards, Combat</td>
+</tr>
+<tr class="odd">
+<td>021</td>
+<td>The Hospice With No Beds</td>
+<td>Ambria</td>
+<td>Settlement</td>
+<td>Ordinary</td>
+<td>Negotiation, Survival, Moral Dilemma</td>
+</tr>
+<tr class="even">
+<td>022</td>
+<td>A Gate of Borrowed Wood</td>
+<td>Bright Davokar</td>
+<td>Forest Edge</td>
+<td>Challenging</td>
+<td>Negotiation, Investigation, Stealth</td>
+</tr>
+<tr class="odd">
+<td>023</td>
+<td>The Chapel Below the Flood</td>
+<td>Dark Davokar</td>
+<td>Wetland</td>
+<td>Strong</td>
+<td>Mystical, Exploration, Corruption</td>
+</tr>
+<tr class="even">
+<td>024</td>
+<td>The Nest Without Eggs</td>
+<td>Dark Davokar</td>
+<td>Forest</td>
+<td>Mighty</td>
+<td>Combat, Exploration, Corruption</td>
+</tr>
+<tr class="odd">
+<td>025</td>
+<td>The Well That Knows Your Name</td>
+<td>Ambria</td>
+<td>Ruined Farm</td>
+<td>Challenging</td>
+<td>Investigation, Moral Dilemma, Mystical</td>
+</tr>
+<tr class="even">
+<td>026</td>
+<td>The Stone That Does Not Reflect</td>
+<td>Underworld</td>
+<td>Ruin</td>
+<td>Strong</td>
+<td>Puzzles, Mystical, Combat</td>
+</tr>
+<tr class="odd">
+<td>027</td>
+<td>The Bridge of Ice Teeth</td>
+<td>Titans</td>
+<td>Mountain</td>
+<td>Strong</td>
+<td>Hazards, Survival, Exploration</td>
+</tr>
+<tr class="even">
+<td>028</td>
+<td>The Market of Quiet Knives</td>
+<td>Ambria</td>
+<td>Settlement</td>
+<td>Challenging</td>
+<td>Investigation, Negotiation, Stealth</td>
+</tr>
+<tr class="odd">
+<td>029</td>
+<td>A Harvest of Spores</td>
+<td>Wild Davokar</td>
+<td>Forest</td>
+<td>Strong</td>
+<td>Hazards, Investigation, Corruption</td>
+</tr>
+<tr class="even">
+<td>030</td>
+<td>The Valve Beneath the Steps</td>
+<td>Underworld</td>
+<td>Flooded Ruin</td>
+<td>Challenging</td>
+<td>Puzzles, Exploration, Hazards</td>
+</tr>
+<tr class="odd">
+<td>031</td>
+<td>The Road of Mourning Poles</td>
+<td>Titans</td>
+<td>Mountain</td>
+<td>Ordinary</td>
+<td>Negotiation, Moral Dilemma, Exploration</td>
+</tr>
+<tr class="even">
+<td>032</td>
+<td>The Barge of Reed Names</td>
+<td>Wild Davokar</td>
+<td>Wetland</td>
+<td>Challenging</td>
+<td>Exploration, Investigation, Stealth</td>
+</tr>
+<tr class="odd">
+<td>033</td>
+<td>The Granary of Saintless Bread</td>
+<td>Ambria</td>
+<td>Settlement</td>
+<td>Challenging</td>
+<td>Negotiation, Moral Dilemma, Investigation</td>
+</tr>
+<tr class="even">
+<td>034</td>
+<td>The Smith Who Will Not Strike</td>
+<td>Bright Davokar</td>
+<td>Forest Edge</td>
+<td>Ordinary</td>
+<td>Investigation, Negotiation, Hazards</td>
+</tr>
+<tr class="odd">
+<td>035</td>
+<td>The Statues That Turn Away</td>
+<td>Wild Davokar</td>
+<td>Ruin</td>
+<td>Strong</td>
+<td>Puzzles, Mystical, Combat</td>
+</tr>
+<tr class="even">
+<td>036</td>
+<td>The Road Above the Thunder</td>
+<td>Titans</td>
+<td>Mountain</td>
+<td>Challenging</td>
+<td>Hazards, Survival, Negotiation</td>
+</tr>
+<tr class="odd">
+<td>037</td>
+<td>The Unmarked Third Grave</td>
+<td>Ambria</td>
+<td>Settlement</td>
+<td>Challenging</td>
+<td>Investigation, Moral Dilemma, Negotiation</td>
+</tr>
+<tr class="even">
+<td>038</td>
+<td>The Red Sap Bargain</td>
+<td>Dark Davokar</td>
+<td>Forest</td>
+<td>Mighty</td>
+<td>Corruption, Survival, Combat</td>
+</tr>
+<tr class="odd">
+<td>039</td>
+<td>The Mill That Turns Uphill</td>
+<td>Ambria</td>
+<td>River</td>
+<td>Ordinary</td>
+<td>Investigation, Puzzles, Hazards</td>
+</tr>
+<tr class="even">
+<td>040</td>
+<td>The Niche of Quiet Bones</td>
+<td>Underworld</td>
+<td>Cavern</td>
+<td>Strong</td>
+<td>Exploration, Stealth, Combat</td>
+</tr>
+<tr class="odd">
+<td>041</td>
+<td>The Refuge of Last Warmth</td>
+<td>Titans</td>
+<td>Mountain</td>
+<td>Strong</td>
+<td>Survival, Hazards, Moral Dilemma</td>
+</tr>
+<tr class="even">
+<td>042</td>
+<td>The Boundary That Moves</td>
+<td>Bright Davokar</td>
+<td>Forest</td>
+<td>Challenging</td>
+<td>Exploration, Investigation, Moral Dilemma</td>
+</tr>
+<tr class="odd">
+<td>043</td>
+<td>The Sunken Mile</td>
+<td>Wild Davokar</td>
+<td>Lake</td>
+<td>Challenging</td>
+<td>Exploration, Mystical, Hazards</td>
+</tr>
+</tbody>
+</table>
+<p>All new encounters and original mechanics are AI-assisted homebrew.
+Original artwork is supplied in the packages; generic everyday inventory
+uses Foundry built-in icons. No unverified rulebook pages or published
+stat blocks are asserted. The two historical weekly encounters (The
+Weight of a Promise and The Forest That Holds Its Breath) are already
+present, together with the caravan sample.</p>
+<hr />
+<h1 id="encounter-creator-guide">Encounter Creator Guide</h1>
+<p>Use SEEF 1.2 for new encounters. Supply the schema, this guide, the
+creation brief and a bundled sample to a writer or external AI. No API
+key or service connection is needed in Foundry.</p>
+<ol type="1">
+<li>Write the premise, player-facing narration, separate GM background
+and practical phase guidance. Define encounter elements and which are
+potential; define each phase.</li>
+<li>Give each encounter and phase a unique stable ID. Add phase-scoped
+objectives, events and document references. Omit phases on a record for
+encounter-wide scope.</li>
+<li>Supply original homebrew statistics separately from official
+references. Only cite official book/page when verified by the author. Do
+not copy proprietary art or books.</li>
+<li>For native actors/items use the actual Symbaroum 1e system template
+and a verified export from your world as a reference. The bundled
+examples use
+monster/weapon/armor/trait/ability/mysticalPower/artifact/equipment
+types. Check all derived values, armor/weapon state and scripted
+abilities in a disposable v13 world. Homebrew special effects may
+require manual GM resolution.</li>
+<li>Include art as local paths. For a portable ZIP include
+encounter.json at the root and image files under assets/ with unique
+flat filenames. Refer to assets/name.webp. Import validates the
+definition before uploading assets. Use exported packs as templates. ZIP
+maximum 40 MiB, 128 files; supported art WebP/PNG/JPEG. No executable
+imports. A package is not a Foundry module installer.</li>
+<li>Include a concise description of every journal and table, plus
+rollWhen and frequency for every table. Set generated:true on a GM
+journal to create an illustrated overview, phase pages and outcomes.
+Other journals can supply native data or plain text.</li>
+<li>Import via Encounter Editor, Validate &amp; Preview, then Accept.
+Review actor sheets and tables in-world. Edit native documents directly,
+use Export Package to capture latest documents, and share the ZIP with
+other GMs.</li>
+<li>To adapt an existing encounter choose Duplicate; choose a title.
+Default actor/item names remain unchanged, but their folders and IDs are
+distinct. The original content/run is unchanged. Supported UUID links in
+journals, table results and native system data are remapped; inspect
+links in custom scene tokens, embedded items, macros or unusual system
+fields manually. Imported content cannot execute arbitrary scripts.</li>
+</ol>
+<p>Examples: bridge.json = investigation, stillroot.json =
+combat/corruption, caravan.json = social/survival. All are original
+AI-assisted homebrew and not official stat blocks.</p>
+<h2 id="required-deliverable-checklist">Required Deliverable
+Checklist</h2>
+<ul>
+<li>Native weapons, armor, equipment, abilities, mystical powers and
+traits where relevant; never add inappropriate powers to a mundane
+NPC.</li>
+<li>Distinct cover, featured character portrait/token and relevant
+reward art; common inventory may use Foundry built-in icons.</li>
+<li>Stable SEEF codes for each group and embedded item; full JSON in
+ordered workbook cells with package asset paths.</li>
+<li>Original stories and name audit; use clan-specific published names
+only as guidance, never impersonate a major canonical NPC by accident.
+Avoid reused names and generic family surnames.</li>
+<li>Clear counter/trigger rules, fail-forward clue handling,
+alternatives, scaling and explicit corruption effects.</li>
+<li>Validate schema, references, package CRC, image presence, native
+type registry, then inspect and play-test in a disposable Foundry
+world.</li>
+</ul>
+<hr />
+<h1 id="standard-extended-encounter-format-seef-12">Standard Extended
+Encounter Format (SEEF) 1.2</h1>
+<p>An open structured content convention specific to this console, not
+an official Symbaroum or Foundry standard. Machine-readable source:
+<code>schema/encounter.schema.json</code>. Versions 1.0 and 1.1 are
+accepted for backward compatibility. 1.2 adds stable codes, required
+scaling guidance and native actor completeness checks.</p>
+<h2 id="required-root-fields">Required root fields</h2>
+<p><code>schemaVersion</code> ("1.2"), <code>id</code>,
+<code>title</code>, <code>version</code>, <code>author</code>,
+<code>provenance</code> (GM Created, Community Created, AI-Assisted,
+Published Reference, Mixed), <code>region</code>, <code>habitat</code>,
+<code>resistance</code>, <code>type</code>, <code>duration</code>,
+<code>party</code>, <code>preparation</code>, <code>synopsis</code>,
+<code>background</code>, <code>phases</code> (nonempty),
+<code>resolutions</code> (nonempty). For 1.2, provide <code>code</code>
+and <code>scaling</code>, and a unique <code>code</code> on each record
+in each group. Optional <code>image</code>, <code>sources</code>,
+<code>modifiedFrom</code>, <code>elements</code>, and arrays described
+below.</p>
+<p>Use stable ASCII IDs, max 80 characters; IDs are unique within their
+groups. Text must not contain executable script/HTML. Imported native
+document data must use the target system schema; keep exact authored
+stats in descriptive text for manual troubleshooting.</p>
+<h2 id="elements">Elements</h2>
+<p><code>elements: [{ "name": "Negotiation", "description": "Mediate the disagreement.", "potential": false }]</code>.
+Supported names: Combat, Negotiation, Investigation, Exploration,
+Hazards, Survival, Moral Dilemma, Puzzles, Corruption, Mystical,
+Stealth, Pursuit. Use on root and individual phases. The console
+displays icons, written labels and guidance. Potential labels indicate
+avoidable content.</p>
+<h2 id="phases">Phases</h2>
+<p>Each: <code>id, name, summary, narration, guidance</code>; optional
+<code>image, elements</code>. A phase row switches the current phase.
+Narration is player-facing; guidance is private. Nonlinear progression
+is allowed.</p>
+<h2 id="scopes">Scopes</h2>
+<p>Records in objectives, counters, events, actors, items, journals,
+tables and scenes can specify <code>phases: ["investigate"]</code>.
+Omission or empty list means encounter-wide. Documents may be shared by
+phases without duplicate world records.</p>
+<h2 id="objectives-counters-events">Objectives, counters, events</h2>
+<p>Objective: id, label, phases. Counter: id, label, min, max, initial,
+phases. Event: id, title, text, trigger, optional phases and actions.
+Triggers:</p>
+<ul>
+<li>{"kind":"manual"} — GM sets Triggered.</li>
+<li>{"kind":"phase","phase":"cross"} — entry of specified phase.</li>
+<li>{"kind":"objectives","ids":["clue"]} — all true.</li>
+<li>{"kind":"counter","id":"activity","value":3} — threshold.</li>
+<li>{"kind":"round","value":3} — linked Foundry combat round.</li>
+<li>{"kind":"minutes","value":60} — local elapsed time.</li>
+<li>{"kind":"day","value":2,"when":"always"} — active/suspended days;
+valid when active, suspended, always.</li>
+</ul>
+<p>Safe actions: {"kind":"counter","id":"activity","delta":1},
+{"kind":"objective","id":"clue","value":true}. No macros, arbitrary
+commands or embedded JS.</p>
+<h2 id="native-documents">Native Documents</h2>
+<p>Each record requires id/name; optional phases, uuid (existing native
+reference), data (native document source), image, text, description,
+aliases. For portable content provide data, not only UUID; UUIDs are
+world-specific. Exported ZIP records use sourceUuid solely to remap
+source-world references. Actor disposition and abilities are optional
+quick summaries; native actor items override summaries when available.
+Supply portrait img and prototypeToken.texture.src. Standard Foundry
+ownership defaults private.</p>
+<p>Example:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode json"><code class="sourceCode json"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span><span class="dt">&quot;id&quot;</span><span class="fu">:</span><span class="st">&quot;edrena&quot;</span><span class="fu">,</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;Edrena Vass&quot;</span><span class="fu">,</span><span class="dt">&quot;aliases&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;Edrena&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;phases&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;approach&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;description&quot;</span><span class="fu">:</span><span class="st">&quot;Tollkeeper&quot;</span><span class="fu">,</span><span class="dt">&quot;disposition&quot;</span><span class="fu">:</span><span class="st">&quot;Non-hostile&quot;</span><span class="fu">,</span><span class="dt">&quot;image&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena.webp&quot;</span><span class="fu">,</span><span class="dt">&quot;data&quot;</span><span class="fu">:{</span><span class="dt">&quot;type&quot;</span><span class="fu">:</span><span class="st">&quot;monster&quot;</span><span class="fu">,</span><span class="dt">&quot;img&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena.webp&quot;</span><span class="fu">,</span><span class="dt">&quot;prototypeToken&quot;</span><span class="fu">:{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;Edrena Vass&quot;</span><span class="fu">,</span><span class="dt">&quot;texture&quot;</span><span class="fu">:{</span><span class="dt">&quot;src&quot;</span><span class="fu">:</span><span class="st">&quot;assets/edrena-token.webp&quot;</span><span class="fu">}},</span><span class="dt">&quot;system&quot;</span><span class="fu">:{</span><span class="dt">&quot;attributes&quot;</span><span class="fu">:{</span><span class="dt">&quot;accurate&quot;</span><span class="fu">:{</span><span class="dt">&quot;value&quot;</span><span class="fu">:</span><span class="dv">7</span><span class="fu">}}}}}</span></span></code></pre></div>
+<p>This is abbreviated; include all attributes, equipment, health and
+custom rule notes in actual content. For journals,
+<code>generated:true</code> creates separate structured GM pages;
+<code>text</code> is a fallback. Use short description for listing.
+Tables: supply entries as nonempty strings for equal probabilities, or
+native data for weighted tables. Add description, rollWhen, frequency.
+Provide item data including powers using actual Symbaroum item schema.
+For scene data, use a reviewed native export.</p>
+<h2 id="portable-package">Portable Package</h2>
+<p>ZIP contains encounter.json and flat assets/ image files. Native
+source data is captured on export; import assigns new document IDs and
+rewrites supported UUID links. Do not include executable macros or
+arbitrary files. Use a unique encounter ID for another import, or
+Duplicate after loading. Local artwork only; no AI service required. No
+automatic import of a package as a Foundry compendium database in this
+alpha.</p>
+<h2 id="provenance-and-review">Provenance and review</h2>
+<p>Use verified official book/page only when known; distinguish homebrew
+mechanical effects and names from licensed official rules. Never invent
+citations. Original images should be rights-cleared.</p>
+<h2 id="seef-12-native-actor-completeness">SEEF 1.2 Native Actor
+Completeness</h2>
+<p>Every created actor has eight native attribute values,
+health/toughness and corruption thresholds, <code>img</code>,
+<code>prototypeToken.texture.src</code>, and a native
+<code>data.items</code> array. Use the actual
+<code>monster</code>/<code>player</code>, <code>weapon</code>,
+<code>armor</code>, <code>equipment</code>, <code>ability</code>,
+<code>trait</code>, <code>mysticalPower</code>, <code>ritual</code>,
+<code>artifact</code>, <code>boon</code> and <code>burden</code> types
+as applicable. Weapons specify <code>baseDamage</code> and active state;
+armor <code>baseProtection</code> and appropriate state. Powers and
+traits specify active proficiency and all rule details.
+<code>data.items[].flags["symbaroum-encounter-console"].code</code>
+supplies stable embedded-item codes. Codes are technical metadata, not
+gameplay UI labels. Inventory is not required for a creature that
+genuinely carries none, but explain appropriate attack/defense and
+natural traits. No false official citations.</p>
+<p>Original NPC names follow broad cultural conventions (ordinary
+Ambrian names generally without surnames on new content; use clan
+references only when verified). Existing sample names are retained to
+preserve associations. A public technical template reference is <a
+href="https://github.com/pwatson100/symbaroum">Symbaroum System</a>. It
+is not an official rulebook citation.</p>
+<hr />
+<h1 id="optional-adventure-console-integration">Optional Adventure
+Console integration</h1>
+<p>No dependency is declared. Encounter Console owns encounter state
+only. The Adventure Console must eventually expose a single show-launch
+setting and a button immediately to the left of GM Tools. This
+repository does NOT modify Adventure Console or promise its current
+versions expose the planned API.</p>
+<h2 id="proposed-api-1">Proposed API 1</h2>
+<p>Adventure Console can open the module with:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>game<span class="op">.</span><span class="at">modules</span><span class="op">.</span><span class="fu">get</span>(<span class="st">&quot;symbaroum-encounter-console&quot;</span>)<span class="op">?.</span><span class="at">api</span><span class="op">?.</span><span class="fu">open</span>()</span></code></pre></div>
+<p>The public API also provides toggle(), getContext(),
+receiveContext(context), and receiveDay(event). A compatible integration
+may emit:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Hooks<span class="op">.</span><span class="fu">callAll</span>(<span class="st">&quot;symbaroumAdventureConsoleContext&quot;</span><span class="op">,</span> {</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">region</span><span class="op">:</span><span class="st">&quot;Wild Davokar&quot;</span><span class="op">,</span> <span class="dt">habitat</span><span class="op">:</span><span class="st">&quot;Forest&quot;</span><span class="op">,</span> <span class="dt">day</span><span class="op">:</span><span class="dv">5</span><span class="op">,</span> <span class="dt">party</span><span class="op">:</span>[<span class="st">&quot;actorId&quot;</span>]</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>})<span class="op">;</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>Hooks<span class="op">.</span><span class="fu">callAll</span>(<span class="st">&quot;symbaroumAdventureConsoleDay&quot;</span><span class="op">,</span> {<span class="dt">id</span><span class="op">:</span><span class="st">&quot;stable-unique-day-event&quot;</span><span class="op">,</span><span class="dt">day</span><span class="op">:</span><span class="dv">6</span>})<span class="op">;</span></span></code></pre></div>
+<p>Only explicitly enabled synchronization options are acted on by the
+elected active GM. Context is read-only with respect to Adventure
+Console. Existing run context is snapshotted; changes cannot rewrite it.
+No polling is used. Stable day IDs must be unique even after resetting
+displayed day count. Missed-event reconciliation requires a durable
+Adventure Console event feed, not included in alpha. The optional
+reverse launcher appears immediately before GM Tools only when the
+installed Adventure Console exposes a compatible api.open or api.launch
+function (Adventure Console 1.1.26 publicly exposes launch). No phantom
+button is shown.</p>
+<h2 id="024-status">0.2.4 Status</h2>
+<p>The integration remains optional and API-based. This release does not
+edit Adventure Console or add its launcher. Manual Advance Day remains available until a compatible day source connects. Existing hooks must be
+provided by a compatible release of Adventure Console; test before
+relying on synchronization.</p>
+<hr />
+<h1 id="testing-and-limitations--024-alpha">Testing and Limitations —
+0.2.4 Alpha</h1>
+<h2 id="release-verification">Release Verification</h2>
+<p>19 Node tests cover sample validation, engine state, package round
+trips, phase scoping, journal links and safe validation. CI validates
+the JSON schema and JavaScript syntax and packages the release. A
+running licensed Foundry v13 server is not available in CI. The
+repository owner successfully ran the preceding alpha in Foundry v13 and
+authorized the manifest verification declaration. The new 0.2.x actor,
+editor and UI workflows still need live acceptance testing. The adapter
+uses the publicly visible Symbaroum template.json (<a
+href="https://github.com/pwatson100/symbaroum">https://github.com/pwatson100/symbaroum</a>)
+and Foundry v13 API (<a
+href="https://foundryvtt.com/api/v13/">https://foundryvtt.com/api/v13/</a>).</p>
+<h2 id="in-world-acceptance-checklist">In-world acceptance
+checklist</h2>
+<ol type="1">
+<li>Back up a world, install and enable the new module.</li>
+<li>Verify all three sample encounter folders. Open Edrena and the
+Creditor; compare eight attributes, health, weapons, armor, traits and
+token images to the journal. Some derived stats and armor state may need
+review.</li>
+<li>Select and jump phases; verify contrast, fixed-width dropdown and
+content refresh. Complete one objective, leave, return.</li>
+<li>Inspect roll tables, draw a result, open the illustrated phase
+journal; check linked UUIDs.</li>
+<li>Duplicate an encounter; modify copied actor and item; confirm the
+original is unaffected. Export ZIP, import in a separate test world,
+review images and links.</li>
+<li>Suspend/resume; replay completed encounter; verify history is
+intact. Test day/combat events if configured.</li>
+</ol>
+<h2 id="remaining-limitations-not-a-production-ready-10">Remaining
+limitations (not a production-ready 1.0)</h2>
+<ul>
+<li>Sample NPC abilities and artifact effects use descriptive homebrew
+implementation; automatic system-specific mechanics and derived values
+require live confirmation. All 43 definitions include location artwork; portraits also serve as matching token art. Ordinary equipment uses stock Foundry icon artwork. No complete scene maps or phase-specific art set.</li>
+<li>Native <em>world</em> folders/documents rather than separately
+installable compendium packs. Provenance filtering is implemented; element filtering, rich handout-sharing UI, reward distribution tracking, automated party scaling, archive/restore/remove workflows and full form-based editor are unfinished.</li>
+<li>Duplication always copies independent native documents; naming
+preference is implemented. Optional progress-copy, all nested
+scene/embedded reference remapping, all file types and lossless ZIP
+round-trip across arbitrary native data are not assured. Review custom
+embedded UUIDs and scene tokens.</li>
+<li>Existing active snapshots retain progress; limited sample migration
+adds missing metadata/references. Native document edits in linked
+snapshots can still affect play; no explicit apply-to-active UI.</li>
+<li>Adventure Console API hooks and optional reverse launcher are implemented; integration is not live-tested. No changes to Adventure Console itself.</li>
+<li>Simple elapsed day/minute/round thresholds only; advanced recurring
+deadlines, missed event reconciliation and timer corrections are not
+complete. Multi-GM writes are not fully concurrent-safe.</li>
+<li>Real application theme/contrast and UI responsiveness still need
+test-world review. Native Wiki publication depends on GitHub Wiki
+permissions and initialization; repository documentation is always
+updated.</li>
+</ul>
+<h2 id="023-regression-fix">0.2.3 Regression Fix</h2>
+<p>The owner reported an object-shaped registry causing the installer to
+abort. A test now exercises an object-shaped Actor/Item registry and
+verifies unsupported types are rejected. The production world should
+confirm that repair creates the missing actors and items.</p>
+<h2 id="024-validation">0.2.4 Validation</h2>
+<p>Local tests exercise all 43 validated definitions and ZIPs, image
+references, status filtering, migration of the private journal, missing
+artwork rejection, and state delta writes. Status indexing scans history
+once instead of once per definition. Rendering coalesces duplicate
+updates, caches state and inline link patterns, lazy-loads artwork, and
+skips idle sample repair after successful upgrade. Core content remains
+small; 40 optional encounters are distributed separately. The benchmark
+is local Node, not a measured Foundry frame rate. Live Foundry actor
+calculations and cross-module launcher/API compatibility require a
+disposable world test. Advanced recurring timers, missed day event
+reconciliation, full form builder and Adventure Console-side launcher
+remain outside this release.</p>
+<hr />

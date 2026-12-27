@@ -14,29 +14,35 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Build portable encounter packages
+        run: |
+          if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
+          bash tools/extract-art.sh
+          python tools/build-collection.py
       - run: npm test
       - run: |
           for f in scripts/*.mjs; do node --check "$f"; done
           python -m pip install jsonschema
-          python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("encounters").glob("*.json")]'
+          python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("collection/encounters").glob("*.json")]'
           zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters assets docs README.md
           (cd docs/wiki && zip -r ../../Symbaroum-Encounter-Console-Wiki.zip .)
-          zip -r SEEF-Creation-Kit-1.1.zip schema encounters assets docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
+          zip -r SEEF-Creation-Kit-1.2.zip schema encounters assets docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
+          (cd collection && zip -r ../Symbaroum-Encounter-Collection.zip encounters packages artwork index.json Symbaroum-Encounter-Collection.xlsx)
       - name: Publish prerelease
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
-          notes="Foundry v13 document-type registry compatibility fix for native sample installation. Expanded illustrated GM handbook with tab-by-tab workflows, ten interface examples, practical examples and troubleshooting. Stable automatic update channel; SEEF 1.1 creator kit included."
+          notes="All-status Library with provenance filters and bulk package import; private state journal migration; compact GM background and guidance; expanded native sample inventories and complete Echo of Debt mechanics. SEEF 1.2, 40 new original encounters plus three upgraded samples, individual packages, cumulative collection and illustrated XLSX. Performance improvements: state deltas, coalesced rendering, status index, lazy assets, no repeat startup repairs. Illustrated handbook and creation kit updated."
           if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.1.zip --target "$GITHUB_SHA" --prerelease --title "$version Development Alpha" --notes "$notes"
+            gh release create "$tag" module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip --target "$GITHUB_SHA" --prerelease --title "$version Development Alpha" --notes "$notes"
           else
             gh release edit "$tag" --notes "$notes"
           fi
           # Repair update discovery from the original version-pinned manifest URLs.
           # Leave historical versioned ZIPs and tags unchanged.
-          for legacy in v0.1.0 v0.2.0 v0.2.1; do
+          for legacy in v0.1.0 v0.2.0 v0.2.1 v0.2.2 v0.2.3; do
             if gh release view "$legacy" >/dev/null 2>&1; then
               gh release upload "$legacy" module.json --clobber
             fi

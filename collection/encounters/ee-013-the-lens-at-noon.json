@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-013-the-lens-at-noon",
+  "title": "The Lens at Noon",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Ruin",
+  "type": "Puzzles, Investigation, Hazards",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records.",
+  "background": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. Ilaria wants the records saved, not the optical device destroyed. GM-only truth: The lens was intentionally used to dry records; its lock failed during repair.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Heat at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/013-covers.webp",
+  "elements": [
+    {
+      "name": "Puzzles",
+      "description": "Use the physical clues; a failed attempt advances pressure."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Hazards",
+      "description": "Use the Heat tracker; apply the stated consequence at 3."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records.",
+      "narration": "Dust swims in a thin beam of gold. The wood at the far end of the room begins to curl and blacken.",
+      "guidance": "Ilaria wants the records saved, not the optical device destroyed. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Heat by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/013-covers.webp",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        }
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A thin beam crosses rows of parchment.",
+      "guidance": "Locate the counterweight (Vigilant +0), calculate the arc (Cunning -1), and identify a heat-resistant shield (Cunning +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The lens was intentionally used to dry records; its lock failed during repair.",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The cabinet begins to smoke.",
+      "guidance": "Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. If Heat reaches 3, resolve the pressure event once: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Hazards",
+          "description": "Use the Heat tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Dust settles in the cooling light.",
+      "guidance": "If successful, grant Astronomer's Disk (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lens was intentionally used to dry records; its lock failed during repair.",
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The lens was intentionally used to dry records; its lock failed during repair.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Heat",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-013-THE-LENS-AT-NOON-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Heat Peaks",
+      "text": "Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The lens was intentionally used to dry records; its lock failed during repair. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Ilaria",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Astronomer",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Astronomer Expertise"
+      ],
+      "image": "assets/013-portraits.webp",
+      "data": {
+        "name": "Ilaria",
+        "type": "monster",
+        "img": "assets/013-portraits.webp",
+        "prototypeToken": {
+          "name": "Ilaria",
+          "texture": {
+            "src": "assets/013-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "astronomer",
+            "resistance": "Challenging",
+            "background": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. The lens was intentionally used to dry records; its lock failed during repair.",
+            "personalGoal": "Ilaria wants the records saved, not the optical device destroyed.",
+            "manner": "Non-hostile",
+            "tactics": "Ilaria wants the records saved, not the optical device destroyed. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Knife",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d4",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Study Robes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Lens Cloth",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the astronomer.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Brass Dividers",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the astronomer.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Astronomer Expertise",
+            "type": "ability",
+            "img": "assets/013-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Ilaria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Ilaria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Astronomer's Disk",
+      "text": "brass marked dial used to align mirrors; mundane homebrew, 5 thaler.",
+      "description": "brass marked dial used to align mirrors; mundane, no supernatural power.",
+      "image": "assets/013-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Astronomer's Disk",
+        "type": "equipment",
+        "img": "assets/013-rewards.webp",
+        "system": {
+          "description": "brass marked dial used to align mirrors; value 5 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-013-THE-LENS-AT-NOON-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Lens at Noon — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Locate the counterweight (Vigilant +0), calculate the arc (Cunning -1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The cabinet begins to smoke. Advance Heat by 1 only if the party delays or fails an attempt.",
+        "Alternative: Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-013-THE-LENS-AT-NOON-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Lens at Noon — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. The lens was intentionally used to dry records; its lock failed during repair.",
+      "generated": true,
+      "code": "EE-013-THE-LENS-AT-NOON-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. Reward: Astronomer's Disk (5 thaler), if earned.",
+    "Failure or retreat: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-013-THE-LENS-AT-NOON"
+}

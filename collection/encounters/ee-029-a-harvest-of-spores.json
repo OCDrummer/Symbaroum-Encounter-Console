@@ -1,0 +1,417 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-029-a-harvest-of-spores",
+  "title": "A Harvest of Spores",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Wild Davokar",
+  "habitat": "Forest",
+  "type": "Hazards, Investigation, Corruption",
+  "resistance": "Strong",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food.",
+  "background": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food. The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. GM-only truth: The illness comes from spores, not possession; clear air prevents further exposure.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Spore Density at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/029-covers.webp",
+  "elements": [
+    {
+      "name": "Hazards",
+      "description": "Use the Spore Density tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Corruption",
+      "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food.",
+      "narration": "The log cracks like rotten fruit. A figure pushes free, leaving powder suspended in the air.",
+      "guidance": "The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Spore Density by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/029-covers.webp",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Spore Density tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Powder hangs in a shaft of light.",
+      "guidance": "Find prevailing wind (Vigilant +0); cover mouths and back away (Discreet +0); find safe fungi elsewhere (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The illness comes from spores, not possession; clear air prevents further exposure.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The log shifts like wet parchment.",
+      "guidance": "Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. If Spore Density reaches 3, resolve the pressure event once: Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Spore Density tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Corruption",
+          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+        }
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Clean air moves through the clearing.",
+      "guidance": "If successful, grant Spore Specimen (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The illness comes from spores, not possession; clear air prevents further exposure.",
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The illness comes from spores, not possession; clear air prevents further exposure.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Spore Density",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-029-A-HARVEST-OF-SPORES-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Spore Density Peaks",
+      "text": "Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The illness comes from spores, not possession; clear air prevents further exposure. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Sporebound Walker",
+      "text": "Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Fungal Limbs 4 damage; Armor 2; PC Defense -3 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Fungal Creature",
+      "disposition": "Conditional Hostility",
+      "abilities": [
+        "Territorial Response",
+        "Corrupting Exposure"
+      ],
+      "image": "assets/029-portraits.webp",
+      "data": {
+        "name": "Sporebound Walker",
+        "type": "monster",
+        "img": "assets/029-portraits.webp",
+        "prototypeToken": {
+          "name": "Sporebound Walker",
+          "texture": {
+            "src": "assets/029-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 13,
+              "value": 13,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Original homebrew creature",
+            "occupation": "fungal creature",
+            "resistance": "Strong",
+            "background": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food. The illness comes from spores, not possession; clear air prevents further exposure.",
+            "personalGoal": "The walker follows damp air and strikes when cornered; the grove itself is the urgent threat.",
+            "manner": "Conditional Hostility",
+            "tactics": "The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. Normal player-facing Defense tests against attacks. Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Fungal Limbs 4 damage; Armor 2; PC Defense -3 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Fungal Limbs",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Fungal Hide",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Territorial Response",
+            "type": "trait",
+            "img": "assets/029-portraits.webp",
+            "system": {
+              "description": "Homebrew, passive. The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, passive. The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+                "action": "Passive"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Corrupting Exposure",
+            "type": "mysticalPower",
+            "img": "assets/029-portraits.webp",
+            "system": {
+              "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+                "action": "Active"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Spore Specimen",
+      "text": "sealed sample vial for a qualified herbalist; mundane homebrew, 4 thaler.",
+      "description": "sealed sample vial for a qualified herbalist; mundane, no supernatural power.",
+      "image": "assets/029-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Spore Specimen",
+        "type": "equipment",
+        "img": "assets/029-rewards.webp",
+        "system": {
+          "description": "sealed sample vial for a qualified herbalist; value 4 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-029-A-HARVEST-OF-SPORES-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "A Harvest of Spores — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Find prevailing wind (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The log shifts like wet parchment. Advance Spore Density by 1 only if the party delays or fails an attempt.",
+        "Alternative: Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-029-A-HARVEST-OF-SPORES-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "A Harvest of Spores — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food. The illness comes from spores, not possession; clear air prevents further exposure.",
+      "generated": true,
+      "code": "EE-029-A-HARVEST-OF-SPORES-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. Reward: Spore Specimen (4 thaler), if earned.",
+    "Failure or retreat: Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-029-A-HARVEST-OF-SPORES"
+}

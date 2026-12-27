@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-037-the-unmarked-third-grave",
+  "title": "The Unmarked Third Grave",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Settlement",
+  "type": "Investigation, Moral Dilemma, Negotiation",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "An extra coffin appears in a grave and a burial register contains an erased correction.",
+  "background": "An extra coffin appears in a grave and a burial register contains an erased correction. Lurena wants the burial identified without distressing families or disturbing the dead. GM-only truth: The coffin is an empty cenotaph for someone who died far away.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Rumors at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/037-covers.webp",
+  "elements": [
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    },
+    {
+      "name": "Negotiation",
+      "description": "Lurena wants the burial identified without distressing families or disturbing the dead."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "An extra coffin appears in a grave and a burial register contains an erased correction.",
+      "narration": "Three damp mounds stand beneath a yew. Only two have markers.",
+      "guidance": "Lurena wants the burial identified without distressing families or disturbing the dead. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Rumors by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/037-covers.webp",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The erased ink shows faintly in the light.",
+      "guidance": "Compare tally (Cunning +1); question maker (Persuasive +0); read erased correction with angled light (Vigilant -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The coffin is an empty cenotaph for someone who died far away.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "Two families gather at the grave.",
+      "guidance": "Arrange witnessed identification and a marker; refer actual evidence of wrongdoing to authority. If Rumors reaches 3, resolve the pressure event once: Rumors delay the funeral; explain privately when proof emerges. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        },
+        {
+          "name": "Negotiation",
+          "description": "Lurena wants the burial identified without distressing families or disturbing the dead."
+        }
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "A new plaque rests against the soil.",
+      "guidance": "If successful, grant Brass Memorial Plaque (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The coffin is an empty cenotaph for someone who died far away.",
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The coffin is an empty cenotaph for someone who died far away.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Rumors",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Rumors Peaks",
+      "text": "Rumors delay the funeral; explain privately when proof emerges. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The coffin is an empty cenotaph for someone who died far away. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Lurena",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spade 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Gravedigger",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Gravedigger Expertise"
+      ],
+      "image": "assets/037-portraits.webp",
+      "data": {
+        "name": "Lurena",
+        "type": "monster",
+        "img": "assets/037-portraits.webp",
+        "prototypeToken": {
+          "name": "Lurena",
+          "texture": {
+            "src": "assets/037-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "gravedigger",
+            "resistance": "Challenging",
+            "background": "An extra coffin appears in a grave and a burial register contains an erased correction. The coffin is an empty cenotaph for someone who died far away.",
+            "personalGoal": "Lurena wants the burial identified without distressing families or disturbing the dead.",
+            "manner": "Non-hostile",
+            "tactics": "Lurena wants the burial identified without distressing families or disturbing the dead. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spade 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Spade",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Work Clothes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Burial Register",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the gravedigger.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Lantern",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the gravedigger.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Gravedigger Expertise",
+            "type": "ability",
+            "img": "assets/037-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Lurena reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Lurena reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Brass Memorial Plaque",
+      "text": "blank plaque for a respectful inscription; mundane homebrew, 2 thaler.",
+      "description": "blank plaque for a respectful inscription; mundane, no supernatural power.",
+      "image": "assets/037-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Brass Memorial Plaque",
+        "type": "equipment",
+        "img": "assets/037-rewards.webp",
+        "system": {
+          "description": "blank plaque for a respectful inscription; value 2 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Unmarked Third Grave — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Compare tally (Cunning +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: Two families gather at the grave. Advance Rumors by 1 only if the party delays or fails an attempt.",
+        "Alternative: Arrange witnessed identification and a marker; refer actual evidence of wrongdoing to authority. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Unmarked Third Grave — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "An extra coffin appears in a grave and a burial register contains an erased correction. The coffin is an empty cenotaph for someone who died far away.",
+      "generated": true,
+      "code": "EE-037-THE-UNMARKED-THIRD-GRAVE-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Arrange witnessed identification and a marker; refer actual evidence of wrongdoing to authority. Reward: Brass Memorial Plaque (2 thaler), if earned.",
+    "Failure or retreat: Rumors delay the funeral; explain privately when proof emerges. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-037-THE-UNMARKED-THIRD-GRAVE"
+}

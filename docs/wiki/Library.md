@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Library holds the encounter definitions you can select, preview, play and replay. The counters above the tabs filter the library by status. Search and region/habitat/challenge filters narrow the results.
+The Library holds the encounter definitions you can select, preview, play and replay. All encounters are shown by default, including active and completed ones. Click a counter to filter; click it again to clear the status filter. Search and region/habitat/challenge/provenance filters narrow the results. A count is not a second tracker.
 
 ![Library with selected bridge encounter and Start Encounter button](images/01-library.webp)
 
@@ -19,17 +19,19 @@ The Library holds the encounter definitions you can select, preview, play and re
 | Suspended | Unfinished runs that can be resumed |
 | Completed | Previous completed encounters |
 | Search | Searches title, classification and synopsis |
-| Three Filter Menus | Region, habitat and challenge, in that order |
+| Filter Menus | Region, habitat, challenge and provenance |
+| Abandoned | Shown when at least one abandoned encounter exists |
+| Import Packages | Select one or many individual encounter ZIPs; validate, confirm and import, skipping existing IDs |
 | Use Current Context | Sets region and habitat from the console's expedition context |
 | Roll Encounter | Randomly selects an eligible available encounter; it does not start it |
 | Import Encounter | Opens the Encounter Editor for importing a new definition |
 
 ## Worked Example — Choose the Bridge Encounter
 
-1. Choose **Available**.
+1. With no status filter, all entries are visible. Choose **Available** if you want only encounters ready to start.
 2. Enter **Promise** in Search, or choose **Ambria** from the first filter.
 3. Click **The Weight of a Promise** to open its preview.
-4. Expand **GM Guidance** to review the hidden premise.
+4. Expand **GM Background** to review the hidden premise, and **GM Guidance** for classifications.
 5. Click **The Weight of a Promise — GM Guide** to open the native journal.
 6. Select **Start Encounter** when you are ready.
 
@@ -42,3 +44,9 @@ The icons next to a title provide a quick scan; the expanded preview lists their
 ## If Another Encounter Is Active
 
 Starting another encounter prompts you to suspend the current one. Resume it later instead of creating a duplicate. To run a completed encounter again, choose its entry under Completed, expand it and use **Replay Encounter**. See [History](History.md).
+
+## Worked Example — An Active Encounter in the Library
+
+Start The Weight of a Promise, then select Library. It remains listed with **Active** at the right. Select Active in the counters to isolate it, then click Active again to show all encounters. Roll Encounter only selects Available entries and respects context/provenance/search filters.
+
+![All-status Library, with an active bridge encounter](images/11-library-status.webp)

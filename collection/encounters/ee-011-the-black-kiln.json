@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-011-the-black-kiln",
+  "title": "The Black Kiln",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Titans",
+  "habitat": "Mountain",
+  "type": "Hazards, Negotiation, Survival",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke.",
+  "background": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. Saledia wants her winter income kept intact and can help if shown the shelter's danger. GM-only truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Smoke at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/011-covers.webp",
+  "elements": [
+    {
+      "name": "Hazards",
+      "description": "Use the Smoke tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Negotiation",
+      "description": "Saledia wants her winter income kept intact and can help if shown the shelter's danger."
+    },
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke.",
+      "narration": "A low stone furnace coughs sparks into the blue evening. Someone cries from behind a shuttered door.",
+      "guidance": "Saledia wants her winter income kept intact and can help if shown the shelter's danger. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Smoke by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/011-covers.webp",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Smoke tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-011-THE-BLACK-KILN-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Smoke coils around the floorboards.",
+      "guidance": "Track smoke (Vigilant +1), find the cracked channel (Cunning +0), and persuade her to close one vent (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "elements": [],
+      "code": "EE-011-THE-BLACK-KILN-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The shelter shutter rattles.",
+      "guidance": "Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. If Smoke reaches 3, resolve the pressure event once: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Smoke tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Negotiation",
+          "description": "Saledia wants her winter income kept intact and can help if shown the shelter's danger."
+        },
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        }
+      ],
+      "code": "EE-011-THE-BLACK-KILN-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The kiln settles into a low glow.",
+      "guidance": "If successful, grant Charcoal Tongs (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "code": "EE-011-THE-BLACK-KILN-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Smoke",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-011-THE-BLACK-KILN-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Smoke Peaks",
+      "text": "Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-011-THE-BLACK-KILN-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-011-THE-BLACK-KILN-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Saledia",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Charcoal Burner",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Charcoal Burner Expertise"
+      ],
+      "image": "assets/011-portraits.webp",
+      "data": {
+        "name": "Saledia",
+        "type": "monster",
+        "img": "assets/011-portraits.webp",
+        "prototypeToken": {
+          "name": "Saledia",
+          "texture": {
+            "src": "assets/011-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "charcoal burner",
+            "resistance": "Challenging",
+            "background": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+            "personalGoal": "Saledia wants her winter income kept intact and can help if shown the shelter's danger.",
+            "manner": "Non-hostile",
+            "tactics": "Saledia wants her winter income kept intact and can help if shown the shelter's danger. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Axe",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Apron",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Kiln Hook",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the charcoal burner.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Water Flask",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the charcoal burner.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Charcoal Burner Expertise",
+            "type": "ability",
+            "img": "assets/011-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Saledia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Saledia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Charcoal Tongs",
+      "text": "sturdy steel tongs with a long handle; mundane homebrew, 3 thaler.",
+      "description": "sturdy steel tongs with a long handle; mundane, no supernatural power.",
+      "image": "assets/011-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Charcoal Tongs",
+        "type": "equipment",
+        "img": "assets/011-rewards.webp",
+        "system": {
+          "description": "sturdy steel tongs with a long handle; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-011-THE-BLACK-KILN-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Black Kiln — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Track smoke (Vigilant +1), find the cracked channel (Cunning +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The shelter shutter rattles. Advance Smoke by 1 only if the party delays or fails an attempt.",
+        "Alternative: Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-011-THE-BLACK-KILN-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Black Kiln — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "generated": true,
+      "code": "EE-011-THE-BLACK-KILN-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. Reward: Charcoal Tongs (3 thaler), if earned.",
+    "Failure or retreat: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-011-THE-BLACK-KILN"
+}

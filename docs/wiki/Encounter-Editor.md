@@ -18,7 +18,7 @@ The editor works with SEEF, the **Standard Extended Encounter Format**. It is a 
 4. Click **Validate & Preview**. Resolve errors; review warnings and preview.
 5. Select **Save Changes** to update the library definition. Running encounters preserve their original structural snapshot and tracked progress.
 
-For native actor/item changes, open the actual Foundry sheet and edit it normally. Export Package captures current native document data, whereas Export JSON writes the editor draft. Do not maintain the same sheet data in two places.
+For native actor/item changes, open the actual Foundry sheet and edit it normally. Export Package captures current native document data, whereas Export JSON captures the draft with current linked native documents. Do not maintain the same sheet data in two places.
 
 ## Worked Example — Duplicate and Modify
 
@@ -32,7 +32,7 @@ Each copy has a new encounter ID and independent native documents. Names remain 
 
 ## Import a New Encounter
 
-- **JSON:** choose a .json file or paste the definition. The schema accepts SEEF 1.0 and 1.1.
+- **JSON:** choose a .json file or paste the definition. The schema accepts SEEF 1.0, 1.1 and 1.2.
 - **ZIP:** select a portable encounter pack with encounter.json and flat assets/ image files. The importer checks file limits and validates the definition. Assets are uploaded only when the GM accepts the pack.
 - Select **Validate & Preview**, check errors/warnings, then **Accept & Add to Library**.
 
@@ -42,9 +42,13 @@ Do not run untrusted native data without reviewing it. The validator rejects exe
 
 | Button | Output |
 |---|---|
-| Export JSON | Encounter definition in the editor |
+| Export JSON | Encounter definition, including current linked native document data |
 | Export Package | ZIP including current native document data and referenced local artwork |
 | Copy Creation Template | Authoring brief for a GM or external AI |
 | Open Creation Kit | Links to specification, schema and sample definitions |
 
 Use a new, empty test world to verify a portable pack before sharing. The editor is currently a JSON-based tool; it is not yet a full form-based authoring environment.
+
+### Artwork and Collection Imports
+
+The individual ZIP contains `encounter.json` plus flat `assets/` images. An accept uploads the packed images to `worlds/<world-id>/encounter-console/<encounter-id>/` and rewrites references. Images remain after restart. Bare JSON with relative `assets/` references requires the matching ZIP; the application reports missing art instead of silently installing broken references. Existing `modules/`, `worlds/`, `systems/` and `icons/` paths are local to the target installation. Export Package collects local artwork; inspect custom journal HTML, scene thumbnails and manually linked references before sharing. Bulk import validates all selected ZIPs before confirmation, skips existing IDs and reports individual failures in GM chat.

@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-019-the-sheep-that-face-north",
+  "title": "The Sheep That Face North",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Grassland",
+  "type": "Exploration, Investigation, Survival",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture.",
+  "background": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture. Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial. GM-only truth: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Panic at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/019-covers.webp",
+  "elements": [
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture.",
+      "narration": "Every sheep faces north, motionless. Beyond them stand seven squat stones with frost gathered only on their northern faces.",
+      "guidance": "Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Panic by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/019-covers.webp",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The animals turn their ears toward the ridge.",
+      "guidance": "Observe wind direction (Vigilant +1), inspect the shallow burrows (Cunning +0), lead a single sheep onto a safe route (Persuasive +0 homebrew). Grant a concrete essential clue if the party investigates plausibly. GM truth: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "A gust shakes the distant roof.",
+      "guidance": "Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. If Panic reaches 3, resolve the pressure event once: A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        }
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The first sheep lowers its head to graze.",
+      "guidance": "If successful, grant Shepherd Flute (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Panic",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Panic Peaks",
+      "text": "A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Jorilo",
+      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Shepherd",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Shepherd Expertise"
+      ],
+      "image": "assets/019-portraits.webp",
+      "data": {
+        "name": "Jorilo",
+        "type": "monster",
+        "img": "assets/019-portraits.webp",
+        "prototypeToken": {
+          "name": "Jorilo",
+          "texture": {
+            "src": "assets/019-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "shepherd",
+            "resistance": "Ordinary",
+            "background": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+            "personalGoal": "Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial.",
+            "manner": "Non-hostile",
+            "tactics": "Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Wool Coat",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Herding Cord",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the shepherd.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Travel Rations",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the shepherd.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Shepherd Expertise",
+            "type": "ability",
+            "img": "assets/019-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Jorilo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Jorilo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Shepherd Flute",
+      "text": "wooden whistle used for basic herding calls; mundane homebrew, 1 thaler.",
+      "description": "wooden whistle used for basic herding calls; mundane, no supernatural power.",
+      "image": "assets/019-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Shepherd Flute",
+        "type": "equipment",
+        "img": "assets/019-rewards.webp",
+        "system": {
+          "description": "wooden whistle used for basic herding calls; value 1 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Sheep That Face North — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Observe wind direction (Vigilant +1), inspect the shallow burrows (Cunning +0), lead a single sheep onto a safe route (Persuasive +0 homebrew). Give the first clue without rolling, then let a PC act.",
+        "Pressure: A gust shakes the distant roof. Advance Panic by 1 only if the party delays or fails an attempt.",
+        "Alternative: Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Sheep That Face North — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "generated": true,
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. Reward: Shepherd Flute (1 thaler), if earned.",
+    "Failure or retreat: A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH"
+}

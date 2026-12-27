@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-015-the-spring-of-black-petals",
+  "title": "The Spring of Black Petals",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Dark Davokar",
+  "habitat": "Forest",
+  "type": "Corruption, Mystical, Combat",
+  "resistance": "Mighty",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool.",
+  "background": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool. The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. GM-only truth: The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Petals at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/015-covers.webp",
+  "elements": [
+    {
+      "name": "Corruption",
+      "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+    },
+    {
+      "name": "Mystical",
+      "description": "The strange effect is original homebrew; use the stated resolution."
+    },
+    {
+      "name": "Combat",
+      "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+      "potential": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool.",
+      "narration": "The spring lies still, its surface covered in black blossoms. One blossom rises as though a hand beneath it is reaching upward.",
+      "guidance": "The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Petals by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/015-covers.webp",
+      "elements": [
+        {
+          "name": "Corruption",
+          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+        }
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Petals gather against the rim of the cup.",
+      "guidance": "Locate uncontaminated inlet (Vigilant -2), examine the cup from shore (Cunning -1), withdraw all carried petals (Resolute +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "elements": [],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The flowers rise against the flow.",
+      "guidance": "Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. If Petals reaches 3, resolve the pressure event once: At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Corruption",
+          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+        },
+        {
+          "name": "Mystical",
+          "description": "The strange effect is original homebrew; use the stated resolution."
+        },
+        {
+          "name": "Combat",
+          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+          "potential": true
+        }
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Water slips into the stones.",
+      "guidance": "If successful, grant Black Petal Vial (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Petals",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Petals Peaks",
+      "text": "At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Petal Wraith",
+      "text": "Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Petal Lash 5 damage; Armor 2; PC Defense -4 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Manifestation",
+      "disposition": "Conditional Hostility",
+      "abilities": [
+        "Territorial Response",
+        "Corrupting Exposure"
+      ],
+      "image": "assets/015-portraits.webp",
+      "data": {
+        "name": "Petal Wraith",
+        "type": "monster",
+        "img": "assets/015-portraits.webp",
+        "prototypeToken": {
+          "name": "Petal Wraith",
+          "texture": {
+            "src": "assets/015-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 14,
+              "value": 14,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Original homebrew creature",
+            "occupation": "manifestation",
+            "resistance": "Mighty",
+            "background": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+            "personalGoal": "The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers.",
+            "manner": "Conditional Hostility",
+            "tactics": "The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. Normal player-facing Defense tests against attacks. Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Petal Lash 5 damage; Armor 2; PC Defense -4 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Petal Lash",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d10",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Pollen Veil",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Territorial Response",
+            "type": "trait",
+            "img": "assets/015-portraits.webp",
+            "system": {
+              "description": "Homebrew, passive. The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, passive. The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+                "action": "Passive"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Corrupting Exposure",
+            "type": "mysticalPower",
+            "img": "assets/015-portraits.webp",
+            "system": {
+              "description": "Homebrew, Active, one exposed target within 5 m, once per scene. At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, Active, one exposed target within 5 m, once per scene. At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+                "action": "Active"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Black Petal Vial",
+      "text": "a sealed dry specimen; do not ingest; mundane homebrew, 6 thaler.",
+      "description": "a sealed dry specimen; do not ingest; mundane, no supernatural power.",
+      "image": "assets/015-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Black Petal Vial",
+        "type": "equipment",
+        "img": "assets/015-rewards.webp",
+        "system": {
+          "description": "a sealed dry specimen; do not ingest; value 6 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Spring of Black Petals — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Locate uncontaminated inlet (Vigilant -2), examine the cup from shore (Cunning -1), withdraw all carried petals (Resolute +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The flowers rise against the flow. Advance Petals by 1 only if the party delays or fails an attempt.",
+        "Alternative: Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Spring of Black Petals — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "generated": true,
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. Reward: Black Petal Vial (6 thaler), if earned.",
+    "Failure or retreat: At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-015-THE-SPRING-OF-BLACK-PETALS"
+}

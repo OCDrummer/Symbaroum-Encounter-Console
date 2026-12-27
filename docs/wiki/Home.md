@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console — GM Handbook
 
-**Foundry VTT v13 • Symbaroum 1e • Version 0.2.3**
+**Foundry VTT v13 • Symbaroum 1e • Version 0.2.4**
 
 Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.
 
@@ -10,6 +10,7 @@ Run extended, multi-phase encounters without leaving Foundry. The console keeps 
 
 | I Want To… | Open |
 |---|---|
+| Import the 40 new encounters or browse the 43-entry collection | [Encounter Collection](Encounter-Collection.md) |
 | Install, update or repair existing sample encounters | [Getting Started](Installation.md) |
 | Find an encounter or choose one randomly | [Library](Library.md) |
 | Run the current phase and move through the story | [Active Encounter](Active-Encounter.md) |
@@ -35,7 +36,7 @@ Run extended, multi-phase encounters without leaving Foundry. The console keeps 
 
 *Example: a selected encounter shows its synopsis, classifications, native GM guide and Start Encounter control.*
 
-## Three Included Encounters
+## Three Core Samples and the Separate Collection
 
 | Encounter | Focus | Challenge |
 |---|---|---|
@@ -43,7 +44,7 @@ Run extended, multi-phase encounters without leaving Foundry. The console keeps 
 | The Last Caravan of Winter | Negotiation, survival and environmental hazards | Ordinary |
 | The Forest That Holds Its Breath | Exploration, corruption and potential combat | Strong |
 
-Use these as examples, duplicate them as templates, or run them as homebrew encounters. All original sample content and art are labeled AI-assisted; no live AI service is required.
+The [43-entry collection](Encounter-Collection.md) contains these three improved samples and 40 additional independently importable packs. Install only the encounters you need. Use the core samples as examples, duplicate them as templates, or run them as homebrew encounters. All original sample content and art are labeled AI-assisted; no live AI service is required.
 
 ## About These Illustrations
 

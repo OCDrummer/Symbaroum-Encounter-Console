@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-032-the-barge-of-reed-names",
+  "title": "The Barge of Reed Names",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Wild Davokar",
+  "habitat": "Wetland",
+  "type": "Exploration, Investigation, Stealth",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter.",
+  "background": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter. Edrano wants the barge back without revealing the shelter to traders. GM-only truth: The barge broke free in flood; the ownership code is practical, not magic.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Visibility at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/032-covers.webp",
+  "elements": [
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Stealth",
+      "description": "Avoid notice or disruption by using the indicated routes."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter.",
+      "narration": "A barge floats from fog. Its mats are tied with knots like little fingers gripping the reed.",
+      "guidance": "Edrano wants the barge back without revealing the shelter to traders. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Visibility by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/032-covers.webp",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The barge turns slowly toward the reeds.",
+      "guidance": "Inspect mooring rope (Vigilant +1); read knots with Edrano (Cunning +0); find quiet landing (Discreet -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The barge broke free in flood; the ownership code is practical, not magic.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Stealth",
+          "description": "Avoid notice or disruption by using the indicated routes."
+        }
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "A distant oar splashes.",
+      "guidance": "Return barge by a concealed channel, or unload marked mat and send the rest to the public landing. If Visibility reaches 3, resolve the pressure event once: The shelter becomes known; Edrano asks for help moving the family. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Stealth",
+          "description": "Avoid notice or disruption by using the indicated routes."
+        }
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The knots disappear beneath a dry mat.",
+      "guidance": "If successful, grant Reed Mat (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The barge broke free in flood; the ownership code is practical, not magic.",
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The barge broke free in flood; the ownership code is practical, not magic.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Visibility",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Visibility Peaks",
+      "text": "The shelter becomes known; Edrano asks for help moving the family. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The barge broke free in flood; the ownership code is practical, not magic. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Edrano",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Sickle 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Reed Cutter",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Reed Cutter Expertise"
+      ],
+      "image": "assets/032-portraits.webp",
+      "data": {
+        "name": "Edrano",
+        "type": "monster",
+        "img": "assets/032-portraits.webp",
+        "prototypeToken": {
+          "name": "Edrano",
+          "texture": {
+            "src": "assets/032-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "reed cutter",
+            "resistance": "Challenging",
+            "background": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter. The barge broke free in flood; the ownership code is practical, not magic.",
+            "personalGoal": "Edrano wants the barge back without revealing the shelter to traders.",
+            "manner": "Non-hostile",
+            "tactics": "Edrano wants the barge back without revealing the shelter to traders. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Sickle 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Sickle",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Work Clothes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Reed Cord",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the reed cutter.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Mooring Rope",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the reed cutter.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Reed Cutter Expertise",
+            "type": "ability",
+            "img": "assets/032-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Edrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Edrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Reed Mat",
+      "text": "finely woven dry sleeping mat; mundane homebrew, 2 thaler.",
+      "description": "finely woven dry sleeping mat; mundane, no supernatural power.",
+      "image": "assets/032-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Reed Mat",
+        "type": "equipment",
+        "img": "assets/032-rewards.webp",
+        "system": {
+          "description": "finely woven dry sleeping mat; value 2 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Barge of Reed Names — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Inspect mooring rope (Vigilant +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: A distant oar splashes. Advance Visibility by 1 only if the party delays or fails an attempt.",
+        "Alternative: Return barge by a concealed channel, or unload marked mat and send the rest to the public landing. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Barge of Reed Names — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter. The barge broke free in flood; the ownership code is practical, not magic.",
+      "generated": true,
+      "code": "EE-032-THE-BARGE-OF-REED-NAMES-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Return barge by a concealed channel, or unload marked mat and send the rest to the public landing. Reward: Reed Mat (2 thaler), if earned.",
+    "Failure or retreat: The shelter becomes known; Edrano asks for help moving the family. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-032-THE-BARGE-OF-REED-NAMES"
+}

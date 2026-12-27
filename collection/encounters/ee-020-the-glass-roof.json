@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-020-the-glass-roof",
+  "title": "The Glass Roof",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Underworld",
+  "habitat": "Cavern",
+  "type": "Exploration, Hazards, Combat",
+  "resistance": "Strong",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark.",
+  "background": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. GM-only truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Resonance at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/020-covers.webp",
+  "elements": [
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    },
+    {
+      "name": "Hazards",
+      "description": "Use the Resonance tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Combat",
+      "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+      "potential": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark.",
+      "narration": "Your torch divides into a hundred tiny flames overhead. A scratching noise travels around the chamber without a clear source.",
+      "guidance": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Resonance by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/020-covers.webp",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A pebble rings across the chamber.",
+      "guidance": "Test echo zones with pebbles (Vigilant -1), identify the weak roof (Cunning +0), move beneath solid supports (Discreet -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "Crystals tremble overhead.",
+      "guidance": "Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. If Resonance reaches 3, resolve the pressure event once: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Hazards",
+          "description": "Use the Resonance tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Combat",
+          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+          "potential": true
+        }
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The echoes fade behind you.",
+      "guidance": "If successful, grant Quartz Sliver (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Resonance",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-020-THE-GLASS-ROOF-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Resonance Peaks",
+      "text": "A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Prism Skitter",
+      "text": "Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Crystal Fangs 4 damage; Armor 3; PC Defense -3 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Cave Predator",
+      "disposition": "Conditional Hostility",
+      "abilities": [
+        "Territorial Response"
+      ],
+      "image": "assets/020-portraits.webp",
+      "data": {
+        "name": "Prism Skitter",
+        "type": "monster",
+        "img": "assets/020-portraits.webp",
+        "prototypeToken": {
+          "name": "Prism Skitter",
+          "texture": {
+            "src": "assets/020-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 13,
+              "value": 13,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Original homebrew creature",
+            "occupation": "cave predator",
+            "resistance": "Strong",
+            "background": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+            "personalGoal": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise.",
+            "manner": "Conditional Hostility",
+            "tactics": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Normal player-facing Defense tests against attacks. Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Crystal Fangs 4 damage; Armor 3; PC Defense -3 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Crystal Fangs",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Quartz Scales",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d6",
+              "state": "active",
+              "description": "NPC fixed protection 3. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Territorial Response",
+            "type": "trait",
+            "img": "assets/020-portraits.webp",
+            "system": {
+              "description": "Homebrew, passive. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, passive. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+                "action": "Passive"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Quartz Sliver",
+      "text": "glittering crystal suitable for jewelcraft; mundane homebrew, 5 thaler.",
+      "description": "glittering crystal suitable for jewelcraft; mundane, no supernatural power.",
+      "image": "assets/020-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Quartz Sliver",
+        "type": "equipment",
+        "img": "assets/020-rewards.webp",
+        "system": {
+          "description": "glittering crystal suitable for jewelcraft; value 5 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-020-THE-GLASS-ROOF-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Glass Roof — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Test echo zones with pebbles (Vigilant -1), identify the weak roof (Cunning +0), move beneath solid supports (Discreet -1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: Crystals tremble overhead. Advance Resonance by 1 only if the party delays or fails an attempt.",
+        "Alternative: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-020-THE-GLASS-ROOF-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Glass Roof — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "generated": true,
+      "code": "EE-020-THE-GLASS-ROOF-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Reward: Quartz Sliver (5 thaler), if earned.",
+    "Failure or retreat: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-020-THE-GLASS-ROOF"
+}

@@ -1,0 +1,626 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-003-caravan",
+  "title": "The Last Caravan of Winter",
+  "version": "1.2.0",
+  "author": "OCDrummer / AI-assisted draft",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Mountain",
+  "type": "Social / survival",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review homebrew mechanics and native documents before play.",
+  "synopsis": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save.",
+  "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
+  "phases": [
+    {
+      "id": "meet",
+      "name": "Approach",
+      "summary": "Discover the stranded caravan.",
+      "narration": "Snow whips around the abandoned wagons. Two figures argue beside a dying fire.",
+      "guidance": "Introduce Varda and Rhen. The storm grows worse in one hour.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Use dialogue and persuasion to find an alternative.",
+          "potential": false
+        },
+        {
+          "name": "Survival",
+          "description": "Protect people and dwindling resources.",
+          "potential": false
+        }
+      ],
+      "code": "EE-003-CARAVAN-PHASES-MEET"
+    },
+    {
+      "id": "negotiate",
+      "name": "Negotiation",
+      "summary": "Find a workable agreement.",
+      "narration": "A merchant clutches her ledger. The guide points to the distant silhouette of a stone shelter.",
+      "guidance": "Persuasive opposed by Varda's Resolute 13 (-3) or Rhen's 11 (-1). Successful tests gain trust; roleplaying can substitute. Supplies can be shared or cargo sacrificed.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Use dialogue and persuasion to find an alternative.",
+          "potential": false
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Choices have enduring consequences.",
+          "potential": false
+        }
+      ],
+      "code": "EE-003-CARAVAN-PHASES-NEGOTIATE"
+    },
+    {
+      "id": "cross",
+      "name": "Crossing",
+      "summary": "Lead the teamsters toward shelter.",
+      "narration": "The wind rises; the trail vanishes in drifting snow.",
+      "guidance": "Quick +0 to cross safely; failure costs 1D4 Toughness before armor or abandon equipment to avoid it. A successful Strong test clears debris.",
+      "elements": [
+        {
+          "name": "Survival",
+          "description": "Protect people and dwindling resources.",
+          "potential": false
+        },
+        {
+          "name": "Hazards",
+          "description": "Manage environmental danger.",
+          "potential": false
+        }
+      ],
+      "code": "EE-003-CARAVAN-PHASES-CROSS"
+    },
+    {
+      "id": "end",
+      "name": "Resolution",
+      "summary": "Secure refuge and settle the dispute.",
+      "narration": "The shelter's stone walls hold against the storm. For the first time, the caravan falls quiet.",
+      "guidance": "If trust and path are secured, all survive. If delayed, supplies diminish. Reward fair solutions with contacts.",
+      "elements": [
+        {
+          "name": "Survival",
+          "description": "Protect people and dwindling resources.",
+          "potential": false
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Choices have enduring consequences.",
+          "potential": false
+        }
+      ],
+      "code": "EE-003-CARAVAN-PHASES-END"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "agreement",
+      "label": "Reach an agreement",
+      "phases": [
+        "negotiate"
+      ],
+      "code": "EE-003-CARAVAN-OBJECTIVES-AGREEMENT"
+    },
+    {
+      "id": "path",
+      "label": "Clear route to shelter",
+      "phases": [
+        "cross"
+      ],
+      "code": "EE-003-CARAVAN-OBJECTIVES-PATH"
+    },
+    {
+      "id": "safe",
+      "label": "Bring survivors to shelter",
+      "phases": [
+        "end"
+      ],
+      "code": "EE-003-CARAVAN-OBJECTIVES-SAFE"
+    }
+  ],
+  "events": [
+    {
+      "id": "storm",
+      "title": "Storm Deepens",
+      "text": "Visibility worsens; apply Quick -2 to crossing tests.",
+      "trigger": {
+        "kind": "minutes",
+        "value": 60
+      },
+      "code": "EE-003-CARAVAN-EVENTS-STORM"
+    }
+  ],
+  "actors": [
+    {
+      "id": "varda",
+      "name": "Varda",
+      "text": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
+      "phases": [
+        "meet",
+        "negotiate"
+      ],
+      "image": "modules/symbaroum-encounter-console/assets/varda.webp",
+      "disposition": "Negotiable",
+      "description": "Negotiable; Trade Appraisal",
+      "abilities": [
+        "Trade Appraisal"
+      ],
+      "aliases": [],
+      "data": {
+        "name": "Varda",
+        "type": "monster",
+        "img": "modules/symbaroum-encounter-console/assets/varda.webp",
+        "prototypeToken": {
+          "name": "Varda",
+          "texture": {
+            "src": "modules/symbaroum-encounter-console/assets/varda-token.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 15,
+              "total": 15,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 4
+            },
+            "corruption": {
+              "max": 13,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 7
+            }
+          },
+          "bio": {
+            "background": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
+            "tactics": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
+            "manner": "Negotiable",
+            "resistance": "Ordinary",
+            "occupation": "Varda",
+            "personalGoal": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path."
+          },
+          "defense": {
+            "attribute": "quick"
+          }
+        },
+        "items": [
+          {
+            "name": "Knife",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Encounter Armor",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d2",
+              "state": "active",
+              "description": "Homebrew fixed protection 1; check the GM Guide."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Trade Ledger",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Records prices, cargo and payments.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Coin Purse",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary trade change, not an additional reward.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Trade Appraisal",
+            "type": "ability",
+            "img": "modules/symbaroum-encounter-console/assets/varda.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. Identify ordinary trade goods by examining them; does not set artifact value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. Identify ordinary trade goods by examining them; does not set artifact value.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-003-CARAVAN-ACTORS-VARDA"
+    },
+    {
+      "id": "rhen",
+      "name": "Rhen",
+      "text": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
+      "phases": [
+        "meet",
+        "negotiate",
+        "cross"
+      ],
+      "image": "modules/symbaroum-encounter-console/assets/rhen.webp",
+      "disposition": "Negotiable",
+      "description": "Negotiable; Snow Route",
+      "abilities": [
+        "Snow Route"
+      ],
+      "aliases": [],
+      "data": {
+        "name": "Rhen",
+        "type": "monster",
+        "img": "modules/symbaroum-encounter-console/assets/rhen.webp",
+        "prototypeToken": {
+          "name": "Rhen",
+          "texture": {
+            "src": "modules/symbaroum-encounter-console/assets/rhen-token.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 13,
+              "value": 13,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "bio": {
+            "background": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
+            "tactics": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
+            "manner": "Negotiable",
+            "resistance": "Ordinary",
+            "occupation": "Rhen",
+            "personalGoal": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path."
+          },
+          "defense": {
+            "attribute": "quick"
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Encounter Armor",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "Homebrew fixed protection 2; check the GM Guide."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Travel Rope",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "20 meters of hemp rope.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Winter Blanket",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary protection from cold.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Trail Map",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Marks the shepherd shelter and pass.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Snow Route",
+            "type": "ability",
+            "img": "modules/symbaroum-encounter-console/assets/rhen.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. Identify the safest visible snow route; one PC following the route gains +1 to the next relevant Vigilant test.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. Identify the safest visible snow route; one PC following the route gains +1 to the next relevant Vigilant test.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-06"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-003-CARAVAN-ACTORS-RHEN"
+    }
+  ],
+  "items": [
+    {
+      "id": "seal",
+      "name": "Caravan seal",
+      "text": "Homebrew curiosity; provides introduction to Varda's contacts, no mechanical bonus.",
+      "phases": [
+        "end"
+      ],
+      "image": "modules/symbaroum-encounter-console/assets/seal.webp",
+      "description": "Homebrew curiosity",
+      "data": {
+        "name": "Caravan seal",
+        "type": "equipment",
+        "img": "modules/symbaroum-encounter-console/assets/seal.webp",
+        "system": {
+          "description": "Homebrew curiosity; provides introduction to Varda's contacts, no mechanical bonus.",
+          "reference": "Original Homebrew"
+        }
+      },
+      "code": "EE-003-CARAVAN-ITEMS-SEAL"
+    }
+  ],
+  "tables": [
+    {
+      "id": "weather",
+      "name": "Mountain Complications",
+      "entries": [
+        "Broken sled",
+        "Wind extinguishes fire",
+        "Fresh tracks",
+        "Loose stone",
+        "Clear skies briefly",
+        "Hidden dry shelter"
+      ],
+      "phases": [
+        "cross"
+      ],
+      "description": "Complications as the caravan crosses the pass.",
+      "rollWhen": "When the group attempts the hazardous crossing.",
+      "frequency": "Once per relevant attempt, at GM discretion.",
+      "code": "EE-003-CARAVAN-TABLES-WEATHER"
+    }
+  ],
+  "counters": [],
+  "resolutions": [
+    "All rescued; rivals reconcile",
+    "Partial rescue; debt or resentment remains",
+    "Party withdraws"
+  ],
+  "journals": [
+    {
+      "id": "gm",
+      "name": "The Last Caravan of Winter — GM Guide",
+      "text": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.\n\nApproach: Introduce Varda and Rhen. The storm grows worse in one hour.\nRead aloud: Snow whips around the abandoned wagons. Two figures argue beside a dying fire.\n\nNegotiation: Persuasive opposed by Varda's Resolute 13 (-3) or Rhen's 11 (-1). Successful tests gain trust; roleplaying can substitute. Supplies can be shared or cargo sacrificed.\nRead aloud: A merchant clutches her ledger. The guide points to the distant silhouette of a stone shelter.\n\nCrossing: Quick +0 to cross safely; failure costs 1D4 Toughness before armor or abandon equipment to avoid it. A successful Strong test clears debris.\nRead aloud: The wind rises; the trail vanishes in drifting snow.\n\nResolution: If trust and path are secured, all survive. If delayed, supplies diminish. Reward fair solutions with contacts.\nRead aloud: The shelter's stone walls hold against the storm. For the first time, the caravan falls quiet.\n\nOutcomes:\nAll rescued; rivals reconcile\nPartial rescue; debt or resentment remains\nParty withdraws",
+      "description": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save.",
+      "generated": true,
+      "code": "EE-003-CARAVAN-JOURNALS-GM"
+    }
+  ],
+  "scenes": [],
+  "sources": [
+    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+  ],
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Use dialogue and persuasion to find an alternative.",
+      "potential": false
+    },
+    {
+      "name": "Survival",
+      "description": "Protect people and dwindling resources.",
+      "potential": false
+    },
+    {
+      "name": "Hazards",
+      "description": "Manage environmental danger.",
+      "potential": false
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Choices have enduring consequences.",
+      "potential": false
+    }
+  ],
+  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.",
+  "code": "EE-003-CARAVAN",
+  "image": "modules/symbaroum-encounter-console/assets/caravan-cover.webp"
+}

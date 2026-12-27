@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-009-the-bells-without-tongues",
+  "title": "The Bells Without Tongues",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Underworld",
+  "habitat": "Cavern",
+  "type": "Puzzles, Mystical, Exploration",
+  "resistance": "Strong",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch.",
+  "background": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. GM-only truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Air at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/009-covers.webp",
+  "elements": [
+    {
+      "name": "Puzzles",
+      "description": "Use the physical clues; a failed attempt advances pressure."
+    },
+    {
+      "name": "Mystical",
+      "description": "The strange effect is original homebrew; use the stated resolution."
+    },
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch.",
+      "narration": "The chamber is silent until you exhale. A clay bell shivers and dust falls from the vaulted ceiling.",
+      "guidance": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Air by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/009-covers.webp",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        }
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Dust trails toward a hollow in the wall.",
+      "guidance": "Observe dust paths (Vigilant +0), test the shafts with thread (Cunning -1), then arrange bells from weakest current to strongest. Grant a concrete essential clue if the party investigates plausibly. GM truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The clay lips tremble in the moving air.",
+      "guidance": "Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. If Air reaches 3, resolve the pressure event once: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        },
+        {
+          "name": "Mystical",
+          "description": "The strange effect is original homebrew; use the stated resolution."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The stone door exhales.",
+      "guidance": "If successful, grant Hollow Clay Bell (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Air",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Air Peaks",
+      "text": "A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Ulmo",
+      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Blind Keeper",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Blind Keeper Expertise"
+      ],
+      "image": "assets/009-portraits.webp",
+      "data": {
+        "name": "Ulmo",
+        "type": "monster",
+        "img": "assets/009-portraits.webp",
+        "prototypeToken": {
+          "name": "Ulmo",
+          "texture": {
+            "src": "assets/009-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 13,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 7
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "blind keeper",
+            "resistance": "Strong",
+            "background": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+            "personalGoal": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open.",
+            "manner": "Non-hostile",
+            "tactics": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Wool Robes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Airflow Thread",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the blind keeper.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Clay Bell",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the blind keeper.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Blind Keeper Expertise",
+            "type": "ability",
+            "img": "assets/009-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Ulmo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Ulmo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Hollow Clay Bell",
+      "text": "a clay bell with an unusual resonant lip; mundane homebrew, 4 thaler.",
+      "description": "a clay bell with an unusual resonant lip; mundane, no supernatural power.",
+      "image": "assets/009-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Hollow Clay Bell",
+        "type": "equipment",
+        "img": "assets/009-rewards.webp",
+        "system": {
+          "description": "a clay bell with an unusual resonant lip; value 4 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Bells Without Tongues — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Observe dust paths (Vigilant +0), test the shafts with thread (Cunning -1), then arrange bells from weakest current to strongest. Give the first clue without rolling, then let a PC act.",
+        "Pressure: The clay lips tremble in the moving air. Advance Air by 1 only if the party delays or fails an attempt.",
+        "Alternative: Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Bells Without Tongues — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "generated": true,
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. Reward: Hollow Clay Bell (4 thaler), if earned.",
+    "Failure or retreat: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-009-THE-BELLS-WITHOUT-TONGUES"
+}

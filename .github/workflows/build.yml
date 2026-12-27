@@ -12,11 +12,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Build optional encounter collection
+        run: |
+          if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
+          bash tools/extract-art.sh
+          python tools/build-collection.py
       - run: npm test
       - run: |
           for f in scripts/*.mjs; do node --check "$f"; done
           python -m pip install jsonschema
-          python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("encounters").glob("*.json")]'
+          python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("collection/encounters").glob("*.json")]'
       - run: zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters assets docs README.md
       - uses: actions/upload-artifact@v4
         with:

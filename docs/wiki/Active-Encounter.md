@@ -71,3 +71,9 @@ Collapse the phase content and expand **Overall Encounter** to find the encounte
 - **Abandon Encounter:** End the run without completing it.
 
 See [History](History.md) for the effect of each action.
+
+## Compact GM Background and Guidance
+
+The GM Background and GM Guidance sections are separate collapsible blocks. Actor names are links within sentences, not separate rows. Classifications use consistent Title Case such as Potential Combat.
+
+![Compact GM Background and GM Guidance](images/12-compact-background.webp)

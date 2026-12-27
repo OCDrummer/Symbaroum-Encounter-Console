@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-012-the-lanterns-under-reedwater",
+  "title": "The Lanterns Under Reedwater",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Wild Davokar",
+  "habitat": "Wetland",
+  "type": "Investigation, Mystical, Exploration",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them.",
+  "background": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them. Mirela fears the lights will guide people into sinkholes; she knows safe reed channels. GM-only truth: The lights are harmless echoes until someone willingly follows them off the safe channel.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Drift at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/012-covers.webp",
+  "elements": [
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Mystical",
+      "description": "The strange effect is original homebrew; use the stated resolution."
+    },
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them.",
+      "narration": "Amber lights wander through tall reeds. One pauses directly beneath a ripple, then rises with no sound at all.",
+      "guidance": "Mirela fears the lights will guide people into sinkholes; she knows safe reed channels. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Drift by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/012-covers.webp",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A light circles a broken post.",
+      "guidance": "Trace the lights against posts (Vigilant -1), map the boat route (Cunning +0), and recall the direction of the current (Vigilant +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "Reeds bow toward deeper water.",
+      "guidance": "Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. If Drift reaches 3, resolve the pressure event once: A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Mystical",
+          "description": "The strange effect is original homebrew; use the stated resolution."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The boat noses toward solid ground.",
+      "guidance": "If successful, grant Amber Lantern Glass (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Drift",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Drift Peaks",
+      "text": "A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The lights are harmless echoes until someone willingly follows them off the safe channel. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Mirela",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Marsh Herbalist",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Marsh Herbalist Expertise"
+      ],
+      "image": "assets/012-portraits.webp",
+      "data": {
+        "name": "Mirela",
+        "type": "monster",
+        "img": "assets/012-portraits.webp",
+        "prototypeToken": {
+          "name": "Mirela",
+          "texture": {
+            "src": "assets/012-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "marsh herbalist",
+            "resistance": "Challenging",
+            "background": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them. The lights are harmless echoes until someone willingly follows them off the safe channel.",
+            "personalGoal": "Mirela fears the lights will guide people into sinkholes; she knows safe reed channels.",
+            "manner": "Non-hostile",
+            "tactics": "Mirela fears the lights will guide people into sinkholes; she knows safe reed channels. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Knife",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d4",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Travel Coat",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Herb Pouch",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the marsh herbalist.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Reed Pole",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the marsh herbalist.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Marsh Herbalist Expertise",
+            "type": "ability",
+            "img": "assets/012-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Mirela reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Mirela reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Amber Lantern Glass",
+      "text": "a light-filtering amber lens, mundane; mundane homebrew, 3 thaler.",
+      "description": "a light-filtering amber lens, mundane; mundane, no supernatural power.",
+      "image": "assets/012-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Amber Lantern Glass",
+        "type": "equipment",
+        "img": "assets/012-rewards.webp",
+        "system": {
+          "description": "a light-filtering amber lens, mundane; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Lanterns Under Reedwater — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Trace the lights against posts (Vigilant -1), map the boat route (Cunning +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: Reeds bow toward deeper water. Advance Drift by 1 only if the party delays or fails an attempt.",
+        "Alternative: Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Lanterns Under Reedwater — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them. The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "generated": true,
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. Reward: Amber Lantern Glass (3 thaler), if earned.",
+    "Failure or retreat: A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER"
+}

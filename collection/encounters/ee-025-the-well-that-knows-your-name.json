@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-025-the-well-that-knows-your-name",
+  "title": "The Well That Knows Your Name",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Ruined Farm",
+  "type": "Investigation, Moral Dilemma, Mystical",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter.",
+  "background": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. Pelario wants to descend but will stop if the party proves his child never came to the farm. GM-only truth: The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Echoes at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/025-covers.webp",
+  "elements": [
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    },
+    {
+      "name": "Mystical",
+      "description": "The strange effect is original homebrew; use the stated resolution."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter.",
+      "narration": "A chain moves in a blackened well. A whispered name rises from the opening, then the chain becomes still.",
+      "guidance": "Pelario wants to descend but will stop if the party proves his child never came to the farm. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Echoes by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/025-covers.webp",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The pump chain jerks once.",
+      "guidance": "Search outside tracks (Vigilant +0); compare names to scorched records (Cunning +0); lower a lantern on a chain (Quick +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The whisper repeats from below.",
+      "guidance": "Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. If Echoes reaches 3, resolve the pressure event once: Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        },
+        {
+          "name": "Mystical",
+          "description": "The strange effect is original homebrew; use the stated resolution."
+        }
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "A narrow trail leads beyond the farm.",
+      "guidance": "If successful, grant Well Key (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Echoes",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Echoes Peaks",
+      "text": "Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The girl escaped toward a settlement. The well cannot reveal any person's true secrets. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Pelario",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Farmer",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Farmer Expertise"
+      ],
+      "image": "assets/025-portraits.webp",
+      "data": {
+        "name": "Pelario",
+        "type": "monster",
+        "img": "assets/025-portraits.webp",
+        "prototypeToken": {
+          "name": "Pelario",
+          "texture": {
+            "src": "assets/025-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "farmer",
+            "resistance": "Challenging",
+            "background": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+            "personalGoal": "Pelario wants to descend but will stop if the party proves his child never came to the farm.",
+            "manner": "Non-hostile",
+            "tactics": "Pelario wants to descend but will stop if the party proves his child never came to the farm. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Knife",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d4",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Work Clothes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Well Rope",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the farmer.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Lamp",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the farmer.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Farmer Expertise",
+            "type": "ability",
+            "img": "assets/025-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Pelario reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Pelario reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Well Key",
+      "text": "bronze key to the old pump hatch; mundane homebrew, 3 thaler.",
+      "description": "bronze key to the old pump hatch; mundane, no supernatural power.",
+      "image": "assets/025-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Well Key",
+        "type": "equipment",
+        "img": "assets/025-rewards.webp",
+        "system": {
+          "description": "bronze key to the old pump hatch; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Well That Knows Your Name — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Search outside tracks (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The whisper repeats from below. Advance Echoes by 1 only if the party delays or fails an attempt.",
+        "Alternative: Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Well That Knows Your Name — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "generated": true,
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. Reward: Well Key (3 thaler), if earned.",
+    "Failure or retreat: Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME"
+}

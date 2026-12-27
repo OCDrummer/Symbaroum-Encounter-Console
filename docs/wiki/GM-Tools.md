@@ -16,7 +16,7 @@ This tab controls Encounter Console preferences and maintenance. Adventure Conso
 | Adventure Console Integration | Enable separate context, roster and time synchronization requests |
 | Party Management | Select PC actors with player ownership from the world |
 | Encounter Duplication | Keep original names, append encounter name or append Copy suffix |
-| Reset and Maintenance | Install / Repair Content, Validate Library and reset encounter eligibility |
+| Reset and Maintenance | Install / Repair Content, Validate Library and reset selected encounter eligibility |
 | Help and Documentation | Open Creation Kit or install/open the user manual |
 
 ## First-Time Setup
@@ -34,7 +34,7 @@ This tab controls Encounter Console preferences and maintenance. Adventure Conso
 4. Open the Actors, Items, Journals and Roll Tables directories. Check **Symbaroum Encounter Console → The Weight of a Promise**.
 5. Open Edrena and the Creditor. Inspect their artwork and sheets before play.
 
-**Version 0.2.3 correction:** the installer now accepts the object-shaped documentTypes registry used by Foundry v13 as well as array-shaped registries. The earlier "includes is not a function" warning prevented native sample creation. Updating and running repair should retry missing documents without overwriting existing customizations.
+**Version 0.2.3 correction (retained):** the installer now accepts the object-shaped documentTypes registry used by Foundry v13 as well as array-shaped registries. The earlier "includes is not a function" warning prevented native sample creation. Updating and running repair should retry missing documents without overwriting existing customizations.
 
 ## Duplicate Naming Options
 
@@ -43,3 +43,7 @@ Keep original names is recommended; separate encounter folders and UUIDs disting
 ## Synchronization
 
 The optional settings request integration through the public API. They do not establish a connection by themselves. See [Integration](Integration.md) for current supported hooks and restrictions.
+
+## Upgrade to 0.2.4
+
+The primary GM moves the existing Private State journal into the root Encounter Console journal folder without changing permissions or flags. Sample upgrades add missing embedded inventory/abilities by name and type; existing custom items and run progress are retained. Open the native sheet to inspect newly added content. The Echo of Debt placeholder is upgraded only if its original text remains unchanged. Repair is explicit after the initial upgrade; routine startup no longer reinstalls known content. Select an encounter from the reset menu rather than scrolling dozens of individual reset buttons.

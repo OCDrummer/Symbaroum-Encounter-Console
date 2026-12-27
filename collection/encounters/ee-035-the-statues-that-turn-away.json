@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-035-the-statues-that-turn-away",
+  "title": "The Statues That Turn Away",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Wild Davokar",
+  "habitat": "Ruin",
+  "type": "Puzzles, Mystical, Combat",
+  "resistance": "Strong",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "Three statues turn when their plinths receive weight; the last turn reveals an exit.",
+  "background": "Three statues turn when their plinths receive weight; the last turn reveals an exit. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. GM-only truth: The turning mechanism commemorates a procession, not a verbal riddle.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Misalignment at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/035-covers.webp",
+  "elements": [
+    {
+      "name": "Puzzles",
+      "description": "Use the physical clues; a failed attempt advances pressure."
+    },
+    {
+      "name": "Mystical",
+      "description": "The strange effect is original homebrew; use the stated resolution."
+    },
+    {
+      "name": "Combat",
+      "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+      "potential": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "Three statues turn when their plinths receive weight; the last turn reveals an exit.",
+      "narration": "Stone faces gaze into weeds except for one, which looks directly over your shoulder.",
+      "guidance": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Misalignment by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/035-covers.webp",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        }
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A plinth rotates a finger’s breadth.",
+      "guidance": "Compare wear (Vigilant +0); find missing counterweight (Cunning -1); place it on lightest plinth. Grant a concrete essential clue if the party investigates plausibly. GM truth: The turning mechanism commemorates a procession, not a verbal riddle.",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        }
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The guardian shakes moss from its head.",
+      "guidance": "Align faces away from exit and pass; if guardian rises, retreat and restore weight. If Misalignment reaches 3, resolve the pressure event once: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        },
+        {
+          "name": "Mystical",
+          "description": "The strange effect is original homebrew; use the stated resolution."
+        },
+        {
+          "name": "Combat",
+          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+          "potential": true
+        }
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "A passage appears between the statues.",
+      "guidance": "If successful, grant Moss Figurine (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The turning mechanism commemorates a procession, not a verbal riddle.",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The turning mechanism commemorates a procession, not a verbal riddle.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Misalignment",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Misalignment Peaks",
+      "text": "One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The turning mechanism commemorates a procession, not a verbal riddle. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Mosswatch",
+      "text": "Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Stone Fist 5 damage; Armor 4; PC Defense -3 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Stone Guardian",
+      "disposition": "Conditional Hostility",
+      "abilities": [
+        "Territorial Response"
+      ],
+      "image": "assets/035-portraits.webp",
+      "data": {
+        "name": "Mosswatch",
+        "type": "monster",
+        "img": "assets/035-portraits.webp",
+        "prototypeToken": {
+          "name": "Mosswatch",
+          "texture": {
+            "src": "assets/035-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 13,
+              "value": 13,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Original homebrew creature",
+            "occupation": "stone guardian",
+            "resistance": "Strong",
+            "background": "Three statues turn when their plinths receive weight; the last turn reveals an exit. The turning mechanism commemorates a procession, not a verbal riddle.",
+            "personalGoal": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism.",
+            "manner": "Conditional Hostility",
+            "tactics": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Normal player-facing Defense tests against attacks. Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Stone Fist 5 damage; Armor 4; PC Defense -3 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Stone Fist",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d10",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Stone Shell",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d8",
+              "state": "active",
+              "description": "NPC fixed protection 4. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Territorial Response",
+            "type": "trait",
+            "img": "assets/035-portraits.webp",
+            "system": {
+              "description": "Homebrew, passive. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, passive. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+                "action": "Passive"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Moss Figurine",
+      "text": "fallen nonmagical miniature from the courtyard; mundane homebrew, 4 thaler.",
+      "description": "fallen nonmagical miniature from the courtyard; mundane, no supernatural power.",
+      "image": "assets/035-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Moss Figurine",
+        "type": "equipment",
+        "img": "assets/035-rewards.webp",
+        "system": {
+          "description": "fallen nonmagical miniature from the courtyard; value 4 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Statues That Turn Away — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Compare wear (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The guardian shakes moss from its head. Advance Misalignment by 1 only if the party delays or fails an attempt.",
+        "Alternative: Align faces away from exit and pass; if guardian rises, retreat and restore weight. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Statues That Turn Away — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "Three statues turn when their plinths receive weight; the last turn reveals an exit. The turning mechanism commemorates a procession, not a verbal riddle.",
+      "generated": true,
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Align faces away from exit and pass; if guardian rises, retreat and restore weight. Reward: Moss Figurine (4 thaler), if earned.",
+    "Failure or retreat: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-035-THE-STATUES-THAT-TURN-AWAY"
+}

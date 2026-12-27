@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/OCDrummer/Symbaroum-Encounter-Console/blob/main/schema/encounter.schema.json",
-  "title": "Standard Extended Encounter Format (SEEF) 1.1",
+  "title": "Standard Extended Encounter Format (SEEF) 1.2",
   "type": "object",
   "properties": {
     "title": {
@@ -59,7 +59,8 @@
     "schemaVersion": {
       "enum": [
         "1.0",
-        "1.1"
+        "1.1",
+        "1.2"
       ]
     },
     "id": {
@@ -139,6 +140,10 @@
               ],
               "additionalProperties": false
             }
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -169,6 +174,10 @@
             }
           },
           "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
             "type": "string",
             "minLength": 1
           }
@@ -208,6 +217,10 @@
           },
           "initial": {
             "type": "number"
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -427,6 +440,10 @@
                 }
               ]
             }
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -509,6 +526,10 @@
           "sourceUuid": {
             "type": "string",
             "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -589,6 +610,10 @@
           "sourceUuid": {
             "type": "string",
             "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -667,6 +692,10 @@
             "minLength": 1
           },
           "sourceUuid": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
             "type": "string",
             "minLength": 1
           }
@@ -757,6 +786,10 @@
           "sourceUuid": {
             "type": "string",
             "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -837,6 +870,10 @@
           "sourceUuid": {
             "type": "string",
             "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -898,6 +935,14 @@
       }
     },
     "modifiedFrom": {
+      "type": "string",
+      "minLength": 1
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scaling": {
       "type": "string",
       "minLength": 1
     }

@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-039-the-mill-that-turns-uphill",
+  "title": "The Mill That Turns Uphill",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "River",
+  "type": "Investigation, Puzzles, Hazards",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A millwheel turns backward after floodwater blocks a side channel.",
+  "background": "A millwheel turns backward after floodwater blocks a side channel. Deramo needs his mill reopened before grain spoils. GM-only truth: An uprooted tree diverted water upstream, not a curse.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Jam at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/039-covers.webp",
+  "elements": [
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Puzzles",
+      "description": "Use the physical clues; a failed attempt advances pressure."
+    },
+    {
+      "name": "Hazards",
+      "description": "Use the Jam tracker; apply the stated consequence at 3."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A millwheel turns backward after floodwater blocks a side channel.",
+      "narration": "The wheel turns against the stream. Wet grain swells in a sack beside grinding stones.",
+      "guidance": "Deramo needs his mill reopened before grain spoils. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Jam by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/039-covers.webp",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A sluice board trembles in its groove.",
+      "guidance": "Inspect sluice (Vigilant +1); trace side channel (Cunning +0); wedge millstone stop (Strong +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: An uprooted tree diverted water upstream, not a curse.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        }
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The millstone scrapes against its stop.",
+      "guidance": "Clear side channel after locking wheel, open main sluice, or relocate grain. If Jam reaches 3, resolve the pressure event once: Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Puzzles",
+          "description": "Use the physical clues; a failed attempt advances pressure."
+        },
+        {
+          "name": "Hazards",
+          "description": "Use the Jam tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Clear water runs down the channel.",
+      "guidance": "If successful, grant Miniature Millwheel (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. An uprooted tree diverted water upstream, not a curse.",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: An uprooted tree diverted water upstream, not a curse.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Jam",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Jam Peaks",
+      "text": "Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: An uprooted tree diverted water upstream, not a curse. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Deramo",
+      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Miller",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Miller Expertise"
+      ],
+      "image": "assets/039-portraits.webp",
+      "data": {
+        "name": "Deramo",
+        "type": "monster",
+        "img": "assets/039-portraits.webp",
+        "prototypeToken": {
+          "name": "Deramo",
+          "texture": {
+            "src": "assets/039-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "miller",
+            "resistance": "Ordinary",
+            "background": "A millwheel turns backward after floodwater blocks a side channel. An uprooted tree diverted water upstream, not a curse.",
+            "personalGoal": "Deramo needs his mill reopened before grain spoils.",
+            "manner": "Non-hostile",
+            "tactics": "Deramo needs his mill reopened before grain spoils. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Work Clothes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Sluice Key",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the miller.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Wooden Wedge",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the miller.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Miller Expertise",
+            "type": "ability",
+            "img": "assets/039-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Deramo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Deramo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Miniature Millwheel",
+      "text": "wooden explanation model of mill workings; mundane homebrew, 1 thaler.",
+      "description": "wooden explanation model of mill workings; mundane, no supernatural power.",
+      "image": "assets/039-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Miniature Millwheel",
+        "type": "equipment",
+        "img": "assets/039-rewards.webp",
+        "system": {
+          "description": "wooden explanation model of mill workings; value 1 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Mill That Turns Uphill — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Inspect sluice (Vigilant +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The millstone scrapes against its stop. Advance Jam by 1 only if the party delays or fails an attempt.",
+        "Alternative: Clear side channel after locking wheel, open main sluice, or relocate grain. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Mill That Turns Uphill — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A millwheel turns backward after floodwater blocks a side channel. An uprooted tree diverted water upstream, not a curse.",
+      "generated": true,
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Clear side channel after locking wheel, open main sluice, or relocate grain. Reward: Miniature Millwheel (1 thaler), if earned.",
+    "Failure or retreat: Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL"
+}

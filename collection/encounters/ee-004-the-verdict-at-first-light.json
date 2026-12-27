@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-004-the-verdict-at-first-light",
+  "title": "The Verdict at First Light",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Settlement",
+  "type": "Negotiation, Investigation, Moral Dilemma",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed.",
+  "background": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. GM-only truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Deadline at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/004-covers.webp",
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed.",
+      "narration": "A cold wind lifts a wax seal from the bench as a woman in a rain-dark cloak calls the names of the dead landowners.",
+      "guidance": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Deadline by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/004-covers.webp",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives."
+        }
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A fresh seal glistens against old parchment.",
+      "guidance": "Compare seal impressions (Cunning +1); interview both witnesses independently (Persuasive -1); visit the boundary stone (Vigilant +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The bailiff’s boots sound outside the door.",
+      "guidance": "Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. If Deadline reaches 3, resolve the pressure event once: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        }
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The courtyard waits to hear the verdict.",
+      "guidance": "If successful, grant Magistrate's Seal (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Deadline",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Deadline Peaks",
+      "text": "The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Madelia",
+      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Dagger 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Magistrate",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Magistrate Expertise"
+      ],
+      "image": "assets/004-portraits.webp",
+      "data": {
+        "name": "Madelia",
+        "type": "monster",
+        "img": "assets/004-portraits.webp",
+        "prototypeToken": {
+          "name": "Madelia",
+          "texture": {
+            "src": "assets/004-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "magistrate",
+            "resistance": "Ordinary",
+            "background": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+            "personalGoal": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives.",
+            "manner": "Non-hostile",
+            "tactics": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Dagger 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Dagger",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d4",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Court Robes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Court Ledger",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the magistrate.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Ink and Stylus",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the magistrate.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Magistrate Expertise",
+            "type": "ability",
+            "img": "assets/004-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Madelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Madelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Magistrate's Seal",
+      "text": "bronze seal used to authenticate copies of the verdict; mundane homebrew, 3 thaler.",
+      "description": "bronze seal used to authenticate copies of the verdict; mundane, no supernatural power.",
+      "image": "assets/004-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Magistrate's Seal",
+        "type": "equipment",
+        "img": "assets/004-rewards.webp",
+        "system": {
+          "description": "bronze seal used to authenticate copies of the verdict; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Verdict at First Light — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Compare seal impressions (Cunning +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The bailiff’s boots sound outside the door. Advance Deadline by 1 only if the party delays or fails an attempt.",
+        "Alternative: Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Verdict at First Light — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "generated": true,
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. Reward: Magistrate's Seal (3 thaler), if earned.",
+    "Failure or retreat: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT"
+}

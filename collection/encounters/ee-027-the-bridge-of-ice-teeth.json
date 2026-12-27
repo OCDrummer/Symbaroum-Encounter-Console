@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-027-the-bridge-of-ice-teeth",
+  "title": "The Bridge of Ice Teeth",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Titans",
+  "habitat": "Mountain",
+  "type": "Hazards, Survival, Exploration",
+  "resistance": "Strong",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises.",
+  "background": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. Kaldra wants everyone safe including her pack animal; she is prepared to retreat. GM-only truth: The bridge never was permanent; retreat may be best.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Thaw at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/027-covers.webp",
+  "elements": [
+    {
+      "name": "Hazards",
+      "description": "Use the Thaw tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    },
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises.",
+      "narration": "The gorge breathes cold air upward through blue ice. Needle-like crystals fall from the underside.",
+      "guidance": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Thaw by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/027-covers.webp",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Thaw tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A crack threads across the ice.",
+      "guidance": "Probe thick ice (Vigilant -1); rig ropes on rock (Strong -1); locate alternate ridge (Cunning +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The bridge never was permanent; retreat may be best.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The sun edges above the ridge.",
+      "guidance": "Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. If Thaw reaches 3, resolve the pressure event once: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Hazards",
+          "description": "Use the Thaw tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The rope slackens on solid rock.",
+      "guidance": "If successful, grant Iron Crampons (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bridge never was permanent; retreat may be best.",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The bridge never was permanent; retreat may be best.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Thaw",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Thaw Peaks",
+      "text": "Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The bridge never was permanent; retreat may be best. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Kaldra",
+      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Mountain Guide",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Mountain Guide Expertise"
+      ],
+      "image": "assets/027-portraits.webp",
+      "data": {
+        "name": "Kaldra",
+        "type": "monster",
+        "img": "assets/027-portraits.webp",
+        "prototypeToken": {
+          "name": "Kaldra",
+          "texture": {
+            "src": "assets/027-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 13,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 7
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "mountain guide",
+            "resistance": "Strong",
+            "background": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. The bridge never was permanent; retreat may be best.",
+            "personalGoal": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat.",
+            "manner": "Non-hostile",
+            "tactics": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Axe",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Coat",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Climbing Rope",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the mountain guide.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Ice Pick",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the mountain guide.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Mountain Guide Expertise",
+            "type": "ability",
+            "img": "assets/027-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Kaldra reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Kaldra reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Iron Crampons",
+      "text": "pair of boot grips for icy footing; mundane homebrew, 4 thaler.",
+      "description": "pair of boot grips for icy footing; mundane, no supernatural power.",
+      "image": "assets/027-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Iron Crampons",
+        "type": "equipment",
+        "img": "assets/027-rewards.webp",
+        "system": {
+          "description": "pair of boot grips for icy footing; value 4 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Bridge of Ice Teeth — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Probe thick ice (Vigilant -1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The sun edges above the ridge. Advance Thaw by 1 only if the party delays or fails an attempt.",
+        "Alternative: Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Bridge of Ice Teeth — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. The bridge never was permanent; retreat may be best.",
+      "generated": true,
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. Reward: Iron Crampons (4 thaler), if earned.",
+    "Failure or retreat: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH"
+}

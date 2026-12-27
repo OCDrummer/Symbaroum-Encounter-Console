@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-014-the-watch-that-was-never-relieved",
+  "title": "The Watch That Was Never Relieved",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Road",
+  "type": "Negotiation, Investigation, Moral Dilemma",
+  "resistance": "Ordinary",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order.",
+  "background": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. GM-only truth: The watch was disbanded months ago, but the notice never reached this isolated tower.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fatigue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/014-covers.webp",
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order.",
+      "narration": "A man with a rusted whistle watches an empty road. His hands shake as he checks a folded note again.",
+      "guidance": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Fatigue by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/014-covers.webp",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness."
+        }
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "An old tally ends without a final mark.",
+      "guidance": "Read the obsolete orders (Cunning +1), check a dated signal log (Vigilant +0), and seek a traveling patrol witness (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The whistle trembles in his fingers.",
+      "guidance": "Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. If Fatigue reaches 3, resolve the pressure event once: He collapses; the road is unguarded for a night and the party must choose whether to stay. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        }
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The watch road lies open.",
+      "guidance": "If successful, grant Watch Whistle (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Fatigue",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Fatigue Peaks",
+      "text": "He collapses; the road is unguarded for a night and the party must choose whether to stay. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The watch was disbanded months ago, but the notice never reached this isolated tower. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Eraldo",
+      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Watchman",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Watchman Expertise"
+      ],
+      "image": "assets/014-portraits.webp",
+      "data": {
+        "name": "Eraldo",
+        "type": "monster",
+        "img": "assets/014-portraits.webp",
+        "prototypeToken": {
+          "name": "Eraldo",
+          "texture": {
+            "src": "assets/014-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "watchman",
+            "resistance": "Ordinary",
+            "background": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. The watch was disbanded months ago, but the notice never reached this isolated tower.",
+            "personalGoal": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness.",
+            "manner": "Non-hostile",
+            "tactics": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Spear",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Coat",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Signal Log",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the watchman.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Lantern",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the watchman.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Watchman Expertise",
+            "type": "ability",
+            "img": "assets/014-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Eraldo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Eraldo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Watch Whistle",
+      "text": "iron whistle with a distinctly loud sound; mundane homebrew, 1 thaler.",
+      "description": "iron whistle with a distinctly loud sound; mundane, no supernatural power.",
+      "image": "assets/014-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Watch Whistle",
+        "type": "equipment",
+        "img": "assets/014-rewards.webp",
+        "system": {
+          "description": "iron whistle with a distinctly loud sound; value 1 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Watch That Was Never Relieved — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Read the obsolete orders (Cunning +1), check a dated signal log (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The whistle trembles in his fingers. Advance Fatigue by 1 only if the party delays or fails an attempt.",
+        "Alternative: Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Watch That Was Never Relieved — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "generated": true,
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. Reward: Watch Whistle (1 thaler), if earned.",
+    "Failure or retreat: He collapses; the road is unguarded for a night and the party must choose whether to stay. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED"
+}

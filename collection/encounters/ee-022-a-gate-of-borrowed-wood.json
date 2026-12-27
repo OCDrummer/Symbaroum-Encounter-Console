@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-022-a-gate-of-borrowed-wood",
+  "title": "A Gate of Borrowed Wood",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Bright Davokar",
+  "habitat": "Forest Edge",
+  "type": "Negotiation, Investigation, Stealth",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester.",
+  "background": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester. Skrib wants protection for his community and has receipts for some, but not all, of the lumber. GM-only truth: The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Tension at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/022-covers.webp",
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    },
+    {
+      "name": "Stealth",
+      "description": "Avoid notice or disruption by using the indicated routes."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester.",
+      "narration": "A sentry peers over damp wooden spikes and raises an empty hand. Fresh saw marks gleam beside old moss.",
+      "guidance": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Tension by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/022-covers.webp",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber."
+        }
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Fresh sawdust sticks to the gate hinges.",
+      "guidance": "Compare the saw marks (Vigilant +0), ask for woodcutting records (Persuasive +0), inspect the disputed boundary posts (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Stealth",
+          "description": "Avoid notice or disruption by using the indicated routes."
+        }
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "A sentry calls down to the road.",
+      "guidance": "Negotiate replacement lumber and safe passage, or offer labor under both groups' supervision. If Tension reaches 3, resolve the pressure event once: The gate remains closed; find a different path costing 1d6 hours and settle the dispute later. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        },
+        {
+          "name": "Stealth",
+          "description": "Avoid notice or disruption by using the indicated routes."
+        }
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The palisade door swings inward.",
+      "guidance": "If successful, grant Bone Whistle (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Tension",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Tension Peaks",
+      "text": "The gate remains closed; find a different path costing 1d6 hours and settle the dispute later. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The boundary posts were moved by erosion, so both parties sincerely believe they are right. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Skrib",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Goblin Sentry",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Goblin Sentry Expertise"
+      ],
+      "image": "assets/022-portraits.webp",
+      "data": {
+        "name": "Skrib",
+        "type": "monster",
+        "img": "assets/022-portraits.webp",
+        "prototypeToken": {
+          "name": "Skrib",
+          "texture": {
+            "src": "assets/022-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Goblin",
+            "occupation": "goblin sentry",
+            "resistance": "Challenging",
+            "background": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester. The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+            "personalGoal": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber.",
+            "manner": "Non-hostile",
+            "tactics": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Spear",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Vest",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Signal Whistle",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the goblin sentry.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Woodcutting Receipts",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the goblin sentry.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Goblin Sentry Expertise",
+            "type": "ability",
+            "img": "assets/022-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Skrib reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Skrib reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Bone Whistle",
+      "text": "a carved whistle gifted for peaceful approach; mundane homebrew, 2 thaler.",
+      "description": "a carved whistle gifted for peaceful approach; mundane, no supernatural power.",
+      "image": "assets/022-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Bone Whistle",
+        "type": "equipment",
+        "img": "assets/022-rewards.webp",
+        "system": {
+          "description": "a carved whistle gifted for peaceful approach; value 2 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "A Gate of Borrowed Wood — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Compare the saw marks (Vigilant +0), ask for woodcutting records (Persuasive +0), inspect the disputed boundary posts (Cunning -1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: A sentry calls down to the road. Advance Tension by 1 only if the party delays or fails an attempt.",
+        "Alternative: Negotiate replacement lumber and safe passage, or offer labor under both groups' supervision. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "A Gate of Borrowed Wood — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester. The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+      "generated": true,
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Negotiate replacement lumber and safe passage, or offer labor under both groups' supervision. Reward: Bone Whistle (2 thaler), if earned.",
+    "Failure or retreat: The gate remains closed; find a different path costing 1d6 hours and settle the dispute later. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-022-A-GATE-OF-BORROWED-WOOD"
+}

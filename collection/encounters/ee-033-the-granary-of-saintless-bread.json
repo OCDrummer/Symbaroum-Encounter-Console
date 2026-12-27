@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-033-the-granary-of-saintless-bread",
+  "title": "The Granary of Saintless Bread",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Ambria",
+  "habitat": "Settlement",
+  "type": "Negotiation, Moral Dilemma, Investigation",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A temple official locks an emergency ration granary pending a disputed blessing.",
+  "background": "A temple official locks an emergency ration granary pending a disputed blessing. Porerio fears losing temple aid if he distributes without authorization. GM-only truth: The approving official died; the paperwork is incomplete and the ritual never required.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Queue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/033-covers.webp",
+  "elements": [
+    {
+      "name": "Negotiation",
+      "description": "Porerio fears losing temple aid if he distributes without authorization."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    },
+    {
+      "name": "Investigation",
+      "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A temple official locks an emergency ration granary pending a disputed blessing.",
+      "narration": "Loaves cool behind iron bars. People wait in rain while a priest studies an unsigned sheet.",
+      "guidance": "Porerio fears losing temple aid if he distributes without authorization. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Queue by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/033-covers.webp",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Porerio fears losing temple aid if he distributes without authorization."
+        }
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A baker sets a loaf beside the tally.",
+      "guidance": "Read order (Cunning +1); interview baker (Persuasive +0); verify tally (Vigilant +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The approving official died; the paperwork is incomplete and the ritual never required.",
+      "elements": [
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The waiting crowd falls silent.",
+      "guidance": "Have witnesses attest emergency release or organize a separate ration purchase. If Queue reaches 3, resolve the pressure event once: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Negotiation",
+          "description": "Porerio fears losing temple aid if he distributes without authorization."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        },
+        {
+          "name": "Investigation",
+          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
+        }
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The granary door creaks.",
+      "guidance": "If successful, grant Copper Ration Token (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The approving official died; the paperwork is incomplete and the ritual never required.",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The approving official died; the paperwork is incomplete and the ritual never required.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Queue",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Queue Peaks",
+      "text": "Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The approving official died; the paperwork is incomplete and the ritual never required. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Porerio",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Priest",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Priest Expertise"
+      ],
+      "image": "assets/033-portraits.webp",
+      "data": {
+        "name": "Porerio",
+        "type": "monster",
+        "img": "assets/033-portraits.webp",
+        "prototypeToken": {
+          "name": "Porerio",
+          "texture": {
+            "src": "assets/033-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "priest",
+            "resistance": "Challenging",
+            "background": "A temple official locks an emergency ration granary pending a disputed blessing. The approving official died; the paperwork is incomplete and the ritual never required.",
+            "personalGoal": "Porerio fears losing temple aid if he distributes without authorization.",
+            "manner": "Non-hostile",
+            "tactics": "Porerio fears losing temple aid if he distributes without authorization. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Staff",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d6",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Robes",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Ration Register",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the priest.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Key Ring",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the priest.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Priest Expertise",
+            "type": "ability",
+            "img": "assets/033-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Porerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Porerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Copper Ration Token",
+      "text": "admission token for one later meal; mundane homebrew, 1 thaler.",
+      "description": "admission token for one later meal; mundane, no supernatural power.",
+      "image": "assets/033-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Copper Ration Token",
+        "type": "equipment",
+        "img": "assets/033-rewards.webp",
+        "system": {
+          "description": "admission token for one later meal; value 1 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Granary of Saintless Bread — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Read order (Cunning +1). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The waiting crowd falls silent. Advance Queue by 1 only if the party delays or fails an attempt.",
+        "Alternative: Have witnesses attest emergency release or organize a separate ration purchase. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Granary of Saintless Bread — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A temple official locks an emergency ration granary pending a disputed blessing. The approving official died; the paperwork is incomplete and the ritual never required.",
+      "generated": true,
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Have witnesses attest emergency release or organize a separate ration purchase. Reward: Copper Ration Token (1 thaler), if earned.",
+    "Failure or retreat: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD"
+}

@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-038-the-red-sap-bargain",
+  "title": "The Red Sap Bargain",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Dark Davokar",
+  "habitat": "Forest",
+  "type": "Corruption, Survival, Combat",
+  "resistance": "Mighty",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies.",
+  "background": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. GM-only truth: The warmth is a lure, not a bargain. Escape is safest.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Drain at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/038-covers.webp",
+  "elements": [
+    {
+      "name": "Corruption",
+      "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+    },
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    },
+    {
+      "name": "Combat",
+      "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+      "potential": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies.",
+      "narration": "Red droplets fall onto leaves. Beneath the crown is a patch of warm dry soil despite bitter wind.",
+      "guidance": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Drain by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/038-covers.webp",
+      "elements": [
+        {
+          "name": "Corruption",
+          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+        }
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Roots shift beneath the dry leaves.",
+      "guidance": "Identify root paths (Vigilant -2); test warmth outside (Cunning -1); wake sleepers (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The warmth is a lure, not a bargain. Escape is safest.",
+      "elements": [],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The red drops fall faster.",
+      "guidance": "Leave the crown and roots, or cut feeding root while a companion distracts it. If Drain reaches 3, resolve the pressure event once: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Corruption",
+          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+        },
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        },
+        {
+          "name": "Combat",
+          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+          "potential": true
+        }
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Cold air touches your face beyond the crown.",
+      "guidance": "If successful, grant Stoppered Red Resin (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The warmth is a lure, not a bargain. Escape is safest.",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The warmth is a lure, not a bargain. Escape is safest.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Drain",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-038-THE-RED-SAP-BARGAIN-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Drain Peaks",
+      "text": "Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The warmth is a lure, not a bargain. Escape is safest. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Gorebark",
+      "text": "Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Root Lash 6 damage; Armor 4; PC Defense -4 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Corrupted Tree Creature",
+      "disposition": "Conditional Hostility",
+      "abilities": [
+        "Territorial Response",
+        "Corrupting Exposure"
+      ],
+      "image": "assets/038-portraits.webp",
+      "data": {
+        "name": "Gorebark",
+        "type": "monster",
+        "img": "assets/038-portraits.webp",
+        "prototypeToken": {
+          "name": "Gorebark",
+          "texture": {
+            "src": "assets/038-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 14,
+              "value": 14,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Original homebrew creature",
+            "occupation": "corrupted tree creature",
+            "resistance": "Mighty",
+            "background": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. The warmth is a lure, not a bargain. Escape is safest.",
+            "personalGoal": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk.",
+            "manner": "Conditional Hostility",
+            "tactics": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Normal player-facing Defense tests against attacks. Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Root Lash 6 damage; Armor 4; PC Defense -4 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Root Lash",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d12",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 6 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Thick Bark",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d8",
+              "state": "active",
+              "description": "NPC fixed protection 4. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Territorial Response",
+            "type": "trait",
+            "img": "assets/038-portraits.webp",
+            "system": {
+              "description": "Homebrew, passive. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, passive. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+                "action": "Passive"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Corrupting Exposure",
+            "type": "mysticalPower",
+            "img": "assets/038-portraits.webp",
+            "system": {
+              "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+                "action": "Active"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Stoppered Red Resin",
+      "text": "sealed specimen, unsafe to burn or touch; mundane homebrew, 6 thaler.",
+      "description": "sealed specimen, unsafe to burn or touch; mundane, no supernatural power.",
+      "image": "assets/038-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Stoppered Red Resin",
+        "type": "equipment",
+        "img": "assets/038-rewards.webp",
+        "system": {
+          "description": "sealed specimen, unsafe to burn or touch; value 6 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-038-THE-RED-SAP-BARGAIN-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Red Sap Bargain — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Identify root paths (Vigilant -2). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The red drops fall faster. Advance Drain by 1 only if the party delays or fails an attempt.",
+        "Alternative: Leave the crown and roots, or cut feeding root while a companion distracts it. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-038-THE-RED-SAP-BARGAIN-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Red Sap Bargain — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. The warmth is a lure, not a bargain. Escape is safest.",
+      "generated": true,
+      "code": "EE-038-THE-RED-SAP-BARGAIN-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Leave the crown and roots, or cut feeding root while a companion distracts it. Reward: Stoppered Red Resin (6 thaler), if earned.",
+    "Failure or retreat: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-038-THE-RED-SAP-BARGAIN"
+}

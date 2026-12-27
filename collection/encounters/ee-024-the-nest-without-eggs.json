@@ -1,0 +1,420 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-024-the-nest-without-eggs",
+  "title": "The Nest Without Eggs",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Dark Davokar",
+  "habitat": "Forest",
+  "type": "Combat, Exploration, Corruption",
+  "resistance": "Mighty",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache.",
+  "background": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. GM-only truth: The stolen supplies are spoiled; risking lives for them is pointless.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Alarm at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/024-covers.webp",
+  "elements": [
+    {
+      "name": "Combat",
+      "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+      "potential": true
+    },
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    },
+    {
+      "name": "Corruption",
+      "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache.",
+      "narration": "Empty nests hang like cages. Far above, something opens wings that have no feathers.",
+      "guidance": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Alarm by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/024-covers.webp",
+      "elements": [
+        {
+          "name": "Combat",
+          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+          "potential": true
+        }
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "A nest swings above a torn sack.",
+      "guidance": "Find its blind side (Vigilant -2); mark a detour (Discreet -1); distinguish tainted food (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The stolen supplies are spoiled; risking lives for them is pointless.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The shadow drops toward the clearing.",
+      "guidance": "Leave the cache and circle through brush, or fight from cover away from nests. If Alarm reaches 3, resolve the pressure event once: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Combat",
+          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
+          "potential": true
+        },
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Corruption",
+          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
+        }
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "The canopy swallows the last wingbeat.",
+      "guidance": "If successful, grant Feather Amulet (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The stolen supplies are spoiled; risking lives for them is pointless.",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The stolen supplies are spoiled; risking lives for them is pointless.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Alarm",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Alarm Peaks",
+      "text": "It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The stolen supplies are spoiled; risking lives for them is pointless. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Hollowwing",
+      "text": "Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Raking Talons 6 damage; Armor 3; PC Defense -4 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Corrupted Scavenger",
+      "disposition": "Conditional Hostility",
+      "abilities": [
+        "Territorial Response",
+        "Corrupting Exposure"
+      ],
+      "image": "assets/024-portraits.webp",
+      "data": {
+        "name": "Hollowwing",
+        "type": "monster",
+        "img": "assets/024-portraits.webp",
+        "prototypeToken": {
+          "name": "Hollowwing",
+          "texture": {
+            "src": "assets/024-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 7,
+              "total": 7,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 5,
+              "total": 5,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 14,
+              "value": 14,
+              "threshold": 7
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Original homebrew creature",
+            "occupation": "corrupted scavenger",
+            "resistance": "Mighty",
+            "background": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. The stolen supplies are spoiled; risking lives for them is pointless.",
+            "personalGoal": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache.",
+            "manner": "Conditional Hostility",
+            "tactics": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Normal player-facing Defense tests against attacks. Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Raking Talons 6 damage; Armor 3; PC Defense -4 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Raking Talons",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d12",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 6 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leathery Hide",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d6",
+              "state": "active",
+              "description": "NPC fixed protection 3. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Territorial Response",
+            "type": "trait",
+            "img": "assets/024-portraits.webp",
+            "system": {
+              "description": "Homebrew, passive. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, passive. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
+                "action": "Passive"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Corrupting Exposure",
+            "type": "mysticalPower",
+            "img": "assets/024-portraits.webp",
+            "system": {
+              "description": "Homebrew, Active, one exposed target within 5 m, once per scene. It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew, Active, one exposed target within 5 m, once per scene. It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
+                "action": "Active"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Feather Amulet",
+      "text": "old carved pendant found on a fallen nest branch; mundane homebrew, 5 thaler.",
+      "description": "old carved pendant found on a fallen nest branch; mundane, no supernatural power.",
+      "image": "assets/024-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Feather Amulet",
+        "type": "equipment",
+        "img": "assets/024-rewards.webp",
+        "system": {
+          "description": "old carved pendant found on a fallen nest branch; value 5 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Nest Without Eggs — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Find its blind side (Vigilant -2). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The shadow drops toward the clearing. Advance Alarm by 1 only if the party delays or fails an attempt.",
+        "Alternative: Leave the cache and circle through brush, or fight from cover away from nests. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Nest Without Eggs — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. The stolen supplies are spoiled; risking lives for them is pointless.",
+      "generated": true,
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Leave the cache and circle through brush, or fight from cover away from nests. Reward: Feather Amulet (5 thaler), if earned.",
+    "Failure or retreat: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-024-THE-NEST-WITHOUT-EGGS"
+}

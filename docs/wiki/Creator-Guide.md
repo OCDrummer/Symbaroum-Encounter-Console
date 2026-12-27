@@ -1,6 +1,6 @@
 # Encounter Creator Guide
 
-Use SEEF 1.1 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.
+Use SEEF 1.2 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.
 
 1. Write the premise, player-facing narration, separate GM background and practical phase guidance. Define encounter elements and which are potential; define each phase.
 2. Give each encounter and phase a unique stable ID. Add phase-scoped objectives, events and document references. Omit phases on a record for encounter-wide scope.
@@ -12,3 +12,12 @@ Use SEEF 1.1 for new encounters. Supply the schema, this guide, the creation bri
 8. To adapt an existing encounter choose Duplicate; choose a title. Default actor/item names remain unchanged, but their folders and IDs are distinct. The original content/run is unchanged. Supported UUID links in journals, table results and native system data are remapped; inspect links in custom scene tokens, embedded items, macros or unusual system fields manually. Imported content cannot execute arbitrary scripts.
 
 Examples: bridge.json = investigation, stillroot.json = combat/corruption, caravan.json = social/survival. All are original AI-assisted homebrew and not official stat blocks.
+
+## Required Deliverable Checklist
+
+- Native weapons, armor, equipment, abilities, mystical powers and traits where relevant; never add inappropriate powers to a mundane NPC.
+- Distinct cover, featured character portrait/token and relevant reward art; common inventory may use Foundry built-in icons.
+- Stable SEEF codes for each group and embedded item; full JSON in ordered workbook cells with package asset paths.
+- Original stories and name audit; use clan-specific published names only as guidance, never impersonate a major canonical NPC by accident. Avoid reused names and generic family surnames.
+- Clear counter/trigger rules, fail-forward clue handling, alternatives, scaling and explicit corruption effects.
+- Validate schema, references, package CRC, image presence, native type registry, then inspect and play-test in a disposable Foundry world.

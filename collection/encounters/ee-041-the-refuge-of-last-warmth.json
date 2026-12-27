@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-041-the-refuge-of-last-warmth",
+  "title": "The Refuge of Last Warmth",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Titans",
+  "habitat": "Mountain",
+  "type": "Survival, Hazards, Moral Dilemma",
+  "resistance": "Strong",
+  "duration": "45–90 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "A snowbound shelter has fuel for one night but a second group arrives without supplies.",
+  "background": "A snowbound shelter has fuel for one night but a second group arrives without supplies. Tiralia will share but fears wet fuel and smoke. GM-only truth: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fuel Loss at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/041-covers.webp",
+  "elements": [
+    {
+      "name": "Survival",
+      "description": "Manage supplies, exposure and retreat."
+    },
+    {
+      "name": "Hazards",
+      "description": "Use the Fuel Loss tracker; apply the stated consequence at 3."
+    },
+    {
+      "name": "Moral Dilemma",
+      "description": "Compare the human cost of the available resolutions."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "A snowbound shelter has fuel for one night but a second group arrives without supplies.",
+      "narration": "A fire gutters in a stone hut. Fists beat against the door and someone calls for warmth.",
+      "guidance": "Tiralia will share but fears wet fuel and smoke. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Fuel Loss by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/041-covers.webp",
+      "elements": [
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        }
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "Wet logs steam near the doorway.",
+      "guidance": "Inspect fuel (Vigilant +0); find dry kindling (Cunning -1); split tasks fairly (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "elements": [],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The last flame sinks low.",
+      "guidance": "Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. If Fuel Loss reaches 3, resolve the pressure event once: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Survival",
+          "description": "Manage supplies, exposure and retreat."
+        },
+        {
+          "name": "Hazards",
+          "description": "Use the Fuel Loss tracker; apply the stated consequence at 3."
+        },
+        {
+          "name": "Moral Dilemma",
+          "description": "Compare the human cost of the available resolutions."
+        }
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Gray dawn reaches the shelter.",
+      "guidance": "If successful, grant Winter Gloves (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Fuel Loss",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Fuel Loss Peaks",
+      "text": "Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The others lost fuel in a slide, not through deception; solidarity solves the problem. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Tiralia",
+      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Hunter",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Hunter Expertise"
+      ],
+      "image": "assets/041-portraits.webp",
+      "data": {
+        "name": "Tiralia",
+        "type": "monster",
+        "img": "assets/041-portraits.webp",
+        "prototypeToken": {
+          "name": "Tiralia",
+          "texture": {
+            "src": "assets/041-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 14,
+              "total": 14,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 13,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 7
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "hunter",
+            "resistance": "Strong",
+            "background": "A snowbound shelter has fuel for one night but a second group arrives without supplies. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+            "personalGoal": "Tiralia will share but fears wet fuel and smoke.",
+            "manner": "Non-hostile",
+            "tactics": "Tiralia will share but fears wet fuel and smoke. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Spear",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Leather Coat",
+            "type": "armor",
+            "img": "icons/svg/shield.svg",
+            "system": {
+              "baseProtection": "1d4",
+              "state": "active",
+              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Flint and Steel",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the hunter.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Winter Blanket",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the hunter.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Hunter Expertise",
+            "type": "ability",
+            "img": "assets/041-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Tiralia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Tiralia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Winter Gloves",
+      "text": "fur-lined spare gloves, mundane; mundane homebrew, 3 thaler.",
+      "description": "fur-lined spare gloves, mundane; mundane, no supernatural power.",
+      "image": "assets/041-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Winter Gloves",
+        "type": "equipment",
+        "img": "assets/041-rewards.webp",
+        "system": {
+          "description": "fur-lined spare gloves, mundane; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Refuge of Last Warmth — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Inspect fuel (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The last flame sinks low. Advance Fuel Loss by 1 only if the party delays or fails an attempt.",
+        "Alternative: Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Refuge of Last Warmth — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "A snowbound shelter has fuel for one night but a second group arrives without supplies. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "generated": true,
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. Reward: Winter Gloves (3 thaler), if earned.",
+    "Failure or retreat: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH"
+}

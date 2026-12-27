@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.2",
+  "id": "ee-043-the-sunken-mile",
+  "title": "The Sunken Mile",
+  "version": "1.0.0",
+  "author": "OCDrummer — AI-assisted original content",
+  "provenance": "AI-Assisted",
+  "region": "Wild Davokar",
+  "habitat": "Lake",
+  "type": "Exploration, Mystical, Hazards",
+  "resistance": "Challenging",
+  "duration": "30–60 min",
+  "party": "3–5 PCs",
+  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "synopsis": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop.",
+  "background": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop. Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration. GM-only truth: The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Depth at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "image": "assets/043-covers.webp",
+  "elements": [
+    {
+      "name": "Exploration",
+      "description": "Identify terrain and choose the safer route."
+    },
+    {
+      "name": "Mystical",
+      "description": "The strange effect is original homebrew; use the stated resolution."
+    },
+    {
+      "name": "Hazards",
+      "description": "Use the Depth tracker; apply the stated consequence at 3."
+    }
+  ],
+  "phases": [
+    {
+      "id": "arrival",
+      "name": "Approach",
+      "summary": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop.",
+      "narration": "A straight road glimmers through clear shallows. Farther out, stones vanish into a blue-black drop.",
+      "guidance": "Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Depth by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
+      "image": "assets/043-covers.webp",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-ARRIVAL"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "summary": "Locate the evidence and test the situation.",
+      "narration": "The paving slopes toward a dark shelf.",
+      "guidance": "Sound depth (Vigilant +0); chart shore (Cunning +0); identify paving limit (Vigilant -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        }
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-SEARCH"
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "summary": "Choose an approach before pressure peaks.",
+      "narration": "The glow spreads past the boat hook.",
+      "guidance": "Follow shore or explore only shallow stones from a secured boat; return before dark. If Depth reaches 3, resolve the pressure event once: Quick -1 or fall into deep water for 1d4 damage if not rescued; Resolute +0 or 1 temporary Corruption from glow. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "elements": [
+        {
+          "name": "Exploration",
+          "description": "Identify terrain and choose the safer route."
+        },
+        {
+          "name": "Mystical",
+          "description": "The strange effect is original homebrew; use the stated resolution."
+        },
+        {
+          "name": "Hazards",
+          "description": "Use the Depth tracker; apply the stated consequence at 3."
+        }
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-DECISION"
+    },
+    {
+      "id": "aftermath",
+      "name": "Aftermath",
+      "summary": "Resolve the outcome and record lasting consequences.",
+      "narration": "Ripples swallow the last light.",
+      "guidance": "If successful, grant Lake-Worn Coin (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-AFTERMATH"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "clue",
+      "label": "Establish the key evidence: The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+      "phases": [
+        "search"
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-CLUE"
+    },
+    {
+      "id": "safe",
+      "label": "Agree on or execute the chosen approach.",
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-SAFE"
+    },
+    {
+      "id": "record",
+      "label": "Record outcome, reward and any lasting consequence.",
+      "phases": [
+        "aftermath"
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-RECORD"
+    }
+  ],
+  "counters": [
+    {
+      "id": "pressure",
+      "label": "Depth",
+      "min": 0,
+      "max": 3,
+      "initial": 0,
+      "code": "EE-043-THE-SUNKEN-MILE-COUNTERS-PRESSURE"
+    }
+  ],
+  "events": [
+    {
+      "id": "pressure-peaks",
+      "title": "Depth Peaks",
+      "text": "Quick -1 or fall into deep water for 1d4 damage if not rescued; Resolute +0 or 1 temporary Corruption from glow. GM resolves once; no automatic sheet changes.",
+      "trigger": {
+        "kind": "counter",
+        "id": "pressure",
+        "value": 3
+      },
+      "phases": [
+        "decision"
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-EVENTS-PRESSURE-PEAKS"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence Secured",
+      "text": "GM truth: The road submerged naturally; glow is homebrew, not proof of buried treasure. Let the players act on the evidence, without automatically advancing the phase.",
+      "trigger": {
+        "kind": "objectives",
+        "ids": [
+          "clue"
+        ]
+      },
+      "phases": [
+        "search"
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-EVENTS-EVIDENCE"
+    }
+  ],
+  "actors": [
+    {
+      "id": "featured",
+      "name": "Evelio",
+      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "description": "Lake Fisherman",
+      "disposition": "Non-hostile",
+      "abilities": [
+        "Lake Fisherman Expertise"
+      ],
+      "image": "assets/043-portraits.webp",
+      "data": {
+        "name": "Evelio",
+        "type": "monster",
+        "img": "assets/043-portraits.webp",
+        "prototypeToken": {
+          "name": "Evelio",
+          "texture": {
+            "src": "assets/043-portraits.webp"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 13,
+              "total": 13,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 12,
+              "total": 12,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 12,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human",
+            "occupation": "lake fisherman",
+            "resistance": "Challenging",
+            "background": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop. The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+            "personalGoal": "Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration.",
+            "manner": "Non-hostile",
+            "tactics": "Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+          }
+        },
+        "items": [
+          {
+            "name": "Knife",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d4",
+              "state": "active",
+              "attribute": "accurate",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED-ITEM-01"
+              }
+            }
+          },
+          {
+            "name": "Wool Coat",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary clothing; no armor protection.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED-ITEM-02"
+              }
+            }
+          },
+          {
+            "name": "Sounding Line",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the lake fisherman.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Fishing Net",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane working equipment belonging to the lake fisherman.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "state": "other",
+              "number": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Lake Fisherman Expertise",
+            "type": "ability",
+            "img": "assets/043-portraits.webp",
+            "system": {
+              "description": "Homebrew Novice, free once per scene. When consulted willingly, Evelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "novice": {
+                "isActive": true,
+                "description": "Homebrew Novice, free once per scene. When consulted willingly, Evelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
+                "action": "Free"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              },
+              "master": {
+                "isActive": false,
+                "description": "",
+                "action": ""
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          }
+        ]
+      },
+      "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED"
+    }
+  ],
+  "items": [
+    {
+      "id": "reward",
+      "name": "Lake-Worn Coin",
+      "text": "smooth old silver coin recovered from shallows; mundane homebrew, 3 thaler.",
+      "description": "smooth old silver coin recovered from shallows; mundane, no supernatural power.",
+      "image": "assets/043-rewards.webp",
+      "phases": [
+        "aftermath"
+      ],
+      "data": {
+        "name": "Lake-Worn Coin",
+        "type": "equipment",
+        "img": "assets/043-rewards.webp",
+        "system": {
+          "description": "smooth old silver coin recovered from shallows; value 3 thaler. No supernatural effect.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1
+        }
+      },
+      "code": "EE-043-THE-SUNKEN-MILE-ITEMS-REWARD"
+    }
+  ],
+  "tables": [
+    {
+      "id": "detail",
+      "name": "The Sunken Mile — Situation Details",
+      "description": "Optional scene detail; never removes a required clue.",
+      "rollWhen": "When the PCs stall or ask what changes during Search.",
+      "frequency": "Once per encounter, or choose a fitting result.",
+      "entries": [
+        "An opening: Sound depth (Vigilant +0). Give the first clue without rolling, then let a PC act.",
+        "Pressure: The glow spreads past the boat hook. Advance Depth by 1 only if the party delays or fails an attempt.",
+        "Alternative: Follow shore or explore only shallow stones from a secured boat; return before dark. Reveal a safe opportunity without forcing this decision."
+      ],
+      "phases": [
+        "search"
+      ],
+      "code": "EE-043-THE-SUNKEN-MILE-TABLES-DETAIL"
+    }
+  ],
+  "journals": [
+    {
+      "id": "guide",
+      "name": "The Sunken Mile — GM Guide",
+      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
+      "text": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop. The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+      "generated": true,
+      "code": "EE-043-THE-SUNKEN-MILE-JOURNALS-GUIDE"
+    }
+  ],
+  "scenes": [],
+  "resolutions": [
+    "Success: Follow shore or explore only shallow stones from a secured boat; return before dark. Reward: Lake-Worn Coin (3 thaler), if earned.",
+    "Failure or retreat: Quick -1 or fall into deep water for 1d4 damage if not rescued; Resolute +0 or 1 temporary Corruption from glow. Record the consequence; allow later return if appropriate.",
+    "Corruption: only as specifically described above; otherwise none."
+  ],
+  "sources": [
+    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+  ],
+  "code": "EE-043-THE-SUNKEN-MILE"
+}
