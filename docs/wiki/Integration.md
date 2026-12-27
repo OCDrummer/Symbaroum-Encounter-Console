@@ -36,3 +36,5 @@ Suspend an encounter on Day 9, then complete a downtime day in Adventure Console
 ## Technical Notes
 
 The adapter reads the primary GM's saved Adventure Console user flags (`symbaroumAdventureExpeditionV1` and `symbaroumAdventurePreferencesV1`). Foundry update events trigger synchronization, not polling; duplicate events do not count time twice. The monotonic elapsed-day value is tracked independently of the displayed day. A different primary GM establishes a new baseline. Use the same GM account for both consoles. The adapter supports Adventure Console 1.1.27's saved-data format; later upstream format changes may require an update. No player receives private encounter records. This adapter was exercised with mocked persisted flags rather than a live multiplayer world.
+
+> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.

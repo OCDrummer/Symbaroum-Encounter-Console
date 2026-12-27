@@ -11,7 +11,7 @@ Actors and items belong to the Foundry world, not just a text stat block. The co
 | Document | Click Its Name | Other Actions |
 |---|---|---|
 | Actor | Open character sheet | Drag the row to the scene |
-| Item or power | Open item sheet | Use the native sheet and Foundry drag-and-drop |
+| Item or power | Open private source sheet | Reveal Item, then use the recovery chat card |
 | Roll table | Inspect the native table | Roll draws directly |
 | Journal | Open the GM guide | Use native Foundry journal navigation |
 | Scene | Open the associated native document where supported | Use Foundry scene controls |
@@ -47,10 +47,12 @@ Items, Journals, Roll Tables and Scenes use the same encounter-specific structur
 
 ## Worked Example — Give the Party an Item
 
-1. Open the relevant phase or Overall Encounter → All Encounter Documents.
-2. Click the item name to inspect its native description and power.
-3. Use Foundry's normal drag-and-drop onto the intended PC sheet.
-4. Record any story consequence in GM Notes. This version does not maintain an automatic reward distribution ledger.
+1. Open the relevant phase or Overall Encounter → Items and Powers.
+2. Inspect the GM-only source Item when needed.
+3. Click **Reveal Item**, confirm quantity, then use **Add to Character**, Claim or drag the revealed recovery card to the PC sheet.
+4. The existing card and private recovery ledger record the recipient; the source remains hidden.
+
+See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md) for player claims, approval and undo examples.
 
 ## If an Actor or Item Is Missing
 

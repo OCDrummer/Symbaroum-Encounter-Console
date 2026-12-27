@@ -14,6 +14,7 @@
 
 ## GM Reference
 - [Foundry Documents](Foundry-Documents.md)
+- [Item Recovery and Distribution](Item-Recovery-and-Distribution.md)
 - [Events, Trackers and Time](Events-and-Mechanics.md)
 - [Adventure Console Integration](Integration.md)
 

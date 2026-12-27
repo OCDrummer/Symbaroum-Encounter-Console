@@ -20,3 +20,5 @@ Find the bridge encounter under Available. Open its GM Guide and start. Read App
 ![Crossing phase](images/03-crossing.webp)
 
 *The phase-specific controls are automatically presented from the encounter definition.*
+
+> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.

@@ -56,3 +56,5 @@ Use an earned, phase-scoped reward with optional `rewardClass`: Curiosity, Mysti
 
 
 For a finite contextual discovery, add a phase-scoped roll table with `findCategory` (Curiosity, Mystical Treasure, Artifact or Greater Artifact) and `findItem` (stable ID of an item assigned to the same phase). The console exposes a once-per-run Find button during that phase. Include at least one no-find or consequence result when appropriate; link the actual native reward using its name, and tell the GM when it is appropriate to roll. See EE-020, EE-023 and EE-040 in the collection.
+
+> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.

@@ -79,3 +79,7 @@ See [History](History.md) for the effect of each action.
 The Library and Editor combine background and guidance in GM Overview. The active encounter presents GM background and current phase guidance in context. Actor names are links within sentences, not separate rows. Classifications use consistent Title Case such as Potential Combat.
 
 ![Compact GM Background and GM Guidance](images/12-compact-background.webp)
+
+## Chat cards and recovery
+
+Start/resume, suspend, complete and abandon create concise GM lifecycle cards. Each visited phase has a private expandable card that updates with objectives, triggered events and table results; returning to a phase updates that card. Send to Chat under Read Aloud generates a separate player-facing narration card. Mechanics remain GM-adjudicated. Reveal actual recovered items from Items and Powers rather than granting rewards on phase entry. See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md).

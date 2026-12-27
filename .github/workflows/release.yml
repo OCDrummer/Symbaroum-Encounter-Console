@@ -21,6 +21,11 @@ jobs:
           python tools/build-collection.py
       - name: Verify collection workbook and every embedded SEEF definition
         run: python3 tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
+      - name: Capture recovery walkthrough from actual renderer
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 tools/capture-recovery.py
       - run: npm test
       - run: |
           for f in scripts/*.mjs; do node --check "$f"; done
@@ -30,16 +35,23 @@ jobs:
           (cd docs/wiki && zip -r ../../Symbaroum-Encounter-Console-Wiki.zip .)
           zip -r SEEF-Creation-Kit-1.2.zip schema encounters assets docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
           (cd collection && zip -r ../Symbaroum-Encounter-Collection.zip encounters packages artwork index.json Symbaroum-Encounter-Collection.xlsx)
+      - name: Commit generated screenshots before publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/wiki/images/available.png docs/wiki/images/assigned.png docs/wiki/images/approval.png
+          git diff --cached --quiet || git commit -m "Capture verified Encounter Console recovery examples"
+          git push origin HEAD:main
       - name: Publish regular release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
-          notes="Compact Library and History, native Foundry duplication dialogs, editor validation previews, per-package import progress and GM summary, optional background Adventure Console synchronization, contextual mystical treasures and artifacts, native action codes, one-use contextual find tables, improved package previews, updated collection workbook and illustrated GM walkthroughs. Includes three bundled encounters and forty additional portable packs."
+          notes="Protected Item Recovery, separate encounter rewards, shared item distribution modes, quantity and recipient tracking, GM phase and lifecycle cards and illustrated walkthrough. Three bundled encounters and forty portable packs retained. Automated mock tests; verify live Foundry player and sheet behavior before campaign use."
           assets=(module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip)
           if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" "${assets[@]}" --target "$GITHUB_SHA" --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
+            gh release create "$tag" "${assets[@]}" --target "$(git rev-parse HEAD)" --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
             gh release upload "$tag" "${assets[@]}" --clobber
             gh release edit "$tag" --draft=false --prerelease=false --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
@@ -54,17 +66,14 @@ jobs:
           gh release download "$tag" --pattern module.json --dir "$verification"
           cmp module.json "$verification/module.json"
           unzip -p symbaroum-encounter-console.zip module.json | cmp module.json -
-          # Keep earlier installations working without replacing their archived module ZIPs or tags.
-          for legacy in v0.1.0 v0.2.0 v0.2.1 v0.2.2 v0.2.3 v0.2.4 v1.0.0 v1.1.0; do
-            if gh release view "$legacy" >/dev/null 2>&1; then
-              gh release upload "$legacy" module.json --clobber
-            fi
-          done
           echo "Verified $tag as latest regular release with all ${#assets[@]} assets and matching manifest." >> "$GITHUB_STEP_SUMMARY"
   wiki:
+    needs: release
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Publish managed wiki pages if wiki is initialized
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

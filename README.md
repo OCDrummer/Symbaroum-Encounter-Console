@@ -2,9 +2,9 @@
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.1 — Encounter Management and Rewards** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.2 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
+**1.1.2 — Private Rewards and Compact Chat Cards** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.2 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
 
-**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.1.1 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
+**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.1.2 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
 
 ## Installation
 
@@ -45,3 +45,5 @@ The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instruc
 The release includes a wiki-ready ZIP and creation kit. Native wiki publication is attempted separately; repository docs remain authoritative.
 
 Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md) and [optional background integration](docs/wiki/Integration.md).
+
+**New:** [Item Recovery and Distribution](docs/wiki/Item-Recovery-and-Distribution.md) — reveal items explicitly, assign or claim without source permissions, review remaining quantities, and keep your independent encounter reward ledger. Phase and lifecycle cards remain GM-only; read-aloud and revealed items are separate player-facing cards.

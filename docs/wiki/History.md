@@ -33,3 +33,5 @@ Complete The Last Caravan of Winter with the outcome **All rescued; rivals recon
 ## Compact History
 
 Active and Suspended runs appear first, followed by Completed and Abandoned; newest activity first within each status. Expand Activity Log only when needed. Journals open directly from encounter titles. Resuming a suspended run will ask to suspend any different active encounter.
+
+> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.

@@ -14,3 +14,5 @@ The release pipeline validates all 43 definitions against SEEF 1.2, tests portab
 8. Open the updated workbook in Excel; compare SEEF contents and artwork against the collection.
 
 Automated checks exercise the implementation but do not substitute for testing a live Foundry VTT world or opening the workbook in desktop Excel. Updated interface illustrations use example state; they are not screenshots from a running Foundry server. GM adjudication remains required for native sheet effects, artifacts, time reversal, corruption and rewards. Existing GM-edited content is not overwritten automatically when a conflict is recognized.
+
+> **1.1.2 — Item Recovery:** See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md). Imported source Items must remain GM-only. A reward is available only after the GM reveals it; each run has an independent recovery record. Live Foundry player-account verification is still required.
