@@ -15,3 +15,11 @@
 .sec-root nav button{min-width:80px}.sec-root .report{overflow-wrap:anywhere}.sec-root img{max-width:100%}
 
 .sec-root .batch-label{display:inline-flex;align-items:center;border:1px solid #a7ab9c;border-radius:4px;padding:3px 5px;cursor:pointer;background:#f4f3e9;font-size:12px}.sec-root .batch-label input{width:1px;height:1px;min-height:0;opacity:0;position:absolute;padding:0}
+.sec-root .enc-head {display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:4px;background:#f1f1e8;border-radius:4px}
+.sec-root .enc-head .chevron {width:18px;min-height:18px;padding:0;margin:0;border:0;background:transparent}
+.sec-root .summary-row {display:flex;justify-content:space-between;align-items:center;gap:12px;margin:4px 0}
+.sec-root summary .enc-status {float:right;margin-left:8px}
+.sec-root .connected {color:#2d553e}
+.sec-import-progress {min-width:330px;max-width:480px;padding:18px;background:#eeefe5;color:#30352e;border:1px solid #aeb2a3;border-radius:5px}
+.sec-import-progress progress {width:100%;accent-color:#2d553e}
+.sec-import-progress::backdrop {background:#0007}

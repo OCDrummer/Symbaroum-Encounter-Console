@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-024-the-nest-without-eggs",
   "title": "The Nest Without Eggs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -90,7 +90,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The canopy swallows the last wingbeat.",
-      "guidance": "If successful, grant Feather Amulet (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The stolen supplies are spoiled; risking lives for them is pointless.",
+      "guidance": "If successful, grant Feather of the Unfallen (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The stolen supplies are spoiled; risking lives for them is pointless. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition.",
       "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-AFTERMATH"
     }
   ],
@@ -302,7 +302,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -331,7 +331,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, Active, one exposed target within 5 m, once per scene. It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-                "action": "Active"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
@@ -358,24 +358,46 @@
   "items": [
     {
       "id": "reward",
-      "name": "Feather Amulet",
-      "text": "old carved pendant found on a fallen nest branch; mundane homebrew, 5 thaler.",
-      "description": "old carved pendant found on a fallen nest branch; mundane, no supernatural power.",
+      "name": "Feather of the Unfallen",
+      "text": "Greater Artifact. Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/024-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Feather Amulet",
+        "name": "Feather of the Unfallen",
         "type": "equipment",
         "img": "assets/024-rewards.webp",
         "system": {
-          "description": "old carved pendant found on a fallen nest branch; value 5 thaler. No supernatural effect.",
+          "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Feather of the Unfallen",
+              "action": "R",
+              "corruption": "1d6",
+              "description": "Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Greater Artifact",
       "code": "EE-024-THE-NEST-WITHOUT-EGGS-ITEMS-REWARD"
     }
   ],
@@ -409,7 +431,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Leave the cache and circle through brush, or fight from cover away from nests. Reward: Feather Amulet (5 thaler), if earned.",
+    "Success: Leave the cache and circle through brush, or fight from cover away from nests. Reward: Feather of the Unfallen (5 thaler), if earned.",
     "Failure or retreat: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

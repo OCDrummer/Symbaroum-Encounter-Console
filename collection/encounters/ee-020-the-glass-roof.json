@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-020-the-glass-roof",
   "title": "The Glass Roof",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -89,7 +89,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The echoes fade behind you.",
-      "guidance": "If successful, grant Quartz Sliver (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "guidance": "If successful, grant Quartz of the Quiet Step (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The creature hunts vibration, not reflected light. Deliberate noise can redirect it. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene.",
       "code": "EE-020-THE-GLASS-ROOF-PHASES-AFTERMATH"
     }
   ],
@@ -300,7 +300,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -327,24 +327,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Quartz Sliver",
-      "text": "glittering crystal suitable for jewelcraft; mundane homebrew, 5 thaler.",
-      "description": "glittering crystal suitable for jewelcraft; mundane, no supernatural power.",
+      "name": "Quartz of the Quiet Step",
+      "text": "Artifact. Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/020-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Quartz Sliver",
+        "name": "Quartz of the Quiet Step",
         "type": "equipment",
         "img": "assets/020-rewards.webp",
         "system": {
-          "description": "glittering crystal suitable for jewelcraft; value 5 thaler. No supernatural effect.",
+          "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Quartz of the Quiet Step",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-020-THE-GLASS-ROOF-ITEMS-REWARD"
     }
   ],
@@ -378,7 +388,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Reward: Quartz Sliver (5 thaler), if earned.",
+    "Success: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Reward: Quartz of the Quiet Step (5 thaler), if earned.",
     "Failure or retreat: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

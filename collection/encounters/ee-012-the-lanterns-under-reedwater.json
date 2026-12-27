@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-012-the-lanterns-under-reedwater",
   "title": "The Lanterns Under Reedwater",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The boat noses toward solid ground.",
-      "guidance": "If successful, grant Amber Lantern Glass (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "guidance": "If successful, grant Lantern Glass of the Safe Bank (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lights are harmless echoes until someone willingly follows them off the safe channel. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene.",
       "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Mirela reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Amber Lantern Glass",
-      "text": "a light-filtering amber lens, mundane; mundane homebrew, 3 thaler.",
-      "description": "a light-filtering amber lens, mundane; mundane, no supernatural power.",
+      "name": "Lantern Glass of the Safe Bank",
+      "text": "Mystical Treasure. A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.",
       "image": "assets/012-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Amber Lantern Glass",
+        "name": "Lantern Glass of the Safe Bank",
         "type": "equipment",
         "img": "assets/012-rewards.webp",
         "system": {
-          "description": "a light-filtering amber lens, mundane; value 3 thaler. No supernatural effect.",
+          "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Lantern Glass of the Safe Bank",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. Reward: Amber Lantern Glass (3 thaler), if earned.",
+    "Success: Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. Reward: Lantern Glass of the Safe Bank (3 thaler), if earned.",
     "Failure or retreat: A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

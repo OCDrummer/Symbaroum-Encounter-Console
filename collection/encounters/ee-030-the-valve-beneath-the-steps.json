@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-030-the-valve-beneath-the-steps",
   "title": "The Valve Beneath the Steps",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The stair emerges from the receding water.",
-      "guidance": "If successful, grant Bronze Valve Handle (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The mechanism drains water; the marks indicate flow direction.",
+      "guidance": "If successful, grant Handle of the Held Current (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The mechanism drains water; the marks indicate flow direction. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day.",
       "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Gordrek reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Bronze Valve Handle",
-      "text": "removable spare engineering handle; mundane homebrew, 4 thaler.",
-      "description": "removable spare engineering handle; mundane, no supernatural power.",
+      "name": "Handle of the Held Current",
+      "text": "Mystical Treasure. Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.",
       "image": "assets/030-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Bronze Valve Handle",
+        "name": "Handle of the Held Current",
         "type": "equipment",
         "img": "assets/030-rewards.webp",
         "system": {
-          "description": "removable spare engineering handle; value 4 thaler. No supernatural effect.",
+          "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Handle of the Held Current",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Open overflow, release pressure, then lower gate; if stuck, choose an upper route. Reward: Bronze Valve Handle (4 thaler), if earned.",
+    "Success: Open overflow, release pressure, then lower gate; if stuck, choose an upper route. Reward: Handle of the Held Current (4 thaler), if earned.",
     "Failure or retreat: Quick -1 or 1d4 damage, then close all valves and reset. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

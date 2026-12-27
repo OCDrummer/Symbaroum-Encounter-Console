@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-001-bridge",
   "title": "The Weight of a Promise",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -318,7 +318,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When Edrena willingly consults her ledger, disclose a recorded promise without a roll. Does not reveal unrecorded secrets.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -479,7 +479,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.",
-                "action": "Active"
+                "action": "A"
               }
             },
             "flags": {
@@ -498,7 +498,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.",
-                "action": "Active"
+                "action": "A"
               }
             },
             "flags": {
@@ -517,7 +517,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.",
-                "action": "Passive"
+                "action": "P"
               }
             },
             "flags": {
@@ -540,23 +540,29 @@
         "resolve"
       ],
       "image": "modules/symbaroum-encounter-console/assets/scales.webp",
-      "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active",
+      "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air.",
       "data": {
         "name": "Scales of Unspoken Debt",
-        "type": "artifact",
+        "type": "equipment",
         "img": "modules/symbaroum-encounter-console/assets/scales.webp",
         "system": {
-          "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+          "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Bind with 1 XP or 1 permanent Corruption.",
           "reference": "Original Homebrew",
-          "power1": {
-            "name": "Unspoken Debt",
-            "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
-            "action": "Active",
-            "corruption": "1D4 temporary"
-          }
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Unspoken Debt",
+              "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+              "action": "A",
+              "corruption": "1d4"
+            }
+          },
+          "number": 1,
+          "state": "other"
         }
       },
-      "code": "EE-001-BRIDGE-ITEMS-SCALES"
+      "code": "EE-001-BRIDGE-ITEMS-SCALES",
+      "rewardClass": "Artifact"
     }
   ],
   "tables": [

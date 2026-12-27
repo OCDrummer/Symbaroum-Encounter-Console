@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-017-the-locked-catalogue",
   "title": "The Locked Catalogue",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The folio closes with a soft rasp.",
-      "guidance": "If successful, grant Archivist's Folio (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy.",
+      "guidance": "If successful, grant Folio of the Second Impression (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene.",
       "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Avelina reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Archivist's Folio",
-      "text": "a sturdy vellum folder with a duplicate record; mundane homebrew, 2 thaler.",
-      "description": "a sturdy vellum folder with a duplicate record; mundane, no supernatural power.",
+      "name": "Folio of the Second Impression",
+      "text": "Mystical Treasure. A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required.",
       "image": "assets/017-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Archivist's Folio",
+        "name": "Folio of the Second Impression",
         "type": "equipment",
         "img": "assets/017-rewards.webp",
         "system": {
-          "description": "a sturdy vellum folder with a duplicate record; value 2 thaler. No supernatural effect.",
+          "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Folio of the Second Impression",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-017-THE-LOCKED-CATALOGUE-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Present both versions to a neutral officer, or conceal a copy outside the archive until the hearing. Reward: Archivist's Folio (2 thaler), if earned.",
+    "Success: Present both versions to a neutral officer, or conceal a copy outside the archive until the hearing. Reward: Folio of the Second Impression (2 thaler), if earned.",
     "Failure or retreat: The false catalogue is stamped official; the party has a week to find another witness and recover records legally. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

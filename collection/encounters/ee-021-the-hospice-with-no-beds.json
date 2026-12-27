@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-021-the-hospice-with-no-beds",
   "title": "The Hospice With No Beds",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -82,7 +82,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "A clean cloth is laid on the bedside table.",
-      "guidance": "If successful, grant Herbal Mortar (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The supplier mislabeled a package while distracted; the apparent theft was an error.",
+      "guidance": "If successful, grant Mortar of the Clear Draught (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The supplier mislabeled a package while distracted; the apparent theft was an error. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day.",
       "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-AFTERMATH"
     }
   ],
@@ -325,7 +325,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Seradia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -352,24 +352,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Herbal Mortar",
-      "text": "stone mortar suitable for mundane herb preparation; mundane homebrew, 2 thaler.",
-      "description": "stone mortar suitable for mundane herb preparation; mundane, no supernatural power.",
+      "name": "Mortar of the Clear Draught",
+      "text": "Mystical Treasure. Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required.",
       "image": "assets/021-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Herbal Mortar",
+        "name": "Mortar of the Clear Draught",
         "type": "equipment",
         "img": "assets/021-rewards.webp",
         "system": {
-          "description": "stone mortar suitable for mundane herb preparation; value 2 thaler. No supernatural effect.",
+          "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Mortar of the Clear Draught",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ITEMS-REWARD"
     }
   ],
@@ -403,7 +413,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. Reward: Herbal Mortar (2 thaler), if earned.",
+    "Success: Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. Reward: Mortar of the Clear Draught (2 thaler), if earned.",
     "Failure or retreat: One patient deteriorates and needs transport; avoid automatic death or corruption; the decision is about resources, not hidden villainy. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

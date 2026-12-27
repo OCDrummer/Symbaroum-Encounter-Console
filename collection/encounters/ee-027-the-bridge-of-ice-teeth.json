@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-027-the-bridge-of-ice-teeth",
   "title": "The Bridge of Ice Teeth",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The rope slackens on solid rock.",
-      "guidance": "If successful, grant Iron Crampons (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bridge never was permanent; retreat may be best.",
+      "guidance": "If successful, grant Crampons of the Anchored Step (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bridge never was permanent; retreat may be best. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene.",
       "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Kaldra reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Iron Crampons",
-      "text": "pair of boot grips for icy footing; mundane homebrew, 4 thaler.",
-      "description": "pair of boot grips for icy footing; mundane, no supernatural power.",
+      "name": "Crampons of the Anchored Step",
+      "text": "Artifact. Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/027-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Iron Crampons",
+        "name": "Crampons of the Anchored Step",
         "type": "equipment",
         "img": "assets/027-rewards.webp",
         "system": {
-          "description": "pair of boot grips for icy footing; value 4 thaler. No supernatural effect.",
+          "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Crampons of the Anchored Step",
+              "action": "R",
+              "corruption": "1d4",
+              "description": "Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. Reward: Iron Crampons (4 thaler), if earned.",
+    "Success: Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. Reward: Crampons of the Anchored Step (4 thaler), if earned.",
     "Failure or retreat: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

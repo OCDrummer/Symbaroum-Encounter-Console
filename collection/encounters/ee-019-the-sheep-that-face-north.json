@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-019-the-sheep-that-face-north",
   "title": "The Sheep That Face North",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The first sheep lowers its head to graze.",
-      "guidance": "If successful, grant Shepherd Flute (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "guidance": "If successful, grant Shepherd Flute of Calm (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene.",
       "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Jorilo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Shepherd Flute",
-      "text": "wooden whistle used for basic herding calls; mundane homebrew, 1 thaler.",
-      "description": "wooden whistle used for basic herding calls; mundane, no supernatural power.",
+      "name": "Shepherd Flute of Calm",
+      "text": "Mystical Treasure. Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.",
       "image": "assets/019-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Shepherd Flute",
+        "name": "Shepherd Flute of Calm",
         "type": "equipment",
         "img": "assets/019-rewards.webp",
         "system": {
-          "description": "wooden whistle used for basic herding calls; value 1 thaler. No supernatural effect.",
+          "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Shepherd Flute of Calm",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. Reward: Shepherd Flute (1 thaler), if earned.",
+    "Success: Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. Reward: Shepherd Flute of Calm (1 thaler), if earned.",
     "Failure or retreat: A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

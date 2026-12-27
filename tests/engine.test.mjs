@@ -3,7 +3,7 @@ import {defaults,start,enter,closeRun,dayEvent,evaluate,reset,getStatus} from ".
 import {validate} from "../scripts/validate.mjs";
 const d=JSON.parse(fs.readFileSync(new URL("../encounters/stillroot.json",import.meta.url)));
 const setup=()=>{const s=defaults();s.definitions[d.id]=d;return s;};
-test("all samples validate",()=>{for(const f of fs.readdirSync(new URL("../encounters",import.meta.url))){const x=JSON.parse(fs.readFileSync(new URL("../encounters/"+f,import.meta.url)));assert.deepEqual(validate(x).errors,[]);}});
+test("all samples validate",()=>{for(const f of ["bridge.json","stillroot.json","caravan.json"]){const x=JSON.parse(fs.readFileSync(new URL("../encounters/"+f,import.meta.url)));assert.deepEqual(validate(x).errors,[]);}});
 test("jump, preserve objectives, suspend and resume",()=>{const s=setup(),r=start(s,d.id,"r1");r.objectives.journal=true;enter(r,"fight");assert.equal(r.phaseStates.investigate,"Skipped");assert.equal(r.phaseStates.approach,"Incomplete");closeRun(s,"Suspended");assert.equal(getStatus(s,d.id),"Suspended");s.context.habitat="Mountain";assert.equal(start(s,d.id,"r2"),r);assert.equal(r.objectives.journal,true);assert.equal(r.phase,"fight");assert.notEqual(r.context.habitat,"Mountain");});
 test("threshold fires once",()=>{const s=setup(),r=start(s,d.id,"r");r.counters.activity=4;assert.equal(evaluate(r).length,2);assert.equal(evaluate(r).length,0);});
 test("objectives unlock seed",()=>{const r=start(setup(),d.id,"r");r.objectives.west=r.objectives.north=r.objectives.south=true;assert.equal(evaluate(r)[0].id,"expose");});

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-008-a-ration-for-the-enemy",
   "title": "A Ration for the Enemy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Hands gather around the sacks.",
-      "guidance": "If successful, grant Ration Pouch (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "guidance": "If successful, grant Pouch of Shared Bread (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The condemned name was copied from a dead man's register; the guards can be convinced with proof. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use.",
       "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Tobelo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Ration Pouch",
-      "text": "sealed travel pouch containing three meals; mundane homebrew, 2 thaler.",
-      "description": "sealed travel pouch containing three meals; mundane, no supernatural power.",
+      "name": "Pouch of Shared Bread",
+      "text": "Mystical Treasure. Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.",
       "image": "assets/008-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Ration Pouch",
+        "name": "Pouch of Shared Bread",
         "type": "equipment",
         "img": "assets/008-rewards.webp",
         "system": {
-          "description": "sealed travel pouch containing three meals; value 2 thaler. No supernatural effect.",
+          "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Pouch of Shared Bread",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-008-A-RATION-FOR-THE-ENEMY-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. Reward: Ration Pouch (2 thaler), if earned.",
+    "Success: Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. Reward: Pouch of Shared Bread (2 thaler), if earned.",
     "Failure or retreat: The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

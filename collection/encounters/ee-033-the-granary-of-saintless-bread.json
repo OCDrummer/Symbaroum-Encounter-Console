@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-033-the-granary-of-saintless-bread",
   "title": "The Granary of Saintless Bread",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The granary door creaks.",
-      "guidance": "If successful, grant Copper Ration Token (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The approving official died; the paperwork is incomplete and the ritual never required.",
+      "guidance": "If successful, grant Token of the Honest Loaf (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The approving official died; the paperwork is incomplete and the ritual never required. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day.",
       "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Porerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Copper Ration Token",
-      "text": "admission token for one later meal; mundane homebrew, 1 thaler.",
-      "description": "admission token for one later meal; mundane, no supernatural power.",
+      "name": "Token of the Honest Loaf",
+      "text": "Mystical Treasure. Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required.",
       "image": "assets/033-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Copper Ration Token",
+        "name": "Token of the Honest Loaf",
         "type": "equipment",
         "img": "assets/033-rewards.webp",
         "system": {
-          "description": "admission token for one later meal; value 1 thaler. No supernatural effect.",
+          "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Token of the Honest Loaf",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Have witnesses attest emergency release or organize a separate ration purchase. Reward: Copper Ration Token (1 thaler), if earned.",
+    "Success: Have witnesses attest emergency release or organize a separate ration purchase. Reward: Token of the Honest Loaf (1 thaler), if earned.",
     "Failure or retreat: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

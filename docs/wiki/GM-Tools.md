@@ -13,7 +13,7 @@ This tab controls Encounter Console preferences and maintenance. Adventure Conso
 | Section | Purpose |
 |---|---|
 | Expedition Context | Set region and habitat in standalone mode |
-| Adventure Console Integration | Enable separate context, roster and time synchronization requests |
+| Adventure Console Integration | One Enable Integration switch for time, region, habitat and party |
 | Party Management | Select PC actors with player ownership from the world |
 | Encounter Duplication | Keep original names, append encounter name or append Copy suffix |
 | Reset and Maintenance | Install / Repair Content, Validate Library and reset selected encounter eligibility |
@@ -22,7 +22,7 @@ This tab controls Encounter Console preferences and maintenance. Adventure Conso
 ## First-Time Setup
 
 1. Expand Expedition Context.
-2. Enter **Ambria** and **Road**, for example.
+2. Select **Ambria** and **Road**, for example.
 3. Expand Party Management and select the PC actors you want included.
 4. Return to Library and click Use Current Context if you want those filters applied.
 
@@ -42,7 +42,7 @@ Keep original names is recommended; separate encounter folders and UUIDs disting
 
 ## Synchronization
 
-The optional settings request integration through the public API. They do not establish a connection by themselves. See [Integration](Integration.md) for current supported hooks and restrictions.
+Enable Integration to synchronize with the primary GM’s Adventure Console 1.1.27 saved state. See [Integration](Integration.md) for the walkthrough.
 
 ## Sample and State Migration (0.2.4 and Later)
 

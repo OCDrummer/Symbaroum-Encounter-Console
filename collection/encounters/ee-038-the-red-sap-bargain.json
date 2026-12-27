@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-038-the-red-sap-bargain",
   "title": "The Red Sap Bargain",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -84,7 +84,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Cold air touches your face beyond the crown.",
-      "guidance": "If successful, grant Stoppered Red Resin (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The warmth is a lure, not a bargain. Escape is safest.",
+      "guidance": "If successful, grant Resin of the Forsaken Tomorrow (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The warmth is a lure, not a bargain. Escape is safest. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition.",
       "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-AFTERMATH"
     }
   ],
@@ -296,7 +296,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -325,7 +325,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-                "action": "Active"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
@@ -352,24 +352,46 @@
   "items": [
     {
       "id": "reward",
-      "name": "Stoppered Red Resin",
-      "text": "sealed specimen, unsafe to burn or touch; mundane homebrew, 6 thaler.",
-      "description": "sealed specimen, unsafe to burn or touch; mundane, no supernatural power.",
+      "name": "Resin of the Forsaken Tomorrow",
+      "text": "Greater Artifact. Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/038-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Stoppered Red Resin",
+        "name": "Resin of the Forsaken Tomorrow",
         "type": "equipment",
         "img": "assets/038-rewards.webp",
         "system": {
-          "description": "sealed specimen, unsafe to burn or touch; value 6 thaler. No supernatural effect.",
+          "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Resin of the Forsaken Tomorrow",
+              "action": "T",
+              "corruption": "1d6",
+              "description": "Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Greater Artifact",
       "code": "EE-038-THE-RED-SAP-BARGAIN-ITEMS-REWARD"
     }
   ],
@@ -403,7 +425,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Leave the crown and roots, or cut feeding root while a companion distracts it. Reward: Stoppered Red Resin (6 thaler), if earned.",
+    "Success: Leave the crown and roots, or cut feeding root while a companion distracts it. Reward: Resin of the Forsaken Tomorrow (6 thaler), if earned.",
     "Failure or retreat: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

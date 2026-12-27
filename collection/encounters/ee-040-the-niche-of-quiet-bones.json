@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-040-the-niche-of-quiet-bones",
   "title": "The Niche of Quiet Bones",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -93,7 +93,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The passage bends into quiet darkness.",
-      "guidance": "If successful, grant Carved Bone Toggle (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Bones are small animals; nesting behavior is natural rather than undead.",
+      "guidance": "If successful, grant Toggle of the Quiet Passage (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Bones are small animals; nesting behavior is natural rather than undead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene.",
       "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-AFTERMATH"
     }
   ],
@@ -304,7 +304,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. The crawler protects its young but does not follow people down the side passage. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -331,24 +331,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Carved Bone Toggle",
-      "text": "old carved button found near exit; mundane homebrew, 3 thaler.",
-      "description": "old carved button found near exit; mundane, no supernatural power.",
+      "name": "Toggle of the Quiet Passage",
+      "text": "Artifact. Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/040-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Carved Bone Toggle",
+        "name": "Toggle of the Quiet Passage",
         "type": "equipment",
         "img": "assets/040-rewards.webp",
         "system": {
-          "description": "old carved button found near exit; value 3 thaler. No supernatural effect.",
+          "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Toggle of the Quiet Passage",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-040-THE-NICHE-OF-QUIET-BONES-ITEMS-REWARD"
     }
   ],
@@ -382,7 +392,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Follow exit without disturbing bones or shield a retreat if attacked. Reward: Carved Bone Toggle (3 thaler), if earned.",
+    "Success: Follow exit without disturbing bones or shield a retreat if attacked. Reward: Toggle of the Quiet Passage (3 thaler), if earned.",
     "Failure or retreat: Defense -2 or 5 damage before armor; crawler does not chase beyond chamber. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

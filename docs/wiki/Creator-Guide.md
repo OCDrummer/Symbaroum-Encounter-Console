@@ -21,3 +21,7 @@ Examples: bridge.json = investigation, stillroot.json = combat/corruption, carav
 - Original stories and name audit; use clan-specific published names only as guidance, never impersonate a major canonical NPC by accident. Avoid reused names and generic family surnames.
 - Clear counter/trigger rules, fail-forward clue handling, alternatives, scaling and explicit corruption effects.
 - Validate schema, references, package CRC, image presence, native type registry, then inspect and play-test in a disposable Foundry world.
+
+## Contextual Rewards and Native Actions
+
+Use an earned, phase-scoped reward with optional `rewardClass`: Curiosity, Mystical Treasure, Artifact, Greater Artifact or Mundane. Major encounters should offer a narratively justified magical reward; never guarantee it. Use original artwork and give appearance separately from power mechanics. For Symbaroum native equipment set `system.isArtifact:true` and `system.power` with numeric string keys starting at zero; powers have name, description, action and corruption. Use A (Active), M (Movement), T (Full Turn), F (Free), P (Passive), R (Reaction), S (Special); active learned ability levels need the correct code. Include binding, tests, effects, duration, limits and meaningful cost. A greater artifact may have multiple stronger powers, including GM-adjudicated time effects, never an automatic world rollback. Do not duplicate phase rewards in the overall section. Keep provenance in SEEF and exports, not as a Library filter.

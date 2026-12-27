@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-036-the-road-above-the-thunder",
   "title": "The Road Above the Thunder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -82,7 +82,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The far bank lies within reach.",
-      "guidance": "If successful, grant Bridge Pin (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The pin was lost during repair, not taken by thieves.",
+      "guidance": "If successful, grant Pin of the Storm's Pause (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The pin was lost during repair, not taken by thieves. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene.",
       "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-AFTERMATH"
     }
   ],
@@ -325,7 +325,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Orelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -352,24 +352,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Bridge Pin",
-      "text": "forged spare pin offered after repairs; mundane homebrew, 2 thaler.",
-      "description": "forged spare pin offered after repairs; mundane, no supernatural power.",
+      "name": "Pin of the Storm's Pause",
+      "text": "Mystical Treasure. Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.",
       "image": "assets/036-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Bridge Pin",
+        "name": "Pin of the Storm's Pause",
         "type": "equipment",
         "img": "assets/036-rewards.webp",
         "system": {
-          "description": "forged spare pin offered after repairs; value 2 thaler. No supernatural effect.",
+          "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Pin of the Storm's Pause",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ITEMS-REWARD"
     }
   ],
@@ -403,7 +413,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. Reward: Bridge Pin (2 thaler), if earned.",
+    "Success: Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. Reward: Pin of the Storm's Pause (2 thaler), if earned.",
     "Failure or retreat: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

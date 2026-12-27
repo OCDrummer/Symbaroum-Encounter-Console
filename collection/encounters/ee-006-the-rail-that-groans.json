@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-006-the-rail-that-groans",
   "title": "The Rail That Groans",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -89,7 +89,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Cold air rises from the freed passage.",
-      "guidance": "If successful, grant Dwarven Wedge (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
+      "guidance": "If successful, grant Wedge of the Held Vault (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The miner deliberately buried a rich ore seam to stop an unsafe excavation. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene.",
       "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-AFTERMATH"
     }
   ],
@@ -332,7 +332,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Drimak reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -359,24 +359,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Dwarven Wedge",
-      "text": "precisely forged tool for bracing masonry; mundane homebrew, 5 thaler.",
-      "description": "precisely forged tool for bracing masonry; mundane, no supernatural power.",
+      "name": "Wedge of the Held Vault",
+      "text": "Artifact. Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/006-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Dwarven Wedge",
+        "name": "Wedge of the Held Vault",
         "type": "equipment",
         "img": "assets/006-rewards.webp",
         "system": {
-          "description": "precisely forged tool for bracing masonry; value 5 thaler. No supernatural effect.",
+          "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Wedge of the Held Vault",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-006-THE-RAIL-THAT-GROANS-ITEMS-REWARD"
     }
   ],
@@ -410,7 +420,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. Reward: Dwarven Wedge (5 thaler), if earned.",
+    "Success: Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. Reward: Wedge of the Held Vault (5 thaler), if earned.",
     "Failure or retreat: The support gives way; Strong -2 or 1d6 damage ignoring armor, then the route closes and a longer exit is needed. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

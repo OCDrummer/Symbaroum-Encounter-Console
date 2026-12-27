@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-025-the-well-that-knows-your-name",
   "title": "The Well That Knows Your Name",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "A narrow trail leads beyond the farm.",
-      "guidance": "If successful, grant Well Key (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "guidance": "If successful, grant Key of the Returning Echo (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The girl escaped toward a settlement. The well cannot reveal any person's true secrets. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day.",
       "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Pelario reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Well Key",
-      "text": "bronze key to the old pump hatch; mundane homebrew, 3 thaler.",
-      "description": "bronze key to the old pump hatch; mundane, no supernatural power.",
+      "name": "Key of the Returning Echo",
+      "text": "Mystical Treasure. Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.",
       "image": "assets/025-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Well Key",
+        "name": "Key of the Returning Echo",
         "type": "equipment",
         "img": "assets/025-rewards.webp",
         "system": {
-          "description": "bronze key to the old pump hatch; value 3 thaler. No supernatural effect.",
+          "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Key of the Returning Echo",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. Reward: Well Key (3 thaler), if earned.",
+    "Success: Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. Reward: Key of the Returning Echo (3 thaler), if earned.",
     "Failure or retreat: Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

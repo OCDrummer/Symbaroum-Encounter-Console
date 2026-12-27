@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-023-the-chapel-below-the-flood",
   "title": "The Chapel Below the Flood",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The chapel falls quiet.",
-      "guidance": "If successful, grant Bronze Sun Medallion (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
+      "guidance": "If successful, grant Medallion of the Drowned Dawn (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene.",
       "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Calerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Bronze Sun Medallion",
-      "text": "a tarnished devotional symbol, not magical; mundane homebrew, 4 thaler.",
-      "description": "a tarnished devotional symbol, not magical; mundane, no supernatural power.",
+      "name": "Medallion of the Drowned Dawn",
+      "text": "Artifact. A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/023-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Bronze Sun Medallion",
+        "name": "Medallion of the Drowned Dawn",
         "type": "equipment",
         "img": "assets/023-rewards.webp",
         "system": {
-          "description": "a tarnished devotional symbol, not magical; value 4 thaler. No supernatural effect.",
+          "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Medallion of the Drowned Dawn",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. Reward: Bronze Sun Medallion (4 thaler), if earned.",
+    "Success: Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. Reward: Medallion of the Drowned Dawn (4 thaler), if earned.",
     "Failure or retreat: While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

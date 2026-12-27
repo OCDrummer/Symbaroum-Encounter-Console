@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-042-the-boundary-that-moves",
   "title": "The Boundary That Moves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "A new stake stands against the stone.",
-      "guidance": "If successful, grant Surveyor Chain (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Burrowing animals loosened stakes in rain; sabotage is unproven.",
+      "guidance": "If successful, grant Chain of the True Boundary (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Burrowing animals loosened stakes in rain; sabotage is unproven. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day.",
       "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Ravelo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Surveyor Chain",
-      "text": "brass-link measuring chain with marked lengths; mundane homebrew, 4 thaler.",
-      "description": "brass-link measuring chain with marked lengths; mundane, no supernatural power.",
+      "name": "Chain of the True Boundary",
+      "text": "Mystical Treasure. Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required.",
       "image": "assets/042-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Surveyor Chain",
+        "name": "Chain of the True Boundary",
         "type": "equipment",
         "img": "assets/042-rewards.webp",
         "system": {
-          "description": "brass-link measuring chain with marked lengths; value 4 thaler. No supernatural effect.",
+          "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Chain of the True Boundary",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-042-THE-BOUNDARY-THAT-MOVES-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Make a witnessed stone reference line, or suspend harvesting until a hearing. Reward: Surveyor Chain (4 thaler), if earned.",
+    "Success: Make a witnessed stone reference line, or suspend harvesting until a hearing. Reward: Chain of the True Boundary (4 thaler), if earned.",
     "Failure or retreat: Parties halt work for 1d6 hours and refuse passage without neutral escort. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

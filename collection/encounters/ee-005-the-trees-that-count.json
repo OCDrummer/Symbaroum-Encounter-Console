@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-005-the-trees-that-count",
   "title": "The Trees That Count",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -95,7 +95,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The last knot vanishes into the leaves.",
-      "guidance": "If successful, grant Ribbon Route Map (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The false marks were laid by a hungry former courier, not a supernatural forest curse.",
+      "guidance": "If successful, grant Ribbon of the True Trail (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The false marks were laid by a hungry former courier, not a supernatural forest curse. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene.",
       "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-AFTERMATH"
     }
   ],
@@ -338,7 +338,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Sarnio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -365,24 +365,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Ribbon Route Map",
-      "text": "folded cloth map coded in knots; mundane homebrew, 4 thaler.",
-      "description": "folded cloth map coded in knots; mundane, no supernatural power.",
+      "name": "Ribbon of the True Trail",
+      "text": "Mystical Treasure. Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.",
       "image": "assets/005-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Ribbon Route Map",
+        "name": "Ribbon of the True Trail",
         "type": "equipment",
         "img": "assets/005-rewards.webp",
         "system": {
-          "description": "folded cloth map coded in knots; value 4 thaler. No supernatural effect.",
+          "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Ribbon of the True Trail",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-005-THE-TREES-THAT-COUNT-ITEMS-REWARD"
     }
   ],
@@ -416,7 +426,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. Reward: Ribbon Route Map (4 thaler), if earned.",
+    "Success: Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. Reward: Ribbon of the True Trail (4 thaler), if earned.",
     "Failure or retreat: A stolen supply crate is lost and the courier needs a new hiding place; pursuers can be evaded with Discreet -2. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

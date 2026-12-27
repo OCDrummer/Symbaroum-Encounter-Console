@@ -614,6 +614,15 @@
           "code": {
             "type": "string",
             "minLength": 1
+          },
+          "rewardClass": {
+            "enum": [
+              "Curiosity",
+              "Mystical Treasure",
+              "Artifact",
+              "Greater Artifact",
+              "Mundane"
+            ]
           }
         },
         "required": [

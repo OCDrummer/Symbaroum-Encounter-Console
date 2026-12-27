@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-039-the-mill-that-turns-uphill",
   "title": "The Mill That Turns Uphill",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Clear water runs down the channel.",
-      "guidance": "If successful, grant Miniature Millwheel (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. An uprooted tree diverted water upstream, not a curse.",
+      "guidance": "If successful, grant Millwheel of the Borrowed Turn (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. An uprooted tree diverted water upstream, not a curse. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day.",
       "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Deramo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Miniature Millwheel",
-      "text": "wooden explanation model of mill workings; mundane homebrew, 1 thaler.",
-      "description": "wooden explanation model of mill workings; mundane, no supernatural power.",
+      "name": "Millwheel of the Borrowed Turn",
+      "text": "Mystical Treasure. Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.",
       "image": "assets/039-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Miniature Millwheel",
+        "name": "Millwheel of the Borrowed Turn",
         "type": "equipment",
         "img": "assets/039-rewards.webp",
         "system": {
-          "description": "wooden explanation model of mill workings; value 1 thaler. No supernatural effect.",
+          "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Millwheel of the Borrowed Turn",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Clear side channel after locking wheel, open main sluice, or relocate grain. Reward: Miniature Millwheel (1 thaler), if earned.",
+    "Success: Clear side channel after locking wheel, open main sluice, or relocate grain. Reward: Millwheel of the Borrowed Turn (1 thaler), if earned.",
     "Failure or retreat: Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-009-the-bells-without-tongues",
   "title": "The Bells Without Tongues",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The stone door exhales.",
-      "guidance": "If successful, grant Hollow Clay Bell (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "guidance": "If successful, grant Hollow Bell of Recall (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day.",
       "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Ulmo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Hollow Clay Bell",
-      "text": "a clay bell with an unusual resonant lip; mundane homebrew, 4 thaler.",
-      "description": "a clay bell with an unusual resonant lip; mundane, no supernatural power.",
+      "name": "Hollow Bell of Recall",
+      "text": "Artifact. A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/009-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Hollow Clay Bell",
+        "name": "Hollow Bell of Recall",
         "type": "equipment",
         "img": "assets/009-rewards.webp",
         "system": {
-          "description": "a clay bell with an unusual resonant lip; value 4 thaler. No supernatural effect.",
+          "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Hollow Bell of Recall",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. Reward: Hollow Clay Bell (4 thaler), if earned.",
+    "Success: Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. Reward: Hollow Bell of Recall (4 thaler), if earned.",
     "Failure or retreat: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-032-the-barge-of-reed-names",
   "title": "The Barge of Reed Names",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -95,7 +95,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The knots disappear beneath a dry mat.",
-      "guidance": "If successful, grant Reed Mat (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The barge broke free in flood; the ownership code is practical, not magic.",
+      "guidance": "If successful, grant Reed Mat of the Home Mooring (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The barge broke free in flood; the ownership code is practical, not magic. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Resolute; locate direction within 500 m; no guarantee of a safe route; 1 temporary Corruption; once per day.",
       "code": "EE-032-THE-BARGE-OF-REED-NAMES-PHASES-AFTERMATH"
     }
   ],
@@ -338,7 +338,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Edrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -365,24 +365,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Reed Mat",
-      "text": "finely woven dry sleeping mat; mundane homebrew, 2 thaler.",
-      "description": "finely woven dry sleeping mat; mundane, no supernatural power.",
+      "name": "Reed Mat of the Home Mooring",
+      "text": "Mystical Treasure. Finely woven dry sleeping mat. The woven reed mat points toward the last mooring marked by its bearer. No binding required. Active; Resolute; locate direction within 500 m; no guarantee of a safe route; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Finely woven dry sleeping mat. The woven reed mat points toward the last mooring marked by its bearer. No binding required.",
       "image": "assets/032-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Reed Mat",
+        "name": "Reed Mat of the Home Mooring",
         "type": "equipment",
         "img": "assets/032-rewards.webp",
         "system": {
-          "description": "finely woven dry sleeping mat; value 2 thaler. No supernatural effect.",
+          "description": "Finely woven dry sleeping mat. The woven reed mat points toward the last mooring marked by its bearer. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Reed Mat of the Home Mooring",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; locate direction within 500 m; no guarantee of a safe route; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-032-THE-BARGE-OF-REED-NAMES-ITEMS-REWARD"
     }
   ],
@@ -416,7 +426,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Return barge by a concealed channel, or unload marked mat and send the rest to the public landing. Reward: Reed Mat (2 thaler), if earned.",
+    "Success: Return barge by a concealed channel, or unload marked mat and send the rest to the public landing. Reward: Reed Mat of the Home Mooring (2 thaler), if earned.",
     "Failure or retreat: The shelter becomes known; Edrano asks for help moving the family. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

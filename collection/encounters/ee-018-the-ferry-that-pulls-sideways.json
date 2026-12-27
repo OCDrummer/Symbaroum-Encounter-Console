@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-018-the-ferry-that-pulls-sideways",
   "title": "The Ferry That Pulls Sideways",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The ferry steadies against the bank.",
-      "guidance": "If successful, grant Ferry Rope (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The main rope was intact; an improvised anchor hooked the flooded snag.",
+      "guidance": "If successful, grant Ferry Rope of the Still Crossing (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The main rope was intact; an improvised anchor hooked the flooded snag. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene.",
       "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Mavria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Ferry Rope",
-      "text": "braided 20-meter rope salvaged from the spare tackle; mundane homebrew, 4 thaler.",
-      "description": "braided 20-meter rope salvaged from the spare tackle; mundane, no supernatural power.",
+      "name": "Ferry Rope of the Still Crossing",
+      "text": "Mystical Treasure. Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required. Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.",
       "image": "assets/018-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Ferry Rope",
+        "name": "Ferry Rope of the Still Crossing",
         "type": "equipment",
         "img": "assets/018-rewards.webp",
         "system": {
-          "description": "braided 20-meter rope salvaged from the spare tackle; value 4 thaler. No supernatural effect.",
+          "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Ferry Rope of the Still Crossing",
+              "action": "R",
+              "corruption": "1",
+              "description": "Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. Reward: Ferry Rope (4 thaler), if earned.",
+    "Success: Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. Reward: Ferry Rope of the Still Crossing (4 thaler), if earned.",
     "Failure or retreat: The ferry grounds; each passenger who remained unsecured tests Quick -1 or suffers 1d4 damage, and bulky cargo is lost. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

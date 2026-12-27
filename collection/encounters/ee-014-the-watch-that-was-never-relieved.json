@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-014-the-watch-that-was-never-relieved",
   "title": "The Watch That Was Never Relieved",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The watch road lies open.",
-      "guidance": "If successful, grant Watch Whistle (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "guidance": "If successful, grant Whistle of the Last Watch (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The watch was disbanded months ago, but the notice never reached this isolated tower. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day.",
       "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Eraldo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Watch Whistle",
-      "text": "iron whistle with a distinctly loud sound; mundane homebrew, 1 thaler.",
-      "description": "iron whistle with a distinctly loud sound; mundane, no supernatural power.",
+      "name": "Whistle of the Last Watch",
+      "text": "Mystical Treasure. Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required.",
       "image": "assets/014-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Watch Whistle",
+        "name": "Whistle of the Last Watch",
         "type": "equipment",
         "img": "assets/014-rewards.webp",
         "system": {
-          "description": "iron whistle with a distinctly loud sound; value 1 thaler. No supernatural effect.",
+          "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Whistle of the Last Watch",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. Reward: Watch Whistle (1 thaler), if earned.",
+    "Success: Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. Reward: Whistle of the Last Watch (1 thaler), if earned.",
     "Failure or retreat: He collapses; the road is unguarded for a night and the party must choose whether to stay. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

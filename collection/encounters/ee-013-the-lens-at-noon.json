@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-013-the-lens-at-noon",
   "title": "The Lens at Noon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -91,7 +91,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Dust settles in the cooling light.",
-      "guidance": "If successful, grant Astronomer's Disk (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lens was intentionally used to dry records; its lock failed during repair.",
+      "guidance": "If successful, grant Dial of the Unspent Moment (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lens was intentionally used to dry records; its lock failed during repair. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death.",
       "code": "EE-013-THE-LENS-AT-NOON-PHASES-AFTERMATH"
     }
   ],
@@ -334,7 +334,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Ilaria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -361,24 +361,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Astronomer's Disk",
-      "text": "brass marked dial used to align mirrors; mundane homebrew, 5 thaler.",
-      "description": "brass marked dial used to align mirrors; mundane, no supernatural power.",
+      "name": "Dial of the Unspent Moment",
+      "text": "Artifact. Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/013-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Astronomer's Disk",
+        "name": "Dial of the Unspent Moment",
         "type": "equipment",
         "img": "assets/013-rewards.webp",
         "system": {
-          "description": "brass marked dial used to align mirrors; value 5 thaler. No supernatural effect.",
+          "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Dial of the Unspent Moment",
+              "action": "R",
+              "corruption": "1d4",
+              "description": "Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-013-THE-LENS-AT-NOON-ITEMS-REWARD"
     }
   ],
@@ -412,7 +422,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. Reward: Astronomer's Disk (5 thaler), if earned.",
+    "Success: Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. Reward: Dial of the Unspent Moment (5 thaler), if earned.",
     "Failure or retreat: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

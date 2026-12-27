@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-011-the-black-kiln",
   "title": "The Black Kiln",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -82,7 +82,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The kiln settles into a low glow.",
-      "guidance": "If successful, grant Charcoal Tongs (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "guidance": "If successful, grant Tongs of the Last Ember (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene.",
       "code": "EE-011-THE-BLACK-KILN-PHASES-AFTERMATH"
     }
   ],
@@ -325,7 +325,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Saledia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -352,24 +352,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Charcoal Tongs",
-      "text": "sturdy steel tongs with a long handle; mundane homebrew, 3 thaler.",
-      "description": "sturdy steel tongs with a long handle; mundane, no supernatural power.",
+      "name": "Tongs of the Last Ember",
+      "text": "Mystical Treasure. Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.",
       "image": "assets/011-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Charcoal Tongs",
+        "name": "Tongs of the Last Ember",
         "type": "equipment",
         "img": "assets/011-rewards.webp",
         "system": {
-          "description": "sturdy steel tongs with a long handle; value 3 thaler. No supernatural effect.",
+          "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Tongs of the Last Ember",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-011-THE-BLACK-KILN-ITEMS-REWARD"
     }
   ],
@@ -403,7 +413,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. Reward: Charcoal Tongs (3 thaler), if earned.",
+    "Success: Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. Reward: Tongs of the Last Ember (3 thaler), if earned.",
     "Failure or retreat: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

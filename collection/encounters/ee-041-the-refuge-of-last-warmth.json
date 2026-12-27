@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-041-the-refuge-of-last-warmth",
   "title": "The Refuge of Last Warmth",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -82,7 +82,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Gray dawn reaches the shelter.",
-      "guidance": "If successful, grant Winter Gloves (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "guidance": "If successful, grant Gloves of the Last Warmth (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The others lost fuel in a slide, not through deception; solidarity solves the problem. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day.",
       "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-AFTERMATH"
     }
   ],
@@ -325,7 +325,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Tiralia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -352,24 +352,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Winter Gloves",
-      "text": "fur-lined spare gloves, mundane; mundane homebrew, 3 thaler.",
-      "description": "fur-lined spare gloves, mundane; mundane, no supernatural power.",
+      "name": "Gloves of the Last Warmth",
+      "text": "Artifact. Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/041-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Winter Gloves",
+        "name": "Gloves of the Last Warmth",
         "type": "equipment",
         "img": "assets/041-rewards.webp",
         "system": {
-          "description": "fur-lined spare gloves, mundane; value 3 thaler. No supernatural effect.",
+          "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Gloves of the Last Warmth",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ITEMS-REWARD"
     }
   ],
@@ -403,7 +413,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. Reward: Winter Gloves (3 thaler), if earned.",
+    "Success: Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. Reward: Gloves of the Last Warmth (3 thaler), if earned.",
     "Failure or retreat: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

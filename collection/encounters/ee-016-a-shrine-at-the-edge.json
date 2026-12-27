@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-016-a-shrine-at-the-edge",
   "title": "A Shrine at the Edge",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Rain gathers on the cairn.",
-      "guidance": "If successful, grant Pilgrim Brooch (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
+      "guidance": "If successful, grant Brooch of the Last Pilgrim (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day.",
       "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Rovelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Pilgrim Brooch",
-      "text": "silver clasp with a simple sun engraving; mundane homebrew, 3 thaler.",
-      "description": "silver clasp with a simple sun engraving; mundane, no supernatural power.",
+      "name": "Brooch of the Last Pilgrim",
+      "text": "Mystical Treasure. Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required.",
       "image": "assets/016-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Pilgrim Brooch",
+        "name": "Brooch of the Last Pilgrim",
         "type": "equipment",
         "img": "assets/016-rewards.webp",
         "system": {
-          "description": "silver clasp with a simple sun engraving; value 3 thaler. No supernatural effect.",
+          "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Brooch of the Last Pilgrim",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-016-A-SHRINE-AT-THE-EDGE-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. Reward: Pilgrim Brooch (3 thaler), if earned.",
+    "Success: Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. Reward: Brooch of the Last Pilgrim (3 thaler), if earned.",
     "Failure or retreat: The lower platform falls; Quick -2 or 1d6 damage ignoring armor, then remaining plates are lost. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

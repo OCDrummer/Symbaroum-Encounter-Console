@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-031-the-road-of-mourning-poles",
   "title": "The Road of Mourning Poles",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "A cloth strip flutters over the sheltered cairn.",
-      "guidance": "If successful, grant Mourning Bead (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The traveler used two names by custom and affection; neither group owns the remains.",
+      "guidance": "If successful, grant Bead of the Last Remembrance (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The traveler used two names by custom and affection; neither group owns the remains. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead.",
       "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Thara reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Mourning Bead",
-      "text": "polished engraved bead given as thanks; mundane homebrew, 1 thaler.",
-      "description": "polished engraved bead given as thanks; mundane, no supernatural power.",
+      "name": "Bead of the Last Remembrance",
+      "text": "Mystical Treasure. Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.",
       "image": "assets/031-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Mourning Bead",
+        "name": "Bead of the Last Remembrance",
         "type": "equipment",
         "img": "assets/031-rewards.webp",
         "system": {
-          "description": "polished engraved bead given as thanks; value 1 thaler. No supernatural effect.",
+          "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Bead of the Last Remembrance",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Arrange a joint memorial or transport the remains with a neutral escort. Reward: Mourning Bead (1 thaler), if earned.",
+    "Success: Arrange a joint memorial or transport the remains with a neutral escort. Reward: Bead of the Last Remembrance (1 thaler), if earned.",
     "Failure or retreat: Neither group opens the sheltered route until mediation; wait or take the exposed pass. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

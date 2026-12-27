@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-010-the-orchard-of-pale-fruit",
   "title": "The Orchard of Pale Fruit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The saplings wait in their baskets.",
-      "guidance": "If successful, grant Applewood Charm (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge.",
+      "guidance": "If successful, grant Applewood Seed Charm (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day.",
       "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Nerelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Applewood Charm",
-      "text": "carved pomander holding safe seeds; mundane homebrew, 2 thaler.",
-      "description": "carved pomander holding safe seeds; mundane, no supernatural power.",
+      "name": "Applewood Seed Charm",
+      "text": "Mystical Treasure. Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.",
       "image": "assets/010-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Applewood Charm",
+        "name": "Applewood Seed Charm",
         "type": "equipment",
         "img": "assets/010-rewards.webp",
         "system": {
-          "description": "carved pomander holding safe seeds; value 2 thaler. No supernatural effect.",
+          "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Applewood Seed Charm",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Wash affected branches with clean water and isolate spoiled fruit; alternatively evacuate grafts and burn only dead trees. Reward: Applewood Charm (2 thaler), if earned.",
+    "Success: Wash affected branches with clean water and isolate spoiled fruit; alternatively evacuate grafts and burn only dead trees. Reward: Applewood Seed Charm (2 thaler), if earned.",
     "Failure or retreat: The harvest fails; eating suspect fruit causes 1d4 damage ignoring armor, no corruption unless GM adds a separate threat. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

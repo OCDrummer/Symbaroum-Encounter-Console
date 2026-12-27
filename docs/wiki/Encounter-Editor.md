@@ -15,7 +15,7 @@ The editor works with SEEF, the **Standard Extended Encounter Format**. It is a 
 1. Select an encounter in Library or open an active encounter.
 2. Click **Encounter Editor**. Its definition loads automatically. Alternatively, choose the named encounter from the Editing menu.
 3. Make changes in the JSON text area.
-4. Click **Validate & Preview**. Resolve errors; review warnings and preview.
+4. Click **Validate & Preview**. Resolve errors; review warnings and preview. Expand Actors and Creatures, Items and Rewards, Narrative Phases and Roll Tables to verify content. Copy Validation Report appears only when there are warnings or errors.
 5. Select **Save Changes** to update the library definition. Running encounters preserve their original structural snapshot and tracked progress.
 
 For native actor/item changes, open the actual Foundry sheet and edit it normally. Export Package captures current native document data, whereas Export JSON captures the draft with current linked native documents. Do not maintain the same sheet data in two places.
@@ -51,4 +51,4 @@ Use a new, empty test world to verify a portable pack before sharing. The editor
 
 ### Artwork and Collection Imports
 
-The individual ZIP contains `encounter.json` plus flat `assets/` images. An accept uploads the packed images to `worlds/<world-id>/encounter-console/<encounter-id>/` and rewrites references. Images remain after restart. Bare JSON with relative `assets/` references requires the matching ZIP; the application reports missing art instead of silently installing broken references. Existing `modules/`, `worlds/`, `systems/` and `icons/` paths are local to the target installation. Export Package collects local artwork; inspect custom journal HTML, scene thumbnails and manually linked references before sharing. Bulk import validates all selected ZIPs before confirmation, skips existing IDs and reports individual failures in GM chat.
+The individual ZIP contains `encounter.json` plus flat `assets/` images. An accept uploads the packed images to `worlds/<world-id>/encounter-console/<encounter-id>/` and rewrites references. Images remain after restart. Bare JSON with relative `assets/` references requires the matching ZIP; the application reports missing art instead of silently installing broken references. Existing `modules/`, `worlds/`, `systems/` and `icons/` paths are local to the target installation. Export Package collects local artwork; inspect custom journal HTML, scene thumbnails and manually linked references before sharing. Bulk import validates each ZIP, displays progress and reports imported, skipped and failed entries individually in GM chat. A bad ZIP does not block the other selections.

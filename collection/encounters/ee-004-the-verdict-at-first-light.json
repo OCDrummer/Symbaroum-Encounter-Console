@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-004-the-verdict-at-first-light",
   "title": "The Verdict at First Light",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "The courtyard waits to hear the verdict.",
-      "guidance": "If successful, grant Magistrate's Seal (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "guidance": "If successful, grant Seal of Witness (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day.",
       "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-AFTERMATH"
     }
   ],
@@ -330,7 +330,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew Novice, free once per scene. When consulted willingly, Madelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "Free"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
@@ -357,24 +357,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Magistrate's Seal",
-      "text": "bronze seal used to authenticate copies of the verdict; mundane homebrew, 3 thaler.",
-      "description": "bronze seal used to authenticate copies of the verdict; mundane, no supernatural power.",
+      "name": "Seal of Witness",
+      "text": "Mystical Treasure. Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.",
       "image": "assets/004-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Magistrate's Seal",
+        "name": "Seal of Witness",
         "type": "equipment",
         "img": "assets/004-rewards.webp",
         "system": {
-          "description": "bronze seal used to authenticate copies of the verdict; value 3 thaler. No supernatural effect.",
+          "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Seal of Witness",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Mystical Treasure",
       "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ITEMS-REWARD"
     }
   ],
@@ -408,7 +418,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. Reward: Magistrate's Seal (3 thaler), if earned.",
+    "Success: Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. Reward: Seal of Witness (3 thaler), if earned.",
     "Failure or retreat: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

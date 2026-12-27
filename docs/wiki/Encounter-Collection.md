@@ -2,13 +2,13 @@
 
 [Home](Home.md) · [Library](Library.md) · [Encounter Editor](Encounter-Editor.md)
 
-The engine includes three core sample encounters. The optional collection contains those updated three and 40 new original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
+The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
 
 ## Install
-1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/v1.0.0/Symbaroum-Encounter-Collection.zip).
+1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library choose **Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
-3. Confirm the selected packs. Existing IDs are skipped; visit GM chat for import results. Keep the core samples unless you want to review their separate packs.
-4. Filter by Region, Habitat, Resistance and Provenance. Open the GM Guide and actor sheets before starting.
+3. Confirm the selected packs. A progress bar shows processed packages and counts. Existing IDs are skipped; each package is listed on its own line in the GM-only Import Summary, including reasons and total not imported. Keep the core samples unless you want to review their separate packs.
+4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
 ## Workbook
 The workbook includes all encounters, phases, stats, embedded items, rewards, classifications, events, objectives, trackers, native roll table results, journals, outcomes, complete SEEF JSON (ordered chunks), artwork relationships and QA. Download independently from the release page.
@@ -62,3 +62,13 @@ The workbook includes all encounters, phases, stats, embedded items, rewards, cl
 | 043 | The Sunken Mile | Wild Davokar | Lake | Challenging | Exploration, Mystical, Hazards |
 
 All new encounters and original mechanics are AI-assisted homebrew. Original artwork is supplied in the packages; generic everyday inventory uses Foundry built-in icons. No unverified rulebook pages or published stat blocks are asserted. The two historical weekly encounters (The Weight of a Promise and The Forest That Holds Its Breath) are already present, together with the caravan sample.
+
+## Rewards in 1.1.0
+
+All 40 additional encounters have a contextual mystical treasure, artifact or greater artifact that is possible to earn at resolution. The original art and stable item IDs are retained. Greater relics include Mirror of Yesterday and Glass of the Black Bloom; the GM adjudicates their limits, and activation and binding costs appear in native power fields. They are not automatic awards. If you already imported 1.0.0 content, update the module; it attempts to repair unchanged publisher-owned reward and ability data in place. Keep GM-edited cards rather than reinstalling or deleting them.
+
+### Import example
+
+Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import Packages. If 38 import, one is already present and one fails validation, the summary reports **40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported**. Read the individual failure reason, correct the file, and retry only the failed pack.
+
+![Example import progress](images/14-import.webp)

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-015-the-spring-of-black-petals",
   "title": "The Spring of Black Petals",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -84,7 +84,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Water slips into the stones.",
-      "guidance": "If successful, grant Black Petal Vial (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "guidance": "If successful, grant Glass of the Black Bloom (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition.",
       "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-AFTERMATH"
     }
   ],
@@ -296,7 +296,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -325,7 +325,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, Active, one exposed target within 5 m, once per scene. At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-                "action": "Active"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
@@ -352,24 +352,46 @@
   "items": [
     {
       "id": "reward",
-      "name": "Black Petal Vial",
-      "text": "a sealed dry specimen; do not ingest; mundane homebrew, 6 thaler.",
-      "description": "a sealed dry specimen; do not ingest; mundane, no supernatural power.",
+      "name": "Glass of the Black Bloom",
+      "text": "Greater Artifact. A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/015-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Black Petal Vial",
+        "name": "Glass of the Black Bloom",
         "type": "equipment",
         "img": "assets/015-rewards.webp",
         "system": {
-          "description": "a sealed dry specimen; do not ingest; value 6 thaler. No supernatural effect.",
+          "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Glass of the Black Bloom",
+              "action": "T",
+              "corruption": "1d6",
+              "description": "Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
         }
       },
+      "rewardClass": "Greater Artifact",
       "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-ITEMS-REWARD"
     }
   ],
@@ -403,7 +425,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. Reward: Black Petal Vial (6 thaler), if earned.",
+    "Success: Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. Reward: Glass of the Black Bloom (6 thaler), if earned.",
     "Failure or retreat: At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

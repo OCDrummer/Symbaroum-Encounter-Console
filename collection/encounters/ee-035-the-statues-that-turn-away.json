@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-035-the-statues-that-turn-away",
   "title": "The Statues That Turn Away",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -89,7 +89,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "A passage appears between the statues.",
-      "guidance": "If successful, grant Moss Figurine (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The turning mechanism commemorates a procession, not a verbal riddle.",
+      "guidance": "If successful, grant Figurine of the Silent Procession (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The turning mechanism commemorates a procession, not a verbal riddle. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene.",
       "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-AFTERMATH"
     }
   ],
@@ -300,7 +300,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -327,24 +327,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Moss Figurine",
-      "text": "fallen nonmagical miniature from the courtyard; mundane homebrew, 4 thaler.",
-      "description": "fallen nonmagical miniature from the courtyard; mundane, no supernatural power.",
+      "name": "Figurine of the Silent Procession",
+      "text": "Artifact. Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/035-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Moss Figurine",
+        "name": "Figurine of the Silent Procession",
         "type": "equipment",
         "img": "assets/035-rewards.webp",
         "system": {
-          "description": "fallen nonmagical miniature from the courtyard; value 4 thaler. No supernatural effect.",
+          "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Figurine of the Silent Procession",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ITEMS-REWARD"
     }
   ],
@@ -378,7 +388,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Align faces away from exit and pass; if guardian rises, retreat and restore weight. Reward: Moss Figurine (4 thaler), if earned.",
+    "Success: Align faces away from exit and pass; if guardian rises, retreat and restore weight. Reward: Figurine of the Silent Procession (4 thaler), if earned.",
     "Failure or retreat: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-029-a-harvest-of-spores",
   "title": "A Harvest of Spores",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -87,7 +87,7 @@
       "name": "Aftermath",
       "summary": "Resolve the outcome and record lasting consequences.",
       "narration": "Clean air moves through the clearing.",
-      "guidance": "If successful, grant Spore Specimen (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The illness comes from spores, not possession; clear air prevents further exposure.",
+      "guidance": "If successful, grant Vial of the Clear Breath (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The illness comes from spores, not possession; clear air prevents further exposure. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene.",
       "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-AFTERMATH"
     }
   ],
@@ -299,7 +299,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, passive. The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "Passive"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
@@ -328,7 +328,7 @@
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-                "action": "Active"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
@@ -355,24 +355,34 @@
   "items": [
     {
       "id": "reward",
-      "name": "Spore Specimen",
-      "text": "sealed sample vial for a qualified herbalist; mundane homebrew, 4 thaler.",
-      "description": "sealed sample vial for a qualified herbalist; mundane, no supernatural power.",
+      "name": "Vial of the Clear Breath",
+      "text": "Artifact. Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+      "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power.",
       "image": "assets/029-rewards.webp",
       "phases": [
         "aftermath"
       ],
       "data": {
-        "name": "Spore Specimen",
+        "name": "Vial of the Clear Breath",
         "type": "equipment",
         "img": "assets/029-rewards.webp",
         "system": {
-          "description": "sealed sample vial for a qualified herbalist; value 4 thaler. No supernatural effect.",
+          "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power.",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
-          "number": 1
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Vial of the Clear Breath",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
         }
       },
+      "rewardClass": "Artifact",
       "code": "EE-029-A-HARVEST-OF-SPORES-ITEMS-REWARD"
     }
   ],
@@ -406,7 +416,7 @@
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. Reward: Spore Specimen (4 thaler), if earned.",
+    "Success: Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. Reward: Vial of the Clear Breath (4 thaler), if earned.",
     "Failure or retreat: Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. Record the consequence; allow later return if appropriate.",
     "Corruption: only as specifically described above; otherwise none."
   ],

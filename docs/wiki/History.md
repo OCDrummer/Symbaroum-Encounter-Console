@@ -8,11 +8,11 @@ The console stores a separate run for each play-through. It retains the encounte
 
 ![History showing a completed caravan and suspended bridge](images/09-history.webp)
 
-*History: expand a run to review the outcome, elapsed days and phase/event log.*
+*History: expand a run to review phase progress, elapsed days, outcomes, notes and the optional Activity Log.*
 
 | Action | Effect | Next Step |
 |---|---|---|
-| Suspend | Leaves the run unfinished and preserves progress | Select Suspended in Library and Resume Encounter |
+| Suspend | Leaves the run unfinished and preserves progress | Select the suspended run in History or Library and Resume Encounter |
 | Complete | Records a final GM outcome and archives the run | View in History; Replay creates a new run |
 | Abandon | Records that the GM ended the run prematurely | Review History; reset eligibility if desired |
 | Replay | Creates a fresh run while keeping prior records | Start with initial phase and defaults |
@@ -20,7 +20,7 @@ The console stores a separate run for each play-through. It retains the encounte
 
 ## Example — Paused Between Sessions
 
-The group discovers the ledger, but the session ends just before crossing. Click Suspend Encounter. At the next session, open Library → Suspended, select The Weight of a Promise, click Resume Encounter. The ledger objective is still checked.
+The group discovers the ledger, but the session ends just before crossing. Click Suspend Encounter. At the next session, open History, expand The Weight of a Promise and click Resume Encounter. The ledger objective is still checked.
 
 If you run a different encounter during the pause, its state is independent. Advancing expedition day can increment elapsed suspended days according to day-trigger rules.
 
@@ -29,3 +29,7 @@ If you run a different encounter during the pause, its state is independent. Adv
 Complete The Last Caravan of Winter with the outcome **All rescued; rivals reconcile**. Later select Completed in Library and use Replay Encounter. The new run begins fresh, while History still shows the original conclusion.
 
 > Resetting eligibility is not a delete or a rewind. Native actor/item edits and previous run history remain.
+
+## Compact History
+
+Active and Suspended runs appear first, followed by Completed and Abandoned; newest activity first within each status. Expand Activity Log only when needed. Journals open directly from encounter titles. Resuming a suspended run will ask to suspend any different active encounter.

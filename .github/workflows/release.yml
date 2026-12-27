@@ -36,7 +36,7 @@ jobs:
         run: |
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
-          notes="First regular release. Standard Foundry latest-release manifest and streamlined update discovery. Includes the compact phase-aware Encounter Console, native Foundry documents, SEEF 1.2 imports and exports, independent document duplication, 43 illustrated extended encounters, master workbook, creation kit and illustrated handbook."
+          notes="Compact Library and History, native Foundry duplication dialogs, editor validation previews, per-package import progress and GM summary, optional background Adventure Console synchronization, contextual mystical treasures and artifacts, native action codes, updated collection workbook and illustrated GM walkthroughs. Includes three bundled encounters and forty additional portable packs."
           assets=(module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip)
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" "${assets[@]}" --target "$GITHUB_SHA" --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
@@ -55,7 +55,7 @@ jobs:
           cmp module.json "$verification/module.json"
           unzip -p symbaroum-encounter-console.zip module.json | cmp module.json -
           # Keep earlier installations working without replacing their archived module ZIPs or tags.
-          for legacy in v0.1.0 v0.2.0 v0.2.1 v0.2.2 v0.2.3 v0.2.4; do
+          for legacy in v0.1.0 v0.2.0 v0.2.1 v0.2.2 v0.2.3 v0.2.4 v1.0.0; do
             if gh release view "$legacy" >/dev/null 2>&1; then
               gh release upload "$legacy" module.json --clobber
             fi

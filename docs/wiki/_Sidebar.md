@@ -2,6 +2,7 @@
 - [Home](Home.md)
 - [Installation and Upgrade](Installation.md)
 - [Session Walkthrough](User-Guide.md)
+- [Three Bundled Encounters](Bundled-Encounters.md)
 
 ## Console Tabs
 - [Library](Library.md)

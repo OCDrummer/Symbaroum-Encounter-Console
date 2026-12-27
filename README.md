@@ -2,9 +2,9 @@
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.0.0 — First regular release** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.2 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
+**1.1.0 — Encounter Management and Rewards** — Compact phase-aware interface, native Symbaroum document import, illustrated sample actors/items, structured journals, portable SEEF 1.2 ZIPs and independent duplication. Source, automated tests and sample schema validation are published; a live Foundry world has not been exercised by CI. Back up your world and test before use.
 
-**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.0.0 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
+**Compatibility declaration:** Foundry v13 verified per the owner’s successful live test of the preceding release. Version 1.1.0 retains non-destructive sample and state-folder migration, an all-status Library, portable artwork checks and a separate 43-encounter collection.
 
 ## Installation
 
@@ -18,11 +18,11 @@ Enable in a Symbaroum 1e v13 test world. Drag **Toggle Encounter Console** to th
 
 ## Extended Encounter Collection
 
-The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [v1.0.0 Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.0.0), extract it, and import selected individual ZIP packs from Library. Existing encounter IDs are skipped in batch import. The collection includes 40 new original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
+The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Existing encounter IDs are skipped in batch import; the module attempts in-place repair of recognized unchanged content. Import progress and a private per-package summary are displayed. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
 
 ## Documentation
 
-The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instructions, 10 interface examples, a session walkthrough, and worked examples for importing, running encounters, and resolving installer warnings.
+The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instructions, interface examples, a session walkthrough, and worked examples for importing, running encounters, and resolving installer warnings.
 
 
 - [Wiki home](docs/wiki/Home.md)
@@ -43,3 +43,5 @@ The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instruc
 - [JSON Schema](schema/encounter.schema.json)
 
 The release includes a wiki-ready ZIP and creation kit. Native wiki publication is attempted separately; repository docs remain authoritative.
+
+Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md) and [optional background integration](docs/wiki/Integration.md).
