@@ -21,6 +21,7 @@ jobs:
           gh release download "$tag" --pattern 'Symbaroum-Encounter-Collection.zip' --dir existing
           python3 - <<'PY'
           from pathlib import Path
+          from copy import copy
           from zipfile import ZipFile
           name = 'Symbaroum-Encounter-Collection.xlsx'
           workbook = (Path('collection') / name).read_bytes()
@@ -29,7 +30,7 @@ jobs:
               assert name in source.namelist()
               with ZipFile(archive, 'w') as result:
                   for entry in source.infolist():
-                      result.writestr(entry, workbook if entry.filename == name else source.read(entry))
+                      result.writestr(copy(entry), workbook if entry.filename == name else source.read(entry))
               with ZipFile(archive) as result:
                   assert result.testzip() is None
                   assert source.namelist() == result.namelist()
