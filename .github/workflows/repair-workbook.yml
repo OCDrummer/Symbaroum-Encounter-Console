@@ -1,0 +1,46 @@
+name: Replace repaired collection workbook
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/repair-workbook.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate revised workbook against every SEEF definition
+        run: python3 tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
+      - name: Replace workbook in published collection without changing encounter files
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="v$(python3 -c 'import json;print(json.load(open("module.json"))["version"])')"
+          gh release download "$tag" --pattern 'Symbaroum-Encounter-Collection.zip' --dir existing
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          name = 'Symbaroum-Encounter-Collection.xlsx'
+          workbook = (Path('collection') / name).read_bytes()
+          archive = 'Symbaroum-Encounter-Collection.zip'
+          with ZipFile(Path('existing') / archive) as source:
+              assert name in source.namelist()
+              with ZipFile(archive, 'w') as result:
+                  for entry in source.infolist():
+                      result.writestr(entry, workbook if entry.filename == name else source.read(entry))
+              with ZipFile(archive) as result:
+                  assert result.testzip() is None
+                  assert source.namelist() == result.namelist()
+                  assert result.read(name) == workbook
+                  for entry in source.namelist():
+                      if entry != name:
+                          assert result.read(entry) == source.read(entry), entry
+          print('Rebuilt cumulative archive; every non-workbook member is byte-for-byte unchanged.')
+          PY
+          gh release upload "$tag" collection/Symbaroum-Encounter-Collection.xlsx Symbaroum-Encounter-Collection.zip --clobber
+          gh release download "$tag" --pattern 'Symbaroum-Encounter-Collection.xlsx' --pattern 'Symbaroum-Encounter-Collection.zip' --dir verified
+          cmp collection/Symbaroum-Encounter-Collection.xlsx verified/Symbaroum-Encounter-Collection.xlsx
+          cmp Symbaroum-Encounter-Collection.zip verified/Symbaroum-Encounter-Collection.zip
+          echo "Verified the corrected workbook and cumulative collection on $tag; the module and encounter packages are unchanged." >> "$GITHUB_STEP_SUMMARY"

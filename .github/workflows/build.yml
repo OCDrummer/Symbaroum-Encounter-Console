@@ -17,6 +17,8 @@ jobs:
           if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
           bash tools/extract-art.sh
           python tools/build-collection.py
+      - name: Verify collection workbook and every embedded SEEF definition
+        run: python3 tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
       - run: npm test
       - run: |
           for f in scripts/*.mjs; do node --check "$f"; done
