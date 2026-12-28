@@ -13,6 +13,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Build and verify portable encounter collection
+        run: |
+          if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
+          bash tools/extract-art.sh
+          python tools/build-collection.py
+          python tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
       - name: Validate source and encounter flows
         run: |
           for f in scripts/*.mjs; do node --check "$f" || exit; done
