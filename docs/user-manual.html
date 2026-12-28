@@ -661,7 +661,9 @@
 <h2>Card Management and Item Recovery</h2>
 <p><img alt="Card Management and distribution controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
 <p>The Remember option keeps collapse and expansion choices for the same card type. Change the default for a card body or its artwork, or expand/collapse all. The companion Adventure Console shares these preferences.</p>
-<p>Use the distribution dropdown to choose GM assigns, GM approval or Players claim. The clock icon opens recovery history.</p><hr><h1>Adventure Console Integration</h1>
+<p>Use the distribution dropdown to choose GM assigns, GM approval or Players claim. Items are identified from the owned Item sheet, even after the discovery message is cleared.</p>
+<h2>Item identification</h2>
+<p>Choose the distribution mode and identification roll mode. Open an owned Item to attempt identification. Use the shared recovery card to distribute a reward and keep its identity private. See <a href="Item-Recovery-and-Distribution.md">Item Recovery and Distribution</a>.</p><hr><h1>Adventure Console Integration</h1>
 <p><a href="Home.md">Home</a> · <a href="GM-Tools.md">GM Tools</a> · <a href="Events-and-Mechanics.md">Events and Mechanics</a></p>
 <p>The Encounter Console runs independently. If Symbaroum Adventure Console 1.1.27 is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. No Adventure Console upgrade is required for this compatibility adapter.</p>
 <h2>Connect</h2>
@@ -706,76 +708,122 @@
 <p>Suspend an encounter on Day 9, then complete a downtime day in Adventure Console. Its elapsed suspended days advance by one. Resume the encounter from History and retain the earlier phase and objectives. An Adventure Console display-counter correction does not advance elapsed time. The initial connection adopts the current displayed day, without retrospectively advancing older encounters.</p>
 <p><strong>Expedition time</strong> counts completed travel, exploration and downtime days. <strong>Encounter time</strong> counts local minutes and linked combat rounds; those changes never advance Adventure Console. All deadline effects remain GM-adjudicated.</p>
 <h2>Technical Notes</h2>
-<p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p><hr><h1>Item Recovery and Distribution</h1>
-<p>The consoles keep separate item pools. Adventure Console finds come from its travel, ruin and treasure tables. Encounter Console rewards belong to the particular extended encounter and run. Both use the same transfer controls; revealing a source never grants players access to its Items directory entry.</p>
-<h2>Before play</h2>
+<p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p><hr><h1>Recover, distribute and identify Items</h1>
+<p>A magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
+<h2>Discover and distribute</h2>
 <ol>
-<li>Back up the world; update and enable the modules in a Foundry v13 Symbaroum world.</li>
-<li>Open <strong>GM Tools</strong> and verify the party roster. If Encounter Console integration is enabled, it follows Adventure Console's roster. Only world Actors on the applicable roster can receive an item through recovery.</li>
-<li>The primary active GM should open <strong>GM Tools → Item Distribution → Item Distribution Settings</strong>. Choose a mode; <strong>GM assigns</strong> is the default. If Adventure Console is installed and active, its setting is shared even if expedition synchronization is off.</li>
-<li>In Foundry's Items directory, leave managed source Item ownership at <strong>None</strong> for all players (default and individual overrides). Do not make the private recovery journals visible to players. A shared or missing source is rejected rather than silently changed.</li>
+<li>Open the attached reward in the active encounter. Recover it through the encounter reward controls, or distribute it to an owned character.</li>
+<li>Read the GM's discovery card. An unidentified artifact shows its mundane name and illustration, with the true identity visible only to the GM.</li>
+<li>Use the share control to make a safe recovery card available to the players. Click the title or grip to view the Item. Drag the title or grip onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.</li>
+<li>In <strong>GM Tools → Item Recovery &amp; Distribution</strong>, choose the distribution setting.</li>
 </ol>
 <table>
 <thead>
 <tr>
-<th>Mode</th>
-<th>GM</th>
-<th>Player</th>
+<th>Distribution Mode</th>
+<th>What happens</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>GM assigns</td>
-<td>Click Add to Character or drag the revealed item to a party sheet</td>
-<td>Cannot claim; dragging gives a warning</td>
+<td>The GM distributes the available Items.</td>
 </tr>
 <tr>
-<td>Players claim with GM approval</td>
-<td>Approve or deny private requests</td>
-<td>Claim with button or drag onto an owned character</td>
+<td>GM approval</td>
+<td>The player drags a recovery card onto an owned character sheet and requests the Item.</td>
 </tr>
 <tr>
-<td>Players claim freely</td>
-<td>May assign directly</td>
-<td>Claim or drag onto an owned character; primary GM validates and transfers</td>
+<td>Players claim</td>
+<td>An eligible player can claim an unassigned Item without waiting for approval.</td>
 </tr>
 </tbody>
 </table>
-<h2>Walkthrough — reveal, then distribute</h2>
+<p>The remaining quantity is updated when the Item is assigned. If another player claims the last available copy, competing claims cannot award it again. Each concealed object is tracked individually.</p>
+<h2>Identify an Item from a character sheet</h2>
+<p>Open the Item on the character sheet. Click the eye icon, <strong>Attempt Identification</strong>, near the close button. Only the highest possessed level of each relevant ability is offered. Choose the attribute and adjust the signed modifier with <strong>−</strong> and <strong>+</strong>, or enter it directly. Select <strong>Ask GM</strong> if the GM should resolve it without a test.</p>
+<p><strong>Controls:</strong> method and corruption cost on the top line; attribute and signed modifier below.</p>
+<p><img alt="Attempt Identification" src="modules/symbaroum-encounter-console/docs/wiki/images/attempt.png" /></p>
+<h3>Identification methods</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Highest level</th>
+<th>Default attribute</th>
+<th>Temporary corruption per attempt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Witchsight</td>
+<td>Novice</td>
+<td>Vigilant</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Witchsight</td>
+<td>Adept</td>
+<td>Vigilant</td>
+<td>1d4</td>
+</tr>
+<tr>
+<td>Witchsight</td>
+<td>Master</td>
+<td>Vigilant</td>
+<td>1d6</td>
+</tr>
+<tr>
+<td>Loremaster</td>
+<td>Novice</td>
+<td>Cunning</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Loremaster</td>
+<td>Adept</td>
+<td>Cunning</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Loremaster</td>
+<td>Master</td>
+<td>Cunning</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Ask GM</td>
+<td>Any</td>
+<td>No automatic test</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<p>Witchsight cost follows the corrected Symbaroum Core Rulebook errata (Free League, 2018 Offset Print Edition, Errata v1.1.1, Witchsight correction). The identification workflow uses an attribute test at every level, with GM discretion over suitability, modifiers and outcome. Corruption is incurred on the attempt, including a failed roll or declined request. Loremaster does not itself incur corruption. A GM can authorize another attribute if appropriate to the character's abilities or the object. See the Core Rulebook's <em>To Analyze Artifacts</em> and the publisher's <a href="https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum_Errata_v1.14-1.pdf">errata</a>.</p>
+<p><strong>Identification rolls</strong> in GM Tools chooses whether the player initiates the roll or the console rolls when the request is submitted. The result is shared privately between the attempting player and the GM. The GM may still decline a successful attempt.</p>
+<h2>GM approval</h2>
+<p>The private request identifies the real object if it has a concealed counterpart, otherwise it reports that the Item is mundane. Approve or decline. Closing the prompt leaves a private pending request that can be reopened. Approval replaces only this physical Item; declining leaves it unchanged. The player receives a neutral result when no extraordinary properties are confirmed.</p>
+<p>The confirmation displays the mundane object on the left and its revealed counterpart on the right. Click an Item title to view its native sheet, or the journal icon for the private reference.</p>
+<p><img alt="GM approval" src="modules/symbaroum-encounter-console/docs/wiki/images/transform.png" /></p>
+<p>For direct GM identification, open the Item on the PC sheet and click the eye icon. Confirm the preview to replace the Item; Cancel leaves the current Item intact. An already identified associated Item offers Conceal Identity in the same layout.</p>
+<p><img alt="Conceal Identity" src="modules/symbaroum-encounter-console/docs/wiki/images/conceal.png" /></p>
+<h2>Walkthrough: Boru and Squire’s Ring</h2>
 <ol>
-<li>Start an encounter, and go to <strong>Active Encounter → Current Phase → Items and Powers</strong> (or <strong>Overall Encounter</strong> for encounter-wide items). A phase may contain a reward without making it available to players.</li>
-<li>Once the party actually finds the reward, click <strong>Reveal Item</strong> and confirm the quantity. The item must be in the current phase or encounter-wide list, and have a private native Item document.</li>
-<li>The button changes to <strong>Review Recovery</strong>. Visiting the phase again does not release another quantity. No discoverer is inferred in Encounter Console; the actual recipient is recorded after assignment.</li>
+<li>The GM locates <strong>Worn Steel Ring</strong> in <strong>Items → Unidentified Mystical Treasures (when Adventure Console is installed)</strong> and drops it onto Boru's character sheet. A second ordinary Worn Steel Ring in <strong>Ordinary Curiosities</strong> looks the same.</li>
+<li>Boru opens the ring, which is ordinary equipment with an apparent value and no artifact Power tab. He clicks Attempt Identification.</li>
+<li>With Witchsight (Novice), Vigilant 12 and a −2 modifier, he needs 10 or less on 1d20. For example, a roll of 8 succeeds. One temporary corruption is incurred.</li>
+<li>The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed value, native Item type and power.</li>
+<li>Idogai's separate ring, if any, is unaffected. The GM may conceal Boru's ring again from its Item sheet, but cannot erase information the player already saw.</li>
 </ol>
-<p>The reveal creates a <strong>player-facing Item Recovery card</strong>. It contains the revealed name, artwork when available, context and count, but never the hidden source Item link or its GM notes. The GM's original narration and guide remain private.</p>
-<p><img alt="Recovery card before assignment" src="modules/symbaroum-encounter-console/docs/wiki/images/available.png" /></p>
-<p><em>Browser capture of actual card code with example data; not a screenshot from a licensed live Foundry world.</em></p>
-<ol>
-<li>Click the person-plus icon (<strong>Add to Character</strong>) on the recovery card. It works without expanding any other card. Select an eligible PC.</li>
-<li>If more than one copy remains, enter the quantity. Confirm. In this example Elindra receives two of three Herbal Cures.</li>
-<li>The GM client creates an embedded copy of the Item on Elindra's character sheet. The same recovery card shows the recipient and one remaining; it does not post a second reward card. The hidden source is unchanged.</li>
-<li>Repeat for another recipient, or leave the remainder for later.</li>
-</ol>
-<p><img alt="The same card after a partial assignment" src="modules/symbaroum-encounter-console/docs/wiki/images/assigned.png" /></p>
-<p>For drag-and-drop, drag the item name on the <strong>revealed recovery card</strong> to the intended character sheet. Do not drag the GM's source Item or journal link. This uses the same quantity checks and distribution rules as the buttons. Normal Foundry dragging for unrelated documents is unchanged.</p>
-<h2>Walkthrough — let a player request the last item</h2>
-<ol>
-<li>Change Item Distribution to <strong>Players claim with GM approval</strong>.</li>
-<li>The player clicks Claim Item or drags the available recovery card onto a character sheet they own. An active primary GM is required.</li>
-<li>The GM receives a private Item Claim Request. Click the check mark to approve or X to deny.</li>
-</ol>
-<p><img alt="GM approval request" src="modules/symbaroum-encounter-console/docs/wiki/images/approval.png" /></p>
-<p>Approval rechecks ownership, the party roster and remaining quantity. Denial does not consume inventory. In the free-claim mode the same checks occur without the extra approval. If two players try to claim the last copy at once, the first valid transfer wins. If the card already has no remaining quantity, the second request is rejected.</p>
-<h2>Review, correction and spoilers</h2>
-<ul>
-<li>Open <strong>GM Tools → Item Distribution → Item Recovery History</strong> to review revealed items and assign remaining quantities. This separate, persistent ledger is not cleared when you complete an encounter or clear expedition history.</li>
-<li>Use the gear icon (<strong>Manage / Undo Assignment</strong>) to undo an intact embedded copy, then distribute it again. If its quantity has changed, it has been consumed or it is missing, the module refuses the undo; adjudicate manually. Reopening a recovery never creates a new allocation.</li>
-<li>If a transfer has a saved intent but was interrupted, the GM can click Manage to retry. The saved receipt prevents retrying an already created embedded copy.</li>
-<li>GM-only: review source ownership if reveal fails. The module cannot make already-shared source Items private automatically; explicitly set default and non-GM user ownership to None. Do not share the state/recovery journals. No permission changes are made by revealing or assigning.</li>
-<li>The embedded inventory copy includes the item's native system description and powers. If you want unidentified magic, prepare a player-safe source or withhold the reward until identification; automatic secret-power masking is not implemented.</li>
-<li>Current implementation uses world Actors, not unlinked synthetic token actors. The primary active GM must remain connected. Ordinary copies manually created outside the recovery workflow are not controlled by its ledger.</li>
-</ul>
-<h2>Test in a backup world</h2><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p><img alt="Player-visible Item before and after identification" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-states.png" /></p>
+<h2>Corruption and failed attempts</h2>
+<p>Witchsight applies its temporary corruption even when the attribute test fails or the GM declines. If the combined corruption reaches or exceeds the character’s corruption threshold, the normal additional permanent corruption consequence is applied. An abomination threshold warning requires immediate GM adjudication. With the Adventure Console open and the character sheet-linked, the existing stigma and transformation workflow reviews the change. If closed, the GM receives a private <strong>Review Corruption</strong> card. A console-only character retains their own tracking mode; link the sheet before synchronizing.</p>
+<h2>Direct distribution, transfers and older Items</h2>
+<p>Use <strong>Items → Ordinary Encounter Curiosities</strong> for a genuinely mundane copy, <strong>Unidentified Encounter Artifacts</strong> or <strong>Unidentified Encounter Treasures</strong> for a concealed copy, and the revealed source in the appropriate treasure folder for an identified copy. Do not change the source folders' Item ownership to make player access possible.</p>
+<p>Transfer an existing tracked Item between character sheets with the GM or an owner of both characters. Transfers preserve the physical identity rather than generating a new copy. Give Items stored on the Party Actor to a PC before attempting identification.</p>
+<p>For older campaign Items, inspect the Item on the character sheet. If its previous identity record cannot be resolved uniquely, review it manually rather than guessing a hidden identity. Artifact binding is separate and remains unchanged.</p>
+<h2>Updating the collection</h2>
+<p>The association worksheet records the stable source card ID, mundane name, apparent value, description, artwork and revealed identity. Keep each Item's stable key when updating the association source. Editing an association changes the mundane presentation of an existing treasure, not its chance of discovery. For new source Items, first update the source collection and its category pool, then update the association worksheet and reimport. Recompute the category’s result ranges when membership or weights change; the regional find-type probabilities remain unchanged. The concealed replica is not an extra entry in a curiosity roll table. Existing find types and their regional probabilities are retained. The Encounter Console uses the encounter’s local reward availability; it does not change the Adventure Console’s regional find tables.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
 <p><a href="Home.md">Home</a> · <a href="Active-Encounter.md">Active Encounter</a> · <a href="Encounter-Editor.md">Encounter Editor</a></p>
 <h2>Why Use Native Documents?</h2>
 <p>Actors and items belong to the Foundry world, not just a text stat block. The console provides quick access to them and the journal contains the full GM reference. This avoids copying a character sheet into every phase.</p>

@@ -59,7 +59,7 @@ Open History to archive, search, export or delete resolved run records. The olde
 
 The Remember option keeps collapse and expansion choices for the same card type. Change the default for a card body or its artwork, or expand/collapse all. The companion Adventure Console shares these preferences.
 
-Use the distribution dropdown to choose GM assigns, GM approval or Players claim. The clock icon opens recovery history.
+Use the distribution dropdown to choose GM assigns, GM approval or Players claim. Items are identified from the owned Item sheet, even after the discovery message is cleared.
 
 ## Item identification
 

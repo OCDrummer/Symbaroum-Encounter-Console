@@ -4,6 +4,7 @@ import {registerRecovery,recovery,itemSettingsHTML,bindItemSettings} from "./rec
 import {ID,defaults,clone,start,closeRun,enter,setPhaseStatus,statuses,getStatus,dayEvent,evaluate,fire,clampCounter,reset,statusIndex,libraryMatches,statePatch,tickDays,sortLibrary,sortHistory,canFind,markFind,isResolved,removeResolvedRun,autoArchiveIds} from "./engine.mjs";
 import {validate} from "./validate.mjs";
 import {buildPackage,unpackPackage,uploadAssets,missingPackageAssets} from "./package.mjs";
+import {ensureEncounterIdentity} from "./encounter-identities.mjs";
 import {groups,docType,importDocs,phaseRows,elementIcons,elementLabels,triggerLabel,snapshot,duplicateDefinition,remapDocuments,journalPages,ensureStateFolder,repairSampleDocuments,elementLabel} from "./content.mjs";
 import {ADVENTURE_ID,EXPEDITION_KEY,PREFERENCES_KEY,adventureContext,applyAdventureContext} from "./integration.mjs";
 import {migrateDefinition,normalizeActionData} from "./migration.mjs";
@@ -227,7 +228,7 @@ async function change(el){const k=el.dataset.field,v=el.value;
 function bind(root){bindCardSettings(root);bindItemSettings(root,ID);root.addEventListener("click",e=>{const b=e.target.closest("[data-action]");if(b){e.preventDefault();action(b.dataset.action,b.dataset.value).catch(e=>ui.notifications.error(e.message));}});root.addEventListener("input",e=>{if(e.target.dataset.field==="draft"){uiState.draft=e.target.value;uiState.dirty=true;uiState.report=null;root.querySelector(".report")?.remove();}});root.addEventListener("change",e=>change(e.target).catch(e=>ui.notifications.error(e.message)));root.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",()=>uiState.sections[d.dataset.section]=d.open));root.addEventListener("dragstart",e=>{const row=e.target.closest("[data-uuid]");if(row){const uuid=row.dataset.uuid,type=row.dataset.docType;const payload=type==="Item"&&uuid.startsWith("Item.")?{type:"Item",symbaroumSourceReward:{source:ID,uuid}}:{type,uuid};e.dataTransfer.setData("text/plain",JSON.stringify(payload));}});}
 registerCards();
 Hooks.on("renderChatMessageHTML",(msg,html)=>{if(!game.user.isGM||!msg.author?.isGM)return;const root=html?.[0]??html;for(const a of root.querySelectorAll?.("[data-sec-chat-link]")||[]){a.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();action("document",a.dataset.value).catch(err=>ui.notifications.error(err.message));});a.addEventListener("dragstart",e=>{e.stopPropagation();const uuid=a.dataset.uuid,type=a.dataset.docType;e.dataTransfer.setData("text/plain",JSON.stringify(type==="Item"&&uuid?.startsWith("Item.")?{type:"Item",symbaroumSourceReward:{source:ID,uuid}}:{type,uuid}));});}});
-registerRecovery(ID,{roster:()=>read().context.party.map(id=>game.actors.get(id)).filter(Boolean),sourceReward:uuid=>{const s=read(),r=s.runs[s.active],x=r?.definition.items?.find(x=>x.uuid===uuid&&(!x.phases?.length||x.phases.includes(r.phase)));return r?.status==="Active"&&x?{key:r.id+":"+x.id,uuid,quantity:1,context:r.definition.title+" · "+r.definition.phases.find(p=>p.id===r.phase)?.name}:null;}});
+registerRecovery(ID,{roster:()=>read().context.party.map(id=>game.actors.get(id)).filter(Boolean),sourceReward:uuid=>{const s=read(),r=s.runs[s.active],x=r?.definition.items?.find(x=>x.uuid===uuid&&(!x.phases?.length||x.phases.includes(r.phase)));return r?.status==="Active"&&x?{key:r.id+":"+x.id,uuid,quantity:1,privateFind:true,context:r.definition.title+" · "+r.definition.phases.find(p=>p.id===r.phase)?.name}:null;}});
 Hooks.once("init",()=>{game.settings.register(ID,"view",{scope:"client",config:false,type:Object,default:{}});});
 Hooks.on("updateJournalEntry",(doc)=>{if(doc.id===stateDoc?.id){stateDoc=doc;invalidate();render();}});
 Hooks.on("createJournalEntry",(doc)=>{if(game.user?.isGM&&doc.getFlag(ID,"store")===true){stateDoc=doc;invalidate();}});
@@ -239,7 +240,14 @@ Hooks.once("ready",async()=>{if(!game.user.isGM)return;
 
  Object.assign(uiState, game.settings.get(ID,"view"));
  if(uiState.viewVersion!==2){uiState.filter="";uiState.viewVersion=2;}
- if(stateDoc&&primary())await ensureStateFolder(stateDoc);
+ if(stateDoc&&primary()){
+  await ensureStateFolder(stateDoc);
+  if(stateDoc.getFlag(ID,"identityVersion")!=="binary-v1"){
+   try{for(const d of Object.values(read().definitions))for(const x of d.items??[]){const doc=x.uuid&&await fromUuid(x.uuid);if(doc)await ensureEncounterIdentity(d,x,doc);}
+      await recovery.migrateIdentities();await stateDoc.setFlag(ID,"identityVersion","binary-v1");}
+   catch(e){ui.notifications.warn("Item identity import requires GM review: "+e.message);}
+  }
+ }
  class ConsoleWindow extends Application {
  static get defaultOptions(){return foundry.utils.mergeObject(super.defaultOptions,{id:ID,title:"Symbaroum Encounter Console",width:uiState.width||780,height:uiState.height||740,resizable:true,classes:[ID]});}
  async _renderInner(){return $(html(read()));}

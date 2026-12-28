@@ -4,9 +4,9 @@ A magical find enters play as an ordinary object. Its real powers, value and ide
 
 ## Discover and distribute
 
-1. In **Active Encounter**, open the current phase reward and make the recovery card available.
+1. Open the attached reward in the active encounter. Recover it through the encounter reward controls, or distribute it to an owned character.
 2. Read the GM's discovery card. An unidentified artifact shows its mundane name and illustration, with the true identity visible only to the GM.
-3. Use the share control to make a safe recovery card available to the players. The title opens the Item; the grip can be dragged onto a character sheet.
+3. Use the share control to make a safe recovery card available to the players. Click the title or grip to view the Item. Drag the title or grip onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.
 4. In **GM Tools → Item Recovery & Distribution**, choose the distribution setting.
 
 | Distribution Mode | What happens |
@@ -21,7 +21,9 @@ The remaining quantity is updated when the Item is assigned. If another player c
 
 Open the Item on the character sheet. Click the eye icon, **Attempt Identification**, near the close button. Only the highest possessed level of each relevant ability is offered. Choose the attribute and adjust the signed modifier with **−** and **+**, or enter it directly. Select **Ask GM** if the GM should resolve it without a test.
 
-![Identification controls](https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/docs/wiki/images/attempt.png)
+**Controls:** method and corruption cost on the top line; attribute and signed modifier below.
+
+![Attempt Identification](images/attempt.png)
 
 ### Identification methods
 
@@ -43,19 +45,31 @@ Witchsight cost follows the corrected Symbaroum Core Rulebook errata (Free Leagu
 
 The private request identifies the real object if it has a concealed counterpart, otherwise it reports that the Item is mundane. Approve or decline. Closing the prompt leaves a private pending request that can be reopened. Approval replaces only this physical Item; declining leaves it unchanged. The player receives a neutral result when no extraordinary properties are confirmed.
 
-![GM confirmation](https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/docs/wiki/images/transform.png)
+The confirmation displays the mundane object on the left and its revealed counterpart on the right. Click an Item title to view its native sheet, or the journal icon for the private reference.
 
-## Walkthrough: Boru and an unidentified ring
+![GM approval](images/transform.png)
 
-1. The GM locates an unidentified ring in the **Items** folder (Adventure Console example if installed) and drops it onto Boru's character sheet. An ordinary counterpart looks the same.
+For direct GM identification, open the Item on the PC sheet and click the eye icon. Confirm the preview to replace the Item; Cancel leaves the current Item intact. An already identified associated Item offers Conceal Identity in the same layout.
+
+![Conceal Identity](images/conceal.png)
+
+## Walkthrough: Boru and Squire’s Ring
+
+1. The GM locates **Worn Steel Ring** in **Items → Unidentified Mystical Treasures (when Adventure Console is installed)** and drops it onto Boru's character sheet. A second ordinary Worn Steel Ring in **Ordinary Curiosities** looks the same.
 2. Boru opens the ring, which is ordinary equipment with an apparent value and no artifact Power tab. He clicks Attempt Identification.
 3. With Witchsight (Novice), Vigilant 12 and a −2 modifier, he needs 10 or less on 1d20. For example, a roll of 8 succeeds. One temporary corruption is incurred.
-4. The GM approves the transformation. The revealed artifact replaces his mundane ring, including the revealed value, native Item type and power.
+4. The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed value, native Item type and power.
 5. Idogai's separate ring, if any, is unaffected. The GM may conceal Boru's ring again from its Item sheet, but cannot erase information the player already saw.
+
+![Player-visible Item before and after identification](images/recovery-states.png)
+
+## Corruption and failed attempts
+
+Witchsight applies its temporary corruption even when the attribute test fails or the GM declines. If the combined corruption reaches or exceeds the character’s corruption threshold, the normal additional permanent corruption consequence is applied. An abomination threshold warning requires immediate GM adjudication. With the Adventure Console open and the character sheet-linked, the existing stigma and transformation workflow reviews the change. If closed, the GM receives a private **Review Corruption** card. A console-only character retains their own tracking mode; link the sheet before synchronizing.
 
 ## Direct distribution, transfers and older Items
 
-Use **Items → Ordinary Curiosities** for a genuinely mundane copy, **Unidentified Artifacts** or **Unidentified Mystical Treasures** for a concealed copy, and the revealed source in the appropriate treasure folder for an identified copy. Do not change the source folders' Item ownership to make player access possible.
+Use **Items → Ordinary Encounter Curiosities** for a genuinely mundane copy, **Unidentified Encounter Artifacts** or **Unidentified Encounter Treasures** for a concealed copy, and the revealed source in the appropriate treasure folder for an identified copy. Do not change the source folders' Item ownership to make player access possible.
 
 Transfer an existing tracked Item between character sheets with the GM or an owner of both characters. Transfers preserve the physical identity rather than generating a new copy. Give Items stored on the Party Actor to a PC before attempting identification.
 
@@ -63,5 +77,5 @@ For older campaign Items, inspect the Item on the character sheet. If its previo
 
 ## Updating the collection
 
-The association worksheet records the stable source card ID, mundane name, apparent value, description, artwork and revealed identity. Reimport after changing the collection; keep each Item's stable key. The concealed replica is not an extra entry in a curiosity roll table. Existing find types and their regional probabilities are retained. See [GM Tools](GM-Tools) for the find tables.
+The association worksheet records the stable source card ID, mundane name, apparent value, description, artwork and revealed identity. Keep each Item's stable key when updating the association source. Editing an association changes the mundane presentation of an existing treasure, not its chance of discovery. For new source Items, first update the source collection and its category pool, then update the association worksheet and reimport. Recompute the category’s result ranges when membership or weights change; the regional find-type probabilities remain unchanged. The concealed replica is not an extra entry in a curiosity roll table. Existing find types and their regional probabilities are retained. The Encounter Console uses the encounter’s local reward availability; it does not change the Adventure Console’s regional find tables.
 

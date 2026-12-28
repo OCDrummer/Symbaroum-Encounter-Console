@@ -17,7 +17,8 @@
     "scripts/main.mjs"
   ],
   "styles": [
-    "styles/console.css"
+    "styles/console.css",
+    "styles/identity-art.css"
   ],
   "url": "https://github.com/OCDrummer/Symbaroum-Encounter-Console",
   "manifest": "https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json",

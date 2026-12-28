@@ -1,0 +1,2 @@
+/* The ordinary and concealed replicas have the same neutral artwork treatment. */
+img[src*="/assets/identity-mundane/"] { filter: saturate(.65) contrast(.92) brightness(.95); }
