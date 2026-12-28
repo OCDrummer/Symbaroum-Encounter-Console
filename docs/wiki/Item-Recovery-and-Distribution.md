@@ -1,12 +1,12 @@
 # Recover, distribute and identify Items
 
-A magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.
+A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.
 
 ## Discover and distribute
 
 1. Open the attached reward in the active encounter. Recover it through the encounter reward controls, or distribute it to an owned character.
 2. Read the GM's discovery card. An unidentified artifact shows its mundane name and illustration, with the true identity visible only to the GM.
-3. Use the share control to make a safe recovery card available to the players. Click the title or grip to view the Item. Drag the title or grip onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.
+3. Use the share control to make a safe recovery card available to the players. Click the title or artwork to view the Item. Drag the title or artwork onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.
 4. In **GM Tools → Item Recovery & Distribution**, choose the distribution setting.
 
 | Distribution Mode | What happens |
@@ -86,3 +86,9 @@ The GM’s recovery card uses the same compact category header as the player’s
 For example, a worn steel ring is found during a ruin search. The GM may see its hidden identity and the search result, while the player has no indication that a different identity exists. Click **Reveal Item** to share the ordinary appearance without disclosing any secret powers. When the true identity has been determined, **Reveal True Identity** is a separate GM action. The inventory identification workflow allows an individual physical item to be identified without revealing another copy.
 
 In free-claim mode, the first valid request to reach the GM receives the available copy. In GM-approval mode the request awaits approval; in GM-assignment mode the GM selects the recipient. Once assigned, the card updates and no further distribution drag is allowed. Its title remains clickable. The gear opens Manage Distribution, where the GM can view the recipient, reassign or undo an eligible grant. Undo removes the original unmodified inventory copy and restores availability. If an item was modified, consumed or moved, automatic reversal is refused so the GM can reconcile the inventory deliberately.
+
+## Compare the GM and player cards
+
+All find categories use the same layout. The GM has the private journal and distribution controls; players have only the safe appearance, current estimated value and permitted claim controls. Expand the artwork or powers when needed. For a hidden identity, the player sees an ordinary curiosity until identification is approved. The status at the top right changes for everyone when a copy is claimed, reassigned or returned.
+
+![GM and player recovery card examples for all find categories](images/recovery-cards.png)

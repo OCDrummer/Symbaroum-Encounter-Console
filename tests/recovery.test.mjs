@@ -48,3 +48,87 @@ test("shared recovery: hidden pools, idempotence, quantity, requests, concurrent
  assert.doesNotMatch(recoveryHTML({title:"<secret>",context:"<x>",quantity:1,remaining:1}),/<secret>|<x>/);
 });
 
+test("hidden identities: per-copy grants, selective disclosure, persistence and future policy",async()=>{
+ game.user=gm;mode="gm";
+ nonparty.items=collection([]);
+ const i={template:"hidden:ring",publicItem:{name:"Tarnished Ring",img:"icons/ring.webp",description:"Plain tarnished metal."},trueItem:{name:"Ring of Secret Light",img:"icons/bright-ring.webp",classification:"Greater Artifact",value:500,isArtifact:true,powers:"Hidden power",activation:"Secret activation",corruption:"1D4",nativePowers:{"0":{name:"Secret power",description:"Hidden power",corruption:"1D4"}}}};
+ const master=doc({id:"Ring",uuid:"Item.Ring",documentName:"Item",name:i.trueItem.name,img:i.trueItem.img,ownership:{default:0},system:{number:1},flags:{[AC]:{hiddenIdentity:i}}});
+ const original=fromUuid;globalThis.fromUuid=async uuid=>uuid===master.uuid?master:original(uuid);
+ const m=await recovery.reveal(AC,{key:"ring-one",uuid:master.uuid,quantity:3,context:"Secret Artifact"});
+ assert.match(m.content,/Tarnished Ring/);
+ assert.doesNotMatch(JSON.stringify(m),/Ring of Secret Light|Greater Artifact|Secret Artifact|Hidden power|1D4|500|bright-ring|Item.Ring/);
+ const record=rec(AC,"ring-one");
+ await recovery.assign(AC,record.id,a.uuid,3);
+ const grants=rec(AC,"ring-one").grants;assert.equal(grants.length,3);
+ const copies=grants.map(g=>items.find(x=>x.id===g.itemId));assert.equal(copies.length,3);
+ for(const c of copies){assert.equal(c.name,"Tarnished Ring");assert.equal(c.system.number,1);assert.doesNotMatch(JSON.stringify(c),/Ring of Secret Light|Greater Artifact|Hidden power|500|bright-ring|Item.Ring/);}
+ // Chat history is not authoritative.
+ messages.splice(0,messages.length);
+ await recovery.disclose(AC,record.id,grants[0].id,["value"],"single");
+ assert.equal(copies[0].system.cost,"500");assert.equal(copies[0].name,"Tarnished Ring");assert.equal(copies[1].system.cost,"");
+ await recovery.disclose(AC,record.id,grants[0].id,["name","classification"],"single");
+ assert.equal(copies[0].name,"Ring of Secret Light");assert.equal(copies[0].system.isArtifact,true);
+ assert.equal(copies[1].name,"Tarnished Ring");assert.equal(copies[0].img,"icons/ring.webp");
+ await recovery.disclose(AC,record.id,grants[0].id,["artwork"],"existing");
+ assert.ok(copies.every(c=>c.img==="icons/bright-ring.webp"));
+ assert.equal(copies[1].name,"Tarnished Ring");
+ await recovery.disclose(AC,record.id,grants[0].id,["name"],"future");
+ const next=await recovery.reveal(AC,{key:"ring-next",uuid:master.uuid,quantity:1});
+ assert.match(next.content,/Ring of Secret Light/);assert.doesNotMatch(next.content,/Hidden power|500|bright-ring/);
+ assert.equal(master.name,"Ring of Secret Light");
+});
+
+test("binary identification never reveals another physical copy and restores ordinary native data",async()=>{
+ game.user=gm;mode="gm";
+ const id={template:"binary:sword",type:"weapon",publicItem:{name:"Weathered Iron Sword",img:"icons/ordinary.webp",description:"An iron sword.",value:"5",system:{number:1,state:"other",isArtifact:false,cost:"5",description:"An iron sword.",power:{},reference:"1handed",baseDamage:"1d8",bonusDamage:"",qualities:{}}},trueItem:{name:"Secret King Sword",img:"icons/true.webp",classification:"Artifact",value:"400",isArtifact:true,system:{number:1,state:"other",isArtifact:true,cost:"400",description:"Secret sword.",power:{"0":{name:"True Power"}},reference:"1handed",baseDamage:"1d10",bonusDamage:"1d4",qualities:{precise:true}}}};
+ const master=doc({id:"BinarySword",uuid:"Item.BinarySword",documentName:"Item",name:id.trueItem.name,img:id.trueItem.img,system:id.trueItem.system,flags:{[AC]:{hiddenIdentity:id}}});
+ const original=fromUuid;globalThis.fromUuid=async uuid=>uuid===master.uuid?master:original(uuid);
+ const m=await recovery.reveal(AC,{key:"binary-sword",uuid:master.uuid,quantity:2,privateFind:true});
+ assert.doesNotMatch(JSON.stringify(m),/Secret King Sword|True Power|1d10|400|BinarySword/);
+ const record=rec(AC,"binary-sword");
+ await recovery.assign(AC,record.id,a.uuid,2);
+ const [one,two]=rec(AC,"binary-sword").grants;
+ const x={source:AC,id:record.id,grant:one.id},y={source:AC,id:record.id,grant:two.id};
+ const before=(await recovery.findPhysical(x)).item;
+ assert.equal(before.type,"weapon");assert.equal(before.system.isArtifact,false);assert.equal(before.system.baseDamage,"1d8");assert.deepEqual(before.system.power,{});assert.equal(before.system.cost,"5");
+ before.system.state="active";
+ const revealed=await recovery.transformPhysical(x,true);
+ assert.equal(revealed.name,"Secret King Sword");assert.equal(revealed.system.cost,"400");assert.equal(revealed.system.power["0"].name,"True Power");assert.equal(revealed.system.state,"active");assert.equal(items.some(i=>i.id===before.id),false);
+ assert.equal((await recovery.findPhysical(y)).item.name,"Weathered Iron Sword");
+ const concealed=await recovery.transformPhysical(x,false);
+ assert.equal(concealed.name,"Weathered Iron Sword");assert.equal(concealed.system.cost,"5");assert.deepEqual(concealed.system.power,{});assert.equal(concealed.system.isArtifact,false);assert.equal(concealed.system.baseDamage,"1d8");
+});
+
+test("highest possessed identification ability and default costs",async()=>{
+ const {methods}=await import("../scripts/identification.mjs");
+ const a={items:[{type:"ability",name:"Witchsight",system:{novice:{isActive:true},master:{isActive:true}}},{type:"ability",name:"Loremaster",system:{novice:{isActive:true},adept:{isActive:true}}}]};
+ assert.deepEqual(methods(a),[{name:"Witchsight",level:"master",attribute:"vigilant",cost:"1d6"},{name:"Loremaster",level:"adept",attribute:"cunning",cost:"0"},{name:"Ask GM",level:"",attribute:"",cost:"0"}]);
+ assert.deepEqual(methods({items:[]}).map(m=>m.name),["Ask GM"]);
+});
+
+
+test("Witchsight consumes temporary corruption and calculates the normal threshold consequence",async()=>{
+ const {corruptionConsequences}=await import("../scripts/identification.mjs");
+ assert.deepEqual(corruptionConsequences({temp:0,perm:0,res:10},1,4),{after:{temp:1,perm:0,res:10},consequence:0,threshold:5});
+ assert.deepEqual(corruptionConsequences({temp:2,perm:1,res:9},2,3),{after:{temp:4,perm:4,res:9},consequence:3,threshold:5});
+ assert.deepEqual(corruptionConsequences({temp:4,perm:2,res:10},1,2),{after:{temp:5,perm:4,res:10},consequence:2,threshold:5});
+ assert.throws(()=>corruptionConsequences({temp:0,perm:0,res:0},1),/valid corruption/);
+});
+
+
+test("reassignment and undo recover after a lost actor deletion response",async()=>{
+ const destItems=[];
+ const dst={id:"C",uuid:"Actor.C",documentName:"Actor",name:"Second PC",isToken:false,items:collection(destItems),createEmbeddedDocuments:async(_t,ds)=>{const out=ds.map(doc);destItems.push(...out);return out;},deleteEmbeddedDocuments:async(_t,ids)=>{for(const id of ids){const at=destItems.findIndex(i=>i.id===id);if(at>=0)destItems.splice(at,1);}}};
+ actors.push(dst);const oldFrom=fromUuid;globalThis.fromUuid=async u=>u===dst.uuid?dst:oldFrom(u);
+ registerRecovery(AC,{roster:()=>[a,dst]});game.user=gm;mode="gm";
+ await recovery.reveal(AC,{key:"durable-move",uuid:hidden.uuid,privateFind:true,category:"Book",description:"Safe book appearance"});
+ const r=rec(AC,"durable-move");await recovery.assign(AC,r.id,a.uuid,1);
+ const g=rec(AC,"durable-move").grants[0],deleteOriginal=a.deleteEmbeddedDocuments;
+ a.deleteEmbeddedDocuments=async (t,ids)=>{await deleteOriginal(t,ids);throw Error("Lost deletion response");};
+ await assert.rejects(recovery.reassign(AC,r.id,g.id,dst.uuid),/Lost deletion response/);
+ a.deleteEmbeddedDocuments=deleteOriginal;assert.equal(destItems.length,1);assert.ok(rec(AC,"durable-move").grants[0].moveIntent);
+ await recovery.retry(AC,r.id);assert.equal(destItems.length,1);assert.equal(rec(AC,"durable-move").grants[0].actorUuid,dst.uuid);
+ const del=dst.deleteEmbeddedDocuments;dst.deleteEmbeddedDocuments=async(t,ids)=>{await del(t,ids);throw Error("Lost undo response");};
+ await assert.rejects(recovery.undo(AC,r.id,g.id),/Lost undo response/);assert.equal(destItems.length,0);
+ dst.deleteEmbeddedDocuments=del;await recovery.retry(AC,r.id);assert.equal(rec(AC,"durable-move").grants[0].status,"undone");
+});

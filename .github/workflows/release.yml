@@ -1,103 +1,104 @@
-name: Publish regular release
+name: Build and publish stable Encounter Console
 on:
   push:
-    branches: [main]
-    paths: ['module.json']
+    branches: [stable-rebuild-work]
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: stable-console-publication
+  cancel-in-progress: false
 jobs:
   release:
+    if: github.ref == 'refs/heads/stable-rebuild-work' && (contains(github.event.head_commit.message, '[publish-stable]') || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Build portable encounter packages
+      - name: Assemble collection and guide
         run: |
+          python -m pip install markdown openpyxl playwright jsonschema
           if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
           bash tools/extract-art.sh
           python tools/build-collection.py
-      - name: Verify collection workbook and every embedded SEEF definition
-        run: python3 tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
-      - name: Capture recovery walkthrough from actual renderer
+          python tools/materialize-identity-art.py
+          python tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
+          python tools/import-association-worksheet.py 'collection/Symbaroum Encounter Item Identity Associations.xlsx' --check
+          python -m playwright install --with-deps chromium
+          python tools/capture-v113.py
+          python tools/capture-card-catalog.py
+          python tools/prepare-v113.py
+      - name: Verify module
         run: |
-          python3 -m pip install playwright
-          python3 -m playwright install --with-deps chromium
-          python3 tools/capture-recovery.py
-          python3 tools/capture-v113.py
-          python3 -m pip install markdown
-          python3 tools/prepare-v113.py
-      - run: npm test
-      - run: |
+          set -e
           for f in scripts/*.mjs; do node --check "$f"; done
-          python -m pip install jsonschema
+          npm test
           python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("collection/encounters").glob("*.json")]'
-          zip -r symbaroum-encounter-console.zip module.json scripts styles schema encounters assets docs README.md
-          (cd docs/wiki && zip -r ../../Symbaroum-Encounter-Console-Wiki.zip .)
-          zip -r SEEF-Creation-Kit-1.2.zip schema encounters assets docs/CREATION-BRIEF.md docs/creation-kit.html docs/wiki/Standard-Encounter-Format.md docs/wiki/Creator-Guide.md
-          (cd collection && zip -r ../Symbaroum-Encounter-Collection.zip encounters packages artwork index.json Symbaroum-Encounter-Collection.xlsx)
-      - name: Commit generated screenshots before publication
+          python tools/package-stable.py
+      - name: Commit generated handbook and fast-forward main
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/wiki/images docs/user-manual.html
-          git diff --cached --quiet || git commit -m "Capture verified Encounter Console recovery examples"
-          git push origin HEAD:main
-      - name: Publish regular release
+          git add docs/wiki/images docs/user-manual.html assets/identity-mundane
+          git diff --cached --quiet || git commit -m "Refresh illustrated stable GM handbook and catalog"
+          git push origin HEAD:refs/heads/stable-rebuild-work
+          git push origin HEAD:refs/heads/main
+      - name: Publish verified stable release and assets
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
-          notes="Compact library and phase cards, linked rewards, shared card preferences, protected history archives and illustrated GM walkthroughs. Three bundled encounters and forty portable packs retained."
-          assets=(module.json symbaroum-encounter-console.zip Symbaroum-Encounter-Console-Wiki.zip SEEF-Creation-Kit-1.2.zip Symbaroum-Encounter-Collection.zip collection/Symbaroum-Encounter-Collection.xlsx collection/packages/*.zip)
+          title="Symbaroum Encounter Console $version"
+          notes="Stable release: compact and consistent cards, shared presentation preferences, protected Item recovery and identification, updated GM workflows and illustrated handbook."
           if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" "${assets[@]}" --target "$(git rev-parse HEAD)" --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
+            gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
-            gh release upload "$tag" "${assets[@]}" --clobber
-            gh release edit "$tag" --draft=false --prerelease=false --latest --title "Symbaroum Encounter Console $version" --notes "$notes"
+            gh release upload "$tag" dist/* --clobber
           fi
-          # Verify the regular release and all the expected assets before migrating older manifest URLs.
+          gh release view "$tag" --json assets --jq '.assets[].name' | sort > /tmp/actual-assets
+          find dist -maxdepth 1 -type f -printf '%f\n' | sort > /tmp/expected-assets
+          diff -u /tmp/expected-assets /tmp/actual-assets
+          gh release edit "$tag" --draft=false --prerelease=false --latest --title "$title" --notes "$notes"
           test "$(gh release view "$tag" --json isDraft,isPrerelease --jq '(.isDraft or .isPrerelease)')" = false
           test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$tag"
-          gh release view "$tag" --json assets --jq '.assets[].name' | sort > /tmp/published-assets.txt
-          printf '%s\n' "${assets[@]##*/}" | sort > /tmp/expected-assets.txt
-          diff -u /tmp/expected-assets.txt /tmp/published-assets.txt
           verification=$(mktemp -d)
-          gh release download "$tag" --pattern module.json --dir "$verification"
-          cmp module.json "$verification/module.json"
-          unzip -p symbaroum-encounter-console.zip module.json | cmp module.json -
-          echo "Verified $tag as latest regular release with all ${#assets[@]} assets and matching manifest." >> "$GITHUB_STEP_SUMMARY"
-  wiki:
-    needs: release
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: Publish managed wiki pages if wiki is initialized
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh auth setup-git
-          if ! git clone "https://github.com/${GITHUB_REPOSITORY}.wiki.git" wiki-checkout; then
-            echo "Native Wiki not initialized or write access unavailable; release wiki ZIP and docs/wiki remain available." >> "$GITHUB_STEP_SUMMARY"
-            exit 1
+          archive=$(node -p 'require("./module.json").download.split("/").pop()')
+          gh release download "$tag" --pattern module.json --pattern "$archive" --dir "$verification"
+          cmp dist/module.json "$verification/module.json"
+          cmp "dist/$archive" "$verification/$archive"
+          echo "Verified $tag as latest regular release; manifest and module archive match." >> "$GITHUB_STEP_SUMMARY"
+          if gh release view "$tag-rc.1" >/dev/null 2>&1; then
+            gh release upload "$tag-rc.1" dist/module.json --clobber
           fi
-          cp docs/wiki/*.md wiki-checkout/
-          mkdir -p wiki-checkout/images
-          cp docs/wiki/images/* wiki-checkout/images/
-          for page in wiki-checkout/*.md; do
+      - name: Publish illustrated GitHub Wiki
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="v$(node -p 'require("./module.json").version')"
+          wiki_dir="$RUNNER_TEMP/console-wiki"
+          credential="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          echo "::add-mask::$credential"
+          auth="AUTHORIZATION: basic $credential"
+          git -c "http.https://github.com/.extraheader=$auth" clone "https://github.com/$GITHUB_REPOSITORY.wiki.git" "$wiki_dir"
+          cp docs/wiki/*.md "$wiki_dir/"
+          mkdir -p "$wiki_dir/images"
+          cp docs/wiki/images/* "$wiki_dir/images/"
+          for page in "$wiki_dir"/*.md; do
             sed -E -i 's/\]\(([A-Za-z0-9_-]+)\.md\)/](\1)/g' "$page"
-            sed -i 's@](images/@](https://raw.githubusercontent.com/OCDrummer/Symbaroum-Encounter-Console/main/docs/wiki/images/@g' "$page"
+            sed -i "s@](images/@](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$tag/docs/wiki/images/@g" "$page"
           done
-          cd wiki-checkout
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add *.md images/
-          git diff --cached --quiet || git commit -m "Update Encounter Console wiki from release"
-          git push
-          test "$(git rev-parse HEAD)" = "$(git ls-remote origin "refs/heads/$(git branch --show-current)" | cut -f1)"
-          echo "Native Wiki pages and images pushed and remote commit verified." >> "$GITHUB_STEP_SUMMARY"
+          git -C "$wiki_dir" config user.name "github-actions[bot]"
+          git -C "$wiki_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$wiki_dir" add .
+          git -C "$wiki_dir" diff --cached --quiet || git -C "$wiki_dir" commit -m "Publish stable illustrated GM handbook $tag"
+          git -C "$wiki_dir" -c "http.https://github.com/.extraheader=$auth" push origin HEAD
+          test "$(git -C "$wiki_dir" rev-parse HEAD)" = "$(git -C "$wiki_dir" -c "http.https://github.com/.extraheader=$auth" ls-remote origin "refs/heads/$(git -C "$wiki_dir" branch --show-current)" | cut -f1)"
+          echo "Native Wiki synchronized and verified." >> "$GITHUB_STEP_SUMMARY"

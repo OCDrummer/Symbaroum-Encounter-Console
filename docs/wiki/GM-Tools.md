@@ -68,3 +68,7 @@ Choose the distribution mode and identification roll mode. Open an owned Item to
 ## Section controls and private chat
 
 Use **Expand All** and **Collapse All** at the top of the console to control the visible sections. Individual arrows remain available. Card Management shares presentation and private-roll preferences with Adventure Console when both are enabled. Recovery and identification use the same distribution workflows described in [Item Recovery and Distribution](Item-Recovery-and-Distribution).
+
+### Card expansion
+
+Use the arrow in a card header to collapse or expand that card. Opening one find does not open every find of that category. In Card Management, choose the default expansion behavior and whether to remember individual cards. Expand All and Collapse All change the section defaults and existing saved choices. Keep important outcomes visible while minimizing detail; disable private dice placeholders to keep player chat clear during GM-only rolls.
