@@ -68,3 +68,8 @@ A PC-facing mechanical effect is not automatically applied merely because it app
 ## Drag a reference from the encounter
 
 Drag a linked Actor title to the Scene or token layer as appropriate, and a linked Item/reward title or artwork to the intended character sheet. For a phase reward, confirm recovery and distribution before the character receives it. Stigma and condition reference Items from Adventure Console open that console’s corresponding assignment editor for the selected PC when installed; review duration and reveal options before applying. Ordinary Items use native Foundry drag-and-drop.
+
+
+## Item folder organization (next build)
+
+Managed Item folders are grouped beneath **Symbaroum Encounter Console**: Ordinary Encounter Curiosities, Unidentified Encounter Artifacts/Treasures when present, and individual encounter Item folders. The installer and maintenance routines reparent existing managed folders in place, preserving folder IDs, Item UUIDs and permissions. Personal folders and actor inventory are not moved. Back up the world before upgrading; verify the hierarchy in the Items directory after primary GM startup or content repair.

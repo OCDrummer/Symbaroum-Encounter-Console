@@ -2,17 +2,17 @@
 
 [Home](Home.md) · [GM Tools](GM-Tools.md) · [Events and Mechanics](Events-and-Mechanics.md)
 
-The Encounter Console runs independently. If Symbaroum Adventure Console 1.1.27 is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. No Adventure Console upgrade is required for this compatibility adapter.
+The Encounter Console runs independently. If Symbaroum Adventure Console is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. Update both consoles together for the current roster and shared-card behavior.
 
 ## Connect
 
 1. Enable both modules in Foundry's Manage Modules screen.
 2. Open Encounter Console → **GM Tools → Adventure Console Integration**.
-3. Check **Enable Integration**. The compact status line shows the synchronized day, region, habitat and character count.
+3. Check **Enable Integration**. The compact integration line shows Connected; the expedition header and context show day, region and habitat, while Party Roster shows the character count and Synchronized status.
 4. In Adventure Console change the party or location; the next persisted update refreshes the Encounter Console. Click **Use Current Context** in Library to apply current expedition filters.
 5. Advance a travel, exploration or downtime day in Adventure Console. The Encounter Console receives the completed day and advances eligible encounter deadlines. The independent Advance Day button is hidden.
 
-![Connected mode, single switch and synchronized context](images/13-integration.webp)
+![Connected mode, single switch and synchronized context](images/v113-gm-connected.png)
 
 *Illustrative compact interface example using sample GM data.*
 
@@ -37,3 +37,5 @@ Suspend an encounter on Day 9, then complete a downtime day in Adventure Console
 
 When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.
 
+
+**Connected** describes the module connection; **Synchronized** describes the roster. Hover on either status for an explanation. The standalone roster has editable membership checkboxes instead.

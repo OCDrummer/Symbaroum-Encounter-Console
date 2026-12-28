@@ -73,4 +73,6 @@ The Glass Roof, The Chapel Below the Flood and The Niche of Quiet Bones include 
 
 Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import Packages. If 38 import, one is already present and one fails validation, the summary reports **40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported**. Read the individual failure reason, correct the file, and retry only the failed pack.
 
-![Example import progress](images/14-import.webp)
+![Example import progress](images/v113-import.png)
+
+For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.

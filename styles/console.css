@@ -36,3 +36,26 @@
 .sec-root .section-controls button{width:27px;min-width:27px;padding:2px}
 .sec-root .enc-head span,.sec-root .docinfo,.sec-root summary{min-width:0;overflow-wrap:anywhere}
 .sec-root a.doclink{cursor:grab;text-decoration:underline}
+
+/* Compact GM tools and history. Explicit colors prevent inherited dark-theme headings. */
+.sec-import-progress,.sec-import-progress h3,.sec-import-progress p{color:#30352e!important}
+.sec-import-progress h3{font-size:16px;line-height:1.3;margin:0 0 8px;font-weight:700;border:0;text-shadow:none}
+.sec-import-progress p{overflow-wrap:anywhere}
+.sec-root .sec-inline{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.sec-root .sec-inline label{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.sec-root .sec-between{justify-content:space-between}
+.sec-root .sec-equal>button{flex:1 1 120px}
+.sec-root .sec-grow{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sec-root .sec-help{float:right;display:inline-flex;width:19px;height:19px;align-items:center;justify-content:center;border:1px solid #9da699;border-radius:3px;font-weight:700;font-size:12px;cursor:help;color:#30352c;background:#f4f3e9;margin-left:4px}
+.sec-root .sec-sync{float:right;margin-left:6px;font-size:11px;white-space:nowrap}
+.sec-root details[data-section="party"]>summary .sec-help{float:right}
+.sec-root details[data-section="party"]>summary .sec-sync{float:none;display:inline-block;margin-left:8px}
+.sec-root .sec-roster-row{display:flex;align-items:center;gap:5px;border-bottom:1px solid #b1b5a766;padding:2px 0}
+.sec-root .sec-roster-row .thumb{width:23px;height:23px;display:block}
+.sec-root .sec-roster-status{font-size:11px;white-space:nowrap}
+.sec-root .history-toolbar{gap:4px;flex-wrap:wrap}
+.sec-root .history-toolbar label{white-space:nowrap}
+.sec-root .history-toolbar input[type=search]{min-width:100px}
+.sec-root [data-sym-items] label{white-space:nowrap}
+.sec-root .history-title{overflow-wrap:anywhere}
+.sec-root .sec-inline.meta{gap:4px 10px;line-height:1.25}

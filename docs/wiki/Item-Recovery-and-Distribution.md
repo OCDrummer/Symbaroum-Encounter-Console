@@ -58,7 +58,7 @@ For direct GM identification, open the Item on the PC sheet and click the eye ic
 1. The GM locates **Worn Steel Ring** in **Items → Unidentified Mystical Treasures (when Adventure Console is installed)** and drops it onto Boru's character sheet. A second ordinary Worn Steel Ring in **Ordinary Curiosities** looks the same.
 2. Boru opens the ring, which is ordinary equipment with an apparent value and no artifact Power tab. He clicks Attempt Identification.
 3. With Witchsight (Novice), Vigilant 12 and a −2 modifier, he needs 10 or less on 1d20. For example, a roll of 8 succeeds. One temporary corruption is incurred.
-4. The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed value, native Item type and power.
+4. The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed identity, native Item type and power; the independently realized acquisition cost is retained.
 5. Idogai's separate ring, if any, is unaffected. The GM may conceal Boru's ring again from its Item sheet, but cannot erase information the player already saw.
 
 ![Player-visible Item before and after identification](images/recovery-states.png)
@@ -92,3 +92,27 @@ In free-claim mode, the first valid request to reach the GM receives the availab
 All find categories use the same layout. The GM has the private journal and distribution controls; players have only the safe appearance, current estimated value and permitted claim controls. Expand the artwork or powers when needed. For a hidden identity, the player sees an ordinary curiosity until identification is approved. The status at the top right changes for everyone when a copy is claimed, reassigned or returned.
 
 ![GM and player recovery card examples for all find categories](images/recovery-cards.png)
+
+
+## Variable value — source versus acquired copy
+
+A variable-value source Item in the Items directory has an empty Cost field. Its description contains a clickable roll followed by an automatic inline roll, for example `[[/roll 1d20]] [[1d20]]`. The first roll is a reference/manual roll; the second is evaluated once on acquisition. The exact same result is copied to the owned Item's Cost field with the suffix “each.” It is not rolled a second time to calculate the cost.
+
+![Source and acquired item, illustrative browser-rendered example](images/Variable_Value_Example.png)
+
+| Field | Items directory source | Brackish's acquired Item |
+|---|---|---|
+| Cost | Empty | 17 each |
+| Number | 1 | 1 |
+| Estimated Value (thaler) | `[[/roll 1d20]] [[1d20]]` | `[[/roll 1d20]] 17` |
+
+1. Open the protected source Item. Verify its description contains both inline expressions.
+2. As GM, drag the source title onto Brackish's character sheet; confirm recovery and assignment if prompted. When the item is assigned through a recovery card, the same rule applies.
+3. If the roll returns 17, open the owned item and verify its Cost is 17 each and the description shows the same 17. The source remains unchanged.
+4. Assign a second copy to another character. It receives a separate roll (for example 9 each); moving, retrying or identifying an existing acquired copy does not reroll its realized cost.
+
+The `1d20` example demonstrates the format. The Adventure Console's actual Ancient Cook's Skillet uses its catalog formula `1d10+10`; upgrade repair targets the affected installed source, not unrelated fixed-price world items. Fixed-price items retain their stated cost. Quantity does not multiply the unit cost written into the Cost field.
+
+## Currency and managing assigned finds
+
+The GM can award a quantity of Currency – Orteg, Currency – Shilling or Currency – Thaler. Each denomination is tracked separately in the native Equipment entries named `Currency - Orteg`, `Currency - Shilling` and `Currency - Thaler`. Existing balances are preserved; an absent entry starts at zero. An item’s appraised price is never a currency award. In GM Approval mode the player requests a quantity, and the shared claim card updates when the GM approves or denies. Use the GM **Manage Distribution** gear after assignment to review, retrieve or reassign an intact item. No gameplay effects are reversed automatically; inspect warnings and the actual inventory before confirming.

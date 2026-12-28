@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console — GM Handbook
 
-**Foundry VTT v13 • Symbaroum 1e • Version 1.1.5**
+**Foundry VTT v13 • Symbaroum 1e • Version 1.1.6**
 
 Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.
 
@@ -28,7 +28,7 @@ Run extended, multi-phase encounters without leaving Foundry. The console keeps 
 ## First Session Checklist
 
 1. Install and enable the module in your Symbaroum 1e world.
-2. Open **Toggle Encounter Console** from your Macro Directory or hotbar.
+2. Open **Symbaroum Encounter Console** from your Macro Directory or hotbar.
 3. Set **GM Tools → Expedition Context** and select your party.
 4. Open **Library** and select **The Weight of a Promise**. Read the preview and click its GM Guide.
 5. Select **Start Encounter**. Read the Approach narration and open Edrena's native actor sheet.

@@ -6,7 +6,7 @@
 
 The console stores a separate run for each play-through. It retains the encounter definition snapshot, phase, objectives, event statuses, elapsed days, notes and final outcome. Completed and abandoned runs do not continue processing time.
 
-![History showing a completed caravan and suspended bridge](images/09-history.webp)
+![Compact history with active and completed runs](images/v113-history.png)
 
 *History: expand a run to review phase progress, elapsed days, outcomes, notes and the optional Activity Log.*
 
@@ -66,3 +66,5 @@ The status and archive controls remain visible with a collapsed record. Expand o
 ## Worked example — archive a completed encounter
 
 After completing an encounter, open History. Expand the record to review its outcome and Activity Log. Use its archive icon to move the completed record out of current history while keeping it retrievable. Enable Include archived to review it later. Clear the activity log only when you intend to discard the phase and event entries; this does not change the recorded encounter outcome. Export the history before permanent deletion if you need a copy.
+
+The compact toolbar combines record counts, archive/export/delete icon buttons, search and Include Archived. Hover over an icon for its action. Each row shows status and its action beside the title, and the expanded line shows start day, elapsed days, phase and progress. Archive policy is displayed at the bottom of History.

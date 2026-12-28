@@ -1,3 +1,6 @@
+import {privateRecordsFolder} from "./private-records.mjs";
+import {variableTemplate} from "./value-rolls.mjs";
+import {ensureItemRoot,ensureItemParent} from "./item-hierarchy.mjs";
 import {ensureEncounterIdentity} from "./encounter-identities.mjs";
 import {ID,clone} from "./engine.mjs";
 export const groups=["actors","items","journals","tables","scenes"];
@@ -29,9 +32,9 @@ function image(x,size=96){return safePath(x.image)?`<img src="${esc(x.image)}" a
 function listDocs(d,p){return groups.filter(k=>k!=="journals").map(k=>{const xs=phaseRows(d,k,p);return xs.length?`<h3>${esc(({actors:"Actors and Creatures",items:"Items and Powers",tables:"Roll Tables",scenes:"Scenes"})[k])}</h3>`+xs.map(x=>`<div style="display:flow-root;margin:6px 0">${image(x)}<strong>${x.uuid?`@UUID[${x.uuid}]{${esc(x.name)}}`:esc(x.name)}</strong><p>${linkedText(d,k==="tables"?[x.description,x.rollWhen,x.frequency].filter(Boolean).join(" · "):x.text||x.description||"")}</p></div>`).join(""):"";}).join("");}
 export function journalPages(d){return [{name:"Encounter Overview",type:"text",text:{format:1,content:`<h1>${esc(d.title)}</h1>${image(d,360)}<h2>GM Background</h2><p>${linkedText(d,d.background)}</p><p>${esc(d.synopsis)}</p><p>${esc(elementLabels(d.elements))}</p>${d.scaling?`<h2>Scaling</h2><p>${esc(d.scaling)}</p>`:""}`}},...d.phases.map((p,i)=>({name:`${i+1}. ${p.name}`,type:"text",text:{format:1,content:`<h1>${i+1}. ${esc(p.name)}</h1>${image(p,360)}<h2>Read Aloud</h2><blockquote><p>${esc(p.narration)}</p></blockquote><h2>GM Guidance</h2><p>${linkedText(d,p.guidance)}</p>${(p.elements||[]).map(e=>`<p><strong>${esc(e.name)}:</strong> ${esc(e.description)}</p>`).join("")}${phaseRows(d,"objectives",p.id).length?"<h2>Phase Objectives</h2><ul>"+phaseRows(d,"objectives",p.id).map(o=>"<li>"+esc(o.label)+"</li>").join("")+"</ul>":""}${phaseRows(d,"events",p.id).map(e=>`<h3>${esc(e.title)} · ${esc(triggerLabel(e.trigger,d))}</h3><p>${linkedText(d,e.text)}</p>`).join("")}${listDocs(d,p.id)}`}})),{name:"Outcomes and Rewards",type:"text",text:{format:1,content:"<h1>Outcomes and Rewards</h1><ul>"+d.resolutions.map(x=>"<li>"+linkedText(d,x)+"</li>").join("")+"</ul>"+listDocs(d,null)}}];}
 export function sanitizeData(data){const d=clone(data);for(const k of ["_id","folder","flags","ownership","_stats","sort","pack"])delete d[k];const code=data.flags?.[ID]?.code;if(typeof code==="string")d.flags={[ID]:{code}};return d;}
-async function rootFolder(type){const name="Symbaroum Encounter Console";return game.folders.find(f=>f.type===type&&f.name===name&&!f.folder)||await Folder.create({type,name,flags:{[ID]:{root:true}}});}
-export async function ensureStateFolder(doc){const root=await rootFolder("JournalEntry");if((doc.folder?.id||doc.folder)!==root.id)await doc.update({folder:root.id});return root;}
-async function folderFor(d,k){const type=docType(k),root=await rootFolder(type);let child=game.folders.find(f=>f.type===type&&f.getFlag(ID,"encounterId")===d.id&&f.folder?.id===root.id);if(!child)child=await Folder.create({type,name:d.title,folder:root.id,flags:{[ID]:{encounterId:d.id}}});return child;}
+async function rootFolder(type){if(type==="Item")return ensureItemRoot(ID);const name="Symbaroum Encounter Console";return game.folders.find(f=>f.type===type&&f.name===name&&!f.folder)||await Folder.create({type,name,flags:{[ID]:{root:true}}});}
+export async function ensureStateFolder(doc){const root=await rootFolder("JournalEntry"),privateRoot=await privateRecordsFolder(ID);if(doc&&(doc.folder?.id||doc.folder)!==(privateRoot??root).id)await doc.update({folder:(privateRoot??root).id});return root;}
+async function folderFor(d,k){const type=docType(k),root=await rootFolder(type);let child=game.folders.find(f=>f.type===type&&f.getFlag(ID,"encounterId")===d.id&&(type==="Item"||f.folder?.id===root.id));if(!child)child=await Folder.create({type,name:d.title,folder:root.id,flags:{[ID]:{encounterId:d.id}}});if(type==="Item")await ensureItemParent(child,root);return child;}
 const collection=k=>game.collections.get(docType(k));
 export async function importDocs(d,{repair=false}={}){
  const created=[];const journalQueue=[];
@@ -48,7 +51,7 @@ export async function importDocs(d,{repair=false}={}){
  if(!data)continue;
  if(k==="actors"||k==="items"){if(!supportsDocumentType(game.system,docType(k),data.type))throw Error("Unsupported "+k+" type: "+data.type);if(k==="actors")for(const item of data.items||[])if(!supportsDocumentType(game.system,"Item",item.type))throw Error("Unsupported embedded item type: "+item.type+" in "+x.name);}
  const folder=await folderFor(d,k);
- data.name=x.name;data.folder=folder.id;data.ownership={default:0};data.flags={[ID]:{encounterId:d.id,documentId:x.id,code:x.code||`${d.id}-${k}-${x.id}`,structuredV2:!!x.generated}};
+ if(k==="items"&&data.system)data.system=variableTemplate(data.system);data.name=x.name;data.folder=folder.id;data.ownership={default:0};data.flags={[ID]:{encounterId:d.id,documentId:x.id,code:x.code||`${d.id}-${k}-${x.id}`,structuredV2:!!x.generated}};
  doc=await CONFIG[docType(k)].documentClass.create(data);if(!doc)throw Error("Could not create "+x.name);created.push(doc);x.uuid=doc.uuid;if(k==="items")await ensureEncounterIdentity(d,x,doc);
  if(k==="journals"&&x.generated&&!x.data)journalQueue.push({doc,x,upgrade:false});
  }}

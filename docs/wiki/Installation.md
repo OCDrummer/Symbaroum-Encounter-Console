@@ -2,7 +2,7 @@
 
 1. Back up your Foundry world. Test in a disposable Symbaroum 1e world first.
 2. Setup → Add-on Modules → Install Module: paste https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json . Existing installations can use Update All. The latest-release manifest tracks published regular releases, not unreleased branch changes. The former main-branch URL remains an upgrade bridge; earlier version-pinned manifest URLs are redirected by replacing only their manifest assets. Historical ZIPs are unchanged. If Foundry caches the old manifest, paste the stable manifest URL again in Install Module; do not remove world data.
-3. Enable the module; reload as GM. Drag **Toggle Encounter Console** from Macros to the hotbar.
+3. Enable the module; reload as GM. Drag **Symbaroum Encounter Console** from Macros → Symbaroum Encounter Console to the hotbar.
 4. Open Library and select a sample. Native actors, items, journals and tables are installed at GM startup, rather than waiting for play.
 5. If content is missing, open GM Tools → Reset and Maintenance → Install / Repair Content. Check the library audit and notifications. This uses stable encounter/document IDs, not just names. Missing documents are recreated if the definition provides data. Existing documents are retained; 1.1.0 retains the earlier migration that adds missing embedded items to owned core actors and upgrades the original unchanged Echo of Debt placeholder. The Private State journal is moved, not recreated.
 
@@ -18,7 +18,7 @@ An in-progress run retains its phase, objectives, event statuses and notes. Miss
 
 If Foundry displayed amber warnings saying **game.system.documentTypes…includes is not a function**, update to 1.0.0 or later (the fix was introduced in 0.2.3). The installer now accepts the V13 object-based registry. Load the world as GM, then use Install / Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.
 
-![Maintenance controls](images/10-gm-tools.webp)
+![Maintenance controls](images/v113-gm-tools.png)
 
 ## Import the Separate Collection
 
@@ -28,4 +28,6 @@ Download the cumulative collection ZIP, extract it locally, and use **Library �
 
 ### Updating from an earlier release candidate
 
-If Foundry lists 1.1.4-rc.1 as current, update to **1.1.5** from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.
+If Foundry lists 1.1.4-rc.1 as current, update to the latest published version from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.
+
+The original custom launcher artwork is restored; existing managed launchers are moved to their console folder without changing the macro ID. The private state and recovery journals remain GM-only.
