@@ -1,5 +1,5 @@
 <div class="symbaroum-handbook"><h1>Encounter Console — GM Handbook</h1><h1>Symbaroum Encounter Console — GM Handbook</h1>
-<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.1.3</strong></p>
+<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.1.4</strong></p>
 <p>Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.</p>
 <blockquote>
 <p><strong>Start here:</strong> Already running Adventure Console? This is a separate module. It does not require Adventure Console or an AI account.</p>
@@ -671,7 +671,9 @@
 <h2>Item identification</h2>
 <p>Choose the distribution mode and identification roll mode. Open an owned Item to attempt identification. Use the shared recovery card to distribute a reward and keep its identity private. See <a href="Item-Recovery-and-Distribution.md">Item Recovery and Distribution</a>.</p>
 <h2>Section controls and private chat</h2>
-<p>Use <strong>Expand All</strong> and <strong>Collapse All</strong> at the top of the console to control the visible sections. Individual arrows remain available. Card Management shares presentation and private-roll preferences with Adventure Console when both are enabled. Recovery and identification use the same distribution workflows described in <a href="Item-Recovery-and-Distribution">Item Recovery and Distribution</a>.</p><hr><h1>Adventure Console Integration</h1>
+<p>Use <strong>Expand All</strong> and <strong>Collapse All</strong> at the top of the console to control the visible sections. Individual arrows remain available. Card Management shares presentation and private-roll preferences with Adventure Console when both are enabled. Recovery and identification use the same distribution workflows described in <a href="Item-Recovery-and-Distribution">Item Recovery and Distribution</a>.</p>
+<h3>Card expansion</h3>
+<p>Use the arrow in a card header to collapse or expand that card. Opening one find does not open every find of that category. In Card Management, choose the default expansion behavior and whether to remember individual cards. Expand All and Collapse All change the section defaults and existing saved choices. Keep important outcomes visible while minimizing detail; disable private dice placeholders to keep player chat clear during GM-only rolls.</p><hr><h1>Adventure Console Integration</h1>
 <p><a href="Home.md">Home</a> · <a href="GM-Tools.md">GM Tools</a> · <a href="Events-and-Mechanics.md">Events and Mechanics</a></p>
 <p>The Encounter Console runs independently. If Symbaroum Adventure Console 1.1.27 is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. No Adventure Console upgrade is required for this compatibility adapter.</p>
 <h2>Connect</h2>
@@ -717,12 +719,12 @@
 <p><strong>Expedition time</strong> counts completed travel, exploration and downtime days. <strong>Encounter time</strong> counts local minutes and linked combat rounds; those changes never advance Adventure Console. All deadline effects remain GM-adjudicated.</p>
 <h2>Technical Notes</h2>
 <p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p><hr><h1>Recover, distribute and identify Items</h1>
-<p>A magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
+<p>A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
 <h2>Discover and distribute</h2>
 <ol>
 <li>Open the attached reward in the active encounter. Recover it through the encounter reward controls, or distribute it to an owned character.</li>
 <li>Read the GM's discovery card. An unidentified artifact shows its mundane name and illustration, with the true identity visible only to the GM.</li>
-<li>Use the share control to make a safe recovery card available to the players. Click the title or grip to view the Item. Drag the title or grip onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.</li>
+<li>Use the share control to make a safe recovery card available to the players. Click the title or artwork to view the Item. Drag the title or artwork onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.</li>
 <li>In <strong>GM Tools → Item Recovery &amp; Distribution</strong>, choose the distribution setting.</li>
 </ol>
 <table>
@@ -835,7 +837,10 @@
 <h2>Walkthrough — one recovery card from discovery to distribution</h2>
 <p>The GM’s recovery card uses the same compact category header as the player’s card. The upper right shows Available, Requested, Assigned or Claimed, or a remaining/total count for multiple copies. A single item never needs “1 of 1.” The title and artwork both open the Item and are draggable while the recovery is available. The separate journal icon opens the GM reference. Estimated Value is concise and describes only the presented identity.</p>
 <p>For example, a worn steel ring is found during a ruin search. The GM may see its hidden identity and the search result, while the player has no indication that a different identity exists. Click <strong>Reveal Item</strong> to share the ordinary appearance without disclosing any secret powers. When the true identity has been determined, <strong>Reveal True Identity</strong> is a separate GM action. The inventory identification workflow allows an individual physical item to be identified without revealing another copy.</p>
-<p>In free-claim mode, the first valid request to reach the GM receives the available copy. In GM-approval mode the request awaits approval; in GM-assignment mode the GM selects the recipient. Once assigned, the card updates and no further distribution drag is allowed. Its title remains clickable. The gear opens Manage Distribution, where the GM can view the recipient, reassign or undo an eligible grant. Undo removes the original unmodified inventory copy and restores availability. If an item was modified, consumed or moved, automatic reversal is refused so the GM can reconcile the inventory deliberately.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p>In free-claim mode, the first valid request to reach the GM receives the available copy. In GM-approval mode the request awaits approval; in GM-assignment mode the GM selects the recipient. Once assigned, the card updates and no further distribution drag is allowed. Its title remains clickable. The gear opens Manage Distribution, where the GM can view the recipient, reassign or undo an eligible grant. Undo removes the original unmodified inventory copy and restores availability. If an item was modified, consumed or moved, automatic reversal is refused so the GM can reconcile the inventory deliberately.</p>
+<h2>Compare the GM and player cards</h2>
+<p>All find categories use the same layout. The GM has the private journal and distribution controls; players have only the safe appearance, current estimated value and permitted claim controls. Expand the artwork or powers when needed. For a hidden identity, the player sees an ordinary curiosity until identification is approved. The status at the top right changes for everyone when a copy is claimed, reassigned or returned.</p>
+<p><img alt="GM and player recovery card examples for all find categories" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-cards.png" /></p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
 <p><a href="Home.md">Home</a> · <a href="Active-Encounter.md">Active Encounter</a> · <a href="Encounter-Editor.md">Encounter Editor</a></p>
 <h2>Why Use Native Documents?</h2>
 <p>Actors and items belong to the Foundry world, not just a text stat block. The console provides quick access to them and the journal contains the full GM reference. This avoids copying a character sheet into every phase.</p>
@@ -906,7 +911,9 @@ Actors
 <p>Open <strong>GM Tools → Reset and Maintenance → Install / Repair Content</strong>. The tool uses recorded UUIDs and stable encounter/document IDs to avoid duplicates. Review any warning, run <strong>Validate Library</strong> and inspect the folder and sheet. Repair does not overwrite GM-customized documents. If using a reference-only imported definition, supply native data or an appropriate UUID.</p>
 <h2>Complete Native Character Sheets (0.2.4)</h2>
 <p>Inspect the actor’s inventory, weapons, armor, powers and abilities on the native sheet. Edrena has a Staff, Tollhouse Keys, Refugee Ledger, Hooded Lantern and original homebrew Tollkeeper’s Records. She has no mystical powers or armor. The Creditor has Binding Cords, armor, Binding, Echo of Debt and Reformation. Echo of Debt is an active original homebrew power, range 10 m, one visible target, once per combat round; Resolute −5 or 1d4 temporary Corruption. The GM applies results manually. Other sample NPCs have appropriate equipment and original or reviewed abilities. Creatures need not wear clothing or carry possessions. The new 40 packs use native equipment and custom abilities/traits, named homebrew rather than pretending to automate official mechanics.</p>
-<p>A PC-facing mechanical effect is not automatically applied merely because it appears on an item card. Verify dice and active weapon/armor states in the native sheet.</p><hr><h1>Three Bundled Encounters</h1>
+<p>A PC-facing mechanical effect is not automatically applied merely because it appears on an item card. Verify dice and active weapon/armor states in the native sheet.</p>
+<h2>Drag a reference from the encounter</h2>
+<p>Drag a linked Actor title to the Scene or token layer as appropriate, and a linked Item/reward title or artwork to the intended character sheet. For a phase reward, confirm recovery and distribution before the character receives it. Stigma and condition reference Items from Adventure Console open that console’s corresponding assignment editor for the selected PC when installed; review duration and reveal options before applying. Ordinary Items use native Foundry drag-and-drop.</p><hr><h1>Three Bundled Encounters</h1>
 <p><a href="Home.md">Home</a> · <a href="Library.md">Library</a> · <a href="Encounter-Collection.md">Import the Collection</a></p>
 <p>On first GM startup the module creates three original, illustrated homebrew encounters and their native Foundry documents. No extra download is necessary. They demonstrate three different ways to run an extended encounter. The following walkthroughs contain GM spoilers.</p>
 <h2>The Weight of a Promise</h2>
