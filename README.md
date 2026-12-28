@@ -2,7 +2,7 @@
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.4 — Compact Encounters and Private Item Recovery** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
+**1.1.5 — Stable update for release-candidate installations; compact encounters and private Item recovery** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
 
 ## Download statistics
 

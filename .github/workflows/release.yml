@@ -56,7 +56,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Stable release: compact and consistent cards, shared presentation preferences, protected Item recovery and identification, updated GM workflows and illustrated handbook."
+          notes="Stable upgrade for release-candidate installations. Retains the complete compact-card, recovery, identification, GM workflow and illustrated handbook release."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
@@ -75,8 +75,11 @@ jobs:
           cmp dist/module.json "$verification/module.json"
           cmp "dist/$archive" "$verification/$archive"
           echo "Verified $tag as latest regular release; manifest and module archive match." >> "$GITHUB_STEP_SUMMARY"
-          if gh release view "$tag-rc.1" >/dev/null 2>&1; then
-            gh release upload "$tag-rc.1" dist/module.json --clobber
+          legacy="v1.1.4-rc.1"
+          if gh release view "$legacy" >/dev/null 2>&1; then
+            gh release upload "$legacy" dist/module.json --clobber
+            gh release download "$legacy" --pattern module.json --dir "$verification" --clobber
+            cmp dist/module.json "$verification/module.json"
           fi
       - name: Publish illustrated GitHub Wiki
         env:

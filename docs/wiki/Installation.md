@@ -24,3 +24,8 @@ If Foundry displayed amber warnings saying **game.system.documentTypes…include
 
 Download the cumulative collection ZIP, extract it locally, and use **Library → Import Packages** to select one or more files from `packages/`. Do not select the outer collection ZIP in the single-pack importer. Existing stable IDs are skipped. Version 1.1.0 automatically attempts a non-destructive reward and action migration on already imported publisher-owned encounters; altered sheets are left for review. The three bundled core encounters need not be reimported. See [Encounter Collection](Encounter-Collection.md).
 
+
+
+### Updating from an earlier release candidate
+
+If Foundry lists 1.1.4-rc.1 as current, update to **1.1.5** from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.
