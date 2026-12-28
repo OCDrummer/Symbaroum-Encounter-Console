@@ -1,18 +1,21 @@
 # Module download statistics
 
-Last refreshed: **2026-12-27 (UTC)**
+Last refreshed: **2026-12-28 (UTC)**
 
 | Metric | Count |
 | --- | ---: |
-| Total module ZIP downloads | 25 |
-| Latest regular release (v1.1.3) | 2 |
+| Total module ZIP downloads | 31 |
+| Latest regular release (v1.1.5) | 3 |
 | Net downloads in the last 7 days | Not yet available |
 
 ## Downloads by version
 
 | Release | Module ZIP downloads |
 | --- | ---: |
-| v1.1.3 | 2 |
+| v1.1.5 | 3 |
+| v1.1.4-rc.1 | No matching ZIP |
+| v1.1.4 | 2 |
+| v1.1.3 | 3 |
 | v1.1.2 | 2 |
 | v1.1.1 | 2 |
 | v1.1.0 | 2 |
