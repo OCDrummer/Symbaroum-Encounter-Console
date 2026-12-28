@@ -1,5 +1,9 @@
-# Rebuild validation
+# Rebuild validation and deployment
 
-The rebuilt source is a validation candidate. The normal published manifest remains unchanged until release validation is complete. Use a backed-up disposable Foundry V13 Symbaroum world to verify live behavior, including earlier chat cards, permissions, hotbar artwork, roster changes, embedded item valuation, transfer/retry, identification, and separate character acquisitions.
+Version 1.1.6. Validated source: `68f6228628169a482fd412f1c703bc0642d06ccb`.
 
-The screenshots are generated from the actual console renderers using mocked Foundry data; the source/owned comparison is an illustrative item-sheet example derived from the valuation helper. They are not screenshots of a live Foundry world. The local execution environment lacks a Chromium executable; the existing non-publishing GitHub validation workflow has a Chromium installation step. Run the full release validation before publishing or changing the latest manifest.
+- PASS: repository automated regression and browser-rendered validation ([run 52408084720](https://github.com/OCDrummer/Symbaroum-Encounter-Console/actions/runs/52408084720)).
+- PASS: installable ZIP integrity and illustrated documentation generation; screenshots use mocked Foundry documents, not a live campaign world.
+- NOT RUN: live Foundry V13 Symbaroum world installation, upgrade and gameplay tests. The module owner explicitly authorized deployment on December 28, 2026, so that those tests can be performed in Foundry.
+
+Before exercising the new version, back up the world. Check existing card permissions, hotbar artwork, managed folder hierarchy, roster changes, item valuation on separate acquisitions, transfer/retry, identification and distribution. Use the normal latest-release manifest. The release workflow must complete its build and validation before publication.
