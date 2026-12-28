@@ -1,3 +1,4 @@
+import {ensureItemRoot,ensureItemParent} from "./item-hierarchy.mjs";
 const ID="symbaroum-encounter-console";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let reading;
@@ -13,9 +14,11 @@ export async function ensureEncounterIdentity(d,x,doc){
  if(doc.type==="armor")Object.assign(plain,{reference:sys.reference,baseProtection:sys.baseProtection==="0"?"0":sys.baseProtection==="1d8"||sys.baseProtection==="1d10"?"1d8":sys.baseProtection==="1d6"?"1d6":"1d4",bonusProtection:"",impeding:sys.impeding,qualities:{}});
  const identity={template:row.association_id,type:doc.type,publicItem:{name:row.ordinary_name,img:mundaneImg,description:row.ordinary_description,value:row.apparent_value,system:plain},trueItem:{name:doc.name,img,classification:row.category,value:row.true_value||sys.cost||"",isArtifact:true,system:sys,nativePowers:sys.power}};
  if(JSON.stringify(doc.getFlag(ID,"hiddenIdentity"))!==JSON.stringify(identity))await doc.update({["flags."+ID+".hiddenIdentity"]:identity,["flags."+ID+".identityTemplate"]:row.association_id,["flags."+ID+".identityRole"]:"revealed"});
+ const root=await ensureItemRoot(ID);
  for(const role of ["ordinary","concealed"]){
   let folder=game.folders.find(f=>f.type==="Item"&&f.getFlag(ID,"identityRole")===role&&(role==="ordinary"||f.getFlag(ID,"category")===row.category));
-  if(!folder)folder=await Folder.create({name:role==="ordinary"?"Ordinary Encounter Curiosities":"Unidentified Encounter "+(row.category==="Artifact"?"Artifacts":"Treasures"),type:"Item",flags:{[ID]:{identityRole:role,category:row.category}}});
+  if(!folder)folder=await Folder.create({name:role==="ordinary"?"Ordinary Encounter Curiosities":"Unidentified Encounter "+(row.category==="Artifact"?"Artifacts":"Treasures"),type:"Item",folder:root.id,flags:{[ID]:{identityRole:role,category:row.category}}});
+  await ensureItemParent(folder,root);
   const existing=game.items.find(i=>i.getFlag(ID,"identityTemplate")===row.association_id&&i.getFlag(ID,"identityRole")===role);
   const data={name:row.ordinary_name,img:mundaneImg,type:doc.type,system:plain,folder:folder.id,ownership:{default:0},flags:{[ID]:{identityRole:role,identityTemplate:row.association_id,...(role==="concealed"?{hiddenIdentity:identity}:{})}}};
   if(!existing)await Item.create(data);else if(existing.name!==data.name||existing.img!==mundaneImg||existing.system.cost!==plain.cost)await existing.update(data);
