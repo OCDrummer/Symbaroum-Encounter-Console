@@ -17,6 +17,7 @@ jobs:
       - name: Assemble collection and guide
         run: |
           python -m pip install markdown openpyxl
+          if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
           bash tools/extract-art.sh
           python tools/build-collection.py
           python tools/materialize-identity-art.py
