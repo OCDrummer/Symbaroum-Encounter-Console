@@ -1,3 +1,4 @@
+import {ensureEncounterIdentity} from "./encounter-identities.mjs";
 import {ID,clone} from "./engine.mjs";
 export const groups=["actors","items","journals","tables","scenes"];
 // v13 systems can expose document type metadata as an object rather than an array.
@@ -39,7 +40,7 @@ export async function importDocs(d,{repair=false}={}){
  let doc=x.uuid?await fromUuid(x.uuid):null;if(doc?.documentName!==docType(k))doc=null;
  const owned=collection(k)?.find(a=>a.getFlag(ID,"encounterId")===d.id&&a.getFlag(ID,"documentId")===x.id);
  if(!doc&&owned)doc=owned;
- if(doc){x.uuid=doc.uuid;
+ if(doc){x.uuid=doc.uuid;if(k==="items")await ensureEncounterIdentity(d,x,doc);
  if(repair&&x.generated&&k==="journals"&&!doc.getFlag(ID,"structuredV2")){const folder=await folderFor(d,k);await doc.update({folder:folder.id,flags:{[ID]:{encounterId:d.id,documentId:x.id}}});journalQueue.push({doc,x,upgrade:true});}continue;}
  let data=x.data?sanitizeData(x.data):null;
  if(!data&&k==="journals")data={name:x.name,pages:[{name:x.name,type:"text",text:{content:"<p>"+esc(x.text||"").replace(/\n/g,"<br>")+"</p>",format:1}}]};
@@ -48,7 +49,7 @@ export async function importDocs(d,{repair=false}={}){
  if(k==="actors"||k==="items"){if(!supportsDocumentType(game.system,docType(k),data.type))throw Error("Unsupported "+k+" type: "+data.type);if(k==="actors")for(const item of data.items||[])if(!supportsDocumentType(game.system,"Item",item.type))throw Error("Unsupported embedded item type: "+item.type+" in "+x.name);}
  const folder=await folderFor(d,k);
  data.name=x.name;data.folder=folder.id;data.ownership={default:0};data.flags={[ID]:{encounterId:d.id,documentId:x.id,code:x.code||`${d.id}-${k}-${x.id}`,structuredV2:!!x.generated}};
- doc=await CONFIG[docType(k)].documentClass.create(data);if(!doc)throw Error("Could not create "+x.name);created.push(doc);x.uuid=doc.uuid;
+ doc=await CONFIG[docType(k)].documentClass.create(data);if(!doc)throw Error("Could not create "+x.name);created.push(doc);x.uuid=doc.uuid;if(k==="items")await ensureEncounterIdentity(d,x,doc);
  if(k==="journals"&&x.generated&&!x.data)journalQueue.push({doc,x,upgrade:false});
  }}
  for(const {doc,x,upgrade} of journalQueue){const pages=journalPages(d);const missing=pages.filter(p=>!doc.pages.some(q=>q.name===p.name));if(missing.length)await doc.createEmbeddedDocuments("JournalEntryPage",missing);if(!upgrade){const old=doc.pages.filter(p=>p.name===x.name&&!pages.some(n=>n.name===p.name));if(old.length)await doc.deleteEmbeddedDocuments("JournalEntryPage",old.map(p=>p.id));}await doc.setFlag(ID,"structuredV2",true);}

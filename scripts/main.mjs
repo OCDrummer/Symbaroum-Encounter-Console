@@ -175,13 +175,13 @@ async function action(a,v){
  if(a==="document"||a==="rollTable"){const doc=await fromUuid(v);if(!doc)throw Error("Document unavailable");if(a==="document"){if(doc.documentName==="JournalEntryPage")doc.parent.sheet.render(true,{pageId:doc.id});else doc.sheet.render(true);}else if(r)await transaction(async st=>{const run=st.runs[st.active];const drawn=await doc.draw({displayChat:false,rollMode:CONST.DICE_ROLL_MODES?.PRIVATE||"gmroll"});recordRoll(run,doc,drawn);await emit(run,[]);});else await doc.draw({rollMode:CONST.DICE_ROLL_MODES?.PRIVATE||"gmroll"});return;}
  if(a==="find"){await transaction(async st=>{const run=st.runs[st.active],t=run?.definition.tables?.find(x=>x.id===v);if(!t||!canFind(run,t))throw Error("That find is not available.");const doc=await fromUuid(t.uuid);if(!doc)throw Error("Roll table unavailable");const drawn=await doc.draw({displayChat:false,rollMode:CONST.DICE_ROLL_MODES?.PRIVATE||"gmroll"});markFind(run,t);recordRoll(run,doc,drawn);await emit(run,[]);});return;}
  if(a==="itemDistribution")return recovery.chooseMode();
- if(a==="itemRecoveryHistory")return recovery.openLedger(ID);
+ 
  if(a==="revealItem"){const x=r?.definition.items?.find(i=>i.id===v);
    if(!x?.uuid||r.status!=="Active"||(x.phases?.length&&!x.phases.includes(r.phase)))throw Error("Item is not available in the current phase.");
    const old=recovery.findRecord(ID,r.id+":"+x.id);if(old)return recovery.review(ID,old.id);
    const quantity=Number(await ask("Reveal "+x.name+" — quantity","1"));if(!quantity)return;
    if(!Number.isSafeInteger(quantity)||quantity<1||quantity>100)throw Error("Quantity must be 1–100.");
-   await recovery.reveal(ID,{key:r.id+":"+x.id,uuid:x.uuid,quantity,context:r.definition.title+" · "+r.definition.phases.find(p=>p.id===r.phase)?.name});
+   await recovery.reveal(ID,{key:r.id+":"+x.id,uuid:x.uuid,quantity,privateFind:true,context:r.definition.title+" · "+r.definition.phases.find(p=>p.id===r.phase)?.name});
    ui.notifications.info("Recovery card available in chat; source Item stays hidden.");render();return;
  }
  if(a==="narrate"){const p=r.definition.phases.find(p=>p.id===v);if(p)await ChatMessage.create({content:compactCard("Read Aloud","Read Aloud",'<i>'+esc(p.narration)+"</i>",{art:safePath(p.image)?p.image:"",color:"#45596c"})});return;}

@@ -60,3 +60,7 @@ Open History to archive, search, export or delete resolved run records. The olde
 The Remember option keeps collapse and expansion choices for the same card type. Change the default for a card body or its artwork, or expand/collapse all. The companion Adventure Console shares these preferences.
 
 Use the distribution dropdown to choose GM assigns, GM approval or Players claim. The clock icon opens recovery history.
+
+## Item identification
+
+Choose the distribution mode and identification roll mode. Open an owned Item to attempt identification. Use the shared recovery card to distribute a reward and keep its identity private. See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md).
