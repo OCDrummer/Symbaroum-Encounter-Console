@@ -1,5 +1,5 @@
 <div class="symbaroum-handbook"><h1>Encounter Console — GM Handbook</h1><h1>Symbaroum Encounter Console — GM Handbook</h1>
-<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.1.5</strong></p>
+<p><strong>Foundry VTT v13 • Symbaroum 1e • Version 1.1.6</strong></p>
 <p>Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.</p>
 <blockquote>
 <p><strong>Start here:</strong> Already running Adventure Console? This is a separate module. It does not require Adventure Console or an AI account.</p>
@@ -74,7 +74,7 @@
 <h2>First Session Checklist</h2>
 <ol>
 <li>Install and enable the module in your Symbaroum 1e world.</li>
-<li>Open <strong>Toggle Encounter Console</strong> from your Macro Directory or hotbar.</li>
+<li>Open <strong>Symbaroum Encounter Console</strong> from your Macro Directory or hotbar.</li>
 <li>Set <strong>GM Tools → Expedition Context</strong> and select your party.</li>
 <li>Open <strong>Library</strong> and select <strong>The Weight of a Promise</strong>. Read the preview and click its GM Guide.</li>
 <li>Select <strong>Start Encounter</strong>. Read the Approach narration and open Edrena's native actor sheet.</li>
@@ -118,21 +118,22 @@
 <ol>
 <li>Back up your Foundry world. Test in a disposable Symbaroum 1e world first.</li>
 <li>Setup → Add-on Modules → Install Module: paste https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json . Existing installations can use Update All. The latest-release manifest tracks published regular releases, not unreleased branch changes. The former main-branch URL remains an upgrade bridge; earlier version-pinned manifest URLs are redirected by replacing only their manifest assets. Historical ZIPs are unchanged. If Foundry caches the old manifest, paste the stable manifest URL again in Install Module; do not remove world data.</li>
-<li>Enable the module; reload as GM. Drag <strong>Toggle Encounter Console</strong> from Macros to the hotbar.</li>
+<li>Enable the module; reload as GM. Drag <strong>Symbaroum Encounter Console</strong> from Macros → Symbaroum Encounter Console to the hotbar.</li>
 <li>Open Library and select a sample. Native actors, items, journals and tables are installed at GM startup, rather than waiting for play.</li>
 <li>If content is missing, open GM Tools → Reset and Maintenance → Install / Repair Content. Check the library audit and notifications. This uses stable encounter/document IDs, not just names. Missing documents are recreated if the definition provides data. Existing documents are retained; 1.1.0 retains the earlier migration that adds missing embedded items to owned core actors and upgrades the original unchanged Echo of Debt placeholder. The Private State journal is moved, not recreated.</li>
 </ol>
 <h2>Folder Structure</h2>
-<p>Under each applicable Foundry document directory (Actors, Items, Journals, Roll Tables, Scenes), look for <strong>Symbaroum Encounter Console / Encounter Title</strong>. Folders are created only when a document of that type is made. The private state journal lives in the root Symbaroum Encounter Console Journal folder, not an encounter subfolder. It must retain GM-only permissions. Existing earlier-version documents linked by their recorded UUID can be reused; a previous unstructured sample GM journal receives new phase pages without deleting the old page.</p>
+<p>Under each applicable Foundry document directory (Actors, Items, Journals, Roll Tables, Scenes), look for <strong>Symbaroum Encounter Console / Encounter Title</strong>. Folders are created only when a document of that type is made. The private state, item recovery, identification requests and history archive journals live under Symbaroum Encounter Console → Private Records, not an encounter subfolder. It must retain GM-only permissions. Existing earlier-version documents linked by their recorded UUID can be reused; a previous unstructured sample GM journal receives new phase pages without deleting the old page.</p>
 <h2>Test migration</h2>
 <p>An in-progress run retains its phase, objectives, event statuses and notes. Missing sample document associations are filled where possible. Existing 1.0 and 1.1 JSON remain readable. New collection content uses SEEF 1.2. Check the actor sheets and journal in-world; older edits may need manual inspection. Before upgrading any production world, test a copy.</p>
 <h2>Installer Warning in 0.2.2</h2>
 <p>If Foundry displayed amber warnings saying <strong>game.system.documentTypes…includes is not a function</strong>, update to 1.0.0 or later (the fix was introduced in 0.2.3). The installer now accepts the V13 object-based registry. Load the world as GM, then use Install / Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.</p>
-<p><img alt="Maintenance controls" src="modules/symbaroum-encounter-console/docs/wiki/images/10-gm-tools.webp" /></p>
+<p><img alt="Maintenance controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
 <h2>Import the Separate Collection</h2>
 <p>Download the cumulative collection ZIP, extract it locally, and use <strong>Library → Import Packages</strong> to select one or more files from <code>packages/</code>. Do not select the outer collection ZIP in the single-pack importer. Existing stable IDs are skipped. Version 1.1.0 automatically attempts a non-destructive reward and action migration on already imported publisher-owned encounters; altered sheets are left for review. The three bundled core encounters need not be reimported. See <a href="Encounter-Collection.md">Encounter Collection</a>.</p>
 <h3>Updating from an earlier release candidate</h3>
-<p>If Foundry lists 1.1.4-rc.1 as current, update to <strong>1.1.5</strong> from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.</p><hr><h1>User Guide — Run a Session</h1>
+<p>If Foundry lists 1.1.4-rc.1 as current, update to the latest published version from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.</p>
+<p>The original custom launcher artwork is restored; existing managed launchers are moved to their console folder without changing the macro ID. The private state and recovery journals remain GM-only.</p><hr><h1>User Guide — Run a Session</h1>
 <p><a href="Home.md">Home</a></p>
 <p>The handbook is organized by tab and task. For a complete session follow this order.</p>
 <ol>
@@ -364,7 +365,9 @@
 <p><img alt="Active encounter and compact phase controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-active.png" /></p>
 <p>Expand the phase to read the scene, check objectives and track events. The phase card in GM chat updates as the phase progresses. Expand or collapse artwork, objectives, events, read aloud and GM guidance independently. Drag linked Actors to the scene. A world reward Item link is protected: dropping it onto a party sheet asks the GM to reveal and assign the item, or uses its existing recovery record.</p>
 <h2>Worked example — drag a referenced actor or reward</h2>
-<p>In an active encounter, open GM Background or Rewards and Final Consequences. A linked NPC name can be dragged directly into the scene to use the world Actor. A linked reward can be dragged to a character sheet; the console checks whether it is available in the current phase. Confirm the recovery and assignment. The recovery card updates to reflect the award. Other eligible characters cannot claim the same physical item again.</p><hr><h1>Events, Trackers and Time</h1>
+<p>In an active encounter, open GM Background or Rewards and Final Consequences. A linked NPC name can be dragged directly into the scene to use the world Actor. A linked reward can be dragged to a character sheet; the console checks whether it is available in the current phase. Confirm the recovery and assignment. The recovery card updates to reflect the award. Other eligible characters cannot claim the same physical item again.</p>
+<h2>First phase and narration</h2>
+<p>Activating an encounter creates a single GM-only phase card with the encounter title, current phase, day, artwork, Opening — Read Aloud, and GM Guidance. Later phase changes update the current phase card as appropriate; use the narration action to publish only the <strong>Scene Description</strong> to players. The GM-only guidance and roll details are not shared. Read Aloud is the action, Scene Description is the player-facing card title.</p><hr><h1>Events, Trackers and Time</h1>
 <p><a href="Home.md">Home</a> · <a href="Active-Encounter.md">Active Encounter</a></p>
 <h2>Events</h2>
 <p>A phase event is displayed in a phase, while an unscoped event is shown under Overall Encounter. Events have a human-readable trigger label. The GM can trigger a manual event when the situation calls for it; explicit automated thresholds fire once and whisper a private event message. Merely changing phases does not fire manual events.</p>
@@ -509,7 +512,7 @@
 <p><a href="Home.md">Home</a> · <a href="Active-Encounter.md">Active Encounter</a></p>
 <h2>What Gets Recorded?</h2>
 <p>The console stores a separate run for each play-through. It retains the encounter definition snapshot, phase, objectives, event statuses, elapsed days, notes and final outcome. Completed and abandoned runs do not continue processing time.</p>
-<p><img alt="History showing a completed caravan and suspended bridge" src="modules/symbaroum-encounter-console/docs/wiki/images/09-history.webp" /></p>
+<p><img alt="Compact history with active and completed runs" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-history.png" /></p>
 <p><em>History: expand a run to review phase progress, elapsed days, outcomes, notes and the optional Activity Log.</em></p>
 <table>
 <thead>
@@ -602,91 +605,61 @@
 <p><img alt="Current and archived encounters in History" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-history.png" /></p>
 <p>The status and archive controls remain visible with a collapsed record. Expand only the run you need. For example, archive a completed run of The Weight of a Promise, then select Include archived and search by its title. Reset eligibility separately if you plan to replay it.</p>
 <h2>Worked example — archive a completed encounter</h2>
-<p>After completing an encounter, open History. Expand the record to review its outcome and Activity Log. Use its archive icon to move the completed record out of current history while keeping it retrievable. Enable Include archived to review it later. Clear the activity log only when you intend to discard the phase and event entries; this does not change the recorded encounter outcome. Export the history before permanent deletion if you need a copy.</p><hr><h1>GM Tools — Configure, Repair and Maintain</h1>
-<p><a href="Home.md">Home</a> · <a href="Installation.md">Installation</a> · <a href="Integration.md">Integration</a></p>
-<h2>Overview</h2>
-<p>This tab controls Encounter Console preferences and maintenance. Adventure Console remains independent. Changes made here do not alter the Adventure Console expedition data.</p>
-<p><img alt="Compact integration controls in GM Tools" src="modules/symbaroum-encounter-console/docs/wiki/images/13-integration.webp" /></p>
-<p><em>GM Tools: choose independent context, configure optional synchronization, select party members, set duplicate naming and repair content.</em></p>
+<p>After completing an encounter, open History. Expand the record to review its outcome and Activity Log. Use its archive icon to move the completed record out of current history while keeping it retrievable. Enable Include archived to review it later. Clear the activity log only when you intend to discard the phase and event entries; this does not change the recorded encounter outcome. Export the history before permanent deletion if you need a copy.</p>
+<p>The compact toolbar combines record counts, archive/export/delete icon buttons, search and Include Archived. Hover over an icon for its action. Each row shows status and its action beside the title, and the expanded line shows start day, elapsed days, phase and progress. Archive policy is displayed at the bottom of History.</p><hr><h1>GM Tools — Configure the encounter console</h1>
+<p><a href="Home.md">Home</a> · <a href="Integration.md">Integration</a> · <a href="History.md">History</a></p>
+<p>Expand only the section you need. Hover over the small question mark at the right of a section title for a short explanation. Individual actions and status labels also have concise tooltips.</p>
+<p><img alt="Standalone GM Tools, browser-rendered sample" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
+<h2>Expedition and roster</h2>
 <table>
 <thead>
 <tr>
 <th>Section</th>
-<th>Purpose</th>
+<th>Use it to</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Expedition Context</td>
-<td>Set region and habitat in standalone mode</td>
+<td>Read or change Region and Habitat on one line.</td>
 </tr>
 <tr>
 <td>Adventure Console Integration</td>
-<td>One Enable Integration switch for time, region, habitat and party</td>
+<td>Enable the connection; the right-hand status shows Connected, Standalone, Disconnected or Not Installed.</td>
 </tr>
 <tr>
-<td>Party Management</td>
-<td>Select PC actors with player ownership from the world</td>
-</tr>
-<tr>
-<td>Encounter Duplication</td>
-<td>Keep original names, append encounter name or append Copy suffix</td>
-</tr>
-<tr>
-<td>Reset and Maintenance</td>
-<td>Install / Repair Content, Validate Library and reset selected encounter eligibility</td>
-</tr>
-<tr>
-<td>Help and Documentation</td>
-<td>Open Creation Kit or install/open the user manual</td>
+<td>Party Roster</td>
+<td>Select world characters in standalone mode. When synchronized, the source is Adventure Console and the list is read-only, with portraits and participation status.</td>
 </tr>
 </tbody>
 </table>
-<h2>First-Time Setup</h2>
-<ol>
-<li>Expand Expedition Context.</li>
-<li>Select <strong>Ambria</strong> and <strong>Road</strong>, for example.</li>
-<li>Expand Party Management and select the PC actors you want included.</li>
-<li>Return to Library and click Use Current Context if you want those filters applied.</li>
-</ol>
-<h2>Repair Sample Content After Updating</h2>
-<ol>
-<li>Expand Reset and Maintenance.</li>
-<li>Click <strong>Install / Repair Content</strong>. Wait for the progress window to finish.</li>
-<li>Click <strong>Validate Library</strong> to generate a private diagnostic message.</li>
-<li>Open the Actors, Items, Journals and Roll Tables directories. Check <strong>Symbaroum Encounter Console → The Weight of a Promise</strong>.</li>
-<li>Open Edrena and the Creditor. Inspect their artwork and sheets before play.</li>
-</ol>
-<p><strong>Version 0.2.3 correction (retained):</strong> the installer now accepts the object-shaped documentTypes registry used by Foundry v13 as well as array-shaped registries. The earlier "includes is not a function" warning prevented native sample creation. Updating and running repair should retry missing documents without overwriting existing customizations.</p>
-<h2>Duplicate Naming Options</h2>
-<p>Keep original names is recommended; separate encounter folders and UUIDs distinguish copies. Append Encounter Name or Copy can help distinguish documents in a global Foundry search. Native copied documents remain independently owned by the new encounter.</p>
-<h2>Synchronization</h2>
-<p>Enable Integration to synchronize with the primary GM’s Adventure Console 1.1.27 saved state. See <a href="Integration.md">Integration</a> for the walkthrough.</p>
-<h2>Sample and State Migration (0.2.4 and Later)</h2>
-<p>The primary GM moves the existing Private State journal into the root Encounter Console journal folder without changing permissions or flags. Sample upgrades add missing embedded inventory/abilities by name and type; existing custom items and run progress are retained. Open the native sheet to inspect newly added content. The Echo of Debt placeholder is upgraded only if its original text remains unchanged. Repair is explicit after the initial upgrade; routine startup no longer reinstalls known content. Select an encounter from the reset menu rather than scrolling dozens of individual reset buttons.</p>
-<h2>History Management</h2>
-<p>Open History to archive, search, export or delete resolved run records. The oldest 50 resolved records automatically archive when the current resolved history exceeds 100. Active and suspended encounters remain in current history. See <a href="History.md">History</a> for the controls and example.</p>
-<h2>Card Management and Item Recovery</h2>
-<p><img alt="Card Management and distribution controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
-<p>The Remember option keeps collapse and expansion choices for the same card type. Change the default for a card body or its artwork, or expand/collapse all. The companion Adventure Console shares these preferences.</p>
-<p>Use the distribution dropdown to choose GM assigns, GM approval or Players claim. Items are identified from the owned Item sheet, even after the discovery message is cleared.</p>
-<h2>Item identification</h2>
-<p>Choose the distribution mode and identification roll mode. Open an owned Item to attempt identification. Use the shared recovery card to distribute a reward and keep its identity private. See <a href="Item-Recovery-and-Distribution.md">Item Recovery and Distribution</a>.</p>
-<h2>Section controls and private chat</h2>
-<p>Use <strong>Expand All</strong> and <strong>Collapse All</strong> at the top of the console to control the visible sections. Individual arrows remain available. Card Management shares presentation and private-roll preferences with Adventure Console when both are enabled. Recovery and identification use the same distribution workflows described in <a href="Item-Recovery-and-Distribution">Item Recovery and Distribution</a>.</p>
-<h3>Card expansion</h3>
-<p>Use the arrow in a card header to collapse or expand that card. Opening one find does not open every find of that category. In Card Management, choose the default expansion behavior and whether to remember individual cards. Expand All and Collapse All change the section defaults and existing saved choices. Keep important outcomes visible while minimizing detail; disable private dice placeholders to keep player chat clear during GM-only rolls.</p><hr><h1>Adventure Console Integration</h1>
+<p><img alt="Synchronized roster, browser-rendered sample" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-connected.png" /></p>
+<p>Click <strong>Manage Party in Adventure Console</strong> to open the source Party Roster. Remove a character there; Encounter Console reflects the updated saved list without re-adding a pseudo-actor called Party. Existing encounter participants are not retroactively changed. If synchronization fails, the roster shows <strong>Out of Sync</strong>; check the integration and reopen the console.</p>
+<h2>Items and duplication</h2>
+<p><strong>Item Recovery &amp; Distribution</strong> puts Distribution Mode and Identification Rolls on the same line when space permits. Choose GM Assigns, GM Approval or Players Claim; then choose Player Rolls or Automatic Rolls. See <a href="Item-Recovery-and-Distribution.md">Item Recovery and Distribution</a>.</p>
+<p><strong>Encounter Duplication</strong> controls names of copied native documents: Original retains the source names, Encounter adds the new encounter name, Copy marks the copied documents. Stable document IDs and links remain distinct. The duplication dialog also allows a per-copy choice.</p>
+<h2>Maintenance and documentation</h2>
+<ul>
+<li><strong>Install / Repair Content</strong> installs missing managed documents and repairs supported legacy data in place. Back up first.</li>
+<li><strong>Validate Library</strong> checks definitions and referenced documents; review warnings before running an encounter.</li>
+<li><strong>Reset Eligibility</strong>: choose an encounter, then confirm to make it eligible again. A long encounter title fits the available dropdown space; hover for its full name. This does not erase history or edit awarded items.</li>
+<li><strong>User Manual</strong> installs or updates the GM handbook in the console's Journal folder.</li>
+<li><strong>Creation Kit</strong> opens the creation instructions and schemas.</li>
+<li>Archive, export and delete encounter history from the <strong>History</strong> tab, not GM Tools.</li>
+</ul>
+<h2>Chat card presentation</h2>
+<p>Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.</p><hr><h1>Adventure Console Integration</h1>
 <p><a href="Home.md">Home</a> · <a href="GM-Tools.md">GM Tools</a> · <a href="Events-and-Mechanics.md">Events and Mechanics</a></p>
-<p>The Encounter Console runs independently. If Symbaroum Adventure Console 1.1.27 is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. No Adventure Console upgrade is required for this compatibility adapter.</p>
+<p>The Encounter Console runs independently. If Symbaroum Adventure Console is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. Update both consoles together for the current roster and shared-card behavior.</p>
 <h2>Connect</h2>
 <ol>
 <li>Enable both modules in Foundry's Manage Modules screen.</li>
 <li>Open Encounter Console → <strong>GM Tools → Adventure Console Integration</strong>.</li>
-<li>Check <strong>Enable Integration</strong>. The compact status line shows the synchronized day, region, habitat and character count.</li>
+<li>Check <strong>Enable Integration</strong>. The compact integration line shows Connected; the expedition header and context show day, region and habitat, while Party Roster shows the character count and Synchronized status.</li>
 <li>In Adventure Console change the party or location; the next persisted update refreshes the Encounter Console. Click <strong>Use Current Context</strong> in Library to apply current expedition filters.</li>
 <li>Advance a travel, exploration or downtime day in Adventure Console. The Encounter Console receives the completed day and advances eligible encounter deadlines. The independent Advance Day button is hidden.</li>
 </ol>
-<p><img alt="Connected mode, single switch and synchronized context" src="modules/symbaroum-encounter-console/docs/wiki/images/13-integration.webp" /></p>
+<p><img alt="Connected mode, single switch and synchronized context" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-connected.png" /></p>
 <p><em>Illustrative compact interface example using sample GM data.</em></p>
 <table>
 <thead>
@@ -720,7 +693,8 @@
 <p>Suspend an encounter on Day 9, then complete a downtime day in Adventure Console. Its elapsed suspended days advance by one. Resume the encounter from History and retain the earlier phase and objectives. An Adventure Console display-counter correction does not advance elapsed time. The initial connection adopts the current displayed day, without retrospectively advancing older encounters.</p>
 <p><strong>Expedition time</strong> counts completed travel, exploration and downtime days. <strong>Encounter time</strong> counts local minutes and linked combat rounds; those changes never advance Adventure Console. All deadline effects remain GM-adjudicated.</p>
 <h2>Technical Notes</h2>
-<p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p><hr><h1>Recover, distribute and identify Items</h1>
+<p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p>
+<p><strong>Connected</strong> describes the module connection; <strong>Synchronized</strong> describes the roster. Hover on either status for an explanation. The standalone roster has editable membership checkboxes instead.</p><hr><h1>Recover, distribute and identify Items</h1>
 <p>A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
 <h2>Discover and distribute</h2>
 <ol>
@@ -824,7 +798,7 @@
 <li>The GM locates <strong>Worn Steel Ring</strong> in <strong>Items → Unidentified Mystical Treasures (when Adventure Console is installed)</strong> and drops it onto Boru's character sheet. A second ordinary Worn Steel Ring in <strong>Ordinary Curiosities</strong> looks the same.</li>
 <li>Boru opens the ring, which is ordinary equipment with an apparent value and no artifact Power tab. He clicks Attempt Identification.</li>
 <li>With Witchsight (Novice), Vigilant 12 and a −2 modifier, he needs 10 or less on 1d20. For example, a roll of 8 succeeds. One temporary corruption is incurred.</li>
-<li>The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed value, native Item type and power.</li>
+<li>The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed identity, native Item type and power; the independently realized acquisition cost is retained.</li>
 <li>Idogai's separate ring, if any, is unaffected. The GM may conceal Boru's ring again from its Item sheet, but cannot erase information the player already saw.</li>
 </ol>
 <p><img alt="Player-visible Item before and after identification" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-states.png" /></p>
@@ -842,7 +816,45 @@
 <p>In free-claim mode, the first valid request to reach the GM receives the available copy. In GM-approval mode the request awaits approval; in GM-assignment mode the GM selects the recipient. Once assigned, the card updates and no further distribution drag is allowed. Its title remains clickable. The gear opens Manage Distribution, where the GM can view the recipient, reassign or undo an eligible grant. Undo removes the original unmodified inventory copy and restores availability. If an item was modified, consumed or moved, automatic reversal is refused so the GM can reconcile the inventory deliberately.</p>
 <h2>Compare the GM and player cards</h2>
 <p>All find categories use the same layout. The GM has the private journal and distribution controls; players have only the safe appearance, current estimated value and permitted claim controls. Expand the artwork or powers when needed. For a hidden identity, the player sees an ordinary curiosity until identification is approved. The status at the top right changes for everyone when a copy is claimed, reassigned or returned.</p>
-<p><img alt="GM and player recovery card examples for all find categories" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-cards.png" /></p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p><img alt="GM and player recovery card examples for all find categories" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-cards.png" /></p>
+<h2>Variable value — source versus acquired copy</h2>
+<p>A variable-value source Item in the Items directory has an empty Cost field. Its description contains a clickable roll followed by an automatic inline roll, for example <code>[[/roll 1d20]] [[1d20]]</code>. The first roll is a reference/manual roll; the second is evaluated once on acquisition. The exact same result is copied to the owned Item's Cost field with the suffix “each.” It is not rolled a second time to calculate the cost.</p>
+<p><img alt="Source and acquired item, illustrative browser-rendered example" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-variable-value.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Items directory source</th>
+<th>Brackish's acquired Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost</td>
+<td>Empty</td>
+<td>17 each</td>
+</tr>
+<tr>
+<td>Number</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Estimated Value (thaler)</td>
+<td><code>[[/roll 1d20]] [[1d20]]</code></td>
+<td><code>[[/roll 1d20]] 17</code></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Open the protected source Item. Verify its description contains both inline expressions.</li>
+<li>As GM, drag the source title onto Brackish's character sheet; confirm recovery and assignment if prompted. When the item is assigned through a recovery card, the same rule applies.</li>
+<li>If the roll returns 17, open the owned item and verify its Cost is 17 each and the description shows the same 17. The source remains unchanged.</li>
+<li>Assign a second copy to another character. It receives a separate roll (for example 9 each); moving, retrying or identifying an existing acquired copy does not reroll its realized cost.</li>
+</ol>
+<p>The <code>1d20</code> example demonstrates the format. The Adventure Console's actual Ancient Cook's Skillet uses its catalog formula <code>1d10+10</code>; upgrade repair targets the affected installed source, not unrelated fixed-price world items. Fixed-price items retain their stated cost. Quantity does not multiply the unit cost written into the Cost field.</p>
+<h2>Currency and managing assigned finds</h2>
+<p>The GM can award a quantity of Currency – Orteg, Currency – Shilling or Currency – Thaler. Each denomination is tracked separately in the native Equipment entries named <code>Currency - Orteg</code>, <code>Currency - Shilling</code> and <code>Currency - Thaler</code>. Existing balances are preserved; an absent entry starts at zero. An item’s appraised price is never a currency award. In GM Approval mode the player requests a quantity, and the shared claim card updates when the GM approves or denies. Use the GM <strong>Manage Distribution</strong> gear after assignment to review, retrieve or reassign an intact item. No gameplay effects are reversed automatically; inspect warnings and the actual inventory before confirming.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
 <p><a href="Home.md">Home</a> · <a href="Active-Encounter.md">Active Encounter</a> · <a href="Encounter-Editor.md">Encounter Editor</a></p>
 <h2>Why Use Native Documents?</h2>
 <p>Actors and items belong to the Foundry world, not just a text stat block. The console provides quick access to them and the journal contains the full GM reference. This avoids copying a character sheet into every phase.</p>
@@ -915,7 +927,10 @@ Actors
 <p>Inspect the actor’s inventory, weapons, armor, powers and abilities on the native sheet. Edrena has a Staff, Tollhouse Keys, Refugee Ledger, Hooded Lantern and original homebrew Tollkeeper’s Records. She has no mystical powers or armor. The Creditor has Binding Cords, armor, Binding, Echo of Debt and Reformation. Echo of Debt is an active original homebrew power, range 10 m, one visible target, once per combat round; Resolute −5 or 1d4 temporary Corruption. The GM applies results manually. Other sample NPCs have appropriate equipment and original or reviewed abilities. Creatures need not wear clothing or carry possessions. The new 40 packs use native equipment and custom abilities/traits, named homebrew rather than pretending to automate official mechanics.</p>
 <p>A PC-facing mechanical effect is not automatically applied merely because it appears on an item card. Verify dice and active weapon/armor states in the native sheet.</p>
 <h2>Drag a reference from the encounter</h2>
-<p>Drag a linked Actor title to the Scene or token layer as appropriate, and a linked Item/reward title or artwork to the intended character sheet. For a phase reward, confirm recovery and distribution before the character receives it. Stigma and condition reference Items from Adventure Console open that console’s corresponding assignment editor for the selected PC when installed; review duration and reveal options before applying. Ordinary Items use native Foundry drag-and-drop.</p><hr><h1>Three Bundled Encounters</h1>
+<p>Drag a linked Actor title to the Scene or token layer as appropriate, and a linked Item/reward title or artwork to the intended character sheet. For a phase reward, confirm recovery and distribution before the character receives it. Stigma and condition reference Items from Adventure Console open that console’s corresponding assignment editor for the selected PC when installed; review duration and reveal options before applying. Ordinary Items use native Foundry drag-and-drop.</p>
+<h2>Item folder organization (next build)</h2>
+<p>Managed Item folders are grouped beneath <strong>Symbaroum Encounter Console</strong>: Ordinary Encounter Curiosities, Unidentified Encounter Artifacts/Treasures when present, and individual encounter Item folders. The installer and maintenance routines reparent existing managed folders in place, preserving folder IDs, Item UUIDs and permissions. Personal folders and actor inventory are not moved. Back up the world before upgrading; verify the hierarchy in the Items directory after primary GM startup or content repair.</p>
+<p>The console’s private state, recovery records and resolved history archives are organized under the module’s Private Records subfolder; existing managed journals are relocated in place with permissions retained.</p><hr><h1>Three Bundled Encounters</h1>
 <p><a href="Home.md">Home</a> · <a href="Library.md">Library</a> · <a href="Encounter-Collection.md">Import the Collection</a></p>
 <p>On first GM startup the module creates three original, illustrated homebrew encounters and their native Foundry documents. No extra download is necessary. They demonstrate three different ways to run an extended encounter. The following walkthroughs contain GM spoilers.</p>
 <h2>The Weight of a Promise</h2>
@@ -1331,7 +1346,8 @@ Actors
 <p>The Glass Roof, The Chapel Below the Flood and The Niche of Quiet Bones include a one-use, phase-scoped <strong>Find Artifact</strong> table. Follow the Aftermath guidance first. The result may reveal a particular native item or no recoverable relic; it is not an unlimited generic artifact roll. The rolls work without Adventure Console.</p>
 <h3>Import example</h3>
 <p>Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import Packages. If 38 import, one is already present and one fails validation, the summary reports <strong>40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported</strong>. Read the individual failure reason, correct the file, and retry only the failed pack.</p>
-<p><img alt="Example import progress" src="modules/symbaroum-encounter-console/docs/wiki/images/14-import.webp" /></p><hr><h1>Encounter Creator Guide</h1>
+<p><img alt="Example import progress" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-import.png" /></p>
+<p>For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.</p><hr><h1>Encounter Creator Guide</h1>
 <p>Use SEEF 1.2 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.</p>
 <ol>
 <li>Write the premise, player-facing narration, separate GM background and practical phase guidance. Define encounter elements and which are potential; define each phase.</li>
