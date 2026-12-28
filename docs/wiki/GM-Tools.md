@@ -64,3 +64,7 @@ Use the distribution dropdown to choose GM assigns, GM approval or Players claim
 ## Item identification
 
 Choose the distribution mode and identification roll mode. Open an owned Item to attempt identification. Use the shared recovery card to distribute a reward and keep its identity private. See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md).
+
+## Section controls and private chat
+
+Use **Expand All** and **Collapse All** at the top of the console to control the visible sections. Individual arrows remain available. Card Management shares presentation and private-roll preferences with Adventure Console when both are enabled. Recovery and identification use the same distribution workflows described in [Item Recovery and Distribution](Item-Recovery-and-Distribution).

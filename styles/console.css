@@ -30,3 +30,9 @@
 .symbaroum-encounter-console .history-actions{display:inline-flex;align-items:center;gap:3px;flex-shrink:0}
 .symbaroum-encounter-console .history-icon{width:25px;min-width:25px;height:25px;min-height:25px;padding:0;line-height:1;margin:0;display:inline-flex;align-items:center;justify-content:center}
 .symbaroum-encounter-console .history-title{flex:1;min-width:0;overflow-wrap:anywhere}
+
+
+.sec-root .section-controls{margin-left:auto;display:flex;gap:3px;align-items:center}
+.sec-root .section-controls button{width:27px;min-width:27px;padding:2px}
+.sec-root .enc-head span,.sec-root .docinfo,.sec-root summary{min-width:0;overflow-wrap:anywhere}
+.sec-root a.doclink{cursor:grab;text-decoration:underline}

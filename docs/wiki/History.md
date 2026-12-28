@@ -62,3 +62,7 @@ Archive, clear and delete actions ask for confirmation. Active and suspended run
 ![Current and archived encounters in History](images/v113-history.png)
 
 The status and archive controls remain visible with a collapsed record. Expand only the run you need. For example, archive a completed run of The Weight of a Promise, then select Include archived and search by its title. Reset eligibility separately if you plan to replay it.
+
+## Worked example — archive a completed encounter
+
+After completing an encounter, open History. Expand the record to review its outcome and Activity Log. Use its archive icon to move the completed record out of current history while keeping it retrievable. Enable Include archived to review it later. Clear the activity log only when you intend to discard the phase and event entries; this does not change the recorded encounter outcome. Export the history before permanent deletion if you need a copy.

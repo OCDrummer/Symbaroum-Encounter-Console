@@ -89,3 +89,7 @@ Start/resume, suspend, complete and abandon create concise GM lifecycle cards. E
 ![Active encounter and compact phase controls](images/v113-active.png)
 
 Expand the phase to read the scene, check objectives and track events. The phase card in GM chat updates as the phase progresses. Expand or collapse artwork, objectives, events, read aloud and GM guidance independently. Drag linked Actors to the scene. A world reward Item link is protected: dropping it onto a party sheet asks the GM to reveal and assign the item, or uses its existing recovery record.
+
+## Worked example — drag a referenced actor or reward
+
+In an active encounter, open GM Background or Rewards and Final Consequences. A linked NPC name can be dragged directly into the scene to use the world Actor. A linked reward can be dragged to a character sheet; the console checks whether it is available in the current phase. Confirm the recovery and assignment. The recovery card updates to reflect the award. Other eligible characters cannot claim the same physical item again.

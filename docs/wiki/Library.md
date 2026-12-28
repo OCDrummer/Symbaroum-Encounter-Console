@@ -60,3 +60,7 @@ Active, Suspended, Available, Completed, Abandoned; alphabetically within each s
 ![Rolled encounter highlighted in the Library](images/v113-library.png)
 
 Choose the region and habitat, then click Roll Encounter. The selected encounter expands and scrolls into view. Click its title to open the GM journal. Activate starts the encounter even if the preview is collapsed; rolling itself does not start a run.
+
+## Worked example — roll and activate an encounter
+
+Choose your region, habitat and challenge filters, then click **Roll Encounter**. The selected available encounter expands and scrolls into view. Read its short synopsis and open its journal for the full encounter. Use **Activate** directly from the list, even if its details are collapsed. During an active encounter, underlined NPC or reward names are clickable and can be dragged when their corresponding world documents are installed.
