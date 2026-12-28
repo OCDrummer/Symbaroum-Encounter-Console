@@ -73,3 +73,5 @@ Drag a linked Actor title to the Scene or token layer as appropriate, and a link
 ## Item folder organization (next build)
 
 Managed Item folders are grouped beneath **Symbaroum Encounter Console**: Ordinary Encounter Curiosities, Unidentified Encounter Artifacts/Treasures when present, and individual encounter Item folders. The installer and maintenance routines reparent existing managed folders in place, preserving folder IDs, Item UUIDs and permissions. Personal folders and actor inventory are not moved. Back up the world before upgrading; verify the hierarchy in the Items directory after primary GM startup or content repair.
+
+The console’s private state, recovery records and resolved history archives are organized under the module’s Private Records subfolder; existing managed journals are relocated in place with permissions retained.

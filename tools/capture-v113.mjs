@@ -3,7 +3,7 @@ import {defaults,start,closeRun,reset} from "../scripts/engine.mjs";
 globalThis.Hooks={once(){},on(){}};
 const user={id:"GM",isGM:true,active:true,getFlag(){return null;}};
 const users=[user];
-globalThis.game={user,users,world:{id:"guide"},journal:[],settings:{get:()=>"gm"},modules:new Map([["symbaroum-adventure-console",{active:false}]]),actors:{contents:["Arastor","Boru","Brackish","Fenya","Hugly"].map((name,i)=>({id:"P"+i,uuid:"Actor.P"+i,name,hasPlayerOwner:true,img:"icons/svg/mystery-man.svg"}))},combats:{contents:[]}};
+globalThis.game={user,users,world:{id:"guide"},journal:[],settings:{get:()=>"gm"},modules:new Map([["symbaroum-adventure-console",{active:false}]]),actors:{contents:["Arastor","Boru","Brackish","Fenya","Hugly"].map((name,i)=>({id:"P"+i,uuid:"Actor.P"+i,name,hasPlayerOwner:true,img:"modules/symbaroum-encounter-console/assets/"+["hadrik-actor.webp","rhen.webp","varda.webp","edrena-token.webp","creditor-token.webp"][i]}))},combats:{contents:[]}};
 globalThis.fromUuidSync=()=>null;
 const {renderConsoleHTML,viewState}=await import("../scripts/main.mjs");
 const s=defaults();

@@ -49,7 +49,7 @@
 .sec-root .sec-help{float:right;display:inline-flex;width:19px;height:19px;align-items:center;justify-content:center;border:1px solid #9da699;border-radius:3px;font-weight:700;font-size:12px;cursor:help;color:#30352c;background:#f4f3e9;margin-left:4px}
 .sec-root .sec-sync{float:right;margin-left:6px;font-size:11px;white-space:nowrap}
 .sec-root details[data-section="party"]>summary .sec-help{float:right}
-.sec-root details[data-section="party"]>summary .sec-sync{float:none;display:inline-block;margin-left:8px}
+.sec-root details[data-section="party"]>summary{position:relative;padding-right:115px}.sec-root details[data-section="party"]>summary .sec-help{position:absolute;right:4px;top:2px}.sec-root details[data-section="party"]>summary .sec-sync{position:absolute;right:29px;top:4px;color:#315a40}
 .sec-root .sec-roster-row{display:flex;align-items:center;gap:5px;border-bottom:1px solid #b1b5a766;padding:2px 0}
 .sec-root .sec-roster-row .thumb{width:23px;height:23px;display:block}
 .sec-root .sec-roster-status{font-size:11px;white-space:nowrap}

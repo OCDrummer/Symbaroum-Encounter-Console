@@ -8,7 +8,7 @@
 
 ## Folder Structure
 
-Under each applicable Foundry document directory (Actors, Items, Journals, Roll Tables, Scenes), look for **Symbaroum Encounter Console / Encounter Title**. Folders are created only when a document of that type is made. The private state journal lives in the root Symbaroum Encounter Console Journal folder, not an encounter subfolder. It must retain GM-only permissions. Existing earlier-version documents linked by their recorded UUID can be reused; a previous unstructured sample GM journal receives new phase pages without deleting the old page.
+Under each applicable Foundry document directory (Actors, Items, Journals, Roll Tables, Scenes), look for **Symbaroum Encounter Console / Encounter Title**. Folders are created only when a document of that type is made. The private state, item recovery, identification requests and history archive journals live under Symbaroum Encounter Console → Private Records, not an encounter subfolder. It must retain GM-only permissions. Existing earlier-version documents linked by their recorded UUID can be reused; a previous unstructured sample GM journal receives new phase pages without deleting the old page.
 
 ## Test migration
 

@@ -1,5 +1,5 @@
 import {initializeCurrency} from "./currency.mjs";
-import {migratePrivateRecords} from "./private-records.mjs";
+import {migratePrivateRecords,privateRecordsFolder} from "./private-records.mjs";
 import {ensureLauncher,organizeJournals} from "./console-organization.mjs";
 import {registerValuation} from "./value-rolls.mjs";
 import {migrateItemHierarchy} from "./item-hierarchy.mjs";
@@ -26,7 +26,7 @@ const confirm=content=>dialog().confirm({window:{title:"Encounter Console"},cont
 const ask=async(label,value)=>dialog().wait({window:{title:label},content:'<label>'+esc(label)+' <input name="answer" type="text" value="'+esc(value)+'"></label>',buttons:[{action:"ok",label:"OK",default:true,callback:(_e,button)=>button.form.elements.answer.value.trim()},{action:"cancel",label:"Cancel",callback:()=>null}],rejectClose:false});
 const read=()=>stateCache??=(function(){const old=stateDoc?.getFlag(ID,"state")||{};const initial=defaults();return {...initial,...old,preferences:{...initial.preferences,...old.preferences,integration:old.preferences?.integration??!!(old.preferences?.syncLocation&&old.preferences?.syncRoster&&old.preferences?.syncTime)}};})();
 const invalidate=()=>{stateCache=null;};
-const archives=()=>archiveStore({journals:game.journal,users:game.users,createJournal:data=>JournalEntry.create(data)});
+const archives=()=>archiveStore({journals:game.journal,users:game.users,createJournal:async data=>JournalEntry.create({...data,folder:(await privateRecordsFolder(ID))?.id??null})});
 let archiveWarning="";
 async function autoArchive(s){
  let current=s,ids=autoArchiveIds(current);if(!ids.length)return;
@@ -141,7 +141,7 @@ function gmTools(s){
  const roster=`<details data-section="party" ${uiState.sections.party?"open":""}><summary>Party Roster (${s.context.party.length}) <span class="sec-sync ${status==="Synchronized"?"connected":status==="Out of Sync"?"warn":""}" title="${status==="Synchronized"?"Roster automatically updated from Adventure Console.":status==="Out of Sync"?"Roster is not synchronized; check Adventure Console integration.":"Roster managed independently."}"><i class="fas ${locked?"fa-link":"fa-unlink"}"></i> ${status}</span>${helpIcon("party")}</summary><div class="sec-body">${rows}${locked?btn("manageParty","Manage Party in Adventure Console"):""}</div></details>`;
  return details("context","Expedition Context",`<div class="sec-inline"><label>Region ${contextSelect("ctxRegion",[...REGIONS,...all.map(d=>d.region)],s.context.region,locked)}</label><label>Habitat ${contextSelect("ctxHabitat",s.context.region?[...new Set(all.filter(d=>d.region===s.context.region).map(d=>d.habitat))]:[...HABITATS,...all.map(d=>d.habitat)],s.context.habitat,locked)}</label>${locked?'<i class="fas fa-link connected" title="Expedition context synchronized with Adventure Console"></i>':""}</div>`)
  +details("integration","Adventure Console Integration",`<div class="sec-inline sec-between"><label class="objective" title="Connect to Adventure Console expedition data"><input type="checkbox" data-pref="integration" ${s.preferences.integration?"checked":""} ${!adv?.active?"disabled":""}> Enable Integration</label><b class="${locked?"connected":""}" title="${locked?"Adventure Console integration is enabled":"Adventure Console integration is not connected"}">${locked?"Connected":!adv?"Not Installed":s.preferences.integration?"Disconnected":"Standalone"}</b></div>`)+roster
- +details("items-admin","Item Recovery & Distribution",itemSettingsHTML())
+ +details("items-admin","Item Recovery & Distribution",itemSettingsHTML()+btn("awardCurrency","Award Currency"))
  +details("dup-options","Encounter Duplication",`<label class="sec-inline">Duplicate Document Naming ${select("duplicateNaming",["original","encounter","copy"],s.preferences.duplicateNaming||"original")}</label>`)
  +details("maintenance","Reset and Maintenance",`<div class="sec-inline sec-equal">${btn("samples","Install / Repair Content")}${btn("audit","Validate Library")}</div><div class="sec-inline"><select class="sec-grow" data-field="resetId" title="${esc(all.find(d=>d.id===uiState.resetId)?.title??"Select Encounter")}"><option value="">Select Encounter</option>${all.map(d=>`<option value="${esc(d.id)}" ${uiState.resetId===d.id?"selected":""}>${esc(d.title)}</option>`).join("")}</select>${btn("resetSelected","Reset Eligibility","",uiState.resetId?"":"disabled")}</div>`)
  +details("docs","Help and Documentation",`<div class="sec-inline sec-equal">${btn("manual","User Manual")}${btn("kit","Creation Kit")}</div>`);
@@ -205,6 +205,7 @@ async function action(a,v){
  if(a==="adventure"){const api=game.modules.get("symbaroum-adventure-console")?.api;if(typeof api?.open==="function")api.open();else if(typeof api?.launch==="function")api.launch();return;}
  if(a==="document"||a==="rollTable"){const doc=await fromUuid(v);if(!doc)throw Error("Document unavailable");if(a==="document"){if(doc.documentName==="JournalEntryPage")doc.parent.sheet.render(true,{pageId:doc.id});else doc.sheet.render(true);}else if(r)await transaction(async st=>{const run=st.runs[st.active];const drawn=await doc.draw({displayChat:false,rollMode:CONST.DICE_ROLL_MODES?.PRIVATE||"gmroll"});recordRoll(run,doc,drawn);await emit(run,[]);});else {const drawn=await doc.draw({displayChat:false,rollMode:CONST.DICE_ROLL_MODES?.PRIVATE||"gmroll"});const result=Array.from(drawn?.results??[]).map(x=>x.name||x.text||"Result").join(" · ");await ChatMessage.create({whisper:game.users.filter(u=>u.isGM).map(u=>u.id),...consolePrivateRolls(compactCard("Result",doc.name,esc(result),{color:"#45596c"}),drawn?.roll)});}return;}
  if(a==="find"){await transaction(async st=>{const run=st.runs[st.active],t=run?.definition.tables?.find(x=>x.id===v);if(!t||!canFind(run,t))throw Error("That find is not available.");const doc=await fromUuid(t.uuid);if(!doc)throw Error("Roll table unavailable");const drawn=await doc.draw({displayChat:false,rollMode:CONST.DICE_ROLL_MODES?.PRIVATE||"gmroll"});markFind(run,t);recordRoll(run,doc,drawn);await emit(run,[]);});return;}
+ if(a==="awardCurrency")return recovery.awardCurrency(ID);
  if(a==="itemDistribution")return recovery.chooseMode();
  
  if(a==="revealItem"){const x=r?.definition.items?.find(i=>i.id===v);
