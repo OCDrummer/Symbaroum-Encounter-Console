@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-008-a-ration-for-the-enemy",
   "title": "A Ration for the Enemy",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -393,17 +393,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Leader — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Leader — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -427,17 +427,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Tactician — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Tactician — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Tactician — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -461,17 +461,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Sword Saint — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Sword Saint — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Sword Saint — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

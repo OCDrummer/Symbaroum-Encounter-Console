@@ -1,5 +1,25 @@
 # Symbaroum Adventure & Encounter Consoles
 
+**Development candidate 1.1.11 (not published).**
+
+**Current public release: [1.1.10](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+
+### Install in Foundry VTT
+
+Copy the manifest URL (use the copy control on the code block):
+
+```text
+https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json
+```
+
+In Foundry Setup, choose **Add-on Modules → Install Module**, paste the URL and install. Back up your world before upgrading. Enable the module in your Symbaroum world and open it as GM.
+
+**Important — Allow Installation to Complete**
+
+Content installation may take a little time. Keep Foundry VTT open and allow the process to finish without interruption.
+
+**Wait until Foundry displays the installation completion messages before using the console.**
+
 ### Integrated GM tools for Symbaroum 1e and Foundry VTT v13
 
 The **Symbaroum Adventure Console** and **Symbaroum Encounter Console** are complementary modules designed to streamline game preparation, automate complex game mechanics, reduce administrative overhead, and provide Game Masters with more time to focus on storytelling and player engagement. Both can operate independently or together.
@@ -222,7 +242,7 @@ In Foundry Setup → Add-on Modules → Install Module paste:
 
 Existing installations can use **Update All**. This manifest follows the latest published regular release; older manifest addresses remain available for upgrade discovery.
 
-Enable in your Symbaroum 1e v13 world. Drag **Symbaroum Encounter Console** to the hotbar. The three bundled original encounters install their documents on first GM startup. For existing worlds use **GM Tools → Reset and Maintenance → Install / Repair Content**. Old journal pages are preserved during migration.
+Enable in your Symbaroum 1e v13 world. Drag **Symbaroum Encounter Console** to the hotbar. The three bundled original encounters install their documents on first GM startup. For existing worlds use **GM Tools → Reset and Maintenance → Repair Content**. Old journal pages are preserved during migration.
 
 ## Compact console
 
@@ -232,7 +252,7 @@ Tabs: **Active Encounter · Library · History · Encounter Editor · GM Tools**
 
 New actor builds use original encounter-specific biographies and tactics with published ability names and native rule references where possible. At import, compatible world Items take priority over installed compendium Items. Fallback templates are marked (EC); original homebrew is marked separately. The intended Veteran build and Experienced reductions appear in GM scaling guidance.
 
-The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Existing encounter IDs are skipped in batch import; the module attempts in-place repair of recognized unchanged content. Import progress and a private per-package summary are displayed. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
+The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Choose how existing IDs are handled at the start of each batch: Ask, Overwrite All, Skip All, or Import as Copies. Protected conflicts are reported instead of forcibly overwritten. Import progress and a private per-package summary are displayed. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
 
 ## Documentation
 
@@ -273,7 +293,7 @@ The active title banner is omitted on the Active Encounter tab, where the title 
 - Five reordered tabs, compact library and context, direct actions and a wider working area when needed; no redundant active count.
 - Revised 43 encounter definitions, 47 original native actor sheets, role-appropriate ability and trait selections, inventories, personal goals and tactics, scaling guidance and generated journals.
 - Reuse the first compatible existing world or compendium Item, preserving automation. Clearly marked standalone fallback Items and genuinely original AI-generated rules are organized in separate GM-only folders.
-- Existing worlds: back up first, open **GM Tools → Reset and Maintenance → Review Actor Rebuild**, inspect eligible and skipped encounters, then confirm. Active, suspended, externally linked or edited actors are protected from this upgrade. Compare skipped encounters manually; importing the same package skips existing IDs.
+- Existing worlds: back up first, open **GM Tools → Reset and Maintenance → Content Updates**, inspect eligible and skipped encounters, then confirm. Active, suspended, externally linked or edited actors are protected from this upgrade. Compare skipped encounters manually; importing the same package skips existing IDs.
 - The illustrated GM manual, Wiki, downloadable workbook and portable collection are regenerated together. Automated verification is not a guarantee of live system or third-party automation compatibility.
 
 ### 1.1.8 — Sound Playback Hotfix
@@ -294,3 +314,5 @@ The active title banner is omitted on the Active Encounter tab, where the title 
 - Remember chat-card expansion states automatically and keep private dice out of player chat.
 - Streamline GM Tools, history, the first phase card, and package import progress.
 - Synchronize roster membership and status with Adventure Console; manage it directly from the source console.
+
+Development guide additions: [Currency](docs/wiki/Currency.md) · [Content Maintenance](docs/wiki/Content-Maintenance.md). These pages describe the pending candidate, not the current public release.

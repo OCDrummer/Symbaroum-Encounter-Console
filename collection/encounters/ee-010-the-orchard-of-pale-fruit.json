@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-010-the-orchard-of-pale-fruit",
   "title": "The Orchard of Pale Fruit",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -396,17 +396,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Beast Lore — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Beast Lore — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -430,17 +430,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
                 "description": "Medicus — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Medicus — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

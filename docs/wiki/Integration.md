@@ -1,5 +1,8 @@
 # Adventure Console Integration
 
+[Home](Home.md) / Integration
+
+
 [Home](Home.md) · [GM Tools](GM-Tools.md) · [Events and Mechanics](Events-and-Mechanics.md)
 
 The Encounter Console runs independently. If Symbaroum Adventure Console is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. Update both consoles together for the current roster and shared-card behavior.
@@ -39,3 +42,7 @@ When enabled, the Encounter Console follows the saved Adventure Console region, 
 
 
 **Connected** describes the module connection; **Synchronized** describes the roster. Hover on either status for an explanation. The standalone roster has editable membership checkboxes instead.
+
+---
+
+[← Previous: Content Maintenance](Content-Maintenance.md) · [Next: Item Recovery and Distribution →](Item-Recovery-and-Distribution.md)

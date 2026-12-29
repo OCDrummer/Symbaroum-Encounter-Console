@@ -1,5 +1,8 @@
 # Encounter Collection — 43 Extended Encounters
 
+[Home](Home.md) / Encounter Collection
+
+
 [Home](Home.md) · [Library](Library.md) · [Encounter Editor](Encounter-Editor.md)
 
 The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
@@ -7,7 +10,7 @@ The engine includes three core sample encounters. The optional collection contai
 ## Install
 1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
-3. Confirm the selected packs. A progress bar shows processed packages and counts. Existing IDs are skipped; each package is listed on its own line in the GM-only Import Summary, including reasons and total not imported. Keep the core samples unless you want to review their separate packs.
+3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; each package is listed on its own line in the GM-only Import Summary, including reasons and total not imported. Keep the core samples unless you want to review their separate packs.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
 ## Workbook
@@ -77,4 +80,8 @@ Download the collection ZIP, extract it, open its packages directory, select EE-
 
 For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.
 
-For previously installed encounters, use the reviewed upgrade described in [Foundry Documents](Foundry-Documents.md#upgrade-an-existing-collection). An ordinary package import skips an existing ID. The revised workbook and packages reflect the same 43 encounter definitions.
+For previously installed encounters, use the reviewed upgrade described in [Foundry Documents](Foundry-Documents.md#upgrade-an-existing-collection). Choose a duplicate policy when starting a package import; review existing IDs before overwriting. The revised workbook and packages reflect the same 43 encounter definitions.
+
+---
+
+[← Previous: Bundled Encounters](Bundled-Encounters.md) · [Next: Creator Guide →](Creator-Guide.md)

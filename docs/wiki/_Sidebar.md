@@ -21,3 +21,6 @@
 ## Authoring
 - [Creator Guide](Creator-Guide.md)
 - [SEEF Specification](Standard-Encounter-Format.md)
+
+- [Currency](Currency.md)
+- [Content Maintenance](Content-Maintenance.md)

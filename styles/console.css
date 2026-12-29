@@ -77,3 +77,9 @@
 .sec-root .context-summary{margin-left:auto}
 .sec-root .sec-empty{display:flex;justify-content:space-between;align-items:center;padding:8px;background:#f4f3e9;border:1px solid #b1b5a7;border-radius:4px}
 .sec-root textarea[data-field="draft"]{resize:vertical;min-height:130px}
+
+/* Same Foundry button controls for both package import choices. */
+.sec-root .import-menu>.sec-body{display:grid;gap:3px;min-width:165px;padding:4px}
+.sec-root .import-menu:not([open])>.sec-body{display:none}
+.sec-root .import-menu>.sec-body>button{width:100%;white-space:nowrap;margin:0;min-height:26px;line-height:20px;font-size:12px}
+.sec-root .import-menu>.sec-body>input[hidden]{display:none}

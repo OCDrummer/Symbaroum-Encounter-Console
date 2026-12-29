@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-003-caravan",
   "title": "The Last Caravan of Winter",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -367,17 +367,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Dominate — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Dominate — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Dominate — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -401,17 +401,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Leader — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Leader — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -435,17 +435,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Loremaster — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Loremaster — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -733,17 +733,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Staff Fighting — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Staff Fighting — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -767,17 +767,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Acrobatics — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Acrobatics — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -801,17 +801,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Leader — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Leader — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-012-the-lanterns-under-reedwater",
   "title": "The Lanterns Under Reedwater",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -397,17 +397,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Alchemy — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": true,
                 "description": "Alchemy — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Alchemy — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -431,17 +431,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
                 "description": "Medicus — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Medicus — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

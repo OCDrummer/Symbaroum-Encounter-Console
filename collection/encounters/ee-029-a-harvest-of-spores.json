@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-029-a-harvest-of-spores",
   "title": "A Harvest of Spores",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -310,17 +310,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Armored — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Armored — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Armored — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -344,17 +344,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Natural Weapon — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Natural Weapon — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -378,17 +378,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Infectious — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Infectious — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Infectious — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

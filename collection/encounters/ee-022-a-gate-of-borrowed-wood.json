@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-022-a-gate-of-borrowed-wood",
   "title": "A Gate of Borrowed Wood",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -422,17 +422,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Polearm Mastery — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Polearm Mastery — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Polearm Mastery — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -456,17 +456,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Acrobatics — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Acrobatics — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -490,17 +490,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

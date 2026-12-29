@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-015-the-spring-of-black-petals",
   "title": "The Spring of Black Petals",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -307,17 +307,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Spirit Form — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Spirit Form — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Spirit Form — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -341,17 +341,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Terrify — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": true,
                 "description": "Terrify — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Terrify — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -375,17 +375,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Corrupting Attack — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Corrupting Attack — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {

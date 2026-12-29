@@ -1,5 +1,8 @@
 # User Guide — Run a Session
 
+[Home](Home.md) / User Guide
+
+
 [Home](Home.md)
 
 The handbook is organized by tab and task. For a complete session follow this order.
@@ -21,3 +24,6 @@ Find the bridge encounter under Available. Open its GM Guide and start. Read App
 
 *The phase-specific controls are automatically presented from the encounter definition.*
 
+---
+
+[← Previous: Installation](Installation.md) · [Next: Library →](Library.md)

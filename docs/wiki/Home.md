@@ -58,3 +58,5 @@ The [43-entry collection](Encounter-Collection.md) contains these three improved
 
 [Three Bundled Encounters](Bundled-Encounters.md) walks through each of the original encounters. [Encounter Collection](Encounter-Collection.md) explains how to add the 40 optional encounters.
 
+- [Currency](Currency.md)
+- [Content Maintenance](Content-Maintenance.md)

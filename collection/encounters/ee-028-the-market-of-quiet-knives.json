@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-028-the-market-of-quiet-knives",
   "title": "The Market of Quiet Knives",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -397,17 +397,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Loremaster — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Loremaster — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -431,17 +431,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Dominate — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Dominate — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Dominate — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -465,17 +465,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Feint — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Feint — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Feint — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

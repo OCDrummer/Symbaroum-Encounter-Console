@@ -1,5 +1,8 @@
 # Standard Extended Encounter Format (SEEF) 1.2
 
+[Home](Home.md) / Standard Encounter Format
+
+
 An open structured content convention specific to this console, not an official Symbaroum or Foundry standard. Machine-readable source: `schema/encounter.schema.json`. Versions 1.0 and 1.1 are accepted for backward compatibility. 1.2 adds stable codes, required scaling guidance and native actor completeness checks.
 
 ## Required root fields
@@ -57,3 +60,6 @@ Use an earned, phase-scoped reward with optional `rewardClass`: Curiosity, Mysti
 
 For a finite contextual discovery, add a phase-scoped roll table with `findCategory` (Curiosity, Mystical Treasure, Artifact or Greater Artifact) and `findItem` (stable ID of an item assigned to the same phase). The console exposes a once-per-run Find button during that phase. Include at least one no-find or consequence result when appropriate; link the actual native reward using its name, and tell the GM when it is appropriate to roll. See EE-020, EE-023 and EE-040 in the collection.
 
+---
+
+[← Previous: Creator Guide](Creator-Guide.md) · [Next: Testing and Limitations →](Testing-and-Limitations.md)

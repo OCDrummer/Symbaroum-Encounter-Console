@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-038-the-red-sap-bargain",
   "title": "The Red Sap Bargain",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -308,17 +308,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Root Wall — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": true,
                 "description": "Root Wall — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Root Wall — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -342,17 +342,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": true,
                 "description": "Robust — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Robust — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -376,17 +376,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Corrupting Attack — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Corrupting Attack — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -410,17 +410,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Regeneration — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Regeneration — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Regeneration — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {

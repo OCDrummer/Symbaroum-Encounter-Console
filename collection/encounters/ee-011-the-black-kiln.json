@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-011-the-black-kiln",
   "title": "The Black Kiln",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -371,17 +371,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Axe Artist — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": true,
                 "description": "Axe Artist — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Axe Artist — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -405,17 +405,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Iron Fist — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Iron Fist — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

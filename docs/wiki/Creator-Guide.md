@@ -1,5 +1,8 @@
 # Encounter Creator Guide
 
+[Home](Home.md) / Creator Guide
+
+
 Use SEEF 1.2 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.
 
 1. Write the premise, player-facing narration, separate GM background and practical phase guidance. Define encounter elements and which are potential; define each phase.
@@ -29,3 +32,6 @@ Use an earned, phase-scoped reward with optional `rewardClass`: Curiosity, Mysti
 
 For a finite contextual discovery, add a phase-scoped roll table with `findCategory` (Curiosity, Mystical Treasure, Artifact or Greater Artifact) and `findItem` (stable ID of an item assigned to the same phase). The console exposes a once-per-run Find button during that phase. Include at least one no-find or consequence result when appropriate; link the actual native reward using its name, and tell the GM when it is appropriate to roll. See EE-020, EE-023 and EE-040 in the collection.
 
+---
+
+[← Previous: Encounter Collection](Encounter-Collection.md) · [Next: Standard Encounter Format →](Standard-Encounter-Format.md)

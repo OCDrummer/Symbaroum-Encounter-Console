@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-019-the-sheep-that-face-north",
   "title": "The Sheep That Face North",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -380,17 +380,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": true,
                 "description": "Beast Lore — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Beast Lore — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -414,17 +414,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Staff Fighting — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Staff Fighting — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

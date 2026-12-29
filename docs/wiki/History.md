@@ -1,5 +1,8 @@
 # History — Suspend, Resume, Complete and Replay
 
+[Home](Home.md) / History
+
+
 [Home](Home.md) · [Active Encounter](Active-Encounter.md)
 
 ## What Gets Recorded?
@@ -68,3 +71,7 @@ The status and archive controls remain visible with a collapsed record. Expand o
 After completing an encounter, open History. Expand the record to review its outcome and Activity Log. Use its archive icon to move the completed record out of current history while keeping it retrievable. Enable Include archived to review it later. Clear the activity log only when you intend to discard the phase and event entries; this does not change the recorded encounter outcome. Export the history before permanent deletion if you need a copy.
 
 The compact toolbar combines record counts, archive/export/delete icon buttons, search and Include Archived. Hover over an icon for its action. Each row shows status and its action beside the title, and the expanded line shows start day, elapsed days, phase and progress. Archive policy is displayed at the bottom of History.
+
+---
+
+[← Previous: Encounter Editor](Encounter-Editor.md) · [Next: GM Tools →](GM-Tools.md)

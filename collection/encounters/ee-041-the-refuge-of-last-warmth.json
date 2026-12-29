@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-041-the-refuge-of-last-warmth",
   "title": "The Refuge of Last Warmth",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -440,17 +440,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Marksman — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Marksman — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Marksman — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -474,17 +474,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Rapid Fire — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": true,
                 "description": "Rapid Fire — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Rapid Fire — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -508,17 +508,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Beast Lore — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Beast Lore — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {

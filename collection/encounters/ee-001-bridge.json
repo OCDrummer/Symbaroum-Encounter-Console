@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-001-bridge",
   "title": "The Weight of a Promise",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -382,17 +382,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Loremaster — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Loremaster — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -416,17 +416,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -450,17 +450,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Staff Fighting — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Staff Fighting — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -630,17 +630,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Spirit Form — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Spirit Form — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Spirit Form — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -664,17 +664,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Ensnare — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": true,
                 "description": "Ensnare — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Ensnare — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -698,17 +698,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Terrify — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": false,
                 "description": "Terrify — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Terrify — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -727,7 +727,7 @@
             "type": "trait",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.\n\nAI-generated homebrew — not an official published rule.",
+              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.",
               "reference": "",
               "novice": {
                 "isActive": true,
@@ -751,7 +751,7 @@
             "type": "mysticalPower",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.\n\nAI-generated homebrew — not an official published rule.",
+              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.",
               "reference": "",
               "novice": {
                 "isActive": true,
@@ -775,7 +775,7 @@
             "type": "trait",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.\n\nAI-generated homebrew — not an official published rule.",
+              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.",
               "reference": "",
               "novice": {
                 "isActive": true,

@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-031-the-road-of-mourning-poles",
   "title": "The Road of Mourning Poles",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -376,17 +376,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -410,17 +410,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Loremaster — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Loremaster — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -444,17 +444,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Staff Fighting — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Staff Fighting — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

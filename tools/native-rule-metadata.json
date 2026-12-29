@@ -1,0 +1,341 @@
+{
+  "basis": "Symbaroum Foundry system 6.1.6 public English base item name/type/reference/action metadata; boon/burden identifiers verified in config.js. No mechanics or source descriptions copied.",
+  "rules": {
+    "Acrobatics": {
+      "actions": [
+        "R",
+        "F",
+        "R"
+      ],
+      "reference": "acrobatics"
+    },
+    "Alchemy": {
+      "actions": [
+        "S",
+        "S",
+        "S"
+      ],
+      "reference": "alchemy"
+    },
+    "Archivist": {
+      "actions": [],
+      "reference": "archivist"
+    },
+    "Armored": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "armored"
+    },
+    "Axe Artist": {
+      "actions": [
+        "A",
+        "A",
+        "P"
+      ],
+      "reference": "axeartist"
+    },
+    "Backstab": {
+      "actions": [
+        "R",
+        "R",
+        "R"
+      ],
+      "reference": "backstab"
+    },
+    "Beast Lore": {
+      "actions": [
+        "F",
+        "F",
+        "F"
+      ],
+      "reference": "beastlore"
+    },
+    "Blacksmith": {
+      "actions": [
+        "S",
+        "S",
+        "S"
+      ],
+      "reference": "blacksmith"
+    },
+    "Bushcraft": {
+      "actions": [],
+      "reference": "bushcraft"
+    },
+    "Cartographer": {
+      "actions": [],
+      "reference": "cartographer"
+    },
+    "Corrupting Attack": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "corruptingattack"
+    },
+    "Crushing Embrace": {
+      "actions": [
+        "R",
+        "R",
+        "R"
+      ],
+      "reference": "crushingembrace"
+    },
+    "Dominate": {
+      "actions": [
+        "P",
+        "F",
+        "A"
+      ],
+      "reference": "dominate"
+    },
+    "Earth Bound": {
+      "actions": [
+        "S",
+        "S",
+        "S"
+      ],
+      "reference": "earthbound"
+    },
+    "Ensnare": {
+      "actions": [
+        "A",
+        "A",
+        "R"
+      ],
+      "reference": "ensnare"
+    },
+    "Feint": {
+      "actions": [
+        "P",
+        "R",
+        "A"
+      ],
+      "reference": "feint"
+    },
+    "Green Thumb": {
+      "actions": [],
+      "reference": "greenthumb"
+    },
+    "Hammer Rhythm": {
+      "actions": [
+        "R",
+        "R",
+        "A"
+      ],
+      "reference": "hammerrhythm"
+    },
+    "Infectious": {
+      "actions": [
+        "R",
+        "R",
+        "R"
+      ],
+      "reference": "infectious"
+    },
+    "Iron Fist": {
+      "actions": [
+        "P",
+        "P",
+        "A"
+      ],
+      "reference": "ironfist"
+    },
+    "Leader": {
+      "actions": [
+        "P",
+        "A",
+        "A"
+      ],
+      "reference": "leader"
+    },
+    "Leap": {
+      "actions": [
+        "M",
+        "M",
+        "M"
+      ],
+      "reference": "leap"
+    },
+    "Loremaster": {
+      "actions": [
+        "F",
+        "F",
+        "F"
+      ],
+      "reference": "loremaster"
+    },
+    "Man-at-Arms": {
+      "actions": [
+        "P",
+        "P",
+        "R"
+      ],
+      "reference": "manatarms"
+    },
+    "Marksman": {
+      "actions": [
+        "P",
+        "A",
+        "A"
+      ],
+      "reference": "marksman"
+    },
+    "Medicus": {
+      "actions": [
+        "A",
+        "A",
+        "A"
+      ],
+      "reference": "medicus"
+    },
+    "Natural Weapon": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "naturalweapon"
+    },
+    "Pariah": {
+      "actions": [],
+      "reference": "pariah"
+    },
+    "Polearm Mastery": {
+      "actions": [
+        "P",
+        "R",
+        "R"
+      ],
+      "reference": "polearmmastery"
+    },
+    "Rapid Fire": {
+      "actions": [
+        "A",
+        "A",
+        "A"
+      ],
+      "reference": "rapidfire"
+    },
+    "Regeneration": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "regeneration"
+    },
+    "Robust": {
+      "actions": [
+        "S",
+        "S",
+        "S"
+      ],
+      "reference": "robust"
+    },
+    "Root Wall": {
+      "actions": [
+        "A",
+        "A",
+        "F"
+      ],
+      "reference": "rootwall"
+    },
+    "Short-lived": {
+      "actions": [],
+      "reference": "short-lived"
+    },
+    "Sixth Sense": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "sixthsense"
+    },
+    "Spirit Form": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "spiritform"
+    },
+    "Staff Fighting": {
+      "actions": [
+        "R",
+        "R",
+        "A"
+      ],
+      "reference": "stafffighting"
+    },
+    "Steadfast": {
+      "actions": [
+        "R",
+        "R",
+        "R"
+      ],
+      "reference": "steadfast"
+    },
+    "Sword Saint": {
+      "actions": [
+        "P",
+        "R",
+        "R"
+      ],
+      "reference": "swordsaint"
+    },
+    "Tactician": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "tactician"
+    },
+    "Terrify": {
+      "actions": [
+        "A",
+        "A",
+        "F"
+      ],
+      "reference": "terrify"
+    },
+    "Theurgy": {
+      "actions": [
+        "S",
+        "S",
+        "S"
+      ],
+      "reference": "theurgy"
+    },
+    "Two-handed Force": {
+      "actions": [
+        "P",
+        "R",
+        "A"
+      ],
+      "reference": "twohandedforce"
+    },
+    "Undead": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "undead"
+    },
+    "Wings": {
+      "actions": [
+        "P",
+        "P",
+        "P"
+      ],
+      "reference": "wings"
+    }
+  }
+}

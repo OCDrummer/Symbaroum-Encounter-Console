@@ -1,5 +1,8 @@
 # Encounter Editor — Import, Edit, Duplicate and Export
 
+[Home](Home.md) / Encounter Editor
+
+
 [Home](Home.md) · [Creator Guide](Creator-Guide.md) · [SEEF Specification](Standard-Encounter-Format.md)
 
 ## Overview
@@ -52,3 +55,7 @@ Use a new, empty test world to verify a portable pack before sharing. The editor
 ### Artwork and Collection Imports
 
 The individual ZIP contains `encounter.json` plus flat `assets/` images. An accept uploads the packed images to `worlds/<world-id>/encounter-console/<encounter-id>/` and rewrites references. Images remain after restart. Bare JSON with relative `assets/` references requires the matching ZIP; the application reports missing art instead of silently installing broken references. Existing `modules/`, `worlds/`, `systems/` and `icons/` paths are local to the target installation. Export Package collects local artwork; inspect custom journal HTML, scene thumbnails and manually linked references before sharing. Bulk import validates each ZIP, displays progress and reports imported, skipped and failed entries individually in GM chat. A bad ZIP does not block the other selections.
+
+---
+
+[← Previous: Events and Mechanics](Events-and-Mechanics.md) · [Next: History →](History.md)

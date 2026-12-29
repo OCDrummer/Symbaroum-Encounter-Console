@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-014-the-watch-that-was-never-relieved",
   "title": "The Watch That Was Never Relieved",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -393,17 +393,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Polearm Mastery — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Polearm Mastery — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Polearm Mastery — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -427,17 +427,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Man-at-Arms — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Man-at-Arms — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Man-at-Arms — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -461,17 +461,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

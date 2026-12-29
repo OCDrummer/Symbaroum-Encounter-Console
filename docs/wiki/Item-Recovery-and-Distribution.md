@@ -1,5 +1,8 @@
 # Recover, distribute and identify Items
 
+[Home](Home.md) / Item Recovery and Distribution
+
+
 A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.
 
 ## Discover and distribute
@@ -130,3 +133,7 @@ Both methods preserve concealed identities, GM-only roll/guidance, inventory, an
 ![The GM-only summary shows Reveal All Items only while discoveries remain.](images/v117-bulk-reveal.png)
 
 **Example:** three finds are recovered, and one has already been shared. At the end of the encounter, click Reveal All Items and confirm to share the other two. It does not identify or distribute them.
+
+---
+
+[← Previous: Integration](Integration.md) · [Next: Foundry Documents →](Foundry-Documents.md)

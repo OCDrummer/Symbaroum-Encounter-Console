@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-006-the-rail-that-groans",
   "title": "The Rail That Groans",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -396,17 +396,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Earth Bound — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": false,
                 "description": "Earth Bound — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Earth Bound — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -430,17 +430,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Iron Fist — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Iron Fist — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -464,17 +464,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Two-handed Force — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Two-handed Force — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Two-handed Force — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -498,17 +498,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

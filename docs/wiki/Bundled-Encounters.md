@@ -1,5 +1,8 @@
 # Three Bundled Encounters
 
+[Home](Home.md) / Bundled Encounters
+
+
 [Home](Home.md) · [Library](Library.md) · [Import the Collection](Encounter-Collection.md)
 
 On first GM startup the module creates three original, illustrated homebrew encounters and their native Foundry documents. No extra download is necessary. They demonstrate three different ways to run an extended encounter. The following walkthroughs contain GM spoilers.
@@ -52,3 +55,7 @@ A winter caravan is stranded; GM decisions concern rescue, dwindling supplies an
 Each encounter has a separate folder in the Actors, Items, Journals and Roll Tables directories, where that document type exists. Tokens use original supplied portraits. The journal has structured phase pages and linked documents. The GM retains control over awarding rewards and applying consequences.
 
 Want more? Download and extract the optional [43-encounter collection](Encounter-Collection.md). Select the 40 additional individual ZIPs in the Library's Import Packages control; you do not need to reimport the three core encounters.
+
+---
+
+[← Previous: Foundry Documents](Foundry-Documents.md) · [Next: Encounter Collection →](Encounter-Collection.md)

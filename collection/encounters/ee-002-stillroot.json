@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-002-stillroot",
   "title": "The Forest That Holds Its Breath",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -457,17 +457,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": true,
                 "description": "Loremaster — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Loremaster — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -491,17 +491,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Beast Lore — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Beast Lore — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {
@@ -669,17 +669,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Natural Weapon — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Natural Weapon — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -703,17 +703,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": true,
                 "description": "Robust — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Robust — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -737,17 +737,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Regeneration — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Regeneration — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Regeneration — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -771,17 +771,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Corrupting Attack — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Corrupting Attack — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -947,17 +947,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Undead — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Undead — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Undead — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -981,17 +981,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Infectious — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Infectious — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Infectious — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -1015,17 +1015,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Natural Weapon — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Natural Weapon — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {

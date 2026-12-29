@@ -1,3 +1,5 @@
+import json
+from pathlib import Path
 """Editorial actor pass. Original NPC builds using native Symbaroum 1e reference keys.
 Run as part of build-collection.py before packaging. No published rule descriptions
 or stat blocks are reproduced; fallback text identifies rule and intended role.
@@ -61,8 +63,9 @@ rules={
 traits={'Armored','Robust','Natural Weapon','Leap','Wings','Corrupting Attack','Infectious','Root Wall','Regeneration','Terrify','Spirit Form','Crushing Embrace','Undead','Earth Bound'}
 refs={'Short-lived':'short-lived','Earth Bound':'earthbound'}
 levels=['novice','adept','master']
+native_rules=json.loads(Path(__file__).with_name("native-rule-metadata.json").read_text())["rules"]
 def make(name,tier,actor):
- ref=refs.get(name,re.sub(r'[^a-z0-9]','',name.lower()))
+ meta=native_rules[name];ref=meta['reference']
  kind={'B':'boon','D':'burden','T':'trait'}.get(tier,'trait' if name in traits else 'ability')
  # No reproduction of official prose. Native user item gives the rules.
  desc=f'Published Symbaroum 1e rule: {name}. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.'
@@ -71,14 +74,14 @@ def make(name,tier,actor):
  else:
   # All lesser levels remain active for cumulative native ability processing.
   maxlevel={'N':0,'A':1,'M':2,'T':0}[tier]
-  sys.update({k:{'isActive':i<=maxlevel,'description':f'{name} — {k.title()}. See the published rule.', 'action':'-'} for i,k in enumerate(levels)})
+  sys.update({k:{'isActive':i<=maxlevel,'description':f'{name} — {k.title()}. See the published rule.', 'action':meta['actions'][i]} for i,k in enumerate(levels)})
  return {'name':name+' (EC)','type':kind,'img':'icons/svg/book.svg','system':sys,'flags':{ID:{'abilityTemplate':{'name':name,'reference':ref,'homebrew':False}}}}
 def homebrew(it,actor):
  it=deepcopy(it);name=re.sub(r' \(EC\)$','',it['name']);it['name']=name+' (EC)'
  sys=it['system'];sys['reference']=''
  line='AI-generated homebrew — not an official published rule.'
  desc=re.sub(r'\s*AI-generated homebrew — not an official published rule\.$','',sys.get('description','')).strip()
- sys['description']=desc+'\n\n'+line
+ sys['description']=desc.removesuffix('Swap with your automated Item if required.').strip()+'\n\nSwap with your automated Item if required.\n\n'+line
  it.setdefault('flags',{}).setdefault(ID,{})['abilityTemplate']={'name':name,'homebrew':True,'variant':actor}
  return it
 def revise(d):

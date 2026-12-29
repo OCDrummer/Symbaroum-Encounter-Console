@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-036-the-road-above-the-thunder",
   "title": "The Road Above the Thunder",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -388,17 +388,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Leader — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Leader — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -422,17 +422,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Polearm Mastery — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Polearm Mastery — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Polearm Mastery — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -456,17 +456,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Man-at-Arms — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Man-at-Arms — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Man-at-Arms — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

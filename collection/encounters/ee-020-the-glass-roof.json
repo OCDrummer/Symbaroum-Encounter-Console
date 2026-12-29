@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-020-the-glass-roof",
   "title": "The Glass Roof",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -312,17 +312,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Armored — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Armored — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Armored — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -346,17 +346,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Natural Weapon — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Natural Weapon — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -380,17 +380,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leap — Novice. See the published rule.",
-                "action": "-"
+                "action": "M"
               },
               "adept": {
                 "isActive": false,
                 "description": "Leap — Adept. See the published rule.",
-                "action": "-"
+                "action": "M"
               },
               "master": {
                 "isActive": false,
                 "description": "Leap — Master. See the published rule.",
-                "action": "-"
+                "action": "M"
               }
             },
             "flags": {

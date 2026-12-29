@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-030-the-valve-beneath-the-steps",
   "title": "The Valve Beneath the Steps",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -398,17 +398,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Earth Bound — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": false,
                 "description": "Earth Bound — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Earth Bound — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -432,17 +432,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Hammer Rhythm — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Hammer Rhythm — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Hammer Rhythm — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {
@@ -466,17 +466,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Blacksmith — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": true,
                 "description": "Blacksmith — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Blacksmith — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -500,17 +500,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {

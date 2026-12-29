@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-027-the-bridge-of-ice-teeth",
   "title": "The Bridge of Ice Teeth",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -414,17 +414,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Axe Artist — Novice. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "adept": {
                 "isActive": true,
                 "description": "Axe Artist — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Axe Artist — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -448,17 +448,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Acrobatics — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Acrobatics — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -482,17 +482,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": false,
                 "description": "Leader — Adept. See the published rule.",
-                "action": "-"
+                "action": "A"
               },
               "master": {
                 "isActive": false,
                 "description": "Leader — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

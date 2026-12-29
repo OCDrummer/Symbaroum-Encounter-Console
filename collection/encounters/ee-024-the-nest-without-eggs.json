@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-024-the-nest-without-eggs",
   "title": "The Nest Without Eggs",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -314,17 +314,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Wings — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Wings — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Wings — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -348,17 +348,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Natural Weapon — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Natural Weapon — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -382,17 +382,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "adept": {
                 "isActive": true,
                 "description": "Corrupting Attack — Adept. See the published rule.",
-                "action": "-"
+                "action": "P"
               },
               "master": {
                 "isActive": false,
                 "description": "Corrupting Attack — Master. See the published rule.",
-                "action": "-"
+                "action": "P"
               }
             },
             "flags": {
@@ -416,17 +416,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Leap — Novice. See the published rule.",
-                "action": "-"
+                "action": "M"
               },
               "adept": {
                 "isActive": false,
                 "description": "Leap — Adept. See the published rule.",
-                "action": "-"
+                "action": "M"
               },
               "master": {
                 "isActive": false,
                 "description": "Leap — Master. See the published rule.",
-                "action": "-"
+                "action": "M"
               }
             },
             "flags": {

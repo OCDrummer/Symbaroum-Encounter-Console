@@ -26,6 +26,7 @@ jobs:
           bash tools/extract-art.sh
           python tools/build-collection.py
           python tools/materialize-identity-art.py
+          python tools/refresh-workbook-metadata.py
           python tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
           python tools/import-association-worksheet.py 'collection/Symbaroum Encounter Item Identity Associations.xlsx' --check
           python -m playwright install --with-deps chromium
@@ -45,7 +46,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/wiki/images docs/user-manual.html assets/identity-mundane
+          git add docs/wiki/images docs/user-manual.html assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
           git diff --cached --quiet || git commit -m "Refresh illustrated stable GM handbook and catalog"
           git push origin HEAD:refs/heads/stable-rebuild-work
           git push origin HEAD:refs/heads/main

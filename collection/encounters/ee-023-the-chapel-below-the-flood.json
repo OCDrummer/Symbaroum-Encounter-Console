@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-023-the-chapel-below-the-flood",
   "title": "The Chapel Below the Flood",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -393,17 +393,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Theurgy — Novice. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "adept": {
                 "isActive": true,
                 "description": "Theurgy — Adept. See the published rule.",
-                "action": "-"
+                "action": "S"
               },
               "master": {
                 "isActive": false,
                 "description": "Theurgy — Master. See the published rule.",
-                "action": "-"
+                "action": "S"
               }
             },
             "flags": {
@@ -427,17 +427,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Steadfast — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Steadfast — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -461,17 +461,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": false,
                 "description": "Staff Fighting — Adept. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "master": {
                 "isActive": false,
                 "description": "Staff Fighting — Master. See the published rule.",
-                "action": "-"
+                "action": "A"
               }
             },
             "flags": {

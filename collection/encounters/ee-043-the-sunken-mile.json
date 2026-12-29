@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-043-the-sunken-mile",
   "title": "The Sunken Mile",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -396,17 +396,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
-                "action": "-"
+                "action": "R"
               },
               "adept": {
                 "isActive": true,
                 "description": "Acrobatics — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Acrobatics — Master. See the published rule.",
-                "action": "-"
+                "action": "R"
               }
             },
             "flags": {
@@ -430,17 +430,17 @@
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "adept": {
                 "isActive": false,
                 "description": "Beast Lore — Adept. See the published rule.",
-                "action": "-"
+                "action": "F"
               },
               "master": {
                 "isActive": false,
                 "description": "Beast Lore — Master. See the published rule.",
-                "action": "-"
+                "action": "F"
               }
             },
             "flags": {

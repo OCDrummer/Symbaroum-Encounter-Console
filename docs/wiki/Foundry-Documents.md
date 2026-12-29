@@ -1,5 +1,8 @@
 # Foundry Documents — Actors, Items, Journals and Tables
 
+[Home](Home.md) / Foundry Documents
+
+
 [Home](Home.md) · [Active Encounter](Active-Encounter.md) · [Encounter Editor](Encounter-Editor.md)
 
 ## Why Use Native Documents?
@@ -56,7 +59,7 @@ See [Item Recovery and Distribution](Item-Recovery-and-Distribution.md) for play
 
 ## If an Actor or Item Is Missing
 
-Open **GM Tools → Reset and Maintenance → Install / Repair Content**. The tool uses recorded UUIDs and stable encounter/document IDs to avoid duplicates. Review any warning, run **Validate Library** and inspect the folder and sheet. Repair does not overwrite GM-customized documents. If using a reference-only imported definition, supply native data or an appropriate UUID.
+Open **GM Tools → Reset and Maintenance → Repair Content**. The tool uses recorded UUIDs and stable encounter/document IDs to avoid duplicates. Review any warning, run **Validate Library** and inspect the folder and sheet. Repair does not overwrite GM-customized documents. If using a reference-only imported definition, supply native data or an appropriate UUID.
 
 ## Complete Native Character Sheets (0.2.4)
 
@@ -88,7 +91,11 @@ Open the actor sheet for weapons, armor, inventory, personal goals and tactics. 
 ### Upgrade an existing collection
 
 1. Back up the Foundry world before updating the module. Do not delete your imported encounters.
-2. In **GM Tools → Reset and Maintenance**, select **Review Actor Rebuild**. Review the eligible and skipped encounters. Only the 43 known collection definitions are considered.
+2. In **GM Tools → Reset and Maintenance**, select **Content Updates**. Review the eligible and skipped encounters. Only the 43 known collection definitions are considered.
 3. Confirm only when ready. The upgrade preserves actor UUIDs, current health, ownership and existing unrelated inventory. It replaces unmodified managed abilities and updates unmodified biographies and generated journal pages.
 4. Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. Do not repeat bulk imports to overwrite an existing ID.
 5. Open Hollowwing or another upgraded actor, verify its abilities, gear and tactics, and read the revised encounter guidance. Test your native automation on copies in a backed-up world. If a suffixed fallback has no compatible mechanic, swap it for your own automated Item.
+
+---
+
+[← Previous: Item Recovery and Distribution](Item-Recovery-and-Distribution.md) · [Next: Bundled Encounters →](Bundled-Encounters.md)

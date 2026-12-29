@@ -1,5 +1,8 @@
 # GM Tools — Configure the encounter console
 
+[Home](Home.md) / GM Tools
+
+
 [Home](Home.md) · [Integration](Integration.md) · [History](History.md)
 
 Expand only the section you need. Hover over the small question mark at the right of a section title for a short explanation. Individual actions and status labels also have concise tooltips.
@@ -26,7 +29,7 @@ Click **Manage Party in Adventure Console** to open the source Party Roster. Rem
 
 ## Maintenance and documentation
 
-- **Install / Repair Content** installs missing managed documents and repairs supported legacy data in place. Back up first.
+- **Repair Content** installs missing managed documents and repairs supported legacy data in place. Back up first.
 - **Validate Library** checks definitions and referenced documents; review warnings before running an encounter.
 - **Reset Eligibility**: choose an encounter, then confirm to make it eligible again. A long encounter title fits the available dropdown space; hover for its full name. This does not erase history or edit awarded items.
 - **User Manual** installs or updates the GM handbook in the console's Journal folder.
@@ -52,3 +55,10 @@ Death Test sound settings now have independent First Failure, Second Failure, Ch
 
 
 **If a sound does not play:** verify Foundry’s Interface audio slider and global mute, and click the row’s play button to test the selected file locally. An unavailable or unsupported file produces a warning identifying that file. This preview does not need an identification or other gameplay event, and does not affect other clients. The V13 sound playback hotfix preserves previously selected files, volume and audience settings.
+
+---
+
+[← Previous: History](History.md) · [Next: Currency →](Currency.md)
+
+- [Currency](Currency.md)
+- [Content Maintenance](Content-Maintenance.md)

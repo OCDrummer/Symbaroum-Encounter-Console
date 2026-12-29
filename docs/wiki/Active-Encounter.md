@@ -1,5 +1,8 @@
 # Active Encounter — Run the Story
 
+[Home](Home.md) / Active Encounter
+
+
 [Home](Home.md) · [Library](Library.md) · [Events and Mechanics](Events-and-Mechanics.md)
 
 ## Overview
@@ -97,3 +100,7 @@ In an active encounter, open GM Background or Rewards and Final Consequences. A 
 ## First phase and narration
 
 Activating an encounter creates a single GM-only phase card with the encounter title, current phase, day, artwork, Opening — Read Aloud, and GM Guidance. Later phase changes update the current phase card as appropriate; use the narration action to publish only the **Scene Description** to players. The GM-only guidance and roll details are not shared. Read Aloud is the action, Scene Description is the player-facing card title.
+
+---
+
+[← Previous: Library](Library.md) · [Next: Events and Mechanics →](Events-and-Mechanics.md)
