@@ -6,7 +6,7 @@ The engine includes three core sample encounters. The optional collection contai
 
 ## Install
 1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/Symbaroum-Encounter-Collection.zip).
-2. Extract the outer ZIP. In Library choose **Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
+2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
 3. Confirm the selected packs. A progress bar shows processed packages and counts. Existing IDs are skipped; each package is listed on its own line in the GM-only Import Summary, including reasons and total not imported. Keep the core samples unless you want to review their separate packs.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
@@ -71,8 +71,10 @@ The Glass Roof, The Chapel Below the Flood and The Niche of Quiet Bones include 
 
 ### Import example
 
-Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import Packages. If 38 import, one is already present and one fails validation, the summary reports **40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported**. Read the individual failure reason, correct the file, and retry only the failed pack.
+Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import → Import Packages. If 38 import, one is already present and one fails validation, the summary reports **40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported**. Read the individual failure reason, correct the file, and retry only the failed pack.
 
 ![Example import progress](images/v113-import.png)
 
 For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.
+
+For previously installed encounters, use the reviewed upgrade described in [Foundry Documents](Foundry-Documents.md#upgrade-an-existing-collection). An ordinary package import skips an existing ID. The revised workbook and packages reflect the same 43 encounter definitions.

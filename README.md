@@ -206,7 +206,7 @@ Both are unofficial, complementary tools designed specifically for Symbaroum 1e 
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.8 — Foundry V13 audio playback hotfix, compact recovery and scoped bulk sharing** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
+**1.1.9 — Compact interface and rebuilt encounter collection** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
 
 ## Download statistics
 
@@ -263,6 +263,14 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 
 
+
+### 1.1.9 — Compact interface and actor rebuild
+
+- Five reordered tabs, compact library and context, direct actions and a wider working area when needed; no redundant active count.
+- Revised 43 encounter definitions, 47 original native actor sheets, role-appropriate ability and trait selections, inventories, personal goals and tactics, scaling guidance and generated journals.
+- Reuse the first compatible existing world or compendium Item, preserving automation. Clearly marked standalone fallback Items and genuinely original AI-generated rules are organized in separate GM-only folders.
+- Existing worlds: back up first, open **GM Tools → Reset and Maintenance → Review Actor Rebuild**, inspect eligible and skipped encounters, then confirm. Active, suspended, externally linked or edited actors are protected from this upgrade. Compare skipped encounters manually; importing the same package skips existing IDs.
+- The illustrated GM manual, Wiki, downloadable workbook and portable collection are regenerated together. Automated verification is not a guarantee of live system or third-party automation compatibility.
 
 ### 1.1.8 — Sound Playback Hotfix
 

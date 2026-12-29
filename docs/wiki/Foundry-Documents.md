@@ -70,7 +70,7 @@ A PC-facing mechanical effect is not automatically applied merely because it app
 Drag a linked Actor title to the Scene or token layer as appropriate, and a linked Item/reward title or artwork to the intended character sheet. For a phase reward, confirm recovery and distribution before the character receives it. Stigma and condition reference Items from Adventure Console open that console’s corresponding assignment editor for the selected PC when installed; review duration and reveal options before applying. Ordinary Items use native Foundry drag-and-drop.
 
 
-## Item folder organization (next build)
+## Item folder organization
 
 Managed Item folders are grouped beneath **Symbaroum Encounter Console**: Ordinary Encounter Curiosities, Unidentified Encounter Artifacts/Treasures when present, and individual encounter Item folders. The installer and maintenance routines reparent existing managed folders in place, preserving folder IDs, Item UUIDs and permissions. Personal folders and actor inventory are not moved. Back up the world before upgrading; verify the hierarchy in the Items directory after primary GM startup or content repair.
 
@@ -83,3 +83,12 @@ When installing a new encounter, the console checks the world Items first, then 
 ### Preparing an encounter
 
 Open the actor sheet for weapons, armor, inventory, personal goals and tactics. Check the encounter’s Scaling Guidance for the specific Veteran or Experienced build; reduce the stated power tiers on a copy as needed. The original character is not a published NPC stat block. Encounter-derived pressure effects are not additional uses of a matching ability.
+
+
+### Upgrade an existing collection
+
+1. Back up the Foundry world before updating the module. Do not delete your imported encounters.
+2. In **GM Tools → Reset and Maintenance**, select **Review Actor Rebuild**. Review the eligible and skipped encounters. Only the 43 known collection definitions are considered.
+3. Confirm only when ready. The upgrade preserves actor UUIDs, current health, ownership and existing unrelated inventory. It replaces unmodified managed abilities and updates unmodified biographies and generated journal pages.
+4. Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. Do not repeat bulk imports to overwrite an existing ID.
+5. Open Hollowwing or another upgraded actor, verify its abilities, gear and tactics, and read the revised encounter guidance. Test your native automation on copies in a backed-up world. If a suffixed fallback has no compatible mechanic, swap it for your own automated Item.

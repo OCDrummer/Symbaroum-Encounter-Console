@@ -62,6 +62,13 @@ export async function resolveActorAbility(expected,id){
  if(!master){
   const data=clone(expected);delete data._id;
   data.folder=folder.id;data.ownership={default:0};
+  // Keep the provenance/swap note in its own paragraph on the native rich-text sheet.
+  const desc=data.system?.description;
+  if(typeof desc==='string'&&desc.includes('\n\n')){
+   const split=desc.lastIndexOf('\n\n'),lead=desc.slice(0,split),note=desc.slice(split+2);
+   const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+   if(note.startsWith('Swap with')||note.startsWith('AI-generated'))data.system.description='<p>'+escape(lead)+'</p><p>'+escape(note)+'</p>';
+  }
   data.flags={...data.flags,[id]:{...data.flags[id],abilityMaster:key}};
   master=await CONFIG.Item.documentClass.create(data);
  }

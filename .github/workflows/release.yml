@@ -57,7 +57,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Audio playback hotfix for Foundry V13: native Sound creation, reliable local previews and queued event sounds, improved file errors. Existing sound settings and world data are retained. Updated GM handbook and Wiki."
+          notes="Compact Encounter Console with reordered tabs, revised 43-encounter collection and 47 original actor builds, native Item reuse and marked fallbacks, updated journal guidance and workbook. GM-reviewed upgrade protects active and customized encounters. Refreshed illustrated GM handbook, README and Wiki. Back up before updating; live Foundry automation compatibility still needs GM verification."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
