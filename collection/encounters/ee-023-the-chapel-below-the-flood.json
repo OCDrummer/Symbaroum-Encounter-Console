@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut.",
   "background": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut. Calerio fears being blamed for disturbing the site; he wants a witness to the rope's removal. GM-only truth: The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Flood at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Flood at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Calerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Steadfast. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/023-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The bell vibrates beneath the water.",
-      "guidance": "Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. If Flood reaches 3, resolve the pressure event once: While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. If Flood reaches 3, resolve the pressure event once: While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Calerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Steadfast.",
       "elements": [
         {
           "name": "Mystical",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Calerio",
-      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Keeps the rope and retreat route visible, stands behind the front line and steadies frightened allies; uses the staff only if pressed.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Masked Cleric",
+      "description": "Masked cleric · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Masked Cleric Expertise"
+        "Theurgy (EC)",
+        "Steadfast (EC)",
+        "Staff Fighting (EC)"
       ],
       "image": "assets/023-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "masked cleric",
+            "race": "Human (Ambrian)",
+            "occupation": "Masked cleric",
             "resistance": "Strong",
             "background": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
             "personalGoal": "Calerio fears being blamed for disturbing the site; he wants a witness to the rope's removal.",
             "manner": "Non-hostile",
-            "tactics": "Calerio fears being blamed for disturbing the site; he wants a witness to the rope's removal. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Keeps the rope and retreat route visible, stands behind the front line and steadies frightened allies; uses the staff only if pressed.",
+            "age": "41",
+            "appearance": "A rain-dark cloak, pale ceremonial mask and a prayer cord.",
+            "shadow": "Natural, earthy tones",
+            "height": "177 cm",
+            "weight": "67 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,155 @@
             }
           },
           {
-            "name": "Masked Cleric Expertise",
-            "type": "ability",
-            "img": "assets/023-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Calerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Calerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 4,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 3,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Theurgy (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "theurgy",
+              "description": "Published Symbaroum 1e rule: Theurgy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Theurgy — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Theurgy — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Theurgy — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Theurgy",
+                  "reference": "theurgy",
+                  "homebrew": false
+                },
+                "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

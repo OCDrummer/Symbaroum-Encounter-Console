@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed.",
   "background": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. GM-only truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Deadline at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Deadline at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Madelia: Veteran — use listed build. Experienced — reduce Leader to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/004-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The bailiff’s boots sound outside the door.",
-      "guidance": "Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. If Deadline reaches 3, resolve the pressure event once: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. If Deadline reaches 3, resolve the pressure event once: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Madelia: Veteran — use listed build. Experienced — reduce Leader to Novice.",
       "elements": [
         {
           "name": "Negotiation",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Madelia",
-      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Dagger 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Keeps witnesses apart until their accounts have been heard. If threatened, calls for the bailiff, retreats behind the bench and protects the ledger.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Magistrate",
+      "description": "Magistrate · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Magistrate Expertise"
+        "Leader (EC)",
+        "Loremaster (EC)",
+        "Steadfast (EC)"
       ],
       "image": "assets/004-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "magistrate",
+            "race": "Human (Ambrian)",
+            "occupation": "Magistrate",
             "resistance": "Ordinary",
             "background": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
             "personalGoal": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives.",
             "manner": "Non-hostile",
-            "tactics": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Dagger 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Keeps witnesses apart until their accounts have been heard. If threatened, calls for the bailiff, retreats behind the bench and protects the ledger.",
+            "age": "53",
+            "appearance": "Silver-streaked hair, fur-lined court dress and an appraising gaze.",
+            "shadow": "Natural, earthy tones",
+            "height": "157 cm",
+            "weight": "56 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,155 @@
             }
           },
           {
-            "name": "Magistrate Expertise",
-            "type": "ability",
-            "img": "assets/004-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Madelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Madelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 8,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 4,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 12,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Loremaster (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "loremaster",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Loremaster — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Loremaster — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Loremaster — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Loremaster",
+                  "reference": "loremaster",
+                  "homebrew": false
+                },
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

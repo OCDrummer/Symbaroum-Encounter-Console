@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache.",
   "background": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. GM-only truth: The stolen supplies are spoiled; risking lives for them is pointless.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Alarm at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Alarm at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Hollowwing: Veteran — use listed build. Experienced — reduce Wings to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/024-covers.webp",
   "elements": [
     {
@@ -67,7 +67,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The shadow drops toward the clearing.",
-      "guidance": "Leave the cache and circle through brush, or fight from cover away from nests. If Alarm reaches 3, resolve the pressure event once: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Leave the cache and circle through brush, or fight from cover away from nests. If Alarm reaches 3, resolve the pressure event once: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Hollowwing: Veteran — use listed build. Experienced — reduce Wings to Novice and omit Natural Weapon.",
       "elements": [
         {
           "name": "Combat",
@@ -165,17 +165,19 @@
     {
       "id": "featured",
       "name": "Hollowwing",
-      "text": "Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Raking Talons 6 damage; Armor 3; PC Defense -4 against attack. Original homebrew.",
+      "text": "Drops from the canopy onto exposed prey, withdraws after driving intruders from its cache, and avoids a prolonged fight on the ground.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Corrupted Scavenger",
+      "description": "Corrupted scavenger · Conditional Hostility",
       "disposition": "Conditional Hostility",
       "abilities": [
-        "Territorial Response",
-        "Corrupting Exposure"
+        "Wings (EC)",
+        "Natural Weapon (EC)",
+        "Corrupting Attack (EC)",
+        "Leap (EC)"
       ],
       "image": "assets/024-portraits.webp",
       "data": {
@@ -249,13 +251,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Original homebrew creature",
-            "occupation": "corrupted scavenger",
+            "race": "Abomination",
+            "occupation": "Corrupted scavenger",
             "resistance": "Mighty",
             "background": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. The stolen supplies are spoiled; risking lives for them is pointless.",
             "personalGoal": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache.",
             "manner": "Conditional Hostility",
-            "tactics": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Normal player-facing Defense tests against attacks. Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Raking Talons 6 damage; Armor 3; PC Defense -4 against attack. Original homebrew."
+            "tactics": "Drops from the canopy onto exposed prey, withdraws after driving intruders from its cache, and avoids a prolonged fight on the ground.",
+            "age": "Unknown",
+            "appearance": "A featherless beaked form with leathery skin and distorted limbs.",
+            "shadow": "Dark, fractured hues",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -293,60 +305,138 @@
             }
           },
           {
-            "name": "Territorial Response",
+            "name": "Wings (EC)",
             "type": "trait",
-            "img": "assets/024-portraits.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, passive. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "wings",
+              "description": "Published Symbaroum 1e rule: Wings. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, passive. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "P"
+                "description": "Wings — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Wings — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Wings — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Wings",
+                  "reference": "wings",
+                  "homebrew": false
+                },
                 "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-03"
               }
             }
           },
           {
-            "name": "Corrupting Exposure",
-            "type": "mysticalPower",
-            "img": "assets/024-portraits.webp",
+            "name": "Natural Weapon (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, Active, one exposed target within 5 m, once per scene. It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "naturalweapon",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, Active, one exposed target within 5 m, once per scene. It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-                "action": "A"
+                "description": "Natural Weapon — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Natural Weapon — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Natural Weapon — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Natural Weapon",
+                  "reference": "naturalweapon",
+                  "homebrew": false
+                },
                 "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Corrupting Attack (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "corruptingattack",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Corrupting Attack — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Corrupting Attack — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Corrupting Attack — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Corrupting Attack",
+                  "reference": "corruptingattack",
+                  "homebrew": false
+                },
+                "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Leap (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leap",
+              "description": "Published Symbaroum 1e rule: Leap. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leap — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Leap — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leap — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leap",
+                  "reference": "leap",
+                  "homebrew": false
+                },
+                "code": "EE-024-THE-NEST-WITHOUT-EGGS-ACTORS-FEATURED-ITEM-06"
               }
             }
           }

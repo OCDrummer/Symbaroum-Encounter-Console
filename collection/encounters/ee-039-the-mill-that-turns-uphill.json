@@ -166,16 +166,18 @@
     {
       "id": "featured",
       "name": "Deramo",
-      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Keeps clear of moving machinery, calls out instructions and tries to escape a fight through the mill yard.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Miller",
+      "description": "Miller · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Miller Expertise"
+        "Steadfast (EC)",
+        "Staff Fighting (EC)",
+        "Iron Fist (EC)"
       ],
       "image": "assets/039-portraits.webp",
       "data": {
@@ -249,13 +251,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "miller",
+            "race": "Human (Ambrian)",
+            "occupation": "Miller",
             "resistance": "Ordinary",
             "background": "A millwheel turns backward after floodwater blocks a side channel. An uprooted tree diverted water upstream, not a curse.",
             "personalGoal": "Deramo needs his mill reopened before grain spoils.",
             "manner": "Non-hostile",
-            "tactics": "Deramo needs his mill reopened before grain spoils. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Keeps clear of moving machinery, calls out instructions and tries to escape a fight through the mill yard.",
+            "age": "64",
+            "appearance": "A gray beard, hollow cheeks and a flour-stained coat.",
+            "shadow": "Natural, earthy tones",
+            "height": "162 cm",
+            "weight": "70 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -325,31 +337,155 @@
             }
           },
           {
-            "name": "Miller Expertise",
-            "type": "ability",
-            "img": "assets/039-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Deramo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Deramo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 1,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 2,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 12,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Iron Fist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "ironfist",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Iron Fist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Iron Fist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Iron Fist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Iron Fist",
+                  "reference": "ironfist",
+                  "homebrew": false
+                },
+                "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

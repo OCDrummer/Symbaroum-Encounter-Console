@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage.",
   "background": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage. Drimak wants to rescue the miner without releasing the counterweight that holds the tunnel roof. GM-only truth: The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Load at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Load at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Drimak: Veteran — use listed build. Experienced — reduce Iron Fist to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/006-covers.webp",
   "elements": [
     {
@@ -66,7 +66,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The counterweight starts to creep.",
-      "guidance": "Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. If Load reaches 3, resolve the pressure event once: The support gives way; Strong -2 or 1d6 damage ignoring armor, then the route closes and a longer exit is needed. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. If Load reaches 3, resolve the pressure event once: The support gives way; Strong -2 or 1d6 damage ignoring armor, then the route closes and a longer exit is needed. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Drimak: Veteran — use listed build. Experienced — reduce Iron Fist to Novice.",
       "elements": [
         {
           "name": "Hazards",
@@ -164,16 +164,19 @@
     {
       "id": "featured",
       "name": "Drimak",
-      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Mining Pick 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Keeps his back to a stable wall, uses the pick defensively and directs others away from unsupported stone.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Dwarven Mine Worker",
+      "description": "Mine worker · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Dwarven Mine Worker Expertise"
+        "Earth Bound (EC)",
+        "Iron Fist (EC)",
+        "Two-handed Force (EC)",
+        "Steadfast (EC)"
       ],
       "image": "assets/006-portraits.webp",
       "data": {
@@ -247,13 +250,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "dwarven mine worker",
+            "race": "Dwarf",
+            "occupation": "Mine worker",
             "resistance": "Strong",
             "background": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage. The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
             "personalGoal": "Drimak wants to rescue the miner without releasing the counterweight that holds the tunnel roof.",
             "manner": "Non-hostile",
-            "tactics": "Drimak wants to rescue the miner without releasing the counterweight that holds the tunnel roof. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Mining Pick 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Keeps his back to a stable wall, uses the pick defensively and directs others away from unsupported stone.",
+            "age": "58",
+            "appearance": "Broad shoulders, braided rust-colored beard, a scarred mining pick.",
+            "shadow": "Not applicable — Earth Bound",
+            "height": "125 cm",
+            "weight": "82 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -323,31 +336,189 @@
             }
           },
           {
-            "name": "Dwarven Mine Worker Expertise",
-            "type": "ability",
-            "img": "assets/006-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Drimak reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Drimak reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 8,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Earth Bound (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "earthbound",
+              "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Earth Bound — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Earth Bound — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Earth Bound — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Earth Bound",
+                  "reference": "earthbound",
+                  "homebrew": false
+                },
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Iron Fist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "ironfist",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Iron Fist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Iron Fist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Iron Fist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Iron Fist",
+                  "reference": "ironfist",
+                  "homebrew": false
+                },
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Two-handed Force (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "twohandedforce",
+              "description": "Published Symbaroum 1e rule: Two-handed Force. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Two-handed Force — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Two-handed Force — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Two-handed Force — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Two-handed Force",
+                  "reference": "twohandedforce",
+                  "homebrew": false
+                },
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-10"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-11"
               }
             }
           }

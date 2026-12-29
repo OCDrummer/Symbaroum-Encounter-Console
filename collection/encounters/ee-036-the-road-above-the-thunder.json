@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A storm damages a suspension bridge; only enough iron remains for one repair.",
   "background": "A storm damages a suspension bridge; only enough iron remains for one repair. Orelio prioritizes people before cargo, but both sides insist their wagons are essential. GM-only truth: The pin was lost during repair, not taken by thieves.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Wind at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Wind at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Orelio: Veteran — use listed build. Experienced — reduce Leader to Novice and omit Polearm Mastery. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/036-covers.webp",
   "elements": [
     {
@@ -60,7 +60,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "Wind catches the loaded wagon.",
-      "guidance": "Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. If Wind reaches 3, resolve the pressure event once: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. If Wind reaches 3, resolve the pressure event once: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Orelio: Veteran — use listed build. Experienced — reduce Leader to Novice and omit Polearm Mastery.",
       "elements": [
         {
           "name": "Hazards",
@@ -157,16 +157,18 @@
     {
       "id": "featured",
       "name": "Orelio",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Orders wagons to halt and controls a narrow approach with his spear; prioritizes rescue over pursuit.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Bridge Warden",
+      "description": "Bridge warden · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Bridge Warden Expertise"
+        "Leader (EC)",
+        "Polearm Mastery (EC)",
+        "Man-at-Arms (EC)"
       ],
       "image": "assets/036-portraits.webp",
       "data": {
@@ -240,13 +242,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "bridge warden",
+            "race": "Human (Ambrian)",
+            "occupation": "Bridge warden",
             "resistance": "Challenging",
             "background": "A storm damages a suspension bridge; only enough iron remains for one repair. The pin was lost during repair, not taken by thieves.",
             "personalGoal": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential.",
             "manner": "Non-hostile",
-            "tactics": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Orders wagons to halt and controls a narrow approach with his spear; prioritizes rescue over pursuit.",
+            "age": "28",
+            "appearance": "A square-jawed young warden with a brown cloak and a bronze clasp.",
+            "shadow": "Natural, earthy tones",
+            "height": "164 cm",
+            "weight": "79 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -316,31 +328,155 @@
             }
           },
           {
-            "name": "Bridge Warden Expertise",
-            "type": "ability",
-            "img": "assets/036-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Orelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Orelio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 3,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Polearm Mastery (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "polearmmastery",
+              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Polearm Mastery — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Polearm Mastery — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Polearm Mastery — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Polearm Mastery",
+                  "reference": "polearmmastery",
+                  "homebrew": false
+                },
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Man-at-Arms (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "manatarms",
+              "description": "Published Symbaroum 1e rule: Man-at-Arms. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Man-at-Arms — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Man-at-Arms — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Man-at-Arms — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Man-at-Arms",
+                  "reference": "manatarms",
+                  "homebrew": false
+                },
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

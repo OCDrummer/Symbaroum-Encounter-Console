@@ -1,5 +1,7 @@
 from pathlib import Path
 import json, re, csv, zipfile, copy
+from runpy import run_path
+revise_actors=run_path(str(Path(__file__).with_name("revise-actors.py")))["revise"]
 root=Path(__file__).resolve().parents[1]
 collection=root/'collection'; out=collection/'encounters'; out.mkdir(exist_ok=True)
 P='modules/symbaroum-encounter-console/'
@@ -16,7 +18,7 @@ def codes(d):
  for k in ['phases','objectives','counters','events','actors','items','journals','tables','scenes']:
   for x in d.get(k,[]):x['code']=d['code']+'-'+k.upper()+'-'+x['id'].upper()
   for x in d.get('actors',[]) if k=='actors' else []:
-   for j,i in enumerate(x.get('data',{}).get('items',[]),1):i.setdefault('flags',{})['symbaroum-encounter-console']={'code':x['code']+f'-ITEM-{j:02d}'}
+   for j,i in enumerate(x.get('data',{}).get('items',[]),1):i.setdefault('flags',{}).setdefault('symbaroum-encounter-console',{})['code']=x['code']+f'-ITEM-{j:02d}'
  return d
 ACTIONS={'Active':'A','Movement':'M','Full Turn':'T','Free':'F','Passive':'P','Reaction':'R','Special':'S','None':'-','Manual':'A'}
 def sentence(t):
@@ -104,7 +106,7 @@ for f in [root/'encounters'/n for n in ('bridge.json','stillroot.json','caravan.
   it['description']='A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.'
   it['text']=it['description']+' Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive.'
   it['data']['name']=it['name'];it['data']['system'].update(description=it['description'],isArtifact=True,power={'0':{'name':'Recognize the Route','action':'F','corruption':'1','description':it['text']}})
- normalize(d);codes(d);f.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+ normalize(d);revise_actors(d);codes(d);f.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
  # copies packaged separately, preserving module-relative paths until package creation
  (out/(d['id']+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 # New encounters; no duplicated official stats. Each scenario has specific clue chain, dilemma, consequences and original role ability.
@@ -141,7 +143,7 @@ for idx,row in enumerate(rows,4):
  d={'schemaVersion':'1.2','id':eid,'title':title,'version':'1.1.0','author':'OCDrummer — AI-assisted original content','provenance':'AI-Assisted','region':region,'habitat':habitat,'type':', '.join(tags),'resistance':resistance,'duration':'30–60 min' if lvl<2 else '45–90 min','party':'3–5 PCs','preparation':'Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.','synopsis':premise,'background':premise+' '+motivation+' GM-only truth: '+twist,'scaling':f'For 2–3 inexperienced PCs, give one clue free, start {tracker} at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.','image':cover,'elements':elements,'phases':phases,'objectives':objectives,'counters':[{'id':'pressure','label':tracker,'min':0,'max':3,'initial':0}],'events':[{'id':'pressure-peaks','title':tracker+' Peaks','text':fail+' GM resolves once; no automatic sheet changes.','trigger':{'kind':'counter','id':'pressure','value':3},'phases':['decision']},{'id':'evidence','title':'Evidence Secured','text':'GM truth: '+twist+' Let the players act on the evidence, without automatically advancing the phase.','trigger':{'kind':'objectives','ids':['clue']},'phases':['search']}], 'actors':[actor],'items':[{'id':'reward','name':reward,'text':rewarddesc+'; mundane homebrew, '+value+' thaler.','description':rewarddesc+'; mundane, no supernatural power.','image':prize,'phases':['aftermath'],'data':equip(reward,rewarddesc+'; value '+value+' thaler. No supernatural effect.',prize)}],'tables':[table],'journals':[{'id':'guide','name':title+' — GM Guide','description':'Illustrated GM guide with phases, mechanics and outcomes.','text':premise+' '+twist,'generated':True}],'scenes':[],'resolutions':['Success: '+solution+' Reward: '+reward+' ('+value+' thaler), if earned.','Failure or retreat: '+fail+' Record the consequence; allow later return if appropriate.','Corruption: only as specifically described above; otherwise none.'],'sources':['Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted.']}
  magical_reward(d,idx);
  if idx in (20,23,40):d['version']='1.1.1'
- normalize(d);codes(d);(out/(eid+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+ normalize(d);revise_actors(d);codes(d);(out/(eid+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 # Individual ZIPs include each asset in portable paths; JSON is standalone definition with relative artwork (ZIP recommended).
 packdir=collection/'packages';packdir.mkdir(exist_ok=True);index=[]
 for f in sorted(out.glob('*.json')):

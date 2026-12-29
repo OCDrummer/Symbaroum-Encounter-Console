@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch.",
   "background": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. GM-only truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Air at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Air at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Ulmo: Veteran — use listed build. Experienced — reduce Sixth Sense to Novice and omit Steadfast. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/009-covers.webp",
   "elements": [
     {
@@ -69,7 +69,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The clay lips tremble in the moving air.",
-      "guidance": "Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. If Air reaches 3, resolve the pressure event once: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. If Air reaches 3, resolve the pressure event once: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Ulmo: Veteran — use listed build. Experienced — reduce Sixth Sense to Novice and omit Steadfast.",
       "elements": [
         {
           "name": "Puzzles",
@@ -166,16 +166,18 @@
     {
       "id": "featured",
       "name": "Ulmo",
-      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Uses familiar passages and wall echoes to keep away from danger; braces his staff and directs companions to shelter.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Blind Keeper",
+      "description": "Shrine keeper · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Blind Keeper Expertise"
+        "Sixth Sense (EC)",
+        "Steadfast (EC)",
+        "Staff Fighting (EC)"
       ],
       "image": "assets/009-portraits.webp",
       "data": {
@@ -249,13 +251,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "blind keeper",
+            "race": "Human (Ambrian)",
+            "occupation": "Shrine keeper",
             "resistance": "Strong",
             "background": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
             "personalGoal": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open.",
             "manner": "Non-hostile",
-            "tactics": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Uses familiar passages and wall echoes to keep away from danger; braces his staff and directs companions to shelter.",
+            "age": "67",
+            "appearance": "A long gray beard and a cloth over clouded eyes.",
+            "shadow": "Natural, earthy tones",
+            "height": "174 cm",
+            "weight": "55 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -325,31 +337,138 @@
             }
           },
           {
-            "name": "Blind Keeper Expertise",
-            "type": "ability",
-            "img": "assets/009-portraits.webp",
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Ulmo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Ulmo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 6,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 4,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Sixth Sense (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "sixthsense",
+              "description": "Published Symbaroum 1e rule: Sixth Sense. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Sixth Sense — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Sixth Sense — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Sixth Sense — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Sixth Sense",
+                  "reference": "sixthsense",
+                  "homebrew": false
+                },
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-09"
               }
             }
           }

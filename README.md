@@ -224,7 +224,13 @@ Existing installations can use **Update All**. This manifest follows the latest 
 
 Enable in your Symbaroum 1e v13 world. Drag **Symbaroum Encounter Console** to the hotbar. The three bundled original encounters install their documents on first GM startup. For existing worlds use **GM Tools → Reset and Maintenance → Install / Repair Content**. Old journal pages are preserved during migration.
 
+## Compact console
+
+Tabs: **Active Encounter · Library · History · Encounter Editor · GM Tools**. The Library displays compact status filters; the active encounter is shown in the green banner only when one exists. Choose **Open Library** from an empty Active Encounter tab. The default window width is 620 px; you can resize it.
+
 ## Extended Encounter Collection
+
+New actor builds use original encounter-specific biographies and tactics with published ability names and native rule references where possible. At import, compatible world Items take priority over installed compendium Items. Fallback templates are marked (EC); original homebrew is marked separately. The intended Veteran build and Experienced reductions appear in GM scaling guidance.
 
 The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Existing encounter IDs are skipped in batch import; the module attempts in-place repair of recognized unchanged content. Import progress and a private per-package summary are displayed. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
 

@@ -138,16 +138,18 @@
     {
       "id": "varda",
       "name": "Varda",
-      "text": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
+      "text": "Keeps the caravan together while arguing for the cargo; gives orders from behind the wagons rather than risking a melee.",
       "phases": [
         "meet",
         "negotiate"
       ],
       "image": "modules/symbaroum-encounter-console/assets/varda.webp",
       "disposition": "Negotiable",
-      "description": "Negotiable; Trade Appraisal",
+      "description": "Caravan merchant · Negotiable",
       "abilities": [
-        "Trade Appraisal"
+        "Dominate (EC)",
+        "Leader (EC)",
+        "Loremaster (EC)"
       ],
       "aliases": [],
       "data": {
@@ -218,15 +220,26 @@
             }
           },
           "bio": {
-            "background": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
-            "tactics": "Acc 7 Cun 13 Dis 10 Per 15 Quick 9 Res 13 Str 7 Vig 10; Toughness 10 Pain 4 Armor 1 knife 3; persuasive merchant.",
+            "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
+            "tactics": "Keeps the caravan together while arguing for the cargo; gives orders from behind the wagons rather than risking a melee.",
             "manner": "Negotiable",
             "resistance": "Ordinary",
-            "occupation": "Varda",
-            "personalGoal": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path."
+            "occupation": "Caravan merchant",
+            "personalGoal": "Keeps the caravan together while arguing for the cargo; gives orders from behind the wagons rather than risking a melee.",
+            "race": "Human (Ambrian)",
+            "age": "46",
+            "appearance": "A bundled merchant protecting her ledger from the snow.",
+            "shadow": "Natural, earthy tones",
+            "height": "172 cm",
+            "weight": "61 kg"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -294,31 +307,155 @@
             }
           },
           {
-            "name": "Trade Appraisal",
-            "type": "ability",
-            "img": "modules/symbaroum-encounter-console/assets/varda.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. Identify ordinary trade goods by examining them; does not set artifact value.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. Identify ordinary trade goods by examining them; does not set artifact value.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 7,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 8,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 10,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Dominate (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "dominate",
+              "description": "Published Symbaroum 1e rule: Dominate. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Dominate — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Dominate — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Dominate — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Dominate",
+                  "reference": "dominate",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Loremaster (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "loremaster",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Loremaster — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Loremaster — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Loremaster — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Loremaster",
+                  "reference": "loremaster",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-VARDA-ITEM-10"
               }
             }
           }
@@ -329,7 +466,7 @@
     {
       "id": "rhen",
       "name": "Rhen",
-      "text": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
+      "text": "Places the injured between capable walkers, holds the retreat route with his staff and abandons cargo if it slows the rescue.",
       "phases": [
         "meet",
         "negotiate",
@@ -337,9 +474,12 @@
       ],
       "image": "modules/symbaroum-encounter-console/assets/rhen.webp",
       "disposition": "Negotiable",
-      "description": "Negotiable; Snow Route",
+      "description": "Winter guide · Negotiable",
       "abilities": [
-        "Snow Route"
+        "Bushcraft (EC)",
+        "Staff Fighting (EC)",
+        "Acrobatics (EC)",
+        "Leader (EC)"
       ],
       "aliases": [],
       "data": {
@@ -410,15 +550,26 @@
             }
           },
           "bio": {
-            "background": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
-            "tactics": "Acc 11 Cun 10 Dis 9 Per 9 Quick 13 Res 11 Str 13 Vig 14; Toughness 13 Pain 7 Armor 2 staff 4; guide.",
+            "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
+            "tactics": "Places the injured between capable walkers, holds the retreat route with his staff and abandons cargo if it slows the rescue.",
             "manner": "Negotiable",
             "resistance": "Ordinary",
-            "occupation": "Rhen",
-            "personalGoal": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path."
+            "occupation": "Winter guide",
+            "personalGoal": "Places the injured between capable walkers, holds the retreat route with his staff and abandons cargo if it slows the rescue.",
+            "race": "Human (Ambrian)",
+            "age": "37",
+            "appearance": "A hardened traveler in heavy winter layers.",
+            "shadow": "Natural, earthy tones",
+            "height": "172 cm",
+            "weight": "55 kg"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -502,31 +653,175 @@
             }
           },
           {
-            "name": "Snow Route",
-            "type": "ability",
-            "img": "modules/symbaroum-encounter-console/assets/rhen.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. Identify the safest visible snow route; one PC following the route gains +1 to the next relevant Vigilant test.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. Identify the safest visible snow route; one PC following the route gains +1 to the next relevant Vigilant test.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 3,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 6,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-10"
+              }
+            }
+          },
+          {
+            "name": "Acrobatics (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "acrobatics",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Acrobatics — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Acrobatics — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Acrobatics — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Acrobatics",
+                  "reference": "acrobatics",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-11"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-003-CARAVAN-ACTORS-RHEN-ITEM-12"
               }
             }
           }
@@ -630,7 +925,7 @@
       "potential": false
     }
   ],
-  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.",
+  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.\nActor scaling — Varda: Veteran — use listed build. Experienced — reduce Dominate to Novice. Rhen: Veteran — use listed build. Experienced — reduce Staff Fighting to Novice and omit Acrobatics. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "code": "EE-003-CARAVAN",
   "image": "modules/symbaroum-encounter-console/assets/caravan-cover.webp"
 }

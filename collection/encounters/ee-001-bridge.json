@@ -150,16 +150,18 @@
     {
       "id": "edrena",
       "name": "Edrena Vass",
-      "text": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
+      "text": "Protects her ledger, avoids the creditor’s reach and confesses rather than attacking when the bridge becomes dangerous.",
       "phases": [
         "approach",
         "investigate"
       ],
       "image": "modules/symbaroum-encounter-console/assets/edrena.webp",
       "disposition": "Non-hostile",
-      "description": "Non-hostile; Tollkeeper’s Records",
+      "description": "Tollkeeper · Non-hostile",
       "abilities": [
-        "Tollkeeper’s Records"
+        "Loremaster (EC)",
+        "Steadfast (EC)",
+        "Staff Fighting (EC)"
       ],
       "aliases": [
         "Edrena"
@@ -232,15 +234,26 @@
             }
           },
           "bio": {
-            "background": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
-            "tactics": "Acc 7, Cun 11, Dis 9, Per 13, Quick 5, Res 15, Str 10, Vig 10; Toughness 10; Pain Threshold 5; Defense modifier +5; staff 3, Armor 0.",
+            "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
+            "tactics": "Protects her ledger, avoids the creditor’s reach and confesses rather than attacking when the bridge becomes dangerous.",
             "manner": "Non-hostile",
             "resistance": "Challenging",
-            "occupation": "Edrena Vass",
-            "personalGoal": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing."
+            "occupation": "Tollkeeper",
+            "personalGoal": "Protects her ledger, avoids the creditor’s reach and confesses rather than attacking when the bridge becomes dangerous.",
+            "race": "Human (Ambrian)",
+            "age": "49",
+            "appearance": "A weary tollkeeper carrying the weight of old promises.",
+            "shadow": "Natural, earthy tones",
+            "height": "166 cm",
+            "weight": "58 kg"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -309,31 +322,155 @@
             }
           },
           {
-            "name": "Tollkeeper’s Records",
-            "type": "ability",
-            "img": "modules/symbaroum-encounter-console/assets/edrena.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When Edrena willingly consults her ledger, disclose a recorded promise without a roll. Does not reveal unrecorded secrets.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When Edrena willingly consults her ledger, disclose a recorded promise without a roll. Does not reveal unrecorded secrets.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 2,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Loremaster (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "loremaster",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Loremaster — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Loremaster — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Loremaster — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Loremaster",
+                  "reference": "loremaster",
+                  "homebrew": false
+                },
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-001-BRIDGE-ACTORS-EDRENA-ITEM-10"
               }
             }
           }
@@ -344,18 +481,21 @@
     {
       "id": "creditor",
       "name": "The Creditor",
-      "text": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
+      "text": "Blocks the crossing, ensnares those who deny their debts, and uses its pressure effect only as described by the encounter. It cannot be permanently defeated while the ritual remains intact.",
       "phases": [
         "cross",
         "resolve"
       ],
       "image": "modules/symbaroum-encounter-console/assets/creditor.webp",
       "disposition": "Conditional Hostility",
-      "description": "Conditional Hostility; Binding, Echo of Debt, Reformation",
+      "description": "Bridge-bound revenant · Conditional Hostility",
       "abilities": [
-        "Binding",
-        "Echo of Debt",
-        "Reformation"
+        "Spirit Form (EC)",
+        "Ensnare (EC)",
+        "Terrify (EC)",
+        "Binding (EC)",
+        "Echo of Debt (EC)",
+        "Reformation (EC)"
       ],
       "aliases": [],
       "data": {
@@ -426,15 +566,26 @@
             }
           },
           "bio": {
-            "background": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
-            "tactics": "Acc 13, Cun 10, Dis 7, Per 9, Quick 11, Res 15, Str 10, Vig 5; Toughness 10, Pain Threshold 5, Defense modifier -1, Armor 3, cords 5; PC Defense -3; Strong -5 to resist binding; Resolute -5 or 1D4 temporary corruption. Reforms at sunset if stone remains active.",
+            "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
+            "tactics": "Blocks the crossing, ensnares those who deny their debts, and uses its pressure effect only as described by the encounter. It cannot be permanently defeated while the ritual remains intact.",
             "manner": "Conditional Hostility",
             "resistance": "Challenging",
-            "occupation": "The Creditor",
-            "personalGoal": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing."
+            "occupation": "Bridge-bound revenant",
+            "personalGoal": "Blocks the crossing, ensnares those who deny their debts, and uses its pressure effect only as described by the encounter.",
+            "race": "Wraith",
+            "age": "Unknown",
+            "appearance": "A spectral figure trailing cords and echoes of unpaid promises.",
+            "shadow": "Pale gray",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -470,12 +621,114 @@
             }
           },
           {
-            "name": "Binding",
+            "name": "Spirit Form (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "spiritform",
+              "description": "Published Symbaroum 1e rule: Spirit Form. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Spirit Form — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Spirit Form — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Spirit Form — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Spirit Form",
+                  "reference": "spiritform",
+                  "homebrew": false
+                },
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Ensnare (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "ensnare",
+              "description": "Published Symbaroum 1e rule: Ensnare. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Ensnare — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Ensnare — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Ensnare — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Ensnare",
+                  "reference": "ensnare",
+                  "homebrew": false
+                },
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Terrify (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "terrify",
+              "description": "Published Symbaroum 1e rule: Terrify. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Terrify — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Terrify — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Terrify — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Terrify",
+                  "reference": "terrify",
+                  "homebrew": false
+                },
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Binding (EC)",
             "type": "trait",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.\n\nAI-generated homebrew — not an official published rule.",
+              "reference": "",
               "novice": {
                 "isActive": true,
                 "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.",
@@ -484,17 +737,22 @@
             },
             "flags": {
               "symbaroum-encounter-console": {
-                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-03"
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-06",
+                "abilityTemplate": {
+                  "name": "Binding",
+                  "homebrew": true,
+                  "variant": "The Creditor"
+                }
               }
             }
           },
           {
-            "name": "Echo of Debt",
+            "name": "Echo of Debt (EC)",
             "type": "mysticalPower",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.\n\nAI-generated homebrew — not an official published rule.",
+              "reference": "",
               "novice": {
                 "isActive": true,
                 "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.",
@@ -503,17 +761,22 @@
             },
             "flags": {
               "symbaroum-encounter-console": {
-                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-04"
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-07",
+                "abilityTemplate": {
+                  "name": "Echo of Debt",
+                  "homebrew": true,
+                  "variant": "The Creditor"
+                }
               }
             }
           },
           {
-            "name": "Reformation",
+            "name": "Reformation (EC)",
             "type": "trait",
             "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
             "system": {
-              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.\n\nAI-generated homebrew — not an official published rule.",
+              "reference": "",
               "novice": {
                 "isActive": true,
                 "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.",
@@ -522,7 +785,12 @@
             },
             "flags": {
               "symbaroum-encounter-console": {
-                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-05"
+                "code": "EE-001-BRIDGE-ACTORS-CREDITOR-ITEM-08",
+                "abilityTemplate": {
+                  "name": "Reformation",
+                  "homebrew": true,
+                  "variant": "The Creditor"
+                }
               }
             }
           }
@@ -640,6 +908,6 @@
     }
   ],
   "image": "modules/symbaroum-encounter-console/assets/bridge.webp",
-  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.",
+  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.\nActor scaling — Edrena Vass: Veteran — use listed build. Experienced — reduce Steadfast to Novice. The Creditor: Veteran — use listed build. Experienced — reduce Spirit Form to Novice and omit Ensnare. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "code": "EE-001-BRIDGE"
 }

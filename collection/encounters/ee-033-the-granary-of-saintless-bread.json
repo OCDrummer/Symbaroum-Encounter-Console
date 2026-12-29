@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A temple official locks an emergency ration granary pending a disputed blessing.",
   "background": "A temple official locks an emergency ration granary pending a disputed blessing. Porerio fears losing temple aid if he distributes without authorization. GM-only truth: The approving official died; the paperwork is incomplete and the ritual never required.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Queue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Queue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Porerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Leader. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/033-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The waiting crowd falls silent.",
-      "guidance": "Have witnesses attest emergency release or organize a separate ration purchase. If Queue reaches 3, resolve the pressure event once: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Have witnesses attest emergency release or organize a separate ration purchase. If Queue reaches 3, resolve the pressure event once: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Porerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Leader.",
       "elements": [
         {
           "name": "Negotiation",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Porerio",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Rallies the frightened and works through the helpers; protects the food and the sick rather than chasing attackers.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Priest",
+      "description": "Priest · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Priest Expertise"
+        "Theurgy (EC)",
+        "Leader (EC)",
+        "Medicus (EC)"
       ],
       "image": "assets/033-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "priest",
+            "race": "Human (Ambrian)",
+            "occupation": "Priest",
             "resistance": "Challenging",
             "background": "A temple official locks an emergency ration granary pending a disputed blessing. The approving official died; the paperwork is incomplete and the ritual never required.",
             "personalGoal": "Porerio fears losing temple aid if he distributes without authorization.",
             "manner": "Non-hostile",
-            "tactics": "Porerio fears losing temple aid if he distributes without authorization. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Rallies the frightened and works through the helpers; protects the food and the sick rather than chasing attackers.",
+            "age": "62",
+            "appearance": "A gray-haired man in worn red temple robes.",
+            "shadow": "Natural, earthy tones",
+            "height": "167 cm",
+            "weight": "74 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,155 @@
             }
           },
           {
-            "name": "Priest Expertise",
-            "type": "ability",
-            "img": "assets/033-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Porerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Porerio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 3,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 6,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Theurgy (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "theurgy",
+              "description": "Published Symbaroum 1e rule: Theurgy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Theurgy — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Theurgy — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Theurgy — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Theurgy",
+                  "reference": "theurgy",
+                  "homebrew": false
+                },
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Medicus (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "medicus",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Medicus — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Medicus — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Medicus — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Medicus",
+                  "reference": "medicus",
+                  "homebrew": false
+                },
+                "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

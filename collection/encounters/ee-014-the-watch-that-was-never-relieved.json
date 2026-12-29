@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order.",
   "background": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. GM-only truth: The watch was disbanded months ago, but the notice never reached this isolated tower.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fatigue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fatigue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Eraldo: Veteran — use listed build. Experienced — reduce Polearm Mastery to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/014-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The whistle trembles in his fingers.",
-      "guidance": "Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. If Fatigue reaches 3, resolve the pressure event once: He collapses; the road is unguarded for a night and the party must choose whether to stay. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. If Fatigue reaches 3, resolve the pressure event once: He collapses; the road is unguarded for a night and the party must choose whether to stay. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Eraldo: Veteran — use listed build. Experienced — reduce Polearm Mastery to Novice.",
       "elements": [
         {
           "name": "Negotiation",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Eraldo",
-      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Holds a narrow approach with his spear and signals allies; will surrender rather than abandon the post without a witness.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Watchman",
+      "description": "Watchman · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Watchman Expertise"
+        "Polearm Mastery (EC)",
+        "Man-at-Arms (EC)",
+        "Steadfast (EC)"
       ],
       "image": "assets/014-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "watchman",
+            "race": "Human (Ambrian)",
+            "occupation": "Watchman",
             "resistance": "Ordinary",
             "background": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. The watch was disbanded months ago, but the notice never reached this isolated tower.",
             "personalGoal": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness.",
             "manner": "Non-hostile",
-            "tactics": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Holds a narrow approach with his spear and signals allies; will surrender rather than abandon the post without a witness.",
+            "age": "42",
+            "appearance": "Unshaven, weary, with a worn cloak over his watch equipment.",
+            "shadow": "Natural, earthy tones",
+            "height": "161 cm",
+            "weight": "63 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,155 @@
             }
           },
           {
-            "name": "Watchman Expertise",
-            "type": "ability",
-            "img": "assets/014-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Eraldo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Eraldo reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 1,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 4,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 11,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Polearm Mastery (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "polearmmastery",
+              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Polearm Mastery — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Polearm Mastery — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Polearm Mastery — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Polearm Mastery",
+                  "reference": "polearmmastery",
+                  "homebrew": false
+                },
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Man-at-Arms (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "manatarms",
+              "description": "Published Symbaroum 1e rule: Man-at-Arms. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Man-at-Arms — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Man-at-Arms — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Man-at-Arms — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Man-at-Arms",
+                  "reference": "manatarms",
+                  "homebrew": false
+                },
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

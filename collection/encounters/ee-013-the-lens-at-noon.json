@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records.",
   "background": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. Ilaria wants the records saved, not the optical device destroyed. GM-only truth: The lens was intentionally used to dry records; its lock failed during repair.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Heat at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Heat at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Ilaria: Veteran — use listed build. Experienced — reduce Loremaster to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/013-covers.webp",
   "elements": [
     {
@@ -69,7 +69,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The cabinet begins to smoke.",
-      "guidance": "Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. If Heat reaches 3, resolve the pressure event once: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. If Heat reaches 3, resolve the pressure event once: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Ilaria: Veteran — use listed build. Experienced — reduce Loremaster to Novice.",
       "elements": [
         {
           "name": "Puzzles",
@@ -166,16 +166,18 @@
     {
       "id": "featured",
       "name": "Ilaria",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Tries to move the records to safety before fighting. If trapped, uses cover and seeks a parley rather than pressing an attack.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Astronomer",
+      "description": "Astronomer · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Astronomer Expertise"
+        "Loremaster (EC)",
+        "Steadfast (EC)",
+        "Archivist (EC)"
       ],
       "image": "assets/013-portraits.webp",
       "data": {
@@ -249,13 +251,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "astronomer",
+            "race": "Human (Ambrian)",
+            "occupation": "Astronomer",
             "resistance": "Challenging",
             "background": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. The lens was intentionally used to dry records; its lock failed during repair.",
             "personalGoal": "Ilaria wants the records saved, not the optical device destroyed.",
             "manner": "Non-hostile",
-            "tactics": "Ilaria wants the records saved, not the optical device destroyed. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Tries to move the records to safety before fighting. If trapped, uses cover and seeks a parley rather than pressing an attack.",
+            "age": "29",
+            "appearance": "Dark curls, a star-embroidered collar and a brass measuring instrument.",
+            "shadow": "Natural, earthy tones",
+            "height": "157 cm",
+            "weight": "69 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -325,31 +337,124 @@
             }
           },
           {
-            "name": "Astronomer Expertise",
-            "type": "ability",
-            "img": "assets/013-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Ilaria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Ilaria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 3,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 6,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Loremaster (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "loremaster",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Loremaster — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Loremaster — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Loremaster — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Loremaster",
+                  "reference": "loremaster",
+                  "homebrew": false
+                },
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Archivist (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "archivist",
+              "description": "Published Symbaroum 1e rule: Archivist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Archivist",
+                  "reference": "archivist",
+                  "homebrew": false
+                },
+                "code": "EE-013-THE-LENS-AT-NOON-ACTORS-FEATURED-ITEM-09"
               }
             }
           }

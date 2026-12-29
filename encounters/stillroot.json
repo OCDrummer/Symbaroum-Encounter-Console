@@ -208,17 +208,18 @@
     {
       "id": "hadrik-actor",
       "name": "Hadrik Venn",
-      "text": "Acc 11 Cun 13 Dis 10 Per 7 Quick 9 Res 10 Str 5 Vig 15; Toughness 10 (current 2), Pain Threshold 3, Armor 2, knife 3; Bushcraft and Loremaster novice.",
+      "text": "Warns the party about the organism, calls directions from cover and cannot sustain melee while badly injured.",
       "phases": [
         "investigate",
         "resolve"
       ],
       "image": "modules/symbaroum-encounter-console/assets/hadrik-actor.webp",
       "disposition": "Injured",
-      "description": "Injured; Bushcraft, Loremaster",
+      "description": "Injured treasure hunter · Injured",
       "abilities": [
-        "Bushcraft",
-        "Loremaster"
+        "Bushcraft (EC)",
+        "Loremaster (EC)",
+        "Beast Lore (EC)"
       ],
       "aliases": [],
       "data": {
@@ -289,15 +290,26 @@
             }
           },
           "bio": {
-            "background": "Acc 11 Cun 13 Dis 10 Per 7 Quick 9 Res 10 Str 5 Vig 15; Toughness 10 (current 2), Pain Threshold 3, Armor 2, knife 3; Bushcraft and Loremaster novice.",
-            "tactics": "Acc 11 Cun 13 Dis 10 Per 7 Quick 9 Res 10 Str 5 Vig 15; Toughness 10 (current 2), Pain Threshold 3, Armor 2, knife 3; Bushcraft and Loremaster novice.",
+            "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
+            "tactics": "Warns the party about the organism, calls directions from cover and cannot sustain melee while badly injured.",
             "manner": "Injured",
             "resistance": "Strong",
-            "occupation": "Hadrik Venn",
-            "personalGoal": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass."
+            "occupation": "Injured treasure hunter",
+            "personalGoal": "Warns the party about the organism, calls directions from cover and cannot sustain melee while badly injured.",
+            "race": "Human (Ambrian)",
+            "age": "31",
+            "appearance": "Pale, injured, with dirt on his clothes and a strained expression.",
+            "shadow": "Natural, earthy tones",
+            "height": "164 cm",
+            "weight": "55 kg"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -333,44 +345,6 @@
             }
           },
           {
-            "name": "Bushcraft",
-            "type": "ability",
-            "img": "modules/symbaroum-encounter-console/assets/hadrik-actor.webp",
-            "system": {
-              "description": "Use the licensed rule or adjudicate manually.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
-              "novice": {
-                "isActive": true,
-                "description": "Use the licensed rule or adjudicate manually.",
-                "action": "-"
-              }
-            },
-            "flags": {
-              "symbaroum-encounter-console": {
-                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-03"
-              }
-            }
-          },
-          {
-            "name": "Loremaster",
-            "type": "ability",
-            "img": "modules/symbaroum-encounter-console/assets/hadrik-actor.webp",
-            "system": {
-              "description": "Use the licensed rule or adjudicate manually.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
-              "novice": {
-                "isActive": true,
-                "description": "Use the licensed rule or adjudicate manually.",
-                "action": "-"
-              }
-            },
-            "flags": {
-              "symbaroum-encounter-console": {
-                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-04"
-              }
-            }
-          },
-          {
             "name": "Field Notes",
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
@@ -382,7 +356,7 @@
             },
             "flags": {
               "symbaroum-encounter-console": {
-                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-05"
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-03"
               }
             }
           },
@@ -398,7 +372,146 @@
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 1,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 1,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
                 "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 4,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Loremaster (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "loremaster",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Loremaster — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Loremaster — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Loremaster — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Loremaster",
+                  "reference": "loremaster",
+                  "homebrew": false
+                },
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Beast Lore (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "beastlore",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Beast Lore — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Beast Lore — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Beast Lore — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Beast Lore",
+                  "reference": "beastlore",
+                  "homebrew": false
+                },
+                "code": "EE-002-STILLROOT-ACTORS-HADRIK-ACTOR-ITEM-10"
               }
             }
           }
@@ -409,19 +522,19 @@
     {
       "id": "palehart",
       "name": "Palehart",
-      "text": "Acc 15 Cun 5 Dis 7 Per 9 Quick 13 Res 10 Str 15 Vig 11; Toughness 25 (homebrew), Pain 8, Armor 4, Defense -3, antlers 7, PC Defense -5. Charge 9 damage. Once/scene Strong or 1D4 temporary Corruption within 3m.",
+      "text": "Charges isolated targets, backs toward roots to recover and drives intruders away from the vessel. Stops pursuing when they leave the grove.",
       "phases": [
         "escalate",
         "fight"
       ],
       "image": "modules/symbaroum-encounter-console/assets/palehart.webp",
       "disposition": "Hostile",
-      "description": "Hostile; Charge, Rootbound Regeneration, Corrupting Presence, Homebrew Toughness",
+      "description": "Corrupted stag · Hostile",
       "abilities": [
-        "Charge",
-        "Rootbound Regeneration",
-        "Corrupting Presence",
-        "Homebrew Toughness"
+        "Natural Weapon (EC)",
+        "Robust (EC)",
+        "Regeneration (EC)",
+        "Corrupting Attack (EC)"
       ],
       "aliases": [],
       "data": {
@@ -492,15 +605,26 @@
             }
           },
           "bio": {
-            "background": "Acc 15 Cun 5 Dis 7 Per 9 Quick 13 Res 10 Str 15 Vig 11; Toughness 25 (homebrew), Pain 8, Armor 4, Defense -3, antlers 7, PC Defense -5. Charge 9 damage. Once/scene Strong or 1D4 temporary Corruption within 3m.",
-            "tactics": "Acc 15 Cun 5 Dis 7 Per 9 Quick 13 Res 10 Str 15 Vig 11; Toughness 25 (homebrew), Pain 8, Armor 4, Defense -3, antlers 7, PC Defense -5. Charge 9 damage. Once/scene Strong or 1D4 temporary Corruption within 3m.",
+            "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
+            "tactics": "Charges isolated targets, backs toward roots to recover and drives intruders away from the vessel. Stops pursuing when they leave the grove.",
             "manner": "Hostile",
             "resistance": "Strong",
-            "occupation": "Palehart",
-            "personalGoal": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass."
+            "occupation": "Corrupted stag",
+            "personalGoal": "Charges isolated targets, backs toward roots to recover and drives intruders away from the vessel.",
+            "race": "Abomination",
+            "age": "Unknown",
+            "appearance": "A large antlered beast with corruption-distorted flesh.",
+            "shadow": "Dark, fractured hues",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -536,76 +660,137 @@
             }
           },
           {
-            "name": "Charge",
+            "name": "Natural Weapon (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/palehart.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Charge inflicts 9 damage.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "reference": "naturalweapon",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Charge inflicts 9 damage.",
-                "action": "A"
+                "description": "Natural Weapon — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Natural Weapon — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Natural Weapon — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Natural Weapon",
+                  "reference": "naturalweapon",
+                  "homebrew": false
+                },
                 "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-03"
               }
             }
           },
           {
-            "name": "Rootbound Regeneration",
+            "name": "Robust (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/palehart.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Regenerates one Toughness per intact node; fire suppresses regeneration until the end of the next turn.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "reference": "robust",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Regenerates one Toughness per intact node; fire suppresses regeneration until the end of the next turn.",
-                "action": "P"
+                "description": "Robust — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Robust — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Robust — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Robust",
+                  "reference": "robust",
+                  "homebrew": false
+                },
                 "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-04"
               }
             }
           },
           {
-            "name": "Corrupting Presence",
+            "name": "Regeneration (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/palehart.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Once per scene: Strong test or 1D4 temporary Corruption within 3 m.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "reference": "regeneration",
+              "description": "Published Symbaroum 1e rule: Regeneration. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Once per scene: Strong test or 1D4 temporary Corruption within 3 m.",
-                "action": "S"
+                "description": "Regeneration — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Regeneration — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Regeneration — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Regeneration",
+                  "reference": "regeneration",
+                  "homebrew": false
+                },
                 "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-05"
               }
             }
           },
           {
-            "name": "Homebrew Toughness",
+            "name": "Corrupting Attack (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/palehart.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Maximum Toughness 25.",
-              "bonus": {
-                "toughness": {
-                  "max": 10
-                }
+              "reference": "corruptingattack",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Corrupting Attack — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Corrupting Attack — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Corrupting Attack — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Corrupting Attack",
+                  "reference": "corruptingattack",
+                  "homebrew": false
+                },
                 "code": "EE-002-STILLROOT-ACTORS-PALEHART-ITEM-06"
               }
             }
@@ -617,15 +802,17 @@
     {
       "id": "husk",
       "name": "Rootbound Husk",
-      "text": "Acc 11 Cun 5 Dis 9 Per 7 Quick 10 Res 13 Str 15 Vig 10; Toughness 15 Pain 8, Armor 2, Defense 0 claws 5; PC Defense -1; damage triggers Strong -3 or infection.",
+      "text": "Closes on anyone near the vessel; claws exposed targets and blocks the path while the larger beast attacks. Does not pursue beyond the grove.",
       "phases": [
         "fight"
       ],
       "image": "modules/symbaroum-encounter-console/assets/husk.webp",
       "disposition": "Hostile",
-      "description": "Hostile; Infectious Claws",
+      "description": "Root-bound corpse · Hostile",
       "abilities": [
-        "Infectious Claws"
+        "Undead (EC)",
+        "Infectious (EC)",
+        "Natural Weapon (EC)"
       ],
       "aliases": [],
       "data": {
@@ -696,15 +883,26 @@
             }
           },
           "bio": {
-            "background": "Acc 11 Cun 5 Dis 9 Per 7 Quick 10 Res 13 Str 15 Vig 10; Toughness 15 Pain 8, Armor 2, Defense 0 claws 5; PC Defense -1; damage triggers Strong -3 or infection.",
-            "tactics": "Acc 11 Cun 5 Dis 9 Per 7 Quick 10 Res 13 Str 15 Vig 10; Toughness 15 Pain 8, Armor 2, Defense 0 claws 5; PC Defense -1; damage triggers Strong -3 or infection.",
+            "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
+            "tactics": "Closes on anyone near the vessel; claws exposed targets and blocks the path while the larger beast attacks. Does not pursue beyond the grove.",
             "manner": "Hostile",
             "resistance": "Strong",
-            "occupation": "Rootbound Husk",
-            "personalGoal": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass."
+            "occupation": "Root-bound corpse",
+            "personalGoal": "Closes on anyone near the vessel; claws exposed targets and blocks the path while the larger beast attacks.",
+            "race": "Undead",
+            "age": "Unknown",
+            "appearance": "A dead treasure hunter animated by roots, with torn clothing and infected claws.",
+            "shadow": "Dark, fractured hues",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
           },
           "defense": {
             "attribute": "quick"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -740,21 +938,104 @@
             }
           },
           {
-            "name": "Infectious Claws",
+            "name": "Undead (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/husk.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "On damage, Strong -3 or infection; track infection manually.",
-              "reference": "Homebrew encounter / licensed rule reference where named",
+              "reference": "undead",
+              "description": "Published Symbaroum 1e rule: Undead. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "On damage, Strong -3 or infection; track infection manually.",
-                "action": "P"
+                "description": "Undead — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Undead — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Undead — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Undead",
+                  "reference": "undead",
+                  "homebrew": false
+                },
                 "code": "EE-002-STILLROOT-ACTORS-HUSK-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Infectious (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "infectious",
+              "description": "Published Symbaroum 1e rule: Infectious. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Infectious — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Infectious — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Infectious — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Infectious",
+                  "reference": "infectious",
+                  "homebrew": false
+                },
+                "code": "EE-002-STILLROOT-ACTORS-HUSK-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Natural Weapon (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "naturalweapon",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Natural Weapon — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Natural Weapon — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Natural Weapon — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Natural Weapon",
+                  "reference": "naturalweapon",
+                  "homebrew": false
+                },
+                "code": "EE-002-STILLROOT-ACTORS-HUSK-ITEM-05"
               }
             }
           }
@@ -914,7 +1195,7 @@
       "potential": false
     }
   ],
-  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.",
+  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.\nActor scaling — Hadrik Venn: Veteran — use listed build. Experienced — reduce Loremaster to Novice. Palehart: Veteran — use listed build. Experienced — reduce Natural Weapon to Novice and omit Robust. Rootbound Husk: Veteran — use listed build. Experienced — reduce Undead to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "code": "EE-002-STILLROOT",
   "image": "modules/symbaroum-encounter-console/assets/stillroot-cover.webp"
 }

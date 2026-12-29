@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A snowbound shelter has fuel for one night but a second group arrives without supplies.",
   "background": "A snowbound shelter has fuel for one night but a second group arrives without supplies. Tiralia will share but fears wet fuel and smoke. GM-only truth: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fuel Loss at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fuel Loss at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Tiralia: Veteran — use listed build. Experienced — reduce Marksman to Novice and omit Rapid Fire. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/041-covers.webp",
   "elements": [
     {
@@ -60,7 +60,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The last flame sinks low.",
-      "guidance": "Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. If Fuel Loss reaches 3, resolve the pressure event once: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. If Fuel Loss reaches 3, resolve the pressure event once: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Tiralia: Veteran — use listed build. Experienced — reduce Marksman to Novice and omit Rapid Fire.",
       "elements": [
         {
           "name": "Survival",
@@ -157,16 +157,19 @@
     {
       "id": "featured",
       "name": "Tiralia",
-      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Fights from cover, shifts position between attacks and leads others away from exposed ground. Preserves the party’s shelter over a kill.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Hunter",
+      "description": "Hunter · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Hunter Expertise"
+        "Bushcraft (EC)",
+        "Marksman (EC)",
+        "Rapid Fire (EC)",
+        "Beast Lore (EC)"
       ],
       "image": "assets/041-portraits.webp",
       "data": {
@@ -240,13 +243,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "hunter",
+            "race": "Human (Ambrian)",
+            "occupation": "Hunter",
             "resistance": "Strong",
             "background": "A snowbound shelter has fuel for one night but a second group arrives without supplies. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
             "personalGoal": "Tiralia will share but fears wet fuel and smoke.",
             "manner": "Non-hostile",
-            "tactics": "Tiralia will share but fears wet fuel and smoke. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Spear 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Fights from cover, shifts position between attacks and leads others away from exposed ground. Preserves the party’s shelter over a kill.",
+            "age": "34",
+            "appearance": "A fur-cloaked huntress with arrows on her shoulder.",
+            "shadow": "Natural, earthy tones",
+            "height": "162 cm",
+            "weight": "59 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -316,31 +329,206 @@
             }
           },
           {
-            "name": "Hunter Expertise",
-            "type": "ability",
-            "img": "assets/041-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Tiralia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Tiralia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 1,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 6,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Hunting Bow",
+            "type": "weapon",
+            "img": "icons/svg/sword.svg",
+            "system": {
+              "baseDamage": "1d8",
+              "attribute": "accurate",
+              "state": "other",
+              "description": "A spare ranged weapon for hunting and defending the shelter."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Arrows",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "number": 12,
+              "state": "other",
+              "description": "Ordinary hunting arrows."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-10"
+              }
+            }
+          },
+          {
+            "name": "Marksman (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "marksman",
+              "description": "Published Symbaroum 1e rule: Marksman. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Marksman — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Marksman — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Marksman — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Marksman",
+                  "reference": "marksman",
+                  "homebrew": false
+                },
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-11"
+              }
+            }
+          },
+          {
+            "name": "Rapid Fire (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "rapidfire",
+              "description": "Published Symbaroum 1e rule: Rapid Fire. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Rapid Fire — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Rapid Fire — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Rapid Fire — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Rapid Fire",
+                  "reference": "rapidfire",
+                  "homebrew": false
+                },
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-12"
+              }
+            }
+          },
+          {
+            "name": "Beast Lore (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "beastlore",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Beast Lore — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Beast Lore — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Beast Lore — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Beast Lore",
+                  "reference": "beastlore",
+                  "homebrew": false
+                },
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED-ITEM-13"
               }
             }
           }

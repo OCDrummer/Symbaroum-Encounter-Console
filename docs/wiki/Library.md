@@ -15,13 +15,13 @@ The Library holds the encounter definitions you can select, preview, play and re
 | Control | What It Does |
 |---|---|
 | Available | Encounters ready to start |
-| Active | The single run currently being played |
+| Active encounter banner | Opens the current run; shown only while active |
 | Suspended | Unfinished runs that can be resumed |
 | Completed | Previous completed encounters |
 | Search | Searches title, classification and synopsis |
 | Filter Menus | Region, habitat and challenge |
 | Abandoned | Shown when at least one abandoned encounter exists |
-| Import Packages | Select one or many individual encounter ZIPs; confirm and import with live progress, skipping existing IDs |
+| Import → Import Packages | Select one or many individual encounter ZIPs; confirm and import with live progress, skipping existing IDs |
 | Use Current Context | Sets region and habitat from the console's expedition context |
 | Roll Encounter | Randomly selects an eligible available encounter; it does not start it |
 | Import Encounter | Opens the Encounter Editor for importing a new definition |
@@ -64,3 +64,9 @@ Choose the region and habitat, then click Roll Encounter. The selected encounter
 ## Worked example — roll and activate an encounter
 
 Choose your region, habitat and challenge filters, then click **Roll Encounter**. The selected available encounter expands and scrolls into view. Read its short synopsis and open its journal for the full encounter. Use **Activate** directly from the list, even if its details are collapsed. During an active encounter, underlined NPC or reward names are clickable and can be dragged when their corresponding world documents are installed.
+
+The console opens at 620 px by default. Its tab order follows the session workflow: Active Encounter, Library, History, Encounter Editor, GM Tools. Only Library shows available, suspended and completed counts. Click **Activate** or **Resume** from a collapsed row; the active tab opens automatically.
+
+When no encounter is active, the Active Encounter tab provides a direct path back to the library.
+
+![Inactive encounter tab](images/v113-inactive.png)

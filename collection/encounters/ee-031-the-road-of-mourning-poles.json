@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "Two groups dispute where a fallen traveler belongs.",
   "background": "Two groups dispute where a fallen traveler belongs. Thara seeks a burial site that honors both groups. GM-only truth: The traveler used two names by custom and affection; neither group owns the remains.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Disagreement at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Disagreement at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Thara: Veteran — use listed build. Experienced — reduce Steadfast to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/031-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "Voices rise beneath the mourning poles.",
-      "guidance": "Arrange a joint memorial or transport the remains with a neutral escort. If Disagreement reaches 3, resolve the pressure event once: Neither group opens the sheltered route until mediation; wait or take the exposed pass. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Arrange a joint memorial or transport the remains with a neutral escort. If Disagreement reaches 3, resolve the pressure event once: Neither group opens the sheltered route until mediation; wait or take the exposed pass. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Thara: Veteran — use listed build. Experienced — reduce Steadfast to Novice.",
       "elements": [
         {
           "name": "Negotiation",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Thara",
-      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Speaks for both groups under pressure; holds her staff defensively, withdraws with the vulnerable if talks collapse.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Mourner",
+      "description": "Mourner · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Mourner Expertise"
+        "Steadfast (EC)",
+        "Loremaster (EC)",
+        "Staff Fighting (EC)"
       ],
       "image": "assets/031-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "mourner",
+            "race": "Human (Ambrian)",
+            "occupation": "Mourner",
             "resistance": "Ordinary",
             "background": "Two groups dispute where a fallen traveler belongs. The traveler used two names by custom and affection; neither group owns the remains.",
             "personalGoal": "Thara seeks a burial site that honors both groups.",
             "manner": "Non-hostile",
-            "tactics": "Thara seeks a burial site that honors both groups. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Speaks for both groups under pressure; holds her staff defensively, withdraws with the vulnerable if talks collapse.",
+            "age": "57",
+            "appearance": "A black hood held by a modest memorial brooch.",
+            "shadow": "Natural, earthy tones",
+            "height": "164 cm",
+            "weight": "55 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,138 @@
             }
           },
           {
-            "name": "Mourner Expertise",
-            "type": "ability",
-            "img": "assets/031-portraits.webp",
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Thara reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Thara reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 2,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Loremaster (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "loremaster",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Loremaster — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Loremaster — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Loremaster — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Loremaster",
+                  "reference": "loremaster",
+                  "homebrew": false
+                },
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED-ITEM-09"
               }
             }
           }

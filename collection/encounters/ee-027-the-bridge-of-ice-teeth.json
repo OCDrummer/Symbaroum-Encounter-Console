@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises.",
   "background": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. Kaldra wants everyone safe including her pack animal; she is prepared to retreat. GM-only truth: The bridge never was permanent; retreat may be best.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Thaw at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Thaw at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Kaldra: Veteran — use listed build. Experienced — reduce Axe Artist to Novice and omit Acrobatics. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/027-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The sun edges above the ridge.",
-      "guidance": "Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. If Thaw reaches 3, resolve the pressure event once: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. If Thaw reaches 3, resolve the pressure event once: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Kaldra: Veteran — use listed build. Experienced — reduce Axe Artist to Novice and omit Acrobatics.",
       "elements": [
         {
           "name": "Hazards",
@@ -162,16 +162,19 @@
     {
       "id": "featured",
       "name": "Kaldra",
-      "text": "Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Commands a rope team, watches for unstable snow and uses her axe to hold back attackers until the others reach safe footing.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Mountain Guide",
+      "description": "Mountain guide · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Mountain Guide Expertise"
+        "Bushcraft (EC)",
+        "Axe Artist (EC)",
+        "Acrobatics (EC)",
+        "Leader (EC)"
       ],
       "image": "assets/027-portraits.webp",
       "data": {
@@ -245,13 +248,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "mountain guide",
+            "race": "Human (Ambrian)",
+            "occupation": "Mountain guide",
             "resistance": "Strong",
             "background": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. The bridge never was permanent; retreat may be best.",
             "personalGoal": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat.",
             "manner": "Non-hostile",
-            "tactics": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat. Normal player-facing Defense tests against attacks. Acc 9, Cun 14, Dis 10, Per 12, Quick 10, Res 13, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Commands a rope team, watches for unstable snow and uses her axe to hold back attackers until the others reach safe footing.",
+            "age": "35",
+            "appearance": "Windburned cheeks, braided hair and a thick fur collar.",
+            "shadow": "Natural, earthy tones",
+            "height": "163 cm",
+            "weight": "66 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +334,175 @@
             }
           },
           {
-            "name": "Mountain Guide Expertise",
-            "type": "ability",
-            "img": "assets/027-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Kaldra reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Kaldra reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 7,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Axe Artist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "axeartist",
+              "description": "Published Symbaroum 1e rule: Axe Artist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Axe Artist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Axe Artist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Axe Artist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Axe Artist",
+                  "reference": "axeartist",
+                  "homebrew": false
+                },
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Acrobatics (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "acrobatics",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Acrobatics — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Acrobatics — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Acrobatics — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Acrobatics",
+                  "reference": "acrobatics",
+                  "homebrew": false
+                },
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-10"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-ACTORS-FEATURED-ITEM-11"
               }
             }
           }

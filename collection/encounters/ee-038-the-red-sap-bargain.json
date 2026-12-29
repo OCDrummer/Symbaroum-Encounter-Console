@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies.",
   "background": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. GM-only truth: The warmth is a lure, not a bargain. Escape is safest.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Drain at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Drain at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Gorebark: Veteran — use listed build. Experienced — reduce Root Wall to Novice and omit Robust. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/038-covers.webp",
   "elements": [
     {
@@ -61,7 +61,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The red drops fall faster.",
-      "guidance": "Leave the crown and roots, or cut feeding root while a companion distracts it. If Drain reaches 3, resolve the pressure event once: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Leave the crown and roots, or cut feeding root while a companion distracts it. If Drain reaches 3, resolve the pressure event once: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Gorebark: Veteran — use listed build. Experienced — reduce Root Wall to Novice and omit Robust.",
       "elements": [
         {
           "name": "Corruption",
@@ -159,17 +159,19 @@
     {
       "id": "featured",
       "name": "Gorebark",
-      "text": "Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Root Lash 6 damage; Armor 4; PC Defense -4 against attack. Original homebrew.",
+      "text": "Waits for travelers to settle near the trunk, then lashes out at anyone cutting its feeding roots. Cannot pursue beyond its rooted reach.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Corrupted Tree Creature",
+      "description": "Corrupted rooted flora · Conditional Hostility",
       "disposition": "Conditional Hostility",
       "abilities": [
-        "Territorial Response",
-        "Corrupting Exposure"
+        "Root Wall (EC)",
+        "Robust (EC)",
+        "Corrupting Attack (EC)",
+        "Regeneration (EC)"
       ],
       "image": "assets/038-portraits.webp",
       "data": {
@@ -243,13 +245,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Original homebrew creature",
-            "occupation": "corrupted tree creature",
+            "race": "Abomination",
+            "occupation": "Corrupted rooted flora",
             "resistance": "Mighty",
             "background": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. The warmth is a lure, not a bargain. Escape is safest.",
             "personalGoal": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk.",
             "manner": "Conditional Hostility",
-            "tactics": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Normal player-facing Defense tests against attacks. Acc 14, Cun 7, Dis 9, Per 5, Quick 13, Res 12, Str 14, Vig 11; Toughness 14; Pain Threshold 7; Defense modifier -3; Root Lash 6 damage; Armor 4; PC Defense -4 against attack. Original homebrew."
+            "tactics": "Waits for travelers to settle near the trunk, then lashes out at anyone cutting its feeding roots. Cannot pursue beyond its rooted reach.",
+            "age": "Unknown",
+            "appearance": "A cracked trunk with red sap dripping from a gaping fissure.",
+            "shadow": "Dark, fractured hues",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -287,60 +299,138 @@
             }
           },
           {
-            "name": "Territorial Response",
+            "name": "Root Wall (EC)",
             "type": "trait",
-            "img": "assets/038-portraits.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, passive. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "rootwall",
+              "description": "Published Symbaroum 1e rule: Root Wall. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, passive. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "P"
+                "description": "Root Wall — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Root Wall — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Root Wall — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Root Wall",
+                  "reference": "rootwall",
+                  "homebrew": false
+                },
                 "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-03"
               }
             }
           },
           {
-            "name": "Corrupting Exposure",
-            "type": "mysticalPower",
-            "img": "assets/038-portraits.webp",
+            "name": "Robust (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "robust",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, Active, one exposed target within 5 m, once per scene. Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Apply only the stated effect if it is relevant to that target; otherwise no effect. This is the same consequence as the pressure event, not an additional instance.",
-                "action": "A"
+                "description": "Robust — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Robust — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Robust — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Robust",
+                  "reference": "robust",
+                  "homebrew": false
+                },
                 "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Corrupting Attack (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "corruptingattack",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Corrupting Attack — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Corrupting Attack — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Corrupting Attack — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Corrupting Attack",
+                  "reference": "corruptingattack",
+                  "homebrew": false
+                },
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Regeneration (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "regeneration",
+              "description": "Published Symbaroum 1e rule: Regeneration. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Regeneration — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Regeneration — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Regeneration — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Regeneration",
+                  "reference": "regeneration",
+                  "homebrew": false
+                },
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED-ITEM-06"
               }
             }
           }

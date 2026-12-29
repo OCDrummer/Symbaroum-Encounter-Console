@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber.",
   "background": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber. Gordrek wants access without flooding the escape tunnel. GM-only truth: The mechanism drains water; the marks indicate flow direction.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Pressure at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Pressure at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Gordrek: Veteran — use listed build. Experienced — reduce Hammer Rhythm to Novice and omit Blacksmith. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/030-covers.webp",
   "elements": [
     {
@@ -69,7 +69,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The lower valve rattles.",
-      "guidance": "Open overflow, release pressure, then lower gate; if stuck, choose an upper route. If Pressure reaches 3, resolve the pressure event once: Quick -1 or 1d4 damage, then close all valves and reset. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Open overflow, release pressure, then lower gate; if stuck, choose an upper route. If Pressure reaches 3, resolve the pressure event once: Quick -1 or 1d4 damage, then close all valves and reset. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Gordrek: Veteran — use listed build. Experienced — reduce Hammer Rhythm to Novice and omit Blacksmith.",
       "elements": [
         {
           "name": "Puzzles",
@@ -166,16 +166,19 @@
     {
       "id": "featured",
       "name": "Gordrek",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Hammer 3 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Directs others to the valves, shields the escape route and delivers measured hammer blows if attacked.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Dwarf Engineer",
+      "description": "Engineer · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Dwarf Engineer Expertise"
+        "Earth Bound (EC)",
+        "Hammer Rhythm (EC)",
+        "Blacksmith (EC)",
+        "Steadfast (EC)"
       ],
       "image": "assets/030-portraits.webp",
       "data": {
@@ -250,12 +253,22 @@
           },
           "bio": {
             "race": "Dwarf",
-            "occupation": "dwarf engineer",
+            "occupation": "Engineer",
             "resistance": "Challenging",
             "background": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber. The mechanism drains water; the marks indicate flow direction.",
             "personalGoal": "Gordrek wants access without flooding the escape tunnel.",
             "manner": "Non-hostile",
-            "tactics": "Gordrek wants access without flooding the escape tunnel. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Hammer 3 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Directs others to the valves, shields the escape route and delivers measured hammer blows if attacked.",
+            "age": "61",
+            "appearance": "A braided beard, sturdy coat and goggles pushed up on his brow.",
+            "shadow": "Not applicable — Earth Bound",
+            "height": "129 cm",
+            "weight": "70 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -325,31 +338,189 @@
             }
           },
           {
-            "name": "Dwarf Engineer Expertise",
-            "type": "ability",
-            "img": "assets/030-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Gordrek reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Gordrek reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 3,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 8,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 1,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Earth Bound (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "earthbound",
+              "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Earth Bound — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Earth Bound — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Earth Bound — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Earth Bound",
+                  "reference": "earthbound",
+                  "homebrew": false
+                },
+                "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Hammer Rhythm (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "hammerrhythm",
+              "description": "Published Symbaroum 1e rule: Hammer Rhythm. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Hammer Rhythm — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Hammer Rhythm — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Hammer Rhythm — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Hammer Rhythm",
+                  "reference": "hammerrhythm",
+                  "homebrew": false
+                },
+                "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Blacksmith (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "blacksmith",
+              "description": "Published Symbaroum 1e rule: Blacksmith. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Blacksmith — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Blacksmith — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Blacksmith — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Blacksmith",
+                  "reference": "blacksmith",
+                  "homebrew": false
+                },
+                "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-10"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-ACTORS-FEATURED-ITEM-11"
               }
             }
           }

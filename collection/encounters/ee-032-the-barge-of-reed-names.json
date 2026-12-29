@@ -170,16 +170,18 @@
     {
       "id": "featured",
       "name": "Edrano",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Sickle 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Moves along familiar reed channels, uses the sickle to discourage pursuit, and protects the hidden mooring.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Reed Cutter",
+      "description": "Reed cutter · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Reed Cutter Expertise"
+        "Bushcraft (EC)",
+        "Acrobatics (EC)",
+        "Feint (EC)"
       ],
       "image": "assets/032-portraits.webp",
       "data": {
@@ -253,13 +255,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "reed cutter",
+            "race": "Human (Ambrian)",
+            "occupation": "Reed cutter",
             "resistance": "Challenging",
             "background": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter. The barge broke free in flood; the ownership code is practical, not magic.",
             "personalGoal": "Edrano wants the barge back without revealing the shelter to traders.",
             "manner": "Non-hostile",
-            "tactics": "Edrano wants the barge back without revealing the shelter to traders. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Sickle 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Moves along familiar reed channels, uses the sickle to discourage pursuit, and protects the hidden mooring.",
+            "age": "54",
+            "appearance": "A straw hat, gray beard and water-stained working clothes.",
+            "shadow": "Natural, earthy tones",
+            "height": "178 cm",
+            "weight": "65 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -329,31 +341,124 @@
             }
           },
           {
-            "name": "Reed Cutter Expertise",
-            "type": "ability",
-            "img": "assets/032-portraits.webp",
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Edrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Edrano reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 4,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 8,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Acrobatics (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "acrobatics",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Acrobatics — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Acrobatics — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Acrobatics — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Acrobatics",
+                  "reference": "acrobatics",
+                  "homebrew": false
+                },
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Feint (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "feint",
+              "description": "Published Symbaroum 1e rule: Feint. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Feint — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Feint — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Feint — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Feint",
+                  "reference": "feint",
+                  "homebrew": false
+                },
+                "code": "EE-032-THE-BARGE-OF-REED-NAMES-ACTORS-FEATURED-ITEM-09"
               }
             }
           }

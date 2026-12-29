@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it.",
   "background": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it. The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence. GM-only truth: The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Sequence Errors at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Sequence Errors at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Blind Mirror Guardian: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Robust. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/026-covers.webp",
   "elements": [
     {
@@ -66,7 +66,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "A slab grinds against its frame.",
-      "guidance": "Extinguish the final light to open the rear door, or hold the guardian back while retreating. If Sequence Errors reaches 3, resolve the pressure event once: The construct wakes and attacks once, returning to its slab if all visitors step back. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Extinguish the final light to open the rear door, or hold the guardian back while retreating. If Sequence Errors reaches 3, resolve the pressure event once: The construct wakes and attacks once, returning to its slab if all visitors step back. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Blind Mirror Guardian: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Robust.",
       "elements": [
         {
           "name": "Puzzles",
@@ -164,16 +164,18 @@
     {
       "id": "featured",
       "name": "Blind Mirror Guardian",
-      "text": "Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Stone Fist 5 damage; Armor 4; PC Defense -3 against attack. Original homebrew.",
+      "text": "Blocks the dull slab and drives intruders back. Does not chase anyone who completes the reflection sequence and leaves the lock intact.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Stone Construct",
+      "description": "Stone sentinel · Conditional Hostility",
       "disposition": "Conditional Hostility",
       "abilities": [
-        "Territorial Response"
+        "Armored (EC)",
+        "Robust (EC)",
+        "Natural Weapon (EC)"
       ],
       "image": "assets/026-portraits.webp",
       "data": {
@@ -247,13 +249,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Original homebrew creature",
-            "occupation": "stone construct",
+            "race": "Rune Guardian",
+            "occupation": "Stone sentinel",
             "resistance": "Strong",
             "background": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it. The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
             "personalGoal": "The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence.",
             "manner": "Conditional Hostility",
-            "tactics": "The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence. Normal player-facing Defense tests against attacks. Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Stone Fist 5 damage; Armor 4; PC Defense -3 against attack. Original homebrew."
+            "tactics": "Blocks the dull slab and drives intruders back. Does not chase anyone who completes the reflection sequence and leaves the lock intact.",
+            "age": "Unknown",
+            "appearance": "A carved, sightless stone figure marked with ancient runes.",
+            "shadow": "Pale gray",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -291,31 +303,104 @@
             }
           },
           {
-            "name": "Territorial Response",
+            "name": "Armored (EC)",
             "type": "trait",
-            "img": "assets/026-portraits.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, passive. The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "armored",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, passive. The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "P"
+                "description": "Armored — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Armored — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Armored — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Armored",
+                  "reference": "armored",
+                  "homebrew": false
+                },
                 "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Robust (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "robust",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Robust — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Robust — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Robust — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Robust",
+                  "reference": "robust",
+                  "homebrew": false
+                },
+                "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Natural Weapon (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "naturalweapon",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Natural Weapon — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Natural Weapon — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Natural Weapon — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Natural Weapon",
+                  "reference": "naturalweapon",
+                  "homebrew": false
+                },
+                "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-ACTORS-FEATURED-ITEM-05"
               }
             }
           }

@@ -75,3 +75,11 @@ Drag a linked Actor title to the Scene or token layer as appropriate, and a link
 Managed Item folders are grouped beneath **Symbaroum Encounter Console**: Ordinary Encounter Curiosities, Unidentified Encounter Artifacts/Treasures when present, and individual encounter Item folders. The installer and maintenance routines reparent existing managed folders in place, preserving folder IDs, Item UUIDs and permissions. Personal folders and actor inventory are not moved. Back up the world before upgrading; verify the hierarchy in the Items directory after primary GM startup or content repair.
 
 The console’s private state, recovery records and resolved history archives are organized under the module’s Private Records subfolder; existing managed journals are relocated in place with permissions retained.
+
+## Actor abilities and powers
+
+When installing a new encounter, the console checks the world Items first, then installed Item compendia, for a compatible rule name, native type and reference. It clones the first matching Item into the actor with the intended tier; it does not modify the source Item. A generated fallback (for example, **Robust (EC)**) uses the native reference if available, with original reference text and a swap reminder. If no matching automated Item exists, find the GM-only masters under **Items → Symbaroum Encounter Console → Encounter Console Abilities & Traits**. Original homebrew masters go into **Homebrew** and explicitly identify their status. A matching reference is not a guarantee that an external automation works; verify it in your own system and modules.
+
+### Preparing an encounter
+
+Open the actor sheet for weapons, armor, inventory, personal goals and tactics. Check the encounter’s Scaling Guidance for the specific Veteran or Experienced build; reduce the stated power tiers on a copy as needed. The original character is not a published NPC stat block. Encounter-derived pressure effects are not additional uses of a matching ability.

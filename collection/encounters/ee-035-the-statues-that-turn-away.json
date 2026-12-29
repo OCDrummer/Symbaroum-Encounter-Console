@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "Three statues turn when their plinths receive weight; the last turn reveals an exit.",
   "background": "Three statues turn when their plinths receive weight; the last turn reveals an exit. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. GM-only truth: The turning mechanism commemorates a procession, not a verbal riddle.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Misalignment at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Misalignment at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Mosswatch: Veteran — use listed build. Experienced — reduce Robust to Novice and omit Armored. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/035-covers.webp",
   "elements": [
     {
@@ -66,7 +66,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The guardian shakes moss from its head.",
-      "guidance": "Align faces away from exit and pass; if guardian rises, retreat and restore weight. If Misalignment reaches 3, resolve the pressure event once: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Align faces away from exit and pass; if guardian rises, retreat and restore weight. If Misalignment reaches 3, resolve the pressure event once: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Mosswatch: Veteran — use listed build. Experienced — reduce Robust to Novice and omit Armored.",
       "elements": [
         {
           "name": "Puzzles",
@@ -164,16 +164,18 @@
     {
       "id": "featured",
       "name": "Mosswatch",
-      "text": "Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Stone Fist 5 damage; Armor 4; PC Defense -3 against attack. Original homebrew.",
+      "text": "Stands between intruders and the exit mechanism. Holds attacks against those completing the plinth sequence and does not pursue beyond the threshold.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Stone Guardian",
+      "description": "Woodland sentinel · Conditional Hostility",
       "disposition": "Conditional Hostility",
       "abilities": [
-        "Territorial Response"
+        "Robust (EC)",
+        "Armored (EC)",
+        "Natural Weapon (EC)"
       ],
       "image": "assets/035-portraits.webp",
       "data": {
@@ -247,13 +249,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Original homebrew creature",
-            "occupation": "stone guardian",
+            "race": "Rune Guardian",
+            "occupation": "Woodland sentinel",
             "resistance": "Strong",
             "background": "Three statues turn when their plinths receive weight; the last turn reveals an exit. The turning mechanism commemorates a procession, not a verbal riddle.",
             "personalGoal": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism.",
             "manner": "Conditional Hostility",
-            "tactics": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Normal player-facing Defense tests against attacks. Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Stone Fist 5 damage; Armor 4; PC Defense -3 against attack. Original homebrew."
+            "tactics": "Stands between intruders and the exit mechanism. Holds attacks against those completing the plinth sequence and does not pursue beyond the threshold.",
+            "age": "Unknown",
+            "appearance": "A weathered carved stone figure covered in moss and ancient marks.",
+            "shadow": "Pale gray",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -291,31 +303,104 @@
             }
           },
           {
-            "name": "Territorial Response",
+            "name": "Robust (EC)",
             "type": "trait",
-            "img": "assets/035-portraits.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, passive. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "robust",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, passive. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "P"
+                "description": "Robust — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Robust — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Robust — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Robust",
+                  "reference": "robust",
+                  "homebrew": false
+                },
                 "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Armored (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "armored",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Armored — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Armored — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Armored — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Armored",
+                  "reference": "armored",
+                  "homebrew": false
+                },
+                "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Natural Weapon (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "naturalweapon",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Natural Weapon — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Natural Weapon — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Natural Weapon — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Natural Weapon",
+                  "reference": "naturalweapon",
+                  "homebrew": false
+                },
+                "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-ACTORS-FEATURED-ITEM-05"
               }
             }
           }

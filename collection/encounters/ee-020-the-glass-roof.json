@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark.",
   "background": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. GM-only truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Resonance at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Resonance at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Prism Skitter: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/020-covers.webp",
   "elements": [
     {
@@ -66,7 +66,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "Crystals tremble overhead.",
-      "guidance": "Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. If Resonance reaches 3, resolve the pressure event once: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. If Resonance reaches 3, resolve the pressure event once: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Prism Skitter: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Natural Weapon.",
       "elements": [
         {
           "name": "Exploration",
@@ -164,16 +164,18 @@
     {
       "id": "featured",
       "name": "Prism Skitter",
-      "text": "Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Crystal Fangs 4 damage; Armor 3; PC Defense -3 against attack. Original homebrew.",
+      "text": "Circles to the source of sharp echoes, lunges at separated prey and avoids steady distractions. Retreats when its prey regroups.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Cave Predator",
+      "description": "Crystal-encrusted cave predator · Conditional Hostility",
       "disposition": "Conditional Hostility",
       "abilities": [
-        "Territorial Response"
+        "Armored (EC)",
+        "Natural Weapon (EC)",
+        "Leap (EC)"
       ],
       "image": "assets/020-portraits.webp",
       "data": {
@@ -247,13 +249,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Original homebrew creature",
-            "occupation": "cave predator",
+            "race": "Abomination",
+            "occupation": "Crystal-encrusted cave predator",
             "resistance": "Strong",
             "background": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
             "personalGoal": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise.",
             "manner": "Conditional Hostility",
-            "tactics": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Normal player-facing Defense tests against attacks. Acc 13, Cun 7, Dis 9, Per 5, Quick 12, Res 11, Str 13, Vig 11; Toughness 13; Pain Threshold 7; Defense modifier -2; Crystal Fangs 4 damage; Armor 3; PC Defense -3 against attack. Original homebrew."
+            "tactics": "Circles to the source of sharp echoes, lunges at separated prey and avoids steady distractions. Retreats when its prey regroups.",
+            "age": "Unknown",
+            "appearance": "A reptilian shape with quartzlike growths across its hide.",
+            "shadow": "Dark, fractured hues",
+            "height": "Varies / estimate from scene",
+            "weight": "Unknown"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -291,31 +303,104 @@
             }
           },
           {
-            "name": "Territorial Response",
+            "name": "Armored (EC)",
             "type": "trait",
-            "img": "assets/020-portraits.webp",
+            "img": "icons/svg/book.svg",
             "system": {
-              "description": "Homebrew, passive. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+              "reference": "armored",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
               "novice": {
                 "isActive": true,
-                "description": "Homebrew, passive. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Trigger once when the boundary is violated; if combat begins, use its listed weapon and normal Foundry combat. No extra attack unless the event explicitly calls for one.",
-                "action": "P"
+                "description": "Armored — Novice. See the published rule.",
+                "action": "-"
               },
               "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
+                "isActive": true,
+                "description": "Armored — Adept. See the published rule.",
+                "action": "-"
               },
               "master": {
                 "isActive": false,
-                "description": "",
-                "action": ""
+                "description": "Armored — Master. See the published rule.",
+                "action": "-"
               }
             },
             "flags": {
               "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Armored",
+                  "reference": "armored",
+                  "homebrew": false
+                },
                 "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED-ITEM-03"
+              }
+            }
+          },
+          {
+            "name": "Natural Weapon (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "naturalweapon",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Natural Weapon — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Natural Weapon — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Natural Weapon — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Natural Weapon",
+                  "reference": "naturalweapon",
+                  "homebrew": false
+                },
+                "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED-ITEM-04"
+              }
+            }
+          },
+          {
+            "name": "Leap (EC)",
+            "type": "trait",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leap",
+              "description": "Published Symbaroum 1e rule: Leap. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leap — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Leap — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leap — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leap",
+                  "reference": "leap",
+                  "homebrew": false
+                },
+                "code": "EE-020-THE-GLASS-ROOF-ACTORS-FEATURED-ITEM-05"
               }
             }
           }

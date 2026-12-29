@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar.",
   "background": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar. Mavria wants passengers saved before cargo and knows where to cut the cable. GM-only truth: The main rope was intact; an improvised anchor hooked the flooded snag.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start List at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start List at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Mavria: Veteran — use listed build. Experienced — reduce Leader to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/018-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The deck tilts toward the bar.",
-      "guidance": "Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. If List reaches 3, resolve the pressure event once: The ferry grounds; each passenger who remained unsecured tests Quick -1 or suffers 1d4 damage, and bulky cargo is lost. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Cut the submerged cable after securing the ferry, or unload onto the gravel bar using a rope bridge. If List reaches 3, resolve the pressure event once: The ferry grounds; each passenger who remained unsecured tests Quick -1 or suffers 1d4 damage, and bulky cargo is lost. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Mavria: Veteran — use listed build. Experienced — reduce Leader to Novice.",
       "elements": [
         {
           "name": "Hazards",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Mavria",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Directs passengers to safety before contesting cargo. Uses the boat hook to keep threats away and retreats onto stable ground.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Ferry Master",
+      "description": "Ferry master · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Ferry Master Expertise"
+        "Leader (EC)",
+        "Acrobatics (EC)",
+        "Iron Fist (EC)"
       ],
       "image": "assets/018-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "ferry master",
+            "race": "Human (Ambrian)",
+            "occupation": "Ferry master",
             "resistance": "Challenging",
             "background": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar. The main rope was intact; an improvised anchor hooked the flooded snag.",
             "personalGoal": "Mavria wants passengers saved before cargo and knows where to cut the cable.",
             "manner": "Non-hostile",
-            "tactics": "Mavria wants passengers saved before cargo and knows where to cut the cable. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Directs passengers to safety before contesting cargo. Uses the boat hook to keep threats away and retreats onto stable ground.",
+            "age": "39",
+            "appearance": "Strong arms, a thick braid and a salt-stained shoulder wrap.",
+            "shadow": "Natural, earthy tones",
+            "height": "162 cm",
+            "weight": "80 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,155 @@
             }
           },
           {
-            "name": "Ferry Master Expertise",
-            "type": "ability",
-            "img": "assets/018-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Mavria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Mavria reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 2,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 6,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 7,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Leader (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "leader",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Leader — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Leader — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Leader — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Leader",
+                  "reference": "leader",
+                  "homebrew": false
+                },
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Acrobatics (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "acrobatics",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Acrobatics — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Acrobatics — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Acrobatics — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Acrobatics",
+                  "reference": "acrobatics",
+                  "homebrew": false
+                },
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Iron Fist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "ironfist",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Iron Fist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Iron Fist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Iron Fist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Iron Fist",
+                  "reference": "ironfist",
+                  "homebrew": false
+                },
+                "code": "EE-018-THE-FERRY-THAT-PULLS-SIDEWAYS-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands.",
   "background": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands. Sarnio will not trust strangers with the route until they identify the counterfeit marks. GM-only truth: The false marks were laid by a hungry former courier, not a supernatural forest curse.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Exposure at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Exposure at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Sarnio: Veteran — use listed build. Experienced — reduce Acrobatics to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/005-covers.webp",
   "elements": [
     {
@@ -73,7 +73,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "A twig breaks beyond the false trail.",
-      "guidance": "Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. If Exposure reaches 3, resolve the pressure event once: A stolen supply crate is lost and the courier needs a new hiding place; pursuers can be evaded with Discreet -2. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. If Exposure reaches 3, resolve the pressure event once: A stolen supply crate is lost and the courier needs a new hiding place; pursuers can be evaded with Discreet -2. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Sarnio: Veteran — use listed build. Experienced — reduce Acrobatics to Novice.",
       "elements": [
         {
           "name": "Exploration",
@@ -170,16 +170,18 @@
     {
       "id": "featured",
       "name": "Sarnio",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Stays off the open path and watches the flanks; breaks contact rather than contesting a superior force. Uses trail signs to lead allies away.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Forest Courier",
+      "description": "Forest courier · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Forest Courier Expertise"
+        "Bushcraft (EC)",
+        "Acrobatics (EC)",
+        "Backstab (EC)"
       ],
       "image": "assets/005-portraits.webp",
       "data": {
@@ -253,13 +255,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "forest courier",
+            "race": "Human (Ambrian)",
+            "occupation": "Forest courier",
             "resistance": "Challenging",
             "background": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands. The false marks were laid by a hungry former courier, not a supernatural forest curse.",
             "personalGoal": "Sarnio will not trust strangers with the route until they identify the counterfeit marks.",
             "manner": "Non-hostile",
-            "tactics": "Sarnio will not trust strangers with the route until they identify the counterfeit marks. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Stays off the open path and watches the flanks; breaks contact rather than contesting a superior force. Uses trail signs to lead allies away.",
+            "age": "24",
+            "appearance": "A lean traveler with a weather-darkened hood and a guarded expression.",
+            "shadow": "Natural, earthy tones",
+            "height": "161 cm",
+            "weight": "55 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -329,31 +341,141 @@
             }
           },
           {
-            "name": "Forest Courier Expertise",
-            "type": "ability",
-            "img": "assets/005-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Sarnio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Sarnio reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 1,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 6,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 3,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Acrobatics (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "acrobatics",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Acrobatics — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Acrobatics — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Acrobatics — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Acrobatics",
+                  "reference": "acrobatics",
+                  "homebrew": false
+                },
+                "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Backstab (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "backstab",
+              "description": "Published Symbaroum 1e rule: Backstab. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Backstab — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Backstab — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Backstab — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Backstab",
+                  "reference": "backstab",
+                  "homebrew": false
+                },
+                "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

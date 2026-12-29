@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit.",
   "background": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit. Rovelia will accept small replicas or a written record of names if the party takes her concern seriously. GM-only truth: The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fractures at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fractures at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Rovelia: Veteran — use listed build. Experienced — reduce Steadfast to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/016-covers.webp",
   "elements": [
     {
@@ -65,7 +65,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The shrine floor grinds underfoot.",
-      "guidance": "Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. If Fractures reaches 3, resolve the pressure event once: The lower platform falls; Quick -2 or 1d6 damage ignoring armor, then remaining plates are lost. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. If Fractures reaches 3, resolve the pressure event once: The lower platform falls; Quick -2 or 1d6 damage ignoring armor, then remaining plates are lost. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Rovelia: Veteran — use listed build. Experienced — reduce Steadfast to Novice.",
       "elements": [
         {
           "name": "Exploration",
@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Rovelia",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Protects fellow pilgrims with warnings and persuasion; raises her staff only to defend herself or an injured traveler.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Pilgrim",
+      "description": "Pilgrim · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Pilgrim Expertise"
+        "Steadfast (EC)",
+        "Staff Fighting (EC)",
+        "Medicus (EC)"
       ],
       "image": "assets/016-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "pilgrim",
+            "race": "Human (Ambrian)",
+            "occupation": "Pilgrim",
             "resistance": "Challenging",
             "background": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit. The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
             "personalGoal": "Rovelia will accept small replicas or a written record of names if the party takes her concern seriously.",
             "manner": "Non-hostile",
-            "tactics": "Rovelia will accept small replicas or a written record of names if the party takes her concern seriously. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Staff 3 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Protects fellow pilgrims with warnings and persuasion; raises her staff only to defend herself or an injured traveler.",
+            "age": "73",
+            "appearance": "A lined face under a faded headscarf, with a pilgrim shell.",
+            "shadow": "Natural, earthy tones",
+            "height": "180 cm",
+            "weight": "55 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,138 @@
             }
           },
           {
-            "name": "Pilgrim Expertise",
-            "type": "ability",
-            "img": "assets/016-portraits.webp",
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Rovelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Rovelia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 3,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-016-A-SHRINE-AT-THE-EDGE-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-016-A-SHRINE-AT-THE-EDGE-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-016-A-SHRINE-AT-THE-EDGE-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Staff Fighting (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "stafffighting",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Staff Fighting — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Staff Fighting — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Staff Fighting — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Staff Fighting",
+                  "reference": "stafffighting",
+                  "homebrew": false
+                },
+                "code": "EE-016-A-SHRINE-AT-THE-EDGE-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Medicus (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "medicus",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Medicus — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Medicus — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Medicus — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Medicus",
+                  "reference": "medicus",
+                  "homebrew": false
+                },
+                "code": "EE-016-A-SHRINE-AT-THE-EDGE-ACTORS-FEATURED-ITEM-09"
               }
             }
           }

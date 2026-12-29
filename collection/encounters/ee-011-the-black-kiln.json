@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke.",
   "background": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. Saledia wants her winter income kept intact and can help if shown the shelter's danger. GM-only truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Smoke at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Smoke at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Saledia: Veteran — use listed build. Experienced — reduce Axe Artist to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/011-covers.webp",
   "elements": [
     {
@@ -60,7 +60,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "The shelter shutter rattles.",
-      "guidance": "Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. If Smoke reaches 3, resolve the pressure event once: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. If Smoke reaches 3, resolve the pressure event once: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Saledia: Veteran — use listed build. Experienced — reduce Axe Artist to Novice.",
       "elements": [
         {
           "name": "Hazards",
@@ -157,16 +157,18 @@
     {
       "id": "featured",
       "name": "Saledia",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew.",
+      "text": "Herds bystanders into the open, uses the axe to bar pursuit and refuses to fight amid the burning stacks.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Charcoal Burner",
+      "description": "Charcoal burner · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Charcoal Burner Expertise"
+        "Axe Artist (EC)",
+        "Iron Fist (EC)",
+        "Bushcraft (EC)"
       ],
       "image": "assets/011-portraits.webp",
       "data": {
@@ -240,13 +242,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "charcoal burner",
+            "race": "Human (Ambrian)",
+            "occupation": "Charcoal burner",
             "resistance": "Challenging",
             "background": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
             "personalGoal": "Saledia wants her winter income kept intact and can help if shown the shelter's danger.",
             "manner": "Non-hostile",
-            "tactics": "Saledia wants her winter income kept intact and can help if shown the shelter's danger. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Axe 4 damage; Armor 2; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Herds bystanders into the open, uses the axe to bar pursuit and refuses to fight amid the burning stacks.",
+            "age": "37",
+            "appearance": "Soot-stained cheeks and tightly bound hair, carrying a working axe.",
+            "shadow": "Natural, earthy tones",
+            "height": "169 cm",
+            "weight": "54 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -316,31 +328,124 @@
             }
           },
           {
-            "name": "Charcoal Burner Expertise",
-            "type": "ability",
-            "img": "assets/011-portraits.webp",
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Saledia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Saledia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 7,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Axe Artist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "axeartist",
+              "description": "Published Symbaroum 1e rule: Axe Artist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Axe Artist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Axe Artist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Axe Artist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Axe Artist",
+                  "reference": "axeartist",
+                  "homebrew": false
+                },
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Iron Fist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "ironfist",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Iron Fist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Iron Fist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Iron Fist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Iron Fist",
+                  "reference": "ironfist",
+                  "homebrew": false
+                },
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Bushcraft (EC)",
+            "type": "boon",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "bushcraft",
+              "description": "Published Symbaroum 1e rule: Bushcraft. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "level": 1
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Bushcraft",
+                  "reference": "bushcraft",
+                  "homebrew": false
+                },
+                "code": "EE-011-THE-BLACK-KILN-ACTORS-FEATURED-ITEM-09"
               }
             }
           }

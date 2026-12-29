@@ -14,7 +14,7 @@
   "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
   "synopsis": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent.",
   "background": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent. Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority. GM-only truth: The supplier mislabeled a package while distracted; the apparent theft was an error.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Care at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Care at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Seradia: Veteran — use listed build. Experienced — reduce Medicus to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
   "image": "assets/021-covers.webp",
   "elements": [
     {
@@ -60,7 +60,7 @@
       "name": "Decision",
       "summary": "Choose an approach before pressure peaks.",
       "narration": "Hooves sound on the road outside.",
-      "guidance": "Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. If Care reaches 3, resolve the pressure event once: One patient deteriorates and needs transport; avoid automatic death or corruption; the decision is about resources, not hidden villainy. For combat, use the native actor sheet and retreat conditions in its motivation.",
+      "guidance": "Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. If Care reaches 3, resolve the pressure event once: One patient deteriorates and needs transport; avoid automatic death or corruption; the decision is about resources, not hidden villainy. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Seradia: Veteran — use listed build. Experienced — reduce Medicus to Novice.",
       "elements": [
         {
           "name": "Negotiation",
@@ -157,16 +157,18 @@
     {
       "id": "featured",
       "name": "Seradia",
-      "text": "Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Moves the injured behind cover, calls for cooperation and refuses to abandon a patient to win a duel.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Healer",
+      "description": "Healer · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Healer Expertise"
+        "Medicus (EC)",
+        "Alchemy (EC)",
+        "Steadfast (EC)"
       ],
       "image": "assets/021-portraits.webp",
       "data": {
@@ -240,13 +242,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "healer",
+            "race": "Human (Ambrian)",
+            "occupation": "Healer",
             "resistance": "Ordinary",
             "background": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent. The supplier mislabeled a package while distracted; the apparent theft was an error.",
             "personalGoal": "Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority.",
             "manner": "Non-hostile",
-            "tactics": "Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority. Normal player-facing Defense tests against attacks. Acc 9, Cun 12, Dis 10, Per 12, Quick 10, Res 11, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Moves the injured behind cover, calls for cooperation and refuses to abandon a patient to win a duel.",
+            "age": "65",
+            "appearance": "An elderly woman with capable hands and a small medicine case.",
+            "shadow": "Natural, earthy tones",
+            "height": "169 cm",
+            "weight": "69 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -316,31 +328,155 @@
             }
           },
           {
-            "name": "Healer Expertise",
-            "type": "ability",
-            "img": "assets/021-portraits.webp",
+            "name": "Currency - Thaler",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Seradia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Seradia reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 1,
+              "cost": "0",
+              "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 4,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Medicus (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "medicus",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Medicus — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": true,
+                "description": "Medicus — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Medicus — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Medicus",
+                  "reference": "medicus",
+                  "homebrew": false
+                },
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Alchemy (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "alchemy",
+              "description": "Published Symbaroum 1e rule: Alchemy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Alchemy — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Alchemy — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Alchemy — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Alchemy",
+                  "reference": "alchemy",
+                  "homebrew": false
+                },
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED-ITEM-09"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED-ITEM-10"
               }
             }
           }

@@ -59,3 +59,21 @@
 .sec-root [data-sym-items] label{white-space:nowrap}
 .sec-root .history-title{overflow-wrap:anywhere}
 .sec-root .sec-inline.meta{gap:4px 10px;line-height:1.25}
+
+/* Compact 620px console: preserve readable controls and wrap on narrow viewports. */
+.sec-root .counts button{flex:1 1 auto;min-width:0;font-size:12px;white-space:nowrap}
+.sec-root .counts b{display:inline;font-size:12px;margin-left:3px}
+.sec-root nav button{flex:1 1 auto;min-width:0;font-size:12px;white-space:nowrap}
+.sec-root .library-tools input[data-field="search"]{flex:1 1 130px;min-width:100px;width:auto}
+.sec-root .library-filters select{flex:1 1 95px;min-width:0}
+.sec-root .library-filters button{flex:0 1 auto}
+.sec-root .import-menu{position:relative;overflow:visible;flex:none}
+.sec-root .import-menu>.sec-body{position:absolute;right:0;top:100%;z-index:3;min-width:155px;border:1px solid #a7ab9c;border-radius:4px;box-shadow:0 3px 8px #0003}
+.sec-root .import-menu summary{padding:3px 7px;font-weight:normal;white-space:nowrap}
+.sec-root .context-summary{float:right;font-size:11px;font-weight:400;margin:2px 2px 0 8px;max-width:60%;text-align:right}
+.sec-root [data-section="expedition"] summary{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.sec-root [data-section="expedition"] summary::before{content:"▸";font-size:10px}
+.sec-root [data-section="expedition"][open] summary::before{content:"▾"}
+.sec-root .context-summary{margin-left:auto}
+.sec-root .sec-empty{display:flex;justify-content:space-between;align-items:center;padding:8px;background:#f4f3e9;border:1px solid #b1b5a7;border-radius:4px}
+.sec-root textarea[data-field="draft"]{resize:vertical;min-height:130px}

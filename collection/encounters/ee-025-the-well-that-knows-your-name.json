@@ -162,16 +162,18 @@
     {
       "id": "featured",
       "name": "Pelario",
-      "text": "Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew.",
+      "text": "Protects the well and calls for the missing child; if threatened retreats toward the farm rather than fighting to the death.",
       "phases": [
         "arrival",
         "search",
         "decision"
       ],
-      "description": "Farmer",
+      "description": "Farmer · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Farmer Expertise"
+        "Steadfast (EC)",
+        "Medicus (EC)",
+        "Iron Fist (EC)"
       ],
       "image": "assets/025-portraits.webp",
       "data": {
@@ -245,13 +247,23 @@
             "attribute": "quick"
           },
           "bio": {
-            "race": "Human",
-            "occupation": "farmer",
+            "race": "Human (Ambrian)",
+            "occupation": "Farmer",
             "resistance": "Challenging",
             "background": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
             "personalGoal": "Pelario wants to descend but will stop if the party proves his child never came to the farm.",
             "manner": "Non-hostile",
-            "tactics": "Pelario wants to descend but will stop if the party proves his child never came to the farm. Normal player-facing Defense tests against attacks. Acc 9, Cun 13, Dis 10, Per 12, Quick 10, Res 12, Str 10, Vig 12; Toughness 10; Pain Threshold 5; Defense modifier +0; Knife 2 damage; Armor 0; PC Defense +1 against attack. Original homebrew."
+            "tactics": "Protects the well and calls for the missing child; if threatened retreats toward the farm rather than fighting to the death.",
+            "age": "43",
+            "appearance": "A haggard face, unkempt beard and worn farm clothes.",
+            "shadow": "Natural, earthy tones",
+            "height": "159 cm",
+            "weight": "70 kg"
+          },
+          "money": {
+            "thaler": 0,
+            "shilling": 0,
+            "orteg": 0
           }
         },
         "items": [
@@ -321,31 +333,138 @@
             }
           },
           {
-            "name": "Farmer Expertise",
-            "type": "ability",
-            "img": "assets/025-portraits.webp",
+            "name": "Currency - Shilling",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
             "system": {
-              "description": "Homebrew Novice, free once per scene. When consulted willingly, Pelario reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-              "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
-              "novice": {
-                "isActive": true,
-                "description": "Homebrew Novice, free once per scene. When consulted willingly, Pelario reveals one relevant clue from Search without a test. This is a narrative expertise, not automatic success on a PC action.",
-                "action": "F"
-              },
-              "adept": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              },
-              "master": {
-                "isActive": false,
-                "description": "",
-                "action": ""
-              }
+              "number": 5,
+              "cost": "0",
+              "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
             },
             "flags": {
               "symbaroum-encounter-console": {
                 "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-05"
+              }
+            }
+          },
+          {
+            "name": "Currency - Orteg",
+            "type": "equipment",
+            "img": "icons/svg/coins.svg",
+            "system": {
+              "number": 7,
+              "cost": "0",
+              "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+              "state": "other",
+              "isArtifact": false
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-06"
+              }
+            }
+          },
+          {
+            "name": "Steadfast (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "steadfast",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Steadfast — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Steadfast — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Steadfast — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Steadfast",
+                  "reference": "steadfast",
+                  "homebrew": false
+                },
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-07"
+              }
+            }
+          },
+          {
+            "name": "Medicus (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "medicus",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Medicus — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Medicus — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Medicus — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Medicus",
+                  "reference": "medicus",
+                  "homebrew": false
+                },
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-08"
+              }
+            }
+          },
+          {
+            "name": "Iron Fist (EC)",
+            "type": "ability",
+            "img": "icons/svg/book.svg",
+            "system": {
+              "reference": "ironfist",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "novice": {
+                "isActive": true,
+                "description": "Iron Fist — Novice. See the published rule.",
+                "action": "-"
+              },
+              "adept": {
+                "isActive": false,
+                "description": "Iron Fist — Adept. See the published rule.",
+                "action": "-"
+              },
+              "master": {
+                "isActive": false,
+                "description": "Iron Fist — Master. See the published rule.",
+                "action": "-"
+              }
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "abilityTemplate": {
+                  "name": "Iron Fist",
+                  "reference": "ironfist",
+                  "homebrew": false
+                },
+                "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-ACTORS-FEATURED-ITEM-09"
               }
             }
           }
