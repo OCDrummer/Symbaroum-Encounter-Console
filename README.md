@@ -206,7 +206,7 @@ Both are unofficial, complementary tools designed specifically for Symbaroum 1e 
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.7 — Compact recovery and identification, sound settings and scoped bulk sharing** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
+**1.1.8 — Foundry V13 audio playback hotfix, compact recovery and scoped bulk sharing** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
 
 ## Download statistics
 
@@ -257,6 +257,10 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 
 
+
+### 1.1.8 — Sound Playback Hotfix
+
+- Fixed the Foundry V13 sound creation path used for the GM preview and event playback. The queue waits for each cue to finish, then leaves a 350 ms gap. Improved warnings identify missing or unreadable files. Existing sound settings are preserved.
 
 ### 1.1.7 — Recovery and sound updates
 

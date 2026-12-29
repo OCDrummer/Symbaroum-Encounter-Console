@@ -49,3 +49,6 @@ Death Test sound settings now have independent First Failure, Second Failure, Ch
 ![Sound Settings: select a file, target an audience, set volume and test locally.](images/v117-sound-settings.png)
 
 **Example:** choose a short chime for Identity Reveal, set Player and 45%, then use the play button to preview. Choose a different cue for Item Received. Leave all other rows blank until you want them.
+
+
+**If a sound does not play:** verify Foundry’s Interface audio slider and global mute, and click the row’s play button to test the selected file locally. An unavailable or unsupported file produces a warning identifying that file. This preview does not need an identification or other gameplay event, and does not affect other clients. The V13 sound playback hotfix preserves previously selected files, volume and audience settings.
