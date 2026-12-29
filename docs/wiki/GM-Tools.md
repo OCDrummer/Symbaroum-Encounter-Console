@@ -36,3 +36,16 @@ Click **Manage Party in Adventure Console** to open the source Party Roster. Rem
 ## Chat card presentation
 
 Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.
+
+## Sound Settings
+
+Each console has a compact Sound Settings section in GM Tools. Select an audio file with the folder icon, clear it with ×, choose the audience, adjust the volume, and use the play icon to preview locally. No file means no sound; **None** or 0% volume also silences the event. **Player** means the active owner of the affected character (requesting owner for identification), **GM** means active GMs, and **All Players** excludes GMs. For party-wide events choose All Players or GM; Player has no target if there is no affected character. All Players may announce otherwise private event timing; select Player or GM for private discoveries.
+
+Events: Identity Reveal, Item Received, Encounter Discovered (Adventure), Encounter Started (Encounter), Corruption Threshold Reached (Adventure), Abomination Warning (Adventure), Death Test — First Failure, Second Failure, Character Death and Recovery (Adventure), Encounter Completed (Encounter), and Rare Treasure Discovered. A death test that leaves the character still dying without an additional failure does not play a success/failure cue. Concealed curiosities never signal a rare identity. The console does not replay cues for previously saved cards or resumed encounters. Sounds play in order with a 350 ms gap after each ends, including GM-only previews. When Adventure Console is active, both consoles read the same sound preferences.
+
+Death Test sound settings now have independent First Failure, Second Failure, Character Death and Recovery events. Character Death defaults to Everyone (both players and GMs); the GM still confirms death on the original card, without replaying the sound.
+
+
+![Sound Settings: select a file, target an audience, set volume and test locally.](images/v117-sound-settings.png)
+
+**Example:** choose a short chime for Identity Reveal, set Player and 45%, then use the play button to preview. Choose a different cue for Item Received. Leave all other rows blank until you want them.

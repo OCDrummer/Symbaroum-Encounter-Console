@@ -31,6 +31,7 @@ jobs:
           python -m playwright install --with-deps chromium
           python tools/capture-v113.py
           python tools/capture-card-catalog.py
+          python tools/capture-new-release.py
           python tools/prepare-v113.py
       - name: Verify module
         run: |
@@ -56,7 +57,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Stable upgrade for release-candidate installations. Retains the complete compact-card, recovery, identification, GM workflow and illustrated handbook release."
+          notes="Compact recovery and identification, identity-specific valuation, configured sound cues, scoped bulk reveal; includes the updated illustrated GM handbook."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
@@ -75,12 +76,6 @@ jobs:
           cmp dist/module.json "$verification/module.json"
           cmp "dist/$archive" "$verification/$archive"
           echo "Verified $tag as latest regular release; manifest and module archive match." >> "$GITHUB_STEP_SUMMARY"
-          legacy="v1.1.4-rc.1"
-          if gh release view "$legacy" >/dev/null 2>&1; then
-            gh release upload "$legacy" dist/module.json --clobber
-            gh release download "$legacy" --pattern module.json --dir "$verification" --clobber
-            cmp dist/module.json "$verification/module.json"
-          fi
       - name: Publish illustrated GitHub Wiki
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,9 +1,8 @@
 # Rebuild validation and deployment
 
-Version 1.1.6. Validated source: `68f6228628169a482fd412f1c703bc0642d06ccb`.
+Version 1.1.7.
 
-- PASS: repository automated regression and browser-rendered validation ([run 52408084720](https://github.com/OCDrummer/Symbaroum-Encounter-Console/actions/runs/52408084720)).
-- PASS: installable ZIP integrity and illustrated documentation generation; screenshots use mocked Foundry documents, not a live campaign world.
-- NOT RUN: live Foundry V13 Symbaroum world installation, upgrade and gameplay tests. The module owner explicitly authorized deployment on December 28, 2026, so that those tests can be performed in Foundry.
-
-Before exercising the new version, back up the world. Check existing card permissions, hotbar artwork, managed folder hierarchy, roster changes, item valuation on separate acquisitions, transfer/retry, identification and distribution. Use the normal latest-release manifest. The release workflow must complete its build and validation before publication.
+- PASS: local automated regression suite (72 tests including 43 encounter packages, integration, recovery and permissions).
+- The release workflow regenerates the illustrated handbook, checks all automated tests and package integrity, and verifies the latest release asset bytes and Wiki synchronization.
+- Screenshots are captured from real module renderers with mocked Foundry documents, not a live Foundry campaign. Local Chromium could not launch; browser capture is performed in release CI.
+- NOT RUN locally: live Foundry V13 GM/player multi-client checks, including audio playback and owner targeting, legacy item valuation, card permissions and death confirmation. The module owner requested a build for testing in Foundry; use a backup and disposable world before updating a campaign.

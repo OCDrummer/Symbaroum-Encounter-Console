@@ -206,7 +206,7 @@ Both are unofficial, complementary tools designed specifically for Symbaroum 1e 
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.6 — Stable update for release-candidate installations; compact encounters and private Item recovery** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
+**1.1.7 — Compact recovery and identification, sound settings and scoped bulk sharing** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
 
 ## Download statistics
 
@@ -257,6 +257,13 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 
 
+
+### 1.1.7 — Recovery and sound updates
+
+- Compact recovery header icons, distinct item sharing and true-identity controls, side-specific journal links, and a single identification review.
+- Independent item valuations and exact owned-item success links; no mundane price carried into an artifact.
+- Optional sound files, audiences, volume and local preview; a 350 ms gap between consecutive playback.
+- Bulk reveal of remaining discoveries from one resolved day or encounter; optional automatic reveal for future finds only.
 
 ### 1.1.6 — Workflow refinements
 
