@@ -15,7 +15,7 @@ The Library holds the encounter definitions you can select, preview, play and re
 | Control | What It Does |
 |---|---|
 | Available | Encounters ready to start |
-| Active encounter banner | Opens the current run; shown only while active |
+| Active encounter banner | Opens the current run; shown on other tabs while active (not on the Active Encounter tab) |
 | Suspended | Unfinished runs that can be resumed |
 | Completed | Previous completed encounters |
 | Search | Searches title, classification and synopsis |
