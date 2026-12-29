@@ -58,7 +58,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Final compact active-title banner alignment. Compact Encounter Console with reordered tabs, revised 43-encounter collection and 47 original actor builds, native Item reuse and marked fallbacks, updated journal guidance and workbook. GM-reviewed upgrade protects active and customized encounters. Refreshed illustrated GM handbook, README and Wiki. Back up before updating; live Foundry automation compatibility still needs GM verification."
+          notes="Duplicate package policy and conflict-aware updates, currency planning, scoped sound events, revised native rule metadata for 43 encounters, updated collection, workbook, documentation and navigation. Public release authorized for testing. Automated checks pass; live Foundry migration, interrupted currency transaction recovery, single-encounter duplicate handling and complete maintenance coverage remain unverified/incomplete. Back up before upgrading. See docs/RELEASE-CANDIDATE-2026-12-29.md for regression status."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

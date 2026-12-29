@@ -1,8 +1,6 @@
 # Symbaroum Adventure & Encounter Consoles
 
-**Development candidate 1.1.11 (not published).**
-
-**Current public release: [1.1.10](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.11](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -19,6 +17,9 @@ In Foundry Setup, choose **Add-on Modules → Install Module**, paste the URL an
 Content installation may take a little time. Keep Foundry VTT open and allow the process to finish without interruption.
 
 **Wait until Foundry displays the installation completion messages before using the console.**
+
+
+**Testing note:** Automated regression checks and package verification pass. Live Foundry VTT v13 migration, currency recovery after interrupted transactions, the single-encounter editor duplicate path, and full maintenance coverage require further testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-CANDIDATE-2026-12-29.md).
 
 ### Integrated GM tools for Symbaroum 1e and Foundry VTT v13
 
@@ -226,7 +227,7 @@ Both are unofficial, complementary tools designed specifically for Symbaroum 1e 
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.10 — Compact interface and rebuilt encounter collection** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
+**1.1.11 — Package import policies and currency management** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
 
 ## Download statistics
 
@@ -284,6 +285,13 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 
 
+### 1.1.11 — Package updates and currency
+
+- Start each package batch with Ask, Overwrite All, Skip All or Import as Copies; review duplicate revisions and conflict results.
+- Preserve active or suspended encounters and report unverified or customized documents.
+- Add currency award/removal planning and supported sound-event settings.
+- Refresh native actor rule metadata across the 43-encounter collection, package ZIPs, workbook and GM documentation.
+
 ### 1.1.10 — Final compact alignment
 
 The active title banner is omitted on the Active Encounter tab, where the title is already shown. Other tabs retain the clickable banner while an encounter is active.
@@ -315,4 +323,4 @@ The active title banner is omitted on the Active Encounter tab, where the title 
 - Streamline GM Tools, history, the first phase card, and package import progress.
 - Synchronize roster membership and status with Adventure Console; manage it directly from the source console.
 
-Development guide additions: [Currency](docs/wiki/Currency.md) · [Content Maintenance](docs/wiki/Content-Maintenance.md). These pages describe the pending candidate, not the current public release.
+Additional GM guide topics: [Currency](docs/wiki/Currency.md) · [Content Maintenance](docs/wiki/Content-Maintenance.md).
