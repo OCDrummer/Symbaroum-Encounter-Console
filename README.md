@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.13](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.14](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -19,7 +19,7 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 **Wait until Foundry displays the installation completion messages before using the console.**
 
 
-**Testing note:** Automated regression checks pass. Live Foundry VTT v13 GM/player behavior, installed-world migration, audio output and live UI behavior require backed-up world testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-1.1.13.md).
+**Testing note:** Automated regression checks pass. Live Foundry VTT v13 GM/player behavior, installed-world migration, audio output and live UI behavior require backed-up world testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-1.1.14.md).
 
 ### Current build highlights
 
@@ -130,7 +130,7 @@ Tabs: **Active Encounter · Library · History · Encounter Editor · GM Tools**
 
 New actor builds use original encounter-specific biographies and tactics with published ability names and native rule references where possible. At import, compatible world Items take priority over installed compendium Items. Fallback templates are marked (EC); original homebrew is marked separately. The intended Veteran build and Experienced reductions appear in GM scaling guidance.
 
-The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Choose how existing IDs are handled at the start of each batch: Ask, Overwrite All, Skip All, or Import as Copies. Protected conflicts are reported instead of forcibly overwritten. Import progress and a private per-package summary are displayed. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
+The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Choose how existing IDs are handled at the start of each batch: Ask, Overwrite All, Skip All, or Import as Copies. Protected conflicts are reported instead of forcibly overwritten. Import progress and compact private summary counts are displayed, with expandable per-package details. For existing worlds, back up, update the module, then reselect the individual ZIPs and choose Overwrite All. Active/suspended encounters and genuine conflicting edits remain protected. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
 
 ## Documentation
 
@@ -161,6 +161,12 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.14 — Collection overwrite hotfix
+
+- Recognize already-applied appraisals and native blank Cost; update verified generated paragraphs in place while retaining surrounding GM notes, document IDs and active/suspended encounter protection.
+- Safely update the known Drimak mining-pick revision when the installed fields match the original or incoming template. Compact GM-only import counts with expandable package details.
+- Tested the previous 43-encounter collection against the 1.4.0 content revision, with 42 eligible updates and one simulated active conflict. Existing 1.1.13 collection ZIPs can be reused.
+
 ### 1.1.13 — Compact controls, linked exclusions and valuations
 
 - Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.
@@ -170,10 +176,6 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 ### 1.1.12 — [Release details](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.12)
 
 Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs. Automated checks and package verification run before publication; backed-up live Foundry testing is still required. See docs/RELEASE-ROSTER-AND-DEATH-TESTS.md.
-
-### 1.1.11 — [Release details](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.11)
-
-Duplicate package policy and conflict-aware updates, currency planning, scoped sound events, revised native rule metadata for 43 encounters, updated collection, workbook, documentation and navigation. Public release authorized for testing. Automated checks pass; live Foundry migration, interrupted currency transaction recovery, single-encounter duplicate handling and complete maintenance coverage remain unverified/incomplete. Back up before upgrading. See docs/RELEASE-CANDIDATE-2026-12-29.md for regression status.
 
 ## Bug Reports & Suggestions
 

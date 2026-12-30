@@ -32,6 +32,7 @@ jobs:
           python tools/import-association-worksheet.py 'collection/Symbaroum Encounter Item Identity Associations.xlsx' --check
           python -m playwright install --with-deps chromium
           python tools/capture-v113.py
+          python tools/capture-v114.py
           python tools/capture-card-catalog.py
           python tools/capture-new-release.py
           python tools/prepare-v113.py
@@ -59,7 +60,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Compact party entry and synchronized exclusions, connection indicator, UI and sound fixes, item appraisal audit and refreshed documentation. See docs/RELEASE-1.1.13.md for verification and live-world testing limitations."
+          notes="Collection overwrite hotfix: accept verified already-applied appraisals, patch generated reward paragraphs while retaining GM notes, protect active/suspended encounters and genuine edits, compact import summary. See docs/RELEASE-1.1.14.md for verification and live-world testing limitations."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

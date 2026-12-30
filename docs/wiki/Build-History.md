@@ -4,6 +4,15 @@
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
 
+## 1.1.14 — Collection overwrite hotfix
+
+- Fixed false conflicts from appraisals already applied by earlier module startup/repair and native blank Cost values.
+- Recognize equivalent generated HTML and patch verified reward paragraphs without replacing surrounding GM notes or old layout. Genuine edits to the revised fields, unknown documents and active/suspended encounters remain protected.
+- Apply the verified Drimak mining-pick correction when existing fields match known templates; compact import counts and expandable package groups.
+- Automated upgrade test reconstructs the actual 1.1.12 collection against the 1.4.0 content revision; 42 eligible updates, one simulated active encounter protected. Collection revision unchanged; no need to redownload if you already have the 1.1.13 collection.
+
+[Release verification](https://github.com/OCDrummer/Symbaroum-Encounter-Console/blob/main/docs/RELEASE-1.1.14.md)
+
 ## 1.1.13 — Compact controls, linked exclusions and valuations
 
 - Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.

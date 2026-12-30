@@ -4,6 +4,7 @@ import {ID,clone} from "./engine.mjs";
 import {groups,docType,importDocs,journalPages,linkedText,esc} from "./content.mjs";
 import {resolveActorItems,matchesAbility} from "./ability-items.mjs";
 import {variableTemplate} from "./value-rolls.mjs";
+import {managedHtmlEqual,patchGeneratedParagraphs} from "./managed-html.mjs";
 const list=c=>Array.from(c?.contents??c??[]);
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const rules=new Set(["ability","trait","mysticalPower","ritual","boon","burden"]);
@@ -24,6 +25,11 @@ export function preserveInstalledAssets(old,next){
 export const definitionSignature=d=>{const text=stable(d);let h=2166136261;for(let i=0;i<text.length;i++)h=Math.imul(h^text.charCodeAt(i),16777619);return (h>>>0).toString(16)+":"+text.length;};
 export function packageMode(value){return ["ask","overwrite","skip","copy"].includes(value)?value:"ask";}
 function diffFields(old,next,keys){return keys.filter(k=>!eq(old?.[k],next?.[k]));}
+function itemFieldMatches(key,actual,expected){
+ if(key==="cost")return String(actual??"")===String(expected??"");
+ if(key==="description")return managedHtmlEqual(actual,expected);
+ return subset(actual,expected);
+}
 export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
  const old=s.definitions[incoming.id],conflicts=[],work=[];let next=clone(incoming);
  if(!old)return {next,old,work,conflicts};
@@ -67,7 +73,21 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
      if(!target||!subset(docData(target).system,i.system)){conflicts.push(x.name+": "+i.name+" changed, missing or replaced");continue;}remove.push(target);
     }
     const oldGear=(x.data?.items??[]).filter(i=>!rules.has(i.type)),newGear=(y.data?.items??[]).filter(i=>!rules.has(i.type));
-    if(oldGear.some(i=>!newGear.some(j=>itemMatch(j,i)&&eq(i.system,j.system))))conflicts.push(x.name+": existing gear revision requires review");
+    const gearUpdates=[];
+    for(const i of oldGear){
+     if(newGear.some(j=>itemMatch(j,i)&&eq(i.system,j.system)))continue;
+     // The 1.4.0 collection's exact Drimak mining-pick correction is a
+     // known managed gear revision. Preserve state, other fields and UUID.
+     const j=newGear.find(g=>itemMatch(g,i)),targets=list(doc.items).filter(g=>itemMatch(g,i));
+     if(old.id==="ee-006-the-rail-that-groans"&&x.name==="Drimak"&&i.name==="Mining Pick"&&j?.system?.reference==="heavy"&&i.system?.baseDamage==="1d8"&&j.system?.baseDamage==="1d10"&&targets.length===1){
+      const target=targets[0],live=docData(target).system??{},keys=diffFields(i.system,j.system,Object.keys(j.system));
+      const pending=keys.filter(key=>!itemFieldMatches(key,live[key],j.system[key]));
+      if(keys.every(key=>["baseDamage","reference","description"].includes(key))&&pending.every(key=>itemFieldMatches(key,live[key],i.system[key])||(key==="reference"&&!String(live[key]??"").trim()&&String(i.system.reference??"").startsWith("Original Homebrew")))){
+       if(pending.length)gearUpdates.push({doc:target,before:Object.fromEntries(pending.map(key=>["system."+key,live[key]])),after:Object.fromEntries(pending.map(key=>["system."+key,j.system[key]]))});continue;
+      }
+     }
+     conflicts.push(x.name+": existing gear revision requires review");
+    }
     const additions=newGear.filter(i=>!oldGear.some(j=>itemMatch(j,i))&&!list(doc.items).some(j=>j.name===i.name&&j.type===i.type));
     const retained=list(doc.items).filter(i=>!remove.includes(i));
     const actualAdded=added.filter(i=>!preserve.has(i));
@@ -76,13 +96,18 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
     if(!eq(otherSystem(x.data?.system),otherSystem(y.data?.system)))conflicts.push(x.name+": other base statistics changed; needs review");
     const attrs=diffFields(x.data?.system?.attributes,y.data?.system?.attributes,Object.keys(y.data?.system?.attributes??{}));
     if(attrs.length)conflicts.push(x.name+": base attributes changed; needs actor review");
-    if(bioKeys.length||remove.length||actualAdded.length||additions.length||actions.length)work.push({k,doc,before,after,bioKeys,remove,added:actualAdded,additions,actions});
+    if(bioKeys.length||remove.length||actualAdded.length||additions.length||actions.length||gearUpdates.length)work.push({k,doc,before,after,bioKeys,remove,added:actualAdded,additions,actions,gearUpdates});
    }else if(k==="items"){
     if(doc.type!==y.data?.type){if(!eq(x.data,y.data))conflicts.push(x.name+": item type changed");continue;}
     const before=variableTemplate(clone(x.data?.system??{})),after=variableTemplate(clone(y.data?.system??{}));
+    const live=docData(doc).system??{};
     const keys=diffFields(before,after,Object.keys(after));
-    if(keys.some(p=>!subset(docData(doc).system?.[p],before[p])))conflicts.push(x.name+": item fields customized");
-    if(keys.length)work.push({k,doc,before,after,keys});
+    // Startup/repair may already have applied the exact incoming appraisal;
+    // native systems also materialize a missing Cost as the empty string.
+    const pending=keys.filter(p=>!itemFieldMatches(p,live[p],after[p]));
+    const custom=pending.filter(p=>!itemFieldMatches(p,live[p],before[p]));
+    if(custom.length)conflicts.push(x.name+": item fields customized ("+custom.join(", ")+")");
+    if(pending.length)work.push({k,doc,before,after,keys:pending});
    }else if(k==="tables"){
     if(["description","rollWhen","frequency"].some(k=>x[k]!==y[k]))conflicts.push(x.name+": table context changed; needs review");
     if(!eq(x.entries,y.entries)){
@@ -97,10 +122,26 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
    }else if(!eq(x.data,y.data))conflicts.push(x.name+": scene revision requires review");
   }
  }
- // Generated pages: exact match prevents discarding appended notes or edited text.
+ // Generated pages: preserve exact installed HTML for undo. Accept known
+ // before/after content or narrowly patch unchanged generated paragraphs,
+ // preserving surrounding GM notes and older layout. Never replace edits to
+ // the paragraph being revised or silently accept missing/ambiguous pages.
  for(const w of work.filter(w=>w.generated)){
-  const before=journalPages(old),after=journalPages(next),changes=[];
-  for(const page of list(w.doc.pages)){const b=before.find(p=>p.name===page.name),a=after.find(p=>p.name===page.name);if(b&&a&&!eq(b.text.content,a.text.content)){if(page.text?.content!==b.text.content)conflicts.push(w.doc.name+": "+page.name+" was edited");else changes.push({page,b:a.text.content,old:b.text.content});}}
+  const before=journalPages(old),after=journalPages(next),changes=[],pages=list(w.doc.pages);
+  for(const b of before){
+   const a=after.find(p=>p.name===b.name);
+   if(!a||eq(b.text.content,a.text.content))continue;
+   const matches=pages.filter(p=>p.name===b.name);
+   if(matches.length!==1){conflicts.push(w.doc.name+": "+b.name+" missing or ambiguous");continue;}
+   const page=matches[0],actual=page.text?.content;
+   if(managedHtmlEqual(actual,a.text.content))continue;
+   // Prefer surgical paragraph updates even for clean pages: no incidental
+   // formatting rewrite. Fall back to whole-page only for a verified clean baseline.
+   const patched=patchGeneratedParagraphs(actual,b.text.content,a.text.content);
+   if(patched!==null){if(patched!==actual)changes.push({page,b:patched,old:actual});continue;}
+   if(managedHtmlEqual(actual,b.text.content))changes.push({page,b:a.text.content,old:actual});
+   else conflicts.push(w.doc.name+": "+page.name+" was edited in updated content");
+  }
   if(before.length!==after.length||before.some(p=>!after.some(q=>q.name===p.name)))conflicts.push(w.doc.name+": phase structure changed");
   w.changes=changes;
  }
@@ -116,7 +157,7 @@ export async function applyPackageUpdate(s,plan){
     const bio=Object.fromEntries(w.bioKeys.map(k=>["system.bio."+k,w.before[k]])),patch=Object.fromEntries(w.bioKeys.map(k=>["system.bio."+k,w.after[k]]));
     const originals=w.remove.map(docData),added=[];
     undo.push(async()=>{const live=list(w.doc.items),restore=originals.filter(i=>!live.some(j=>j.id===i._id));if(restore.length)await w.doc.createEmbeddedDocuments("Item",restore,{keepId:true});if(added.length)await w.doc.deleteEmbeddedDocuments("Item",added.map(i=>i.id));if(Object.keys(bio).length)await w.doc.update(bio);});
-    for(const a of w.actions??[]){undo.push(()=>a.doc.update(a.before));await a.doc.update(a.after);}
+    for(const a of [...(w.actions??[]),...(w.gearUpdates??[])]){undo.push(()=>a.doc.update(a.before));await a.doc.update(a.after);}
     if(w.added.length||w.additions.length)added.push(...await w.doc.createEmbeddedDocuments("Item",[...await resolveActorItems(w.added,ID),...w.additions]));
     if(Object.keys(patch).length)await w.doc.update(patch);
     if(w.remove.length)await w.doc.deleteEmbeddedDocuments("Item",w.remove.map(i=>i.id));
@@ -125,7 +166,7 @@ export async function applyPackageUpdate(s,plan){
     undo.push(()=>w.doc.update(before));await w.doc.update(Object.fromEntries(w.keys.map(k=>["system."+k,w.after[k]])));
    }else if(w.k==="tables"){
     for(let i=0;i<w.rows.length;i++){const row=w.rows[i];if(w.x.entries[i]===w.y.entries[i])continue;const previous={name:row.name,description:row.description};undo.push(()=>row.update(previous));await row.update({name:w.y.entries[i],description:linkedText(next,w.y.entries[i])});}
-   }else if(w.generated){for(const c of w.changes){undo.push(()=>c.page.update({"text.content":c.old}));await c.page.update({"text.content":c.b});}}
+   }else if(w.generated){for(const c of w.changes){if(c.page.text?.content!==c.old)throw Error(c.page.name+": changed during update");undo.push(()=>c.page.update({"text.content":c.old}));await c.page.update({"text.content":c.b});}}
   }
   created=await importDocs(next,{repair:true});
   s.definitions[next.id]=next;(s.contentSignatures??={})[next.id]=definitionSignature(next);
@@ -137,3 +178,11 @@ export async function applyPackageUpdate(s,plan){
  return next;
 }
 export const conflictsHTML=rows=>rows.map(s=>"<div>"+esc(s)+"</div>").join("");
+
+// Counts first: successful packages do not monopolize the GM chat pane.
+export function importSummaryHTML(results,total){
+ const statuses=["Imported","Updated","Skipped","Conflict","Failed"],count=t=>results.filter(x=>x.status===t).length;
+ const line=(label,n)=>'<div style="display:flex;justify-content:space-between;gap:10px"><span>'+esc(label)+'</span><b>'+n+'</b></div>';
+ const group=t=>{const rows=results.filter(x=>x.status===t);return rows.length?'<details data-sym-card="Import Summary — '+esc(t)+'" data-sym-section="Roll details" style="margin-top:3px"><summary style="cursor:pointer;font-weight:bold">'+esc(t)+' ('+rows.length+')</summary>'+rows.map(x=>'<div style="padding:3px 0;border-top:1px solid #8884"><strong>'+esc(x.name)+'</strong>'+(x.reason?'<div>'+esc(x.reason)+'</div>':'')+'</div>').join("")+'</details>':"";};
+ return '<h3 style="margin:0 0 5px">Import Summary</h3>'+line("Packages Selected",total)+statuses.map(t=>line(t,count(t))).join("")+line("Unprocessed",total-results.length)+statuses.map(group).join("");
+}

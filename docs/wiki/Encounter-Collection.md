@@ -10,7 +10,7 @@ The engine includes three core sample encounters. The optional collection contai
 ## Install
 1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
-3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; each package is listed on its own line in the GM-only Import Summary, including reasons and total not imported. Keep the core samples unless you want to review their separate packs.
+3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. See [Content Maintenance](Content-Maintenance.md) for the 1.1.14 overwrite hotfix and existing-world walkthrough. Keep the core samples unless you want to review their separate packs.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
 ## Workbook

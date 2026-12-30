@@ -1,0 +1,1344 @@
+{
+  "ee-001-bridge": {
+    "version": "1.3.2",
+    "items": {
+      "scales": {
+        "text": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+        "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air.",
+        "system": {
+          "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Bind with 1 XP or 1 permanent Corruption.",
+          "reference": "Original Homebrew",
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Unspoken Debt",
+              "description": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+              "action": "A",
+              "corruption": "1d4"
+            }
+          },
+          "number": 1,
+          "state": "other"
+        }
+      }
+    }
+  },
+  "ee-002-stillroot": {
+    "version": "1.3.2",
+    "items": {
+      "vessel": {
+        "text": "Homebrew artifact: bind 1 XP or 1 permanent corruption; preserves nonliving organic material up to 7 days, 1 temporary corruption per use.",
+        "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption",
+        "system": {
+          "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption Bind with 1 XP or 1 permanent Corruption.",
+          "reference": "Original Homebrew",
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Preserve Material",
+              "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption; preserves nonliving organic material up to 7 days, 1 temporary corruption per use.",
+              "action": "A",
+              "corruption": "1"
+            }
+          },
+          "number": 1,
+          "state": "other"
+        }
+      },
+      "leaf": {
+        "text": "Curiosity, no mechanical effect, 2 thaler.",
+        "description": "Curiosity, no mechanical effect, 2 thaler.",
+        "system": {
+          "description": "Curiosity, no mechanical effect, 2 thaler.",
+          "reference": "Original Homebrew"
+        }
+      }
+    }
+  },
+  "ee-003-caravan": {
+    "version": "1.3.2",
+    "items": {
+      "seal": {
+        "text": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive.",
+        "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.",
+        "system": {
+          "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.",
+          "reference": "Original Homebrew",
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Recognize the Route",
+              "action": "F",
+              "corruption": "1",
+              "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-004-the-verdict-at-first-light": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.",
+        "system": {
+          "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Seal of Witness",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-005-the-trees-that-count": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.",
+        "system": {
+          "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Ribbon of the True Trail",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-006-the-rail-that-groans": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Wedge of the Held Vault",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    },
+    "actors": {
+      "featured": [
+        {
+          "name": "Mining Pick",
+          "type": "weapon",
+          "img": "icons/svg/sword.svg",
+          "system": {
+            "baseDamage": "1d8",
+            "state": "active",
+            "attribute": "accurate",
+            "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+            "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-01"
+            }
+          }
+        },
+        {
+          "name": "Leather Apron",
+          "type": "armor",
+          "img": "icons/svg/shield.svg",
+          "system": {
+            "baseProtection": "1d4",
+            "state": "active",
+            "description": "NPC fixed protection 2. Homebrew encounter value.",
+            "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-02"
+            }
+          }
+        },
+        {
+          "name": "Pit Rope",
+          "type": "equipment",
+          "img": "icons/svg/item-bag.svg",
+          "system": {
+            "description": "Mundane working equipment belonging to the dwarven mine worker.",
+            "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+            "state": "other",
+            "number": 1
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-03"
+            }
+          }
+        },
+        {
+          "name": "Oil Lamp",
+          "type": "equipment",
+          "img": "icons/svg/item-bag.svg",
+          "system": {
+            "description": "Mundane working equipment belonging to the dwarven mine worker.",
+            "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+            "state": "other",
+            "number": 1
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-04"
+            }
+          }
+        },
+        {
+          "name": "Currency - Thaler",
+          "type": "equipment",
+          "img": "icons/svg/coins.svg",
+          "system": {
+            "number": 2,
+            "cost": "0",
+            "description": "Thaler currency. Carried personal funds, not an automatic encounter award.",
+            "state": "other",
+            "isArtifact": false
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-05"
+            }
+          }
+        },
+        {
+          "name": "Currency - Shilling",
+          "type": "equipment",
+          "img": "icons/svg/coins.svg",
+          "system": {
+            "number": 5,
+            "cost": "0",
+            "description": "Shilling currency. Carried personal funds, not an automatic encounter award.",
+            "state": "other",
+            "isArtifact": false
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-06"
+            }
+          }
+        },
+        {
+          "name": "Currency - Orteg",
+          "type": "equipment",
+          "img": "icons/svg/coins.svg",
+          "system": {
+            "number": 8,
+            "cost": "0",
+            "description": "Orteg currency. Carried personal funds, not an automatic encounter award.",
+            "state": "other",
+            "isArtifact": false
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-07"
+            }
+          }
+        },
+        {
+          "name": "Earth Bound (EC)",
+          "type": "trait",
+          "img": "icons/svg/book.svg",
+          "system": {
+            "reference": "earthbound",
+            "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+            "novice": {
+              "isActive": true,
+              "description": "Earth Bound — Novice. See the published rule.",
+              "action": "S"
+            },
+            "adept": {
+              "isActive": false,
+              "description": "Earth Bound — Adept. See the published rule.",
+              "action": "S"
+            },
+            "master": {
+              "isActive": false,
+              "description": "Earth Bound — Master. See the published rule.",
+              "action": "S"
+            }
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "abilityTemplate": {
+                "name": "Earth Bound",
+                "reference": "earthbound",
+                "homebrew": false
+              },
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-08"
+            }
+          }
+        },
+        {
+          "name": "Iron Fist (EC)",
+          "type": "ability",
+          "img": "icons/svg/book.svg",
+          "system": {
+            "reference": "ironfist",
+            "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+            "novice": {
+              "isActive": true,
+              "description": "Iron Fist — Novice. See the published rule.",
+              "action": "P"
+            },
+            "adept": {
+              "isActive": true,
+              "description": "Iron Fist — Adept. See the published rule.",
+              "action": "P"
+            },
+            "master": {
+              "isActive": false,
+              "description": "Iron Fist — Master. See the published rule.",
+              "action": "A"
+            }
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "abilityTemplate": {
+                "name": "Iron Fist",
+                "reference": "ironfist",
+                "homebrew": false
+              },
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-09"
+            }
+          }
+        },
+        {
+          "name": "Two-handed Force (EC)",
+          "type": "ability",
+          "img": "icons/svg/book.svg",
+          "system": {
+            "reference": "twohandedforce",
+            "description": "Published Symbaroum 1e rule: Two-handed Force. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+            "novice": {
+              "isActive": true,
+              "description": "Two-handed Force — Novice. See the published rule.",
+              "action": "P"
+            },
+            "adept": {
+              "isActive": false,
+              "description": "Two-handed Force — Adept. See the published rule.",
+              "action": "R"
+            },
+            "master": {
+              "isActive": false,
+              "description": "Two-handed Force — Master. See the published rule.",
+              "action": "A"
+            }
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "abilityTemplate": {
+                "name": "Two-handed Force",
+                "reference": "twohandedforce",
+                "homebrew": false
+              },
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-10"
+            }
+          }
+        },
+        {
+          "name": "Steadfast (EC)",
+          "type": "ability",
+          "img": "icons/svg/book.svg",
+          "system": {
+            "reference": "steadfast",
+            "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+            "novice": {
+              "isActive": true,
+              "description": "Steadfast — Novice. See the published rule.",
+              "action": "R"
+            },
+            "adept": {
+              "isActive": false,
+              "description": "Steadfast — Adept. See the published rule.",
+              "action": "R"
+            },
+            "master": {
+              "isActive": false,
+              "description": "Steadfast — Master. See the published rule.",
+              "action": "R"
+            }
+          },
+          "flags": {
+            "symbaroum-encounter-console": {
+              "abilityTemplate": {
+                "name": "Steadfast",
+                "reference": "steadfast",
+                "homebrew": false
+              },
+              "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED-ITEM-11"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "ee-007-salt-on-the-tongue": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required.",
+        "system": {
+          "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Salt Compass",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-008-a-ration-for-the-enemy": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.",
+        "system": {
+          "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Pouch of Shared Bread",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-009-the-bells-without-tongues": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Hollow Bell of Recall",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-010-the-orchard-of-pale-fruit": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.",
+        "system": {
+          "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Applewood Seed Charm",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-011-the-black-kiln": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.",
+        "system": {
+          "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Tongs of the Last Ember",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-012-the-lanterns-under-reedwater": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.",
+        "system": {
+          "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Lantern Glass of the Safe Bank",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-013-the-lens-at-noon": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Dial of the Unspent Moment",
+              "action": "R",
+              "corruption": "1d4",
+              "description": "Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-014-the-watch-that-was-never-relieved": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required.",
+        "system": {
+          "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Whistle of the Last Watch",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-015-the-spring-of-black-petals": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Greater Artifact. A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Glass of the Black Bloom",
+              "action": "T",
+              "corruption": "1d6",
+              "description": "Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-016-a-shrine-at-the-edge": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required.",
+        "system": {
+          "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Brooch of the Last Pilgrim",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-017-the-locked-catalogue": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required.",
+        "system": {
+          "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Folio of the Second Impression",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-018-the-ferry-that-pulls-sideways": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required. Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.",
+        "system": {
+          "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Ferry Rope of the Still Crossing",
+              "action": "R",
+              "corruption": "1",
+              "description": "Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-019-the-sheep-that-face-north": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.",
+        "system": {
+          "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Shepherd Flute of Calm",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-020-the-glass-roof": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Quartz of the Quiet Step",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-021-the-hospice-with-no-beds": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required.",
+        "system": {
+          "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Mortar of the Clear Draught",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-022-a-gate-of-borrowed-wood": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required.",
+        "system": {
+          "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Bone Whistle of Safe Parley",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-023-the-chapel-below-the-flood": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Medallion of the Drowned Dawn",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-024-the-nest-without-eggs": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Greater Artifact. Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Feather of the Unfallen",
+              "action": "R",
+              "corruption": "1d6",
+              "description": "Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-025-the-well-that-knows-your-name": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.",
+        "system": {
+          "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Key of the Returning Echo",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-026-the-stone-that-does-not-reflect": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Greater Artifact. Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; view one minute of an event that took place at this exact position within the last 24 hours; fixed viewpoint, no sound or interaction; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Mirror of Yesterday",
+              "action": "T",
+              "corruption": "1d6",
+              "description": "Full Turn; Resolute -5; view one minute of an event that took place at this exact position within the last 24 hours; fixed viewpoint, no sound or interaction; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-027-the-bridge-of-ice-teeth": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Crampons of the Anchored Step",
+              "action": "R",
+              "corruption": "1d4",
+              "description": "Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-028-the-market-of-quiet-knives": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required.",
+        "system": {
+          "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Tin of Remembered Spice",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-029-a-harvest-of-spores": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Vial of the Clear Breath",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-030-the-valve-beneath-the-steps": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.",
+        "system": {
+          "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Handle of the Held Current",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-031-the-road-of-mourning-poles": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.",
+        "system": {
+          "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Bead of the Last Remembrance",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-032-the-barge-of-reed-names": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Finely woven dry sleeping mat. The woven reed mat points toward the last mooring marked by its bearer. No binding required. Active; Resolute; locate direction within 500 m; no guarantee of a safe route; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Finely woven dry sleeping mat. The woven reed mat points toward the last mooring marked by its bearer. No binding required.",
+        "system": {
+          "description": "Finely woven dry sleeping mat. The woven reed mat points toward the last mooring marked by its bearer. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Reed Mat of the Home Mooring",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; locate direction within 500 m; no guarantee of a safe route; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-033-the-granary-of-saintless-bread": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required.",
+        "system": {
+          "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Token of the Honest Loaf",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-034-the-smith-who-will-not-strike": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required.",
+        "system": {
+          "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Hammer of the Patient Smith",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-035-the-statues-that-turn-away": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Figurine of the Silent Procession",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-036-the-road-above-the-thunder": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.",
+        "system": {
+          "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Pin of the Storm's Pause",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-037-the-unmarked-third-grave": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required. Active; Resolute; restore one voluntarily inscribed name from the previous day; cannot reveal the identity of unknown remains; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required.",
+        "system": {
+          "description": "Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Memorial Plaque of the Unforgotten",
+              "action": "A",
+              "corruption": "1",
+              "description": "Active; Resolute; restore one voluntarily inscribed name from the previous day; cannot reveal the identity of unknown remains; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-038-the-red-sap-bargain": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Greater Artifact. Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Resin of the Forsaken Tomorrow",
+              "action": "T",
+              "corruption": "1d6",
+              "description": "Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power."
+            },
+            "1": {
+              "name": "Trace of the Hour",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required."
+            },
+            "2": {
+              "name": "Seal the Moment",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-039-the-mill-that-turns-uphill": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.",
+        "system": {
+          "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Millwheel of the Borrowed Turn",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-040-the-niche-of-quiet-bones": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Toggle of the Quiet Passage",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-041-the-refuge-of-last-warmth": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Gloves of the Last Warmth",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-042-the-boundary-that-moves": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Mystical Treasure. Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required.",
+        "system": {
+          "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Chain of the True Boundary",
+              "action": "F",
+              "corruption": "1",
+              "description": "Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. No binding required."
+            }
+          }
+        }
+      }
+    }
+  },
+  "ee-043-the-sunken-mile": {
+    "version": "1.1.2",
+    "items": {
+      "reward": {
+        "text": "Artifact. Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
+        "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power.",
+        "system": {
+          "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
+          "state": "other",
+          "number": 1,
+          "isArtifact": true,
+          "power": {
+            "0": {
+              "name": "Coin of the Sunken Hour",
+              "action": "A",
+              "corruption": "1d4",
+              "description": "Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
+            }
+          }
+        }
+      }
+    }
+  }
+}

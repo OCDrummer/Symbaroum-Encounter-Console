@@ -1,5 +1,5 @@
 import {worldActors,sortRoster,rosterMatches,droppedWorldActor,editRoster,saveStandalone,restoreStandalone,exclusionEdit,rosterPreview,previewHTML} from "./roster.mjs";
-import {planPackageUpdate,applyPackageUpdate,incomingCopy,definitionSignature,packageMode,liveEncounter} from "./content-updates.mjs";
+import {planPackageUpdate,applyPackageUpdate,incomingCopy,definitionSignature,packageMode,liveEncounter,importSummaryHTML} from "./content-updates.mjs";
 import {planActorRebuild,applyActorRebuild,rebuildPreview} from './actor-rebuild.mjs';
 import {soundSettingsHTML,bindSoundSettings,refreshSoundControls,playEvent as dispatchSound} from "./sound-events.mjs";
 const playEvent=(key,options={})=>dispatchSound(key,{...options,source:"symbaroum-encounter-console"});
@@ -303,8 +303,7 @@ async function change(el){const k=el.dataset.field,v=el.value;
     await transaction(async st=>{if(st.definitions[d.id])throw Error("ID Already Exists");await uploadAssets(d,entries);const source=clone(d);for(const k of groups)for(const x of source[k]||[])if(x.sourceUuid)x.uuid=x.sourceUuid;normalizeActionData(d);created=await importDocs(d);await remapDocuments(d,source);for(const k of groups)for(const x of d[k]||[])delete x.sourceUuid;st.definitions[d.id]=d;(st.contentSignatures??={})[d.id]=definitionSignature(d);});results.push({status:"Imported",name});
    }catch(e){for(const doc of created.reverse())try{await doc.delete()}catch{}results.push({status:"Failed",name,reason:e.message});}
   }update(cancelled?"Cancelled":"Complete");
-  const line=(label,n)=>'<div class="summary-row" style="display:flex;justify-content:space-between;gap:16px"><span>'+label+'</span><b>'+n+'</b></div>';
-  await ChatMessage.create({whisper:game.users.filter(u=>u.isGM).map(u=>u.id),content:"<h3>Import Summary</h3>"+results.map(x=>"<div><b>"+esc(x.status)+":</b> "+esc(x.name)+(x.reason?" — "+esc(x.reason):"")+"</div>").join("")+"<hr>"+line("Packages Selected",files.length)+["Imported","Updated","Skipped","Conflict","Failed"].map(t=>line(t,count(t))).join("")+line("Unprocessed",files.length-results.length)});
+  await ChatMessage.create({whisper:game.users.filter(u=>u.isGM).map(u=>u.id),content:importSummaryHTML(results,files.length)});
  }finally{progress?.close();progress?.remove();batchBusy=false;render();}
  return;
  }
