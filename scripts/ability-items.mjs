@@ -50,11 +50,14 @@ async function masterFolder(id,homebrew){
  const base=await ensure(root,'root',(id.includes('encounter')?'Encounter':'Adventure')+' Console Abilities & Traits');
  return homebrew?ensure(base,'homebrew','Homebrew'):base;
 }
-export async function resolveActorAbility(expected,id){
+export async function resolveActorAbility(expected,id,{isolated=false}={}){
  if(!isAbilityTemplate(expected,id))return expected;
  const meta=expected.flags[id].abilityTemplate;
  const existing=await findNativeAbility(expected,id);
  if(existing)return nativeCopy(existing,expected);
+ // A staged revision must not reuse stale fallback mechanics or mutate
+ // shared masters. Its embedded fallback is the incoming authored version.
+ if(isolated)return clone(expected);
  const folder=await masterFolder(id,meta.homebrew);
  // A master is unique to its canonical rule and variant; selected levels remain on actor copies.
  const key=[expected.type,meta.name,meta.reference??'',meta.variant??'',meta.homebrew?'homebrew':'canonical'].join('|');
@@ -78,8 +81,8 @@ export async function resolveActorAbility(expected,id){
  copy.flags[id].abilityTemplate=clone(meta);
  return copy;
 }
-export async function resolveActorItems(items,id){
+export async function resolveActorItems(items,id,options){
  const result=[];
- for(const i of items??[])result.push(await resolveActorAbility(i,id));
+ for(const i of items??[])result.push(await resolveActorAbility(i,id,options));
  return result;
 }

@@ -4,7 +4,7 @@ const ID="symbaroum-encounter-console";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let reading;
 const associations=()=>reading??=fetch("modules/"+ID+"/encounters/identity-associations.json").then(r=>r.ok?r.json():{entries:[]});
-export async function ensureEncounterIdentity(d,x,doc){
+export async function ensureEncounterIdentity(d,x,doc,{sourceOnly=false}={}){
  if(!game.user?.isGM||!doc?.system?.isArtifact)return;
  const rows=(await associations()).entries,idx=rows.findIndex(r=>r.encounter_id===d.id&&r.item_id===x.id);
  if(idx<0)return;const row=rows[idx];
@@ -19,6 +19,7 @@ export async function ensureEncounterIdentity(d,x,doc){
  if(doc.type==="armor")Object.assign(plain,{reference:sys.reference,baseProtection:sys.baseProtection==="0"?"0":sys.baseProtection==="1d8"||sys.baseProtection==="1d10"?"1d8":sys.baseProtection==="1d6"?"1d6":"1d4",bonusProtection:"",impeding:sys.impeding,qualities:{}});
  const identity={template:row.association_id,type:doc.type,publicItem:{name:row.ordinary_name,img:mundaneImg,description:row.ordinary_description,value:row.apparent_value,system:variableTemplate(plain)},trueItem:{name:doc.name,img,classification:row.category,value:row.true_value||sys.cost||"",isArtifact:true,system:variableTemplate(sys),nativePowers:sys.power}};
  if(JSON.stringify(doc.getFlag(ID,"hiddenIdentity"))!==JSON.stringify(identity))await doc.update({["flags."+ID+".hiddenIdentity"]:identity,["flags."+ID+".identityTemplate"]:row.association_id,["flags."+ID+".identityRole"]:"revealed"});
+ if(sourceOnly)return;
  const root=await ensureItemRoot(ID);
  for(const role of ["ordinary","concealed"]){
   let folder=game.folders.find(f=>f.type==="Item"&&f.getFlag(ID,"identityRole")===role&&(role==="ordinary"||f.getFlag(ID,"category")===row.category));

@@ -39,12 +39,21 @@ jobs:
           python tools/capture-inline-currency.py
           python tools/prepare-v113.py
       - name: Verify module
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -e
           for f in scripts/*.mjs; do node --check "$f"; done
-          npm test
+          mkdir -p "$RUNNER_TEMP/edition2"
+          gh release download collection-v2.0.0 --pattern Symbaroum-Encounter-Collection.zip --dir "$RUNNER_TEMP/edition2"
+          unzip -q "$RUNNER_TEMP/edition2/Symbaroum-Encounter-Collection.zip" -d "$RUNNER_TEMP/edition2"
+          EC_COLLECTION_V2_DIR="$RUNNER_TEMP/edition2/encounters" npm test
           python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("collection/encounters").glob("*.json")]'
           python tools/package-stable.py
+          # Preserve the independently released current collection, not the
+          # older bundled samples used for backwards-compatibility tests.
+          gh release download collection-v2.0.0 --pattern 'ee-*.zip' --pattern Symbaroum-Encounter-Collection.xlsx --pattern Symbaroum-Encounter-Collection.zip --pattern Collection-Guide.md --dir dist --clobber
+          (cd dist && find . -maxdepth 1 -type f ! -name SHA256SUMS.txt -printf '%f\n' | sort | xargs -d '\n' sha256sum > SHA256SUMS.txt)
       - name: Commit generated handbook and fast-forward main
         run: |
           set -euo pipefail
@@ -62,7 +71,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Reset Encounter Console, protected import classifications, inline currency and corrected claim identity."
+          notes="Reliable archived revision imports; complete collection 2.0.0 upgrades, repeat-package protection and rollback."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

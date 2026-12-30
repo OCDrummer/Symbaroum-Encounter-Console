@@ -93,7 +93,7 @@ Open the actor sheet for weapons, armor, inventory, personal goals and tactics. 
 1. Back up the Foundry world before updating the module. Do not delete your imported encounters.
 2. In **GM Tools → Reset and Maintenance**, select **Content Updates**. Review the eligible and skipped encounters. Only the 43 known collection definitions are considered.
 3. Confirm only when ready. The upgrade preserves actor UUIDs, current health, ownership and existing unrelated inventory. It replaces unmodified managed abilities and updates unmodified biographies and generated journal pages.
-4. Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. Do not repeat bulk imports to overwrite an existing ID.
+4. Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. For major collection revisions, use the explicit archival overwrite mode; it creates new linked documents and retains previous IDs in archived folders.
 5. Open Hollowwing or another upgraded actor, verify its abilities, gear and tactics, and read the revised encounter guidance. Test your native automation on copies in a backed-up world. If a suffixed fallback has no compatible mechanic, swap it for your own automated Item.
 
 ---

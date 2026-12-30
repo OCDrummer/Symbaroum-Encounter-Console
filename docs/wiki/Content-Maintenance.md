@@ -1,34 +1,55 @@
 # Content Maintenance
 
-[Home](Home.md) / Content Maintenance
+[Home](Home.md) / [Library](Library.md) / Content Maintenance
 
+Open **GM Tools → Reset and Maintenance** for Repair Content (restore missing managed documents), Validate Library (check links and definitions) or Content Updates (review supported legacy repairs). These are separate from importing a collection.
 
-Open **GM Tools → Reset and Maintenance**. Repair Content restores missing managed documents and performs supported legacy repairs; it does not install the separate collection. Validate Library reports missing links and invalid definitions. Content Updates offers the GM-reviewed actor and journal rebuild for recognized older collection versions. Back up first.
+## Update an existing collection
 
-To install or update external collection packages, use **Library → Import → Import Packages**. Select individual ZIP packages rather than the outer collection archive. At the start choose Ask, Overwrite All, Skip All or Import as Copies. Ask is the default; it pauses for each existing ID and displays the installed and incoming versions. At that point you can also switch the remaining batch to overwrite or skip. Conflicts and active/suspended encounters are protected. Legacy definitions without a trusted baseline require review. Review the compact final GM chat summary: Imported, Updated, Skipped, Conflict, Failed and Unprocessed. Expand each result group to see individual packages and the conflict reasons. Do not mistake a skipped package for an update. Keep a backup; no fresh installation is necessary just to attempt an update.
+1. Back up your world and update Encounter Console from the usual module manifest.
+2. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0), extract the outer ZIP and select the 43 individual packages in **Library → Import → Import Packages**.
+3. Select **Overwrite All (Archive Previous)** and start import. This is the recommended option for major revisions, including the three bundled samples.
+4. Wait for the progress dialog and GM-only Import Summary. Expand a result group for details. If an encounter is active or suspended, finish or abandon it normally before retrying its package.
 
-## Updating the collection after the 1.1.13 false-conflict report
+| Import mode | What happens to an existing encounter |
+|---|---|
+| **Overwrite All (Archive Previous)** | Install the complete incoming definition and all new native documents; preserve the prior definition and native documents. |
+| Update in Place | Apply supported changes whose original fields can be verified; retain original document UUIDs. Report conflicts rather than replace customized fields or incompatible structures. |
+| Ask for each | Show installed and incoming revisions; choose overwrite/archival, in-place update, skip or copy. |
+| Skip all | Leave existing entries untouched. |
+| Import as copies | Create independent encounter IDs and document links. |
 
-1. Back up the world, update Encounter Console to **1.1.14**, and restart Foundry.
-2. Reuse the 1.1.13 collection ZIP (or download the current collection); extract it and select the 43 individual ZIPs in **Library → Import → Import Packages**.
-3. Choose **Overwrite All**. Exact previous or already-applied appraisals are recognized. The module updates only verified generated reward paragraphs and preserves surrounding GM notes, existing journal pages, actors and item UUIDs.
-4. Review the summary. For example, if all packages are otherwise eligible and The Barge of Reed Names is active, 42 update and one is protected. Finish or abandon that run normally before updating its definition; do not delete a run simply to clear a conflict.
+The revision installer creates new documents in staging folders, resolves local native rules where available, and links the generated journals and roll tables. Only after those steps succeed does it switch the library entry. Previous module-owned document folders are labeled **Archived** with the old version and revision identifier. Old actor sheets, notes, tokens and historical links continue to reference old document UUIDs. New runs use the new UUIDs. External links and player inventories are not deleted or rewritten. Customized content is retained in the archive, not automatically merged into the new version. Review the archived documents if you want to carry specific campaign modifications forward. The previous definition is retained privately; restoring an entire previous world state requires your world backup.
 
-![Example: compact import summary with an active encounter protected](images/v114-import-summary.png)
+A failed install rolls back the staged documents and restores prior archive flags and folder names. Artwork uploaded during a failed attempt may remain as unused files; it does not overwrite prior artwork.
 
-An overwrite applies only supported, reviewed changes, retaining recognized world-document IDs. Conflicts, including genuine edits to the specific updated field/paragraph, unknown documents, incompatible equipment, missing/ambiguous generated pages or active/suspended encounters, are reported instead of forcibly replacing them. Unrelated notes remain intact. Revisit conflicts individually; do not delete campaign records merely to clear one.
+## Example: 43 existing encounters, one active
 
----
+| Import Summary | Count |
+|---|---:|
+| Packages Selected | 43 |
+| Imported | 0 |
+| Updated | 42 |
+| Skipped | 1 |
+| Conflict | 0 |
+| Failed | 0 |
+| Unprocessed | 0 |
+
+**Updated (42)** — Previous revision archived.
+
+**Skipped (1)** — The Barge of Reed Names: Active.
+
+This is an illustrative result assuming all 42 other packages are eligible and install successfully. Selecting the identical packages again skips packages already current rather than producing new duplicates.
+
+| Result | Meaning |
+|---|---|
+| Imported | A new encounter ID was installed. |
+| Updated | A revision was installed, or a verified in-place update applied. |
+| Skipped — Already current | The same package was already imported. |
+| Skipped — Active / Suspended | The current run is protected. |
+| Skipped — Review Required | An in-place legacy definition has no verified baseline. Use archival overwrite or review individually. |
+| Conflict | An in-place update would conflict with actual edits or structural changes. |
+| Failed | Package validation or installation failed. Read the reason and retry that package. |
+| Unprocessed | Import stopped before processing the package. |
 
 [← Previous: Currency](Currency.md) · [Next: Integration →](Integration.md)
-
-
-| Import outcome | Meaning |
-|---|---|
-| Skipped — Active | An active run is protected. |
-| Skipped — Suspended | A suspended run is protected. |
-| Skipped — Review Required | A legacy definition has no verified unchanged baseline. Review individually. |
-| Skipped — GM Selected | The GM chose Skip or declined a legacy review. |
-| Conflict | Actual GM edits or incompatible managed documents need review. |
-
-Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.

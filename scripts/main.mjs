@@ -13,7 +13,8 @@ import {archiveStore,visibleArchive,matchHistory} from "./history.mjs";
 import {registerRecovery,recovery,itemSettingsHTML,bindItemSettings,revealBatchHTML,currencySettingsHTML,bindCurrencySettings} from "./recovery.mjs";
 import {ID,defaults,clone,start,closeRun,enter,setPhaseStatus,statuses,getStatus,dayEvent,evaluate,fire,clampCounter,reset,resetConsole,statusIndex,libraryMatches,statePatch,tickDays,sortLibrary,sortHistory,canFind,markFind,isResolved,removeResolvedRun,autoArchiveIds} from "./engine.mjs";
 import {validate} from "./validate.mjs";
-import {buildPackage,unpackPackage,uploadAssets,missingPackageAssets} from "./package.mjs";
+import {installPackageRevision,packageAlreadyCurrent} from "./package-revisions.mjs";
+import {buildPackage,unpackPackage,uploadAssets,missingPackageAssets,crc32} from "./package.mjs";
 import {ensureEncounterIdentity} from "./encounter-identities.mjs";
 import {groups,docType,importDocs,phaseRows,elementIcons,elementLabels,triggerLabel,snapshot,duplicateDefinition,remapDocuments,journalPages,ensureStateFolder,repairSampleDocuments,elementLabel} from "./content.mjs";
 import {ADVENTURE_ID,EXPEDITION_KEY,PREFERENCES_KEY,adventureContext,applyAdventureContext,rostersEqual} from "./integration.mjs";
@@ -62,7 +63,7 @@ const note=t=>`<p class="muted">${esc(t)}</p>`;
 const whisper=async text=>ChatMessage.create({whisper:game.users.filter(u=>u.isGM).map(u=>u.id),content:"<p>"+esc(text).replace(/\n/g,"<br>")+"</p>"});
 const primary=()=>authoritativeGM()?.id===game.user.id;
 let renderQueued=false;function render(){if(batchBusy||!app?.rendered||renderQueued)return;renderQueued=true;requestAnimationFrame(()=>{renderQueued=false;if(app?.rendered)app.render(false);});}
-function transaction(fn){const task=queue.then(async()=>{if(!game.user.isGM)throw Error("GM only");if(!stateDoc||Object.entries(stateDoc.ownership).some(([k,v])=>v>0&&(k==="default"||!game.users.get(k)?.isGM)))throw Error("Encounter state must remain GM-only. Check the private state journal permissions.");const before=read(),s=clone(before),result=await fn(s);if(!stateDoc)throw Error("GM state journal not initialized");const patch=statePatch(before,s);if(Object.keys(patch).length)await stateDoc.update(patch);if(primary())await autoArchive(s);invalidate();if(before.preferences.integration!==s.preferences.integration){refreshSoundControls();Hooks.callAll?.("symbaroumIntegrationChanged");}render();return result;});queue=task.catch(()=>{});return task;}
+function transaction(fn){const task=queue.then(async()=>{if(!game.user.isGM)throw Error("GM only");if(!stateDoc||Object.entries(stateDoc.ownership).some(([k,v])=>v>0&&(k==="default"||!game.users.get(k)?.isGM)))throw Error("Encounter state must remain GM-only. Check the private state journal permissions.");const before=read(),s=clone(before),rollback=[];let result;try{result=await fn(s,undo=>rollback.push(undo));if(!stateDoc)throw Error("GM state journal not initialized");const patch=statePatch(before,s);if(Object.keys(patch).length)await stateDoc.update(patch);}catch(e){const errors=[];for(const undo of rollback.reverse())try{await undo();}catch(r){errors.push(r.message);}throw Error(e.message+(errors.length?" — "+errors.join("; "):""));}if(primary())await autoArchive(s);invalidate();if(before.preferences.integration!==s.preferences.integration){refreshSoundControls();Hooks.callAll?.("symbaroumIntegrationChanged");}render();return result;});queue=task.catch(()=>{});return task;}
 async function mutate(fn){try{return await transaction(fn);}catch(e){ui.notifications.error(e.message);}}
 function recordRoll(r,doc,drawn){r.phaseRolls??={};const result=Array.from(drawn?.results??[]).map(x=>x.name||x.text||"Result").join(" · ");(r.phaseRolls[r.phase]??=[]).push(doc.name+" — "+(drawn?.roll?.total??"")+" · "+result);}
 async function lifecycle(r,label){const color=label==="Encounter Completed"?"#285b3b":label==="Encounter Abandoned"?"#842e2e":label==="Encounter Suspended"?"#96703a":"#45596c";await ChatMessage.create({whisper:game.users.filter(u=>u.isGM).map(u=>u.id),content:compactCard(label,label,'<b>'+chatLinkText(r.definition,r.definition.title)+'</b><div>Phase: '+esc(r.definition.phases.find(p=>p.id===r.phase)?.name)+' · Day '+r.context.day+'</div>'+(r.outcome?cardSection(label,"Outcome","Outcome",esc(r.outcome)):""),{color,titleHTML:esc(label)+" "+journalIcon(r.definition),always:["Encounter Completed","Encounter Abandoned"].includes(label)?revealBatchHTML(ID,r.id):"",art:label==="Encounter Started"&&safePath(r.definition.image)?r.definition.image:""})});}
@@ -273,10 +274,10 @@ async function action(a,v){
 async function change(el){const k=el.dataset.field,v=el.value;
  if(k==="historyQuery"||k==="historyArchived"){uiState[k]=k==="historyArchived"?el.checked:v;uiState.historyPage=0;render();return;}
  if(k==="batch"){
- const files=Array.from(el.files||[]);el.value="";if(!files.length||batchBusy)return;if(files.length>43)throw Error("Select up to 43 packages at once.");
+ const files=Array.from(el.files||[]);el.value="";if(!files.length||batchBusy)return;if(!primary())throw Error("Import packages from the primary connected GM session.");if(files.length>43)throw Error("Select up to 43 packages at once.");
  batchBusy=true;const results=[];let progress=null;
  try{
-  let mode=await dialog().wait({window:{title:"Import Encounter Packages"},content:'<p>'+files.length+' packages selected. When an encounter already exists:</p>'+[['ask','Ask for each existing encounter'],['overwrite','Overwrite all existing encounters'],['skip','Skip all existing encounters'],['copy','Import existing encounters as independent copies']].map(([key,label])=>'<label style="display:block"><input type="radio" name="duplicates" value="'+key+'" '+(key==='ask'?'checked':'')+'>'+label+'</label>').join('')+'<p>Active or suspended encounters and conflicting managed documents are protected. Back up your world before applying updates.</p>',buttons:[{action:"start",label:"Start Import",default:true,callback:(_e,b)=>packageMode(b.form.elements.duplicates.value)},{action:"cancel",label:"Cancel",callback:()=>null}],rejectClose:false});if(!mode)return;
+  let mode=await dialog().wait({window:{title:"Import Encounter Packages"},content:'<p>'+files.length+' packages selected. When an encounter already exists:</p>'+[['revision','Overwrite All (Archive Previous) — recommended'],['overwrite','Update in place (protect edited content)'],['ask','Ask for each existing encounter'],['skip','Skip all existing encounters'],['copy','Import existing encounters as independent copies']].map(([key,label])=>'<label style="display:block"><input type="radio" name="duplicates" value="'+key+'" '+(key==='revision'?'checked':'')+'>'+label+'</label>').join('')+'<p>New revisions retain previous documents, GM edits and history in archived folders. Active or suspended encounters are skipped. In-place updates retain UUIDs but stop when edited content conflicts. Back up your world before importing.</p>',buttons:[{action:"start",label:"Start Import",default:true,callback:(_e,b)=>packageMode(b.form.elements.duplicates.value)},{action:"cancel",label:"Cancel",callback:()=>null}],rejectClose:false});if(!mode)return;
   progress=document.createElement("dialog");progress.className="sec-import-progress";progress.innerHTML='<h3>Importing Encounter Packages</h3><progress max="'+files.length+'" value="0"></progress><p class="import-count"></p><p class="import-current"></p>';document.body.append(progress);progress.showModal();progress.addEventListener("cancel",e=>e.preventDefault());
   const count=t=>results.filter(x=>x.status===t).length;
   const update=name=>{progress.querySelector("progress").value=results.length;progress.querySelector(".import-count").textContent=results.length+" of "+files.length+" · "+["Imported","Updated","Skipped","Conflict","Failed"].map(t=>count(t)+" "+t).join(" · ");progress.querySelector(".import-current").textContent=name;};
@@ -284,17 +285,23 @@ async function change(el){const k=el.dataset.field,v=el.value;
   for(const f of files){update(f.name);await new Promise(requestAnimationFrame);let name=f.name,created=[];
    try{
     if(f.size>40*1024*1024)throw Error("Package Too Large");
-    const {d:raw,entries}=await unpackPackage(new Uint8Array(await f.arrayBuffer()));let d=raw;name=d.title;
+    const bytes=new Uint8Array(await f.arrayBuffer()),fingerprint=crc32(bytes).toString(16)+":"+bytes.length;const {d:raw,entries}=await unpackPackage(bytes);let d=raw;name=d.title;
     const report=validate(d);if(report.errors.length)throw Error(report.errors.join("; "));
     const existing=read().definitions[d.id];let choice=mode;
+    if(existing&&choice!=="copy"&&choice!=="skip"&&packageAlreadyCurrent(read(),d,fingerprint)){results.push({status:"Skipped",name,reason:"Already current"});continue;}
     if(existing&&choice==="ask"){
-     progress.close();choice=await dialog().wait({window:{title:"Encounter Already Exists"},content:"<p><b>"+esc(d.title)+"</b> · "+esc(d.code??d.id)+"</p><p>Installed: "+esc(existing.version)+" · Incoming: "+esc(d.version)+"</p><p>Package "+(results.length+1)+" of "+files.length+" — Import paused. Active/suspended or conflicting content will not be overwritten.</p>",buttons:[{action:"overwrite",label:"Overwrite",callback:()=>"overwrite"},{action:"skip",label:"Skip",default:true,callback:()=>"skip"},{action:"overwriteAll",label:"Overwrite All Remaining",callback:()=>"overwriteAll"},{action:"skipAll",label:"Skip All Remaining",callback:()=>"skipAll"},{action:"copy",label:"Import as Copy",callback:()=>"copy"},{action:"cancel",label:"Cancel Import",callback:()=>null}],rejectClose:false});progress.showModal();
-     if(!choice){cancelled=true;break;}if(choice==="overwriteAll"){mode="overwrite";choice="overwrite";}if(choice==="skipAll"){mode="skip";choice="skip";}
+     progress.close();choice=await dialog().wait({window:{title:"Encounter Already Exists"},content:"<p><b>"+esc(d.title)+"</b> · "+esc(d.code??d.id)+"</p><p>Installed: "+esc(existing.version)+" · Incoming: "+esc(d.version)+"</p><p>Package "+(results.length+1)+" of "+files.length+" — Import paused. Active/suspended or conflicting content will not be overwritten.</p>",buttons:[{action:"revision",label:"Archive & Replace",callback:()=>"revision"},{action:"revisionAll",label:"Overwrite All (Archive Previous)",callback:()=>"revisionAll"},{action:"overwrite",label:"Update In Place",callback:()=>"overwrite"},{action:"skip",label:"Skip",default:true,callback:()=>"skip"},{action:"overwriteAll",label:"Update All In Place",callback:()=>"overwriteAll"},{action:"skipAll",label:"Skip All Remaining",callback:()=>"skipAll"},{action:"copy",label:"Import as Copy",callback:()=>"copy"},{action:"cancel",label:"Cancel Import",callback:()=>null}],rejectClose:false});progress.showModal();
+     if(!choice){cancelled=true;break;}if(choice==="revisionAll"){mode="revision";choice="revision";}if(choice==="overwriteAll"){mode="overwrite";choice="overwrite";}if(choice==="skipAll"){mode="skip";choice="skip";}
     }
     if(existing&&choice==="skip"){results.push({status:"Skipped",name,reason:"GM Selected — existing ID"});continue;}
     if(existing&&choice==="copy"){d=incomingCopy(d,"custom-"+foundry.utils.randomID());name=d.title;}
-    if(existing&&choice==="overwrite"){
+    if(existing&&["overwrite","revision"].includes(choice)){
      if(liveEncounter(read(),d.id)){const active=Object.values(read().runs).some(r=>r.encounterId===d.id&&r.status==="Active");results.push({status:"Skipped",name,reason:active?"Active":"Suspended"});continue;}
+     if(choice==="revision"){
+      normalizeActionData(d);
+      await transaction(async(st,registerRollback)=>{await installPackageRevision(st,d,{revision:foundry.utils.randomID(),fingerprint,registerRollback,upload:next=>uploadAssets(next,entries,{revision:"update-"+foundry.utils.randomID()})});});
+      results.push({status:"Updated",name,reason:"Previous revision archived"});continue;
+     }
      let allowLegacy=false;
      if(!read().contentSignatures?.[d.id]){
       const known=await fetch(base+"encounters/previous-content-signatures.json").then(r=>r.ok?r.json():{}).catch(()=>({}));
@@ -306,10 +313,11 @@ async function change(el){const k=el.dataset.field,v=el.value;
      }
      normalizeActionData(d);
      let conflict;
-     await transaction(async st=>{const plan=await planPackageUpdate(st,d,{allowLegacy});if(plan.conflicts.length){conflict=plan.conflicts.join("; ");return;}await applyPackageUpdate(st,plan);});
+     await transaction(async st=>{const plan=await planPackageUpdate(st,d,{allowLegacy});if(plan.conflicts.length){conflict=plan.conflicts.join("; ");return;}await applyPackageUpdate(st,plan);(st.importFingerprints??={})[d.id]=fingerprint;});
      results.push(conflict?{status:conflict==="Active or suspended encounter"?"Skipped":"Conflict",name,reason:conflict}:{status:"Updated",name});continue;
     }
-    await transaction(async st=>{if(st.definitions[d.id])throw Error("ID Already Exists");await uploadAssets(d,entries);const source=clone(d);for(const k of groups)for(const x of source[k]||[])if(x.sourceUuid)x.uuid=x.sourceUuid;normalizeActionData(d);created=await importDocs(d);await remapDocuments(d,source);for(const k of groups)for(const x of d[k]||[])delete x.sourceUuid;st.definitions[d.id]=d;(st.contentSignatures??={})[d.id]=definitionSignature(d);});results.push({status:"Imported",name});
+    normalizeActionData(d);
+    await transaction(async(st,registerRollback)=>{if(st.definitions[d.id])throw Error("ID Already Exists");await installPackageRevision(st,d,{revision:foundry.utils.randomID(),fingerprint,registerRollback,upload:next=>uploadAssets(next,entries,{revision:"update-"+foundry.utils.randomID()})});});results.push({status:"Imported",name});
    }catch(e){for(const doc of created.reverse())try{await doc.delete()}catch{}results.push({status:"Failed",name,reason:e.message});}
   }update(cancelled?"Cancelled":"Complete");
   await ChatMessage.create({whisper:game.users.filter(u=>u.isGM).map(u=>u.id),content:importSummaryHTML(results,files.length)});

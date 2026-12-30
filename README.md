@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.15](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.16](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -22,11 +22,10 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 ### Current build highlights
 
-- Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.
-- Item Claim cards use the visible item identity; received-item currency formatting is consistent.
-- Consistent Actor name or drag & drop token fields, exclusion counts and right-aligned integration controls.
-- Reset Encounter Console safely clears run state, history and eligibility; integrated expedition time and installed content are preserved.
-- Import summaries distinguish protected Active/Suspended and review-required skips from genuine conflicts. Recognize verified original sample baselines; fix first-open window focus.
+- Recommended **Overwrite All (Archive Previous)** installs complete content revisions without deleting existing documents or GM notes.
+- Staged installation and rollback protect the previous revision; unchanged packages and active/suspended runs are skipped.
+- **Update in Place** remains available for compatible changes where original document UUIDs must be retained.
+- The separate [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0) contains 43 revised adventures.
 
 ## Symbaroum Encounter Console
 
@@ -131,7 +130,7 @@ Tabs: **Active Encounter · Library · History · Encounter Editor · GM Tools**
 
 New actor builds use original encounter-specific biographies and tactics with published ability names and native rule references where possible. At import, compatible world Items take priority over installed compendium Items. Fallback templates are marked (EC); original homebrew is marked separately. The intended Veteran build and Experienced reductions appear in GM scaling guidance.
 
-The core module retains three samples. Download the **Symbaroum-Encounter-Collection.zip** from [Latest Release](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest), extract it, and import selected individual ZIP packs from Library. Choose how existing IDs are handled at the start of each batch: Ask, Overwrite All, Skip All, or Import as Copies. Protected conflicts are reported instead of forcibly overwritten. Import progress and compact private summary counts are displayed, with expandable per-package details. For existing worlds, back up, update the module, then reselect the individual ZIPs and choose Overwrite All. Active/suspended encounters and genuine conflicting edits remain protected. The collection includes 40 additional original encounters, all 43 portable definitions and packages, an illustrated master XLSX, and an index. See [Collection](docs/wiki/Encounter-Collection.md).
+The core module retains three samples. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0), extract the collection ZIP, then use **Library → Import → Import Packages** to select its individual ZIPs. For an existing world, choose **Overwrite All (Archive Previous)**: the complete incoming revision becomes the current Library entry, with new document UUIDs, while previous documents, GM customizations and completed history remain accessible in archived folders. Active and suspended encounters are skipped, as are already imported identical packages. Choose **Update in Place** for conservative field-level updates that preserve UUIDs, or choose Ask, Skip, or Copy. See [Content Maintenance](docs/wiki/Content-Maintenance.md) for the walkthrough and result meanings.
 
 ## Documentation
 
@@ -162,6 +161,12 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.16 — Reliable collection revisions
+
+- Stage and link complete replacements before switching the Library entry; preserve old native documents, notes, permissions and history.
+- Recognize repeat ZIPs; skip active/suspended runs; retain conservative in-place updates and independent copies.
+- Roll back staged documents and ownership flags if installation or state commit fails.
+
 ### 1.1.15 — Compact GM workflows and corrections
 
 - Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.
@@ -169,19 +174,6 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 - Consistent Actor name or drag & drop token fields, exclusion counts and right-aligned integration controls.
 - Reset Encounter Console safely clears run state, history and eligibility; integrated expedition time and installed content are preserved.
 - Import summaries distinguish protected Active/Suspended and review-required skips from genuine conflicts. Recognize verified original sample baselines; fix first-open window focus.
-
-### 1.1.14 — Collection overwrite hotfix
-
-- Recognize already-applied appraisals and native blank Cost; update verified generated paragraphs in place while retaining surrounding GM notes, document IDs and active/suspended encounter protection.
-- Safely update the known Drimak mining-pick revision when the installed fields match the original or incoming template. Compact GM-only import counts with expandable package details.
-- Tested the previous 43-encounter collection against the 1.4.0 content revision, with 42 eligible updates and one simulated active conflict. Existing 1.1.13 collection ZIPs can be reused.
-
-### 1.1.13 — Compact controls, linked exclusions and valuations
-
-- Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.
-- Header integration indicator, standalone Advance Day, merged expedition context, phase tooltips and GM journal link, compact editor and maintenance controls.
-- All 43 original magical rewards now have separate true appraisal formulas, including the Reed Mat; refreshed the portable collection, workbook and actor gear.
-
 
 ## Bug Reports & Suggestions
 

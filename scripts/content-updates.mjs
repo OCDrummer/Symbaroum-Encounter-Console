@@ -23,7 +23,7 @@ export function preserveInstalledAssets(old,next){
  return {definition:walk(next),missing:[...missing]};
 }
 export const definitionSignature=d=>{const text=stable(d);let h=2166136261;for(let i=0;i<text.length;i++)h=Math.imul(h^text.charCodeAt(i),16777619);return (h>>>0).toString(16)+":"+text.length;};
-export function packageMode(value){return ["ask","overwrite","skip","copy"].includes(value)?value:"ask";}
+export function packageMode(value){return ["ask","overwrite","revision","skip","copy"].includes(value)?value:"ask";}
 function diffFields(old,next,keys){return keys.filter(k=>!eq(old?.[k],next?.[k]));}
 function itemFieldMatches(key,actual,expected){
  if(key==="cost")return String(actual??"")===String(expected??"");
@@ -34,7 +34,7 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
  const old=s.definitions[incoming.id],conflicts=[],work=[];let next=clone(incoming);
  if(!old)return {next,old,work,conflicts};
  const assets=preserveInstalledAssets(old,next);next=assets.definition;if(assets.missing.length)conflicts.push("New artwork requires individual review: "+assets.missing.join(", "));
- if(liveEncounter(s,old.id))conflicts.push("Active or suspended encounter");
+ if(liveEncounter(s,old.id))return {old,next,work,conflicts:["Active or suspended encounter"]};
  const saved=s.contentSignatures?.[old.id];
  if(saved&&saved!==definitionSignature(old))conflicts.push("Encounter definition has GM edits");
  if(!saved&&!allowLegacy)conflicts.push("Legacy encounter definition has no recorded import baseline; review individually");
@@ -83,6 +83,13 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
       const target=targets[0],live=docData(target).system??{},keys=diffFields(i.system,j.system,Object.keys(j.system));
       const pending=keys.filter(key=>!itemFieldMatches(key,live[key],j.system[key]));
       if(keys.every(key=>["baseDamage","reference","description"].includes(key))&&pending.every(key=>itemFieldMatches(key,live[key],i.system[key])||(key==="reference"&&!String(live[key]??"").trim()&&String(i.system.reference??"").startsWith("Original Homebrew")))){
+       if(pending.length)gearUpdates.push({doc:target,before:Object.fromEntries(pending.map(key=>["system."+key,live[key]])),after:Object.fromEntries(pending.map(key=>["system."+key,j.system[key]]))});continue;
+      }
+     }
+     if(j&&targets.length===1){
+      const target=targets[0],live=docData(target).system??{},keys=diffFields(i.system,j.system,Object.keys(j.system??{}));
+      const pending=keys.filter(key=>!itemFieldMatches(key,live[key],j.system[key]));
+      if(keys.every(key=>!["number","state","quantity","equipped"].includes(key))&&pending.every(key=>itemFieldMatches(key,live[key],i.system[key]))){
        if(pending.length)gearUpdates.push({doc:target,before:Object.fromEntries(pending.map(key=>["system."+key,live[key]])),after:Object.fromEntries(pending.map(key=>["system."+key,j.system[key]]))});continue;
       }
      }

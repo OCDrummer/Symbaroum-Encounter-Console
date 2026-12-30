@@ -4,6 +4,14 @@
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
 
+## 1.1.16 — Reliable collection revisions
+
+- Stage, link and commit complete revisions without destructive overwrites; archive the prior documents and definition.
+- Preserve old UUIDs and GM edits in archived folders, skip active/suspended and repeated packages, retain the in-place update option.
+- Failure rollback and 43-encounter edition-2 upgrade regression coverage.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.16)
+
 ## 1.1.15 — Compact GM workflows and corrections
 
 - Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.

@@ -8,9 +8,9 @@
 The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
 
 ## Install
-1. Download [the cumulative collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/Symbaroum-Encounter-Collection.zip).
+1. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.0.0/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
-3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. See [Content Maintenance](Content-Maintenance.md) for the 1.1.14 overwrite hotfix and existing-world walkthrough. Keep the core samples unless you want to review their separate packs.
+3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose **Overwrite All (Archive Previous)** for the complete edition-2 revision, including the three bundled samples. See [Content Maintenance](Content-Maintenance.md) for the existing-world walkthrough.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
 ## Workbook
@@ -74,7 +74,7 @@ The Glass Roof, The Chapel Below the Flood and The Niche of Quiet Bones include 
 
 ### Import example
 
-Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import → Import Packages. If 38 import, one is already present and one fails validation, the summary reports **40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported**. Read the individual failure reason, correct the file, and retry only the failed pack.
+Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import → Import Packages. If 38 import, one is already present and one fails validation, the summary reports **40 selected, 38 imported, 1 skipped, 1 failed, 0 unprocessed**. Read the individual failure reason, correct the file, and retry only the failed pack.
 
 ![Example import progress](images/v113-import.png)
 
@@ -95,4 +95,4 @@ For previously installed encounters, use the reviewed upgrade described in [Foun
 | Skipped — GM Selected | The GM chose Skip or declined a legacy review. |
 | Conflict | Actual GM edits or incompatible managed documents need review. |
 
-Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.
+Overwrite All (Archive Previous) skips active/suspended runs and identical packages. Old documents and linked history remain accessible; the revised collection uses new document UUIDs. The collection is independently versioned at 2.0.0; do not reimport merely because the module version advances.
