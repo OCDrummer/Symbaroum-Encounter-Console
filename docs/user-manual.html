@@ -117,7 +117,12 @@
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Bundled-Encounters">Three Bundled Encounters</a> walks through each of the original encounters. <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter Collection</a> explains how to add the 40 optional encounters.</p>
 <ul>
 <li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">Currency</a></li>
-<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a></li>
+<li>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a></p>
+</li>
+<li>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a></p>
+</li>
 </ul><hr><h1>Installation and Upgrade</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Installation</p>
 <p><strong>Important — Allow Installation to Complete</strong></p>
@@ -666,7 +671,7 @@
 </tbody>
 </table>
 <p><img alt="Synchronized roster, browser-rendered sample" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-connected.png" /></p>
-<p>Click <strong>Manage Party in Adventure Console</strong> to open the source Party Roster. Remove a character there; Encounter Console reflects the updated saved list without re-adding a pseudo-actor called Party. Existing encounter participants are not retroactively changed. If synchronization fails, the roster shows <strong>Out of Sync</strong>; check the integration and reopen the console.</p>
+<p>Click <strong>Manage Party in Adventure Console</strong> to open the source Party Roster. Remove a character there; Encounter Console reflects the updated saved list without overriding saved explicit membership or exclusions. Existing encounter participants are not retroactively changed. If synchronization fails, the roster shows <strong>Out of Sync</strong>; check the integration and reopen the console.</p>
 <h2>Items and duplication</h2>
 <p><strong>Item Recovery &amp; Distribution</strong> puts Distribution Mode and Identification Rolls on the same line when space permits. Choose GM Assigns, GM Approval or Players Claim; then choose Player Rolls or Automatic Rolls. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Item Recovery and Distribution</a>.</p>
 <p><strong>Encounter Duplication</strong> controls names of copied native documents: Original retains the source names, Encounter adds the new encounter name, Copy marks the copied documents. Stable document IDs and links remain distinct. The duplication dialog also allows a per-copy choice.</p>
@@ -683,8 +688,8 @@
 <p>Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.</p>
 <h2>Sound Settings</h2>
 <p>Each console has a compact Sound Settings section in GM Tools. Select an audio file with the folder icon, clear it with ×, choose the audience, adjust the volume, and use the play icon to preview locally. No file means no sound; <strong>None</strong> or 0% volume also silences the event. <strong>Player</strong> means the active owner of the affected character (requesting owner for identification), <strong>GM</strong> means active GMs, and <strong>All Players</strong> excludes GMs. For party-wide events choose All Players or GM; Player has no target if there is no affected character. All Players may announce otherwise private event timing; select Player or GM for private discoveries.</p>
-<p>Events: Identity Reveal, Item Received, Encounter Discovered (Adventure), Encounter Started (Encounter), Corruption Threshold Reached (Adventure), Abomination Warning (Adventure), Death Test — First Failure, Second Failure, Character Death and Recovery (Adventure), Encounter Completed (Encounter), and Rare Treasure Discovered. A death test that leaves the character still dying without an additional failure does not play a success/failure cue. Concealed curiosities never signal a rare identity. The console does not replay cues for previously saved cards or resumed encounters. Sounds play in order with a 350 ms gap after each ends, including GM-only previews. When Adventure Console is active, both consoles read the same sound preferences.</p>
-<p>Death Test sound settings now have independent First Failure, Second Failure, Character Death and Recovery events. Character Death defaults to Everyone (both players and GMs); the GM still confirms death on the original card, without replaying the sound.</p>
+<p>Events and routing: see <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a>. Encounter also supports Encounter Started and Encounter Completed.</p>
+<p>Death-test controls and cues are provided by Adventure Console, not Encounter Console.</p>
 <p><img alt="Sound Settings: select a file, target an audience, set volume and test locally." src="modules/symbaroum-encounter-console/docs/wiki/images/v117-sound-settings.png" /></p>
 <p><strong>Example:</strong> choose a short chime for Identity Reveal, set Player and 45%, then use the play button to preview. Choose a different cue for Item Received. Leave all other rows blank until you want them.</p>
 <p><strong>If a sound does not play:</strong> verify Foundry’s Interface audio slider and global mute, and click the row’s play button to test the selected file locally. An unavailable or unsupported file produces a warning identifying that file. This preview does not need an identification or other gameplay event, and does not affect other clients. The V13 sound playback hotfix preserves previously selected files, volume and audience settings.</p>
@@ -693,7 +698,9 @@
 <ul>
 <li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">Currency</a></li>
 <li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a></li>
-</ul><hr><h1>Award and Remove Currency</h1>
+</ul>
+<h2>Current roster and sound workflow</h2>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.</p><hr><h1>Award and Remove Currency</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Currency</p>
 <p>In <strong>GM Tools</strong>, select <strong>Award Currency</strong> or <strong>Remove Currency</strong>. The console uses separate native currency entries for Thaler, Shilling and Orteg. It does not convert denominations or treat an estimated item's value as cash.</p>
 <ol>
@@ -760,7 +767,8 @@
 <p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p>
 <p><strong>Connected</strong> describes the module connection; <strong>Synchronized</strong> describes the roster. Hover on either status for an explanation. The standalone roster has editable membership checkboxes instead.</p>
 <hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">← Previous: Content Maintenance</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Next: Item Recovery and Distribution →</a></p><hr><h1>Recover, distribute and identify Items</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">← Previous: Content Maintenance</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Next: Item Recovery and Distribution →</a></p>
+<p>Standalone Encounter membership and name exclusions are restored after unlinking. Use <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for the current roster example.</p><hr><h1>Recover, distribute and identify Items</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Item Recovery and Distribution</p>
 <p>A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
 <h2>Discover and distribute</h2>
@@ -873,7 +881,7 @@
 <p>Witchsight applies its temporary corruption even when the attribute test fails or the GM declines. If the combined corruption reaches or exceeds the character’s corruption threshold, the normal additional permanent corruption consequence is applied. An abomination threshold warning requires immediate GM adjudication. With the Adventure Console open and the character sheet-linked, the existing stigma and transformation workflow reviews the change. If closed, the GM receives a private <strong>Review Corruption</strong> card. A console-only character retains their own tracking mode; link the sheet before synchronizing.</p>
 <h2>Direct distribution, transfers and older Items</h2>
 <p>Use <strong>Items → Ordinary Encounter Curiosities</strong> for a genuinely mundane copy, <strong>Unidentified Encounter Artifacts</strong> or <strong>Unidentified Encounter Treasures</strong> for a concealed copy, and the revealed source in the appropriate treasure folder for an identified copy. Do not change the source folders' Item ownership to make player access possible.</p>
-<p>Transfer an existing tracked Item between character sheets with the GM or an owner of both characters. Transfers preserve the physical identity rather than generating a new copy. Give Items stored on the Party Actor to a PC before attempting identification.</p>
+<p>Transfer an existing tracked Item between character sheets with the GM or an owner of both characters. Transfers preserve the physical identity rather than generating a new copy. A world actor named Party has the same roster and reward behavior as other actors when manually included.</p>
 <p>For older campaign Items, inspect the Item on the character sheet. If its previous identity record cannot be resolved uniquely, review it manually rather than guessing a hidden identity. Artifact binding is separate and remains unchanged.</p>
 <h2>Updating the collection</h2>
 <p>The association worksheet records the stable source card ID, mundane name, apparent value, description, artwork and revealed identity. Keep each Item's stable key when updating the association source. Editing an association changes the mundane presentation of an existing treasure, not its chance of discovery. For new source Items, first update the source collection and its category pool, then update the association worksheet and reimport. Recompute the category’s result ranges when membership or weights change; the regional find-type probabilities remain unchanged. The concealed replica is not an extra entry in a curiosity roll table. Existing find types and their regional probabilities are retained. The Encounter Console uses the encounter’s local reward availability; it does not change the Adventure Console’s regional find tables.</p>
@@ -929,7 +937,119 @@
 <p><img alt="The GM-only summary shows Reveal All Items only while discoveries remain." src="modules/symbaroum-encounter-console/docs/wiki/images/v117-bulk-reveal.png" /></p>
 <p><strong>Example:</strong> three finds are recovered, and one has already been shared. At the end of the encounter, click Reveal All Items and confirm to share the other two. It does not identify or distribute them.</p>
 <hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">← Previous: Integration</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents">Next: Foundry Documents →</a></p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">← Previous: Integration</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents">Next: Foundry Documents →</a></p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for current receipt sounds, reassignment, identification, and reversal.</p><hr><h1>Party, discoveries and item ownership — walkthrough</h1>
+<h2>1. Build the roster</h2>
+<p>Both consoles accept persistent world Actors, regardless of player ownership or character type. Open <strong>GM Tools → Party Roster</strong>, search for a world Actor or a current-scene token name, or drag an Actor or scene Token into the drop area. A synthetic/unlinked scene token resolves to its underlying world Actor. Duplicate adds are prevented. A token need not be on the map.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Add an Actor</td>
+<td>Saves explicit membership; Active by default.</td>
+</tr>
+<tr>
+<td>Participation status</td>
+<td>Controls eligibility for the relevant activities; Not Searching is a separate excavation-only choice.</td>
+</tr>
+<tr>
+<td>Remove</td>
+<td>Removes membership, not the world Actor, its inventory or past records.</td>
+</tr>
+<tr>
+<td>Automatic Party Exclusions</td>
+<td>Enter each exact <strong>world Actor name</strong>, including e.g. Party or Expedition Marker. Matching is case-insensitive; no partial-name match. Remove an exclusion with its × button.</td>
+</tr>
+<tr>
+<td>Use Automatic Party</td>
+<td>Preview the included actors, actors excluded by GM name, and other removals (manually added actors without player ownership/assignment). Cancel keeps the existing roster. Confirm returns to automatic selection.</td>
+</tr>
+</tbody>
+</table>
+<p>Automatic selection uses actors owned by players or assigned as their character, minus named exclusions. There is no built-in exception for Party. An excluded actor can still be added manually and treated normally.</p>
+<p><strong>Example:</strong> Arastor and Boru are player-owned, Party is player-owned, and Guide is a GM-owned NPC. With Party on the exclusion list, Automatic Party includes Arastor and Boru, excludes Party, and removes Guide if previously added. Add Party or Guide manually when you intend them to take part. An Active NPC with usable attributes can participate in searches, tests and rewards, subject to the same eligibility rules. A reward assigned to an NPC without a token goes to its world Actor sheet, not a scene-token copy.</p>
+<p>When Encounter integration is enabled, Adventure's roster and statuses are authoritative. Encounter's standalone roster is saved separately and restored when integration is disabled. Existing active encounter participants remain a snapshot until the GM explicitly changes that encounter.</p>
+<h2>2. Discovery sounds and player receipt sounds are different</h2>
+<p>Configure <strong>GM Tools → Sound Settings</strong>: select the audio file, audience, volume and preview it. Empty file, None or zero volume is silent. The same compact controls appear in both consoles, with only the relevant events. Discovery and receipt cues are distinct.</p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No finds in a completed ruin search day</td>
+<td>None</td>
+</tr>
+<tr>
+<td>One or more ordinary finds only</td>
+<td>Find Discovered, once</td>
+</tr>
+<tr>
+<td>Any rare mystical treasure or artifact in that day's finds</td>
+<td>Rare Treasure Discovered, once <strong>instead of</strong> Find Discovered</td>
+</tr>
+<tr>
+<td>Concealed rare find</td>
+<td>Rare discovery cue restricted to GM; players cannot infer rarity from receipt audio</td>
+</tr>
+<tr>
+<td>Ordinary item assigned or transferred</td>
+<td>Item Received</td>
+</tr>
+<tr>
+<td>Rare item assigned, identity still concealed</td>
+<td>Item Received — identical to ordinary item</td>
+</tr>
+<tr>
+<td>Already revealed mystical treasure or artifact assigned</td>
+<td>Rare Treasure Received</td>
+</tr>
+<tr>
+<td>Hidden identity successfully revealed</td>
+<td>Identity Reveal</td>
+</tr>
+</tbody>
+</table>
+<p>The Adventure search-day cue is emitted on day completion, including manual completion mode. It is not replayed for each individual find. Encounter rewards use discovery cues when revealed through recovery; they do not advance an Adventure search day. Use a private GM audience for discovery cues. With both modules enabled, common sound preferences are shared; module-specific event lists remain separate.</p>
+<h2>3. Receipt and identification</h2>
+<p>The receiving actor's owners and GM receive a compact Item Received card with the acquired item's link, recipient, quantity and known value where applicable. A GM-only NPC has no player recipient. Open the item from the receipt or the recipient's sheet. A concealed item uses its ordinary name, artwork and receipt sound; it never gains an identifying player-facing badge or special cue merely because it has a hidden association.</p>
+<table>
+<thead>
+<tr>
+<th>Sequence</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PC 1 receives a mundane item, attempts identification; GM resolves it</td>
+<td>Normal identification workflow; no hidden identity is revealed.</td>
+</tr>
+<tr>
+<td>GM transfers that mundane item to PC 2</td>
+<td>PC 2 gets a new receipt and can attempt identification normally; PC 1's prior attempt does not block the new owner.</td>
+</tr>
+<tr>
+<td>PC 2 receives an already revealed rare item</td>
+<td>Known rare receipt; new identification attempt reports that the item is already identified.</td>
+</tr>
+<tr>
+<td>GM reverses a tracked identity transformation</td>
+<td>Restore ordinary item; remove associated identifiable transformation cards and update tracked receipts without playing a new reveal cue.</td>
+</tr>
+</tbody>
+</table>
+<p>Reversal targets recorded physical grants, not items with matching names. If cards were already deleted, cleanup skips them. Older untracked or manually made chat messages may remain; reversal cannot undo information players already read.</p>
+<h2>4. Practical verification</h2>
+<p>Try a disposable world first. With GM plus two player clients, use a world NPC without a token, add and remove the excluded actor, toggle integration, assign and transfer ordinary and disguised rare finds, then reveal and reverse one. Check the inventory on the persistent Actor and compare the two player chat feeds. Verify actual audio with the intended clients unmuted and file permissions available.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Foundry Documents</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></p>
 <h2>Why Use Native Documents?</h2>
