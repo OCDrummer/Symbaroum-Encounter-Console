@@ -1,15 +1,58 @@
 {
-  "as_of_utc": "2026-12-29",
-  "total": 46,
-  "latest_version": "v1.1.10",
+  "as_of_utc": "2026-12-30",
+  "total": 65,
+  "latest_version": "v1.1.16",
   "latest_downloads": 4,
   "weekly_net_downloads": null,
   "history": {
     "2026-12-27": 25,
     "2026-12-28": 31,
-    "2026-12-29": 46
+    "2026-12-29": 46,
+    "2026-12-30": 65
   },
   "versions": [
+    {
+      "version": "v1.1.16",
+      "prerelease": false,
+      "downloads": 4,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.15",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.14",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.13",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.12",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
+      "version": "collection-v2.0.0",
+      "prerelease": false,
+      "downloads": 0,
+      "package_found": false
+    },
+    {
+      "version": "v1.1.11",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
     {
       "version": "v1.1.10",
       "prerelease": false,
