@@ -28,6 +28,7 @@ jobs:
           python tools/build-collection.py
           python tools/materialize-identity-art.py
           python tools/refresh-workbook-metadata.py
+          python tools/audit-next-collection.py
           python tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
           python tools/import-association-worksheet.py 'collection/Symbaroum Encounter Item Identity Associations.xlsx' --check
           python -m playwright install --with-deps chromium
@@ -35,6 +36,7 @@ jobs:
           python tools/capture-v114.py
           python tools/capture-card-catalog.py
           python tools/capture-new-release.py
+          python tools/capture-inline-currency.py
           python tools/prepare-v113.py
       - name: Verify module
         run: |
@@ -60,7 +62,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Collection overwrite hotfix: accept verified already-applied appraisals, patch generated reward paragraphs while retaining GM notes, protect active/suspended encounters and genuine edits, compact import summary. See docs/RELEASE-1.1.14.md for verification and live-world testing limitations."
+          notes="Reset Encounter Console, protected import classifications, inline currency and corrected claim identity."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

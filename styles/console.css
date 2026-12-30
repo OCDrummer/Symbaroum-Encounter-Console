@@ -96,3 +96,5 @@
 .sec-root .phase-title .elements,.sec-root .phase-title i,.sec-root .elements i{pointer-events:auto;cursor:help}
 .sec-root [data-section="automatic-exclusions"] .sec-roster-row button{width:24px;padding:0;min-width:24px}
 .sec-root button:disabled{opacity:.48;cursor:not-allowed}
+
+.sec-root .line>h2{margin-right:auto}.sec-root .line>.section-controls{margin-left:0}.sec-root .sec-reset-console{width:100%;color:#96392f;border-color:#a66b65;margin-top:4px}.sec-root [data-currency-panel] input[type=number]{height:26px}.sec-root [data-currency-panel] button{min-height:25px}

@@ -21,3 +21,14 @@ An overwrite applies only supported, reviewed changes, retaining recognized worl
 ---
 
 [← Previous: Currency](Currency.md) · [Next: Integration →](Integration.md)
+
+
+| Import outcome | Meaning |
+|---|---|
+| Skipped — Active | An active run is protected. |
+| Skipped — Suspended | A suspended run is protected. |
+| Skipped — Review Required | A legacy definition has no verified unchanged baseline. Review individually. |
+| Skipped — GM Selected | The GM chose Skip or declined a legacy review. |
+| Conflict | Actual GM edits or incompatible managed documents need review. |
+
+Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.

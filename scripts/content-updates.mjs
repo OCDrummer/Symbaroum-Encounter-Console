@@ -186,3 +186,11 @@ export function importSummaryHTML(results,total){
  const group=t=>{const rows=results.filter(x=>x.status===t);return rows.length?'<details data-sym-card="Import Summary — '+esc(t)+'" data-sym-section="Roll details" style="margin-top:3px"><summary style="cursor:pointer;font-weight:bold">'+esc(t)+' ('+rows.length+')</summary>'+rows.map(x=>'<div style="padding:3px 0;border-top:1px solid #8884"><strong>'+esc(x.name)+'</strong>'+(x.reason?'<div>'+esc(x.reason)+'</div>':'')+'</div>').join("")+'</details>':"";};
  return '<h3 style="margin:0 0 5px">Import Summary</h3>'+line("Packages Selected",total)+statuses.map(t=>line(t,count(t))).join("")+line("Unprocessed",total-results.length)+statuses.map(group).join("");
 }
+
+// Canonical sample fingerprint ignores only runtime document UUIDs, property order
+// and module/world asset locations; actual narrative and mechanical edits remain protected.
+export function sampleSignature(d){
+ const sort=o=>Array.isArray(o)?o.map(sort):o&&typeof o==="object"?Object.fromEntries(Object.keys(o).sort().map(k=>[k,sort(o[k])])):o;
+ return definitionSignature(sort(d));
+}
+export const legacyBaselineMatches=(d,known)=>!!d&&(known[d.id]??[]).includes(sampleSignature(d));

@@ -105,3 +105,10 @@ export function autoArchiveIds(s){
  const resolved=Object.values(s.runs).filter(r=>isResolved(r)&&r.id!==s.active).sort((a,b)=>(a.updatedAt||0)-(b.updatedAt||0));
  return resolved.length>HISTORY_LIMIT?resolved.slice(0,HISTORY_BATCH).map(r=>r.id):[];
 }
+
+// Reset run state only; installed content and integration authority survive.
+export function resetConsole(s,linked=false){
+ s.runs={};s.active=null;s.available={};s.resolvedStatus={};s.history=[];s.seenDays=[];
+ if(!linked){s.context.day=1;delete s.adventureClock;}
+ return s;
+}

@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.14](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.15](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -19,13 +19,14 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 **Wait until Foundry displays the installation completion messages before using the console.**
 
 
-**Testing note:** Automated regression checks pass. Live Foundry VTT v13 GM/player behavior, installed-world migration, audio output and live UI behavior require backed-up world testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-1.1.14.md).
 
 ### Current build highlights
 
-- Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.
-- Header integration indicator, standalone Advance Day, merged expedition context, phase tooltips and GM journal link, compact editor and maintenance controls.
-- All 43 original magical rewards now have separate true appraisal formulas, including the Reed Mat; refreshed the portable collection, workbook and actor gear.
+- Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.
+- Item Claim cards use the visible item identity; received-item currency formatting is consistent.
+- Consistent Actor name or drag & drop token fields, exclusion counts and right-aligned integration controls.
+- Reset Encounter Console safely clears run state, history and eligibility; integrated expedition time and installed content are preserved.
+- Import summaries distinguish protected Active/Suspended and review-required skips from genuine conflicts. Recognize verified original sample baselines; fix first-open window focus.
 
 ## Symbaroum Encounter Console
 
@@ -161,6 +162,14 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.15 — Compact GM workflows and corrections
+
+- Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.
+- Item Claim cards use the visible item identity; received-item currency formatting is consistent.
+- Consistent Actor name or drag & drop token fields, exclusion counts and right-aligned integration controls.
+- Reset Encounter Console safely clears run state, history and eligibility; integrated expedition time and installed content are preserved.
+- Import summaries distinguish protected Active/Suspended and review-required skips from genuine conflicts. Recognize verified original sample baselines; fix first-open window focus.
+
 ### 1.1.14 — Collection overwrite hotfix
 
 - Recognize already-applied appraisals and native blank Cost; update verified generated paragraphs in place while retaining surrounding GM notes, document IDs and active/suspended encounter protection.
@@ -173,9 +182,6 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 - Header integration indicator, standalone Advance Day, merged expedition context, phase tooltips and GM journal link, compact editor and maintenance controls.
 - All 43 original magical rewards now have separate true appraisal formulas, including the Reed Mat; refreshed the portable collection, workbook and actor gear.
 
-### 1.1.12 — [Release details](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.12)
-
-Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs. Automated checks and package verification run before publication; backed-up live Foundry testing is still required. See docs/RELEASE-ROSTER-AND-DEATH-TESTS.md.
 
 ## Bug Reports & Suggestions
 

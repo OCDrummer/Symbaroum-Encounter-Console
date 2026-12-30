@@ -3,7 +3,7 @@ import os, re, subprocess
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parents[1]
-summary=subprocess.check_output(["node","--input-type=module","-e",'''import {importSummaryHTML} from "./scripts/content-updates.mjs";const results=Array.from({length:42},(_,i)=>({status:"Updated",name:i===0?"The Valve Beneath the Steps":"Encounter "+(i+1)}));results.push({status:"Conflict",name:"The Barge of Reed Names",reason:"Active or suspended encounter"});console.log(importSummaryHTML(results,43));'''],cwd=root,text=True)
+summary=subprocess.check_output(["node","--input-type=module","-e",'''import {importSummaryHTML} from "./scripts/content-updates.mjs";const results=Array.from({length:42},(_,i)=>({status:"Updated",name:i===0?"The Valve Beneath the Steps":"Encounter "+(i+1)}));results.push({status:"Skipped",name:"The Barge of Reed Names",reason:"Active"});console.log(importSummaryHTML(results,43));'''],cwd=root,text=True)
 source=(root/"scripts/managed-html.mjs").read_text().replace("export function ","function ")
 with sync_playwright() as p:
  browser=p.chromium.launch(args=["--no-sandbox"],executable_path=os.environ.get("CHROMIUM_PATH"))
@@ -22,8 +22,8 @@ with sync_playwright() as p:
  }''')
  page.set_content('<style>body{font:13px Arial;margin:10px;background:#ece9de;color:#332e25}#card{border:1px solid #776f5e;border-radius:4px;padding:8px;background:#f1eee2}summary{padding:3px}</style><section id="card">'+summary+'</section>')
  assert page.locator("details[open]").count()==0
- page.locator("summary",has_text="Conflict (1)").click()
- assert page.get_by_text("Active or suspended encounter",exact=True).is_visible()
+ page.locator("summary",has_text="Skipped (1)").click()
+ assert page.get_by_text("Active",exact=True).is_visible()
  page.locator("#card").screenshot(path=str(root/"docs/wiki/images/v114-import-summary.png"))
  browser.close()
  print("Browser HTML normalization, GM-edit guards and compact summary verified.")

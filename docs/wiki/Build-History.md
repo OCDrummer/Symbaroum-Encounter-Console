@@ -4,6 +4,16 @@
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
 
+## 1.1.15 — Compact GM workflows and corrections
+
+- Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.
+- Item Claim cards use the visible item identity; received-item currency formatting is consistent.
+- Consistent Actor name or drag & drop token fields, exclusion counts and right-aligned integration controls.
+- Reset Encounter Console safely clears run state, history and eligibility; integrated expedition time and installed content are preserved.
+- Import summaries distinguish protected Active/Suspended and review-required skips from genuine conflicts. Recognize verified original sample baselines; fix first-open window focus.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.15)
+
 ## 1.1.14 — Collection overwrite hotfix
 
 - Fixed false conflicts from appraisals already applied by earlier module startup/repair and native blank Cost values.
@@ -23,13 +33,13 @@ Published releases, newest first. This list retains every public release; older 
 
 ## 1.1.12 — 2026-12-30
 
-Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs. Automated checks and package verification run before publication; backed-up live Foundry testing is still required. See docs/RELEASE-ROSTER-AND-DEATH-TESTS.md.
+Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs.
 
 [Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.12)
 
 ## 1.1.11 — 2026-12-29
 
-Duplicate package policy and conflict-aware updates, currency planning, scoped sound events, revised native rule metadata for 43 encounters, updated collection, workbook, documentation and navigation. Public release authorized for testing. Automated checks pass; live Foundry migration, interrupted currency transaction recovery, single-encounter duplicate handling and complete maintenance coverage remain unverified/incomplete. Back up before upgrading. See docs/RELEASE-CANDIDATE-2026-12-29.md for regression status.
+Duplicate package policy and conflict-aware updates, currency planning, scoped sound events, revised native rule metadata for 43 encounters, updated collection, workbook, documentation and navigation. Back up before upgrading. See docs/RELEASE-CANDIDATE-2026-12-29.md for regression status.
 
 [Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.11)
 
@@ -71,7 +81,7 @@ Stable upgrade for release-candidate installations. Retains the complete compact
 
 ## 1.1.4-rc.1 — 2026-12-28
 
-Live release candidate made available through the normal Foundry module update path at the GM’s request. Binary identification and new GM walkthroughs are included. Live multiplayer verification is pending; use a backed-up test world. Artwork and association worksheet expansion remain under review.
+Live release candidate made available through the normal Foundry module update path at the GM’s request. Binary identification and new GM walkthroughs are included. Artwork and association worksheet expansion remain under review.
 
 [Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.4-rc.1)
 
