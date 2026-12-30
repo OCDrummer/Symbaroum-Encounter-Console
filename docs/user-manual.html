@@ -154,7 +154,7 @@
 <p>If Foundry displayed amber warnings saying <strong>game.system.documentTypes…includes is not a function</strong>, update to 1.0.0 or later (the fix was introduced in 0.2.3). The installer now accepts the V13 object-based registry. Load the world as GM, then use Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.</p>
 <p><img alt="Maintenance controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
 <h2>Import the Separate Collection</h2>
-<p>Download the cumulative collection ZIP, extract it locally, and use <strong>Library → Import → Import Packages</strong> to select one or more files from <code>packages/</code>. Do not select the outer collection ZIP in the single-pack importer. Existing stable IDs are skipped. Version 1.1.0 automatically attempts a non-destructive reward and action migration on already imported publisher-owned encounters; altered sheets are left for review. The three bundled core encounters need not be reimported. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter Collection</a>.</p>
+<p>Download the cumulative collection ZIP, extract it locally, and use <strong>Library → Import → Import Packages</strong> to select one or more files from <code>packages/</code>. Do not select the outer collection ZIP in the single-pack importer. Choose <strong>Overwrite All (Archive Previous)</strong> to install complete revised encounters, including bundled samples; identical packages and active/suspended runs are skipped. Prior documents and notes stay archived. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter Collection</a>.</p>
 <h3>Updating from an earlier release candidate</h3>
 <p>If Foundry lists 1.1.4-rc.1 as current, update to the latest published version from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.</p>
 <p>The original custom launcher artwork is restored; existing managed launchers are moved to their console folder without changing the macro ID. The private state and recovery journals remain GM-only.</p>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td>Import → Import Packages</td>
-<td>Select one or many individual encounter ZIPs; confirm and import with live progress, using the selected duplicate policy</td>
+<td>Select one or many individual encounter ZIPs; confirm and import with live progress, using the selected duplicate policy; recommended Overwrite All (Archive Previous) for major revisions</td>
 </tr>
 <tr>
 <td>Use Current Context</td>
@@ -771,51 +771,132 @@
 <p>For Awards, unallocated money can remain in the recovery ledger. For Removals, allocate the full amount; insufficient balances are rejected and checked again before applying changes. No automatic denomination conversion; appraisals do not create cash. Existing currency entries are reused; missing entries are created when needed. Inspect the GM summary and recipient sheets before repeating any operation.</p>
 <p><img alt="Inline currency distribution example" src="modules/symbaroum-encounter-console/docs/wiki/images/inline-currency.png" /></p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">← Previous: GM Tools</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Next: Content Maintenance →</a></p><hr><h1>Content Maintenance</h1>
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Content Maintenance</p>
-<p>Open <strong>GM Tools → Reset and Maintenance</strong>. Repair Content restores missing managed documents and performs supported legacy repairs; it does not install the separate collection. Validate Library reports missing links and invalid definitions. Content Updates offers the GM-reviewed actor and journal rebuild for recognized older collection versions. Back up first.</p>
-<p>To install or update external collection packages, use <strong>Library → Import → Import Packages</strong>. Select individual ZIP packages rather than the outer collection archive. At the start choose Ask, Overwrite All, Skip All or Import as Copies. Ask is the default; it pauses for each existing ID and displays the installed and incoming versions. At that point you can also switch the remaining batch to overwrite or skip. Conflicts and active/suspended encounters are protected. Legacy definitions without a trusted baseline require review. Review the compact final GM chat summary: Imported, Updated, Skipped, Conflict, Failed and Unprocessed. Expand each result group to see individual packages and the conflict reasons. Do not mistake a skipped package for an update. Keep a backup; no fresh installation is necessary just to attempt an update.</p>
-<h2>Updating the collection after the 1.1.13 false-conflict report</h2>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">Library</a> / Content Maintenance</p>
+<p>Open <strong>GM Tools → Reset and Maintenance</strong> for Repair Content (restore missing managed documents), Validate Library (check links and definitions) or Content Updates (review supported legacy repairs). These are separate from importing a collection.</p>
+<h2>Update an existing collection</h2>
 <ol>
-<li>Back up the world, update Encounter Console to <strong>1.1.14</strong>, and restart Foundry.</li>
-<li>Reuse the 1.1.13 collection ZIP (or download the current collection); extract it and select the 43 individual ZIPs in <strong>Library → Import → Import Packages</strong>.</li>
-<li>Choose <strong>Overwrite All</strong>. Exact previous or already-applied appraisals are recognized. The module updates only verified generated reward paragraphs and preserves surrounding GM notes, existing journal pages, actors and item UUIDs.</li>
-<li>Review the summary. For example, if all packages are otherwise eligible and The Barge of Reed Names is active, 42 update and one is protected. Finish or abandon that run normally before updating its definition; do not delete a run simply to clear a conflict.</li>
+<li>Back up your world and update Encounter Console from the usual module manifest.</li>
+<li>Download <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0">Collection 2.0.0</a>, extract the outer ZIP and select the 43 individual packages in <strong>Library → Import → Import Packages</strong>.</li>
+<li>Select <strong>Overwrite All (Archive Previous)</strong> and start import. This is the recommended option for major revisions, including the three bundled samples.</li>
+<li>Wait for the progress dialog and GM-only Import Summary. Expand a result group for details. If an encounter is active or suspended, finish or abandon it normally before retrying its package.</li>
 </ol>
-<p><img alt="Example: compact import summary with an active encounter protected" src="modules/symbaroum-encounter-console/docs/wiki/images/v114-import-summary.png" /></p>
-<p>An overwrite applies only supported, reviewed changes, retaining recognized world-document IDs. Conflicts, including genuine edits to the specific updated field/paragraph, unknown documents, incompatible equipment, missing/ambiguous generated pages or active/suspended encounters, are reported instead of forcibly replacing them. Unrelated notes remain intact. Revisit conflicts individually; do not delete campaign records merely to clear one.</p>
-<hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">← Previous: Currency</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Next: Integration →</a></p>
 <table>
 <thead>
 <tr>
-<th>Import outcome</th>
+<th>Import mode</th>
+<th>What happens to an existing encounter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Overwrite All (Archive Previous)</strong></td>
+<td>Install the complete incoming definition and all new native documents; preserve the prior definition and native documents.</td>
+</tr>
+<tr>
+<td>Update in Place</td>
+<td>Apply supported changes whose original fields can be verified; retain original document UUIDs. Report conflicts rather than replace customized fields or incompatible structures.</td>
+</tr>
+<tr>
+<td>Ask for each</td>
+<td>Show installed and incoming revisions; choose overwrite/archival, in-place update, skip or copy.</td>
+</tr>
+<tr>
+<td>Skip all</td>
+<td>Leave existing entries untouched.</td>
+</tr>
+<tr>
+<td>Import as copies</td>
+<td>Create independent encounter IDs and document links.</td>
+</tr>
+</tbody>
+</table>
+<p>The revision installer creates new documents in staging folders, resolves local native rules where available, and links the generated journals and roll tables. Only after those steps succeed does it switch the library entry. Previous module-owned document folders are labeled <strong>Archived</strong> with the old version and revision identifier. Old actor sheets, notes, tokens and historical links continue to reference old document UUIDs. New runs use the new UUIDs. External links and player inventories are not deleted or rewritten. Customized content is retained in the archive, not automatically merged into the new version. Review the archived documents if you want to carry specific campaign modifications forward. The previous definition is retained privately; restoring an entire previous world state requires your world backup.</p>
+<p>A failed install rolls back the staged documents and restores prior archive flags and folder names. Artwork uploaded during a failed attempt may remain as unused files; it does not overwrite prior artwork.</p>
+<h2>Example: 43 existing encounters, one active</h2>
+<table>
+<thead>
+<tr>
+<th>Import Summary</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Packages Selected</td>
+<td style="text-align: right;">43</td>
+</tr>
+<tr>
+<td>Imported</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Updated</td>
+<td style="text-align: right;">42</td>
+</tr>
+<tr>
+<td>Skipped</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Conflict</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Failed</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Unprocessed</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Updated (42)</strong> — Previous revision archived.</p>
+<p><strong>Skipped (1)</strong> — The Barge of Reed Names: Active.</p>
+<p>This is an illustrative result assuming all 42 other packages are eligible and install successfully. Selecting the identical packages again skips packages already current rather than producing new duplicates.</p>
+<table>
+<thead>
+<tr>
+<th>Result</th>
 <th>Meaning</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Skipped — Active</td>
-<td>An active run is protected.</td>
+<td>Imported</td>
+<td>A new encounter ID was installed.</td>
 </tr>
 <tr>
-<td>Skipped — Suspended</td>
-<td>A suspended run is protected.</td>
+<td>Updated</td>
+<td>A revision was installed, or a verified in-place update applied.</td>
+</tr>
+<tr>
+<td>Skipped — Already current</td>
+<td>The same package was already imported.</td>
+</tr>
+<tr>
+<td>Skipped — Active / Suspended</td>
+<td>The current run is protected.</td>
 </tr>
 <tr>
 <td>Skipped — Review Required</td>
-<td>A legacy definition has no verified unchanged baseline. Review individually.</td>
-</tr>
-<tr>
-<td>Skipped — GM Selected</td>
-<td>The GM chose Skip or declined a legacy review.</td>
+<td>An in-place legacy definition has no verified baseline. Use archival overwrite or review individually.</td>
 </tr>
 <tr>
 <td>Conflict</td>
-<td>Actual GM edits or incompatible managed documents need review.</td>
+<td>An in-place update would conflict with actual edits or structural changes.</td>
+</tr>
+<tr>
+<td>Failed</td>
+<td>Package validation or installation failed. Read the reason and retry that package.</td>
+</tr>
+<tr>
+<td>Unprocessed</td>
+<td>Import stopped before processing the package.</td>
 </tr>
 </tbody>
 </table>
-<p>Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.</p><hr><h1>Adventure Console Integration</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">← Previous: Currency</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Next: Integration →</a></p><hr><h1>Adventure Console Integration</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Integration</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">GM Tools</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Events and Mechanics</a></p>
 <p>The Encounter Console runs independently. If Symbaroum Adventure Console is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. Update both consoles together for the current roster and shared-card behavior.</p>
@@ -1274,7 +1355,7 @@ Actors
 <li>Back up the Foundry world before updating the module. Do not delete your imported encounters.</li>
 <li>In <strong>GM Tools → Reset and Maintenance</strong>, select <strong>Content Updates</strong>. Review the eligible and skipped encounters. Only the 43 known collection definitions are considered.</li>
 <li>Confirm only when ready. The upgrade preserves actor UUIDs, current health, ownership and existing unrelated inventory. It replaces unmodified managed abilities and updates unmodified biographies and generated journal pages.</li>
-<li>Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. Do not repeat bulk imports to overwrite an existing ID.</li>
+<li>Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. For major collection revisions, use the explicit archival overwrite mode; it creates new linked documents and retains previous IDs in archived folders.</li>
 <li>Open Hollowwing or another upgraded actor, verify its abilities, gear and tactics, and read the revised encounter guidance. Test your native automation on copies in a backed-up world. If a suffixed fallback has no compatible mechanic, swap it for your own automated Item.</li>
 </ol>
 <hr />
@@ -1326,9 +1407,9 @@ Actors
 <p>The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.</p>
 <h2>Install</h2>
 <ol>
-<li>Download <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/Symbaroum-Encounter-Collection.zip">the cumulative collection</a>.</li>
+<li>Download <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.0.0/Symbaroum-Encounter-Collection.zip">Collection 2.0.0</a>.</li>
 <li>Extract the outer ZIP. In Library open <strong>Import → Import Packages</strong> and select individual ZIP files in <code>packages/</code>, or open one in the Editor to validate and preview it.</li>
-<li>Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a> for the 1.1.14 overwrite hotfix and existing-world walkthrough. Keep the core samples unless you want to review their separate packs.</li>
+<li>Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose <strong>Overwrite All (Archive Previous)</strong> for the complete edition-2 revision, including the three bundled samples. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a> for the existing-world walkthrough.</li>
 <li>Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.</li>
 </ol>
 <h2>Workbook</h2>
@@ -1697,7 +1778,7 @@ Actors
 <p>All 40 additional encounters have a contextual mystical treasure, artifact or greater artifact that is possible to earn at resolution. The original art and stable item IDs are retained. Greater relics include Mirror of Yesterday and Glass of the Black Bloom; the GM adjudicates their limits, and activation and binding costs appear in native power fields. They are not automatic awards. If you already imported 1.0.0 content, update the module; it attempts to repair unchanged publisher-owned reward and ability data in place. Keep GM-edited cards rather than reinstalling or deleting them.</p>
 <p>The Glass Roof, The Chapel Below the Flood and The Niche of Quiet Bones include a one-use, phase-scoped <strong>Find Artifact</strong> table. Follow the Aftermath guidance first. The result may reveal a particular native item or no recoverable relic; it is not an unlimited generic artifact roll. The rolls work without Adventure Console.</p>
 <h3>Import example</h3>
-<p>Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import → Import Packages. If 38 import, one is already present and one fails validation, the summary reports <strong>40 selected, 38 imported, 1 skipped, 1 failed, 2 not imported</strong>. Read the individual failure reason, correct the file, and retry only the failed pack.</p>
+<p>Download the collection ZIP, extract it, open its packages directory, select EE-004 through EE-043 ZIPs, and submit them through Library → Import → Import Packages. If 38 import, one is already present and one fails validation, the summary reports <strong>40 selected, 38 imported, 1 skipped, 1 failed, 0 unprocessed</strong>. Read the individual failure reason, correct the file, and retry only the failed pack.</p>
 <p><img alt="Example import progress" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-import.png" /></p>
 <p>For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.</p>
 <p>For previously installed encounters, use the reviewed upgrade described in <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents#upgrade-an-existing-collection">Foundry Documents</a>. Choose a duplicate policy when starting a package import; review existing IDs before overwriting. The revised workbook and packages reflect the same 43 encounter definitions.</p>
@@ -1733,7 +1814,7 @@ Actors
 </tr>
 </tbody>
 </table>
-<p>Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.</p><hr><h1>Encounter Creator Guide</h1>
+<p>Overwrite All (Archive Previous) skips active/suspended runs and identical packages. Old documents and linked history remain accessible; the revised collection uses new document UUIDs. The collection is independently versioned at 2.0.0; do not reimport merely because the module version advances.</p><hr><h1>Encounter Creator Guide</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Creator Guide</p>
 <p>Use SEEF 1.2 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.</p>
 <ol>
