@@ -31,7 +31,7 @@ If Foundry displayed amber warnings saying **game.system.documentTypes…include
 
 ## Import the Separate Collection
 
-Download the cumulative collection ZIP, extract it locally, and use **Library → Import → Import Packages** to select one or more files from `packages/`. Do not select the outer collection ZIP in the single-pack importer. Choose **Overwrite All (Archive Previous)** to install complete revised encounters, including bundled samples; identical packages and active/suspended runs are skipped. Prior documents and notes stay archived. See [Encounter Collection](Encounter-Collection.md).
+Download the cumulative collection ZIP, extract it locally, and use **Library → Import → Import Packages** to select one or more files from `packages/`. Do not select the outer collection ZIP in the single-pack importer. Choose **Overwrite All** to install complete revised encounters, including bundled samples; identical packages and active/suspended runs are skipped. Choose Overwrite All and Archive only to retain previous versions; ordinary overwrite may discard customizations. See [Encounter Collection](Encounter-Collection.md).
 
 
 

@@ -4,6 +4,15 @@
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
 
+## 1.1.17 — Clean imports and complete GM Guides
+
+- Overwrite All stages replacement data and retains compatible native IDs without keeping a whole archived revision; archive mode remains available.
+- Compact choice dialog, contextual warnings and tooltips; existing active/suspended and identical-package protection.
+- Generated guide page order, readable cast, relevant equipment, powers, tests, tables and hidden identities; safe Refresh GM Guides action.
+- Targeted edition-2 corrections and all-43 package and guide regression checks.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.17)
+
 ## 1.1.16 — Reliable collection revisions
 
 - Stage, link and commit complete revisions without destructive overwrites; archive the prior documents and definition.

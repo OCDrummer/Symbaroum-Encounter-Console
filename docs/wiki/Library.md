@@ -24,7 +24,7 @@ The Library holds the encounter definitions you can select, preview, play and re
 | Search | Searches title, classification and synopsis |
 | Filter Menus | Region, habitat and challenge |
 | Abandoned | Shown when at least one abandoned encounter exists |
-| Import → Import Packages | Select one or many individual encounter ZIPs; confirm and import with live progress, using the selected duplicate policy; recommended Overwrite All (Archive Previous) for major revisions |
+| Import → Import Packages | Select one or many individual encounter ZIPs; confirm and import with live progress, using the selected duplicate policy; recommended Overwrite All for major revisions |
 | Use Current Context | Sets region and habitat from the console's expedition context |
 | Roll Encounter | Randomly selects an eligible available encounter; it does not start it |
 | Import Encounter | Opens the Encounter Editor for importing a new definition |

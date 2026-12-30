@@ -8,7 +8,7 @@ def render(text):
   return subprocess.run(["pandoc","-f","gfm","-t","html"],input=text,text=True,capture_output=True,check=True).stdout
 import subprocess,re
 root=Path(__file__).resolve().parents[1];wiki=root/'docs/wiki'
-pages=['Home','Installation','User-Guide','Library','Active-Encounter','Events-and-Mechanics','Encounter-Editor','History','GM-Tools','Currency','Content-Maintenance','Integration','Item-Recovery-and-Distribution','Party-Discovery-and-Ownership','Foundry-Documents','Bundled-Encounters','Encounter-Collection','Creator-Guide','Standard-Encounter-Format']
+pages=['Home','Installation','User-Guide','Library','Active-Encounter','Events-and-Mechanics','Encounter-Editor','History','GM-Tools','Currency','Content-Maintenance','GM-Guides','Integration','Item-Recovery-and-Distribution','Party-Discovery-and-Ownership','Foundry-Documents','Bundled-Encounters','Encounter-Collection','Creator-Guide','Standard-Encounter-Format']
 parts=[]
 for page in pages:
  s=(wiki/(page+'.md')).read_text()

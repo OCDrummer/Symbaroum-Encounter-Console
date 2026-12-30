@@ -98,3 +98,21 @@
 .sec-root button:disabled{opacity:.48;cursor:not-allowed}
 
 .sec-root .line>h2{margin-right:auto}.sec-root .line>.section-controls{margin-left:0}.sec-root .sec-reset-console{width:100%;color:#96392f;border-color:#a66b65;margin-top:4px}.sec-root [data-currency-panel] input[type=number]{height:26px}.sec-root [data-currency-panel] button{min-height:25px}
+
+/* Compact DialogV2 package decisions, scoped to this dialog only. */
+.application:has(.sec-import-choice){max-width:min(460px,calc(100vw - 24px));}
+.sec-import-choice{width:100%;max-width:436px;min-width:0;overflow-wrap:break-word;font-size:12px;line-height:1.4;}
+.sec-import-choice p{margin:4px 0 8px;white-space:normal;}
+.sec-import-options{display:grid;gap:4px;margin:8px 0;}
+.sec-import-choice label{display:flex;align-items:center;gap:7px;margin:0;min-height:24px;cursor:pointer;}
+.sec-import-choice input[type=radio],.sec-import-choice input[type=checkbox]{flex:0 0 auto;margin:0;}
+.sec-import-choice .sec-import-hint{display:none;padding:8px;background:rgba(127,127,127,.12);border-radius:3px;white-space:normal;}
+.sec-import-choice .sec-import-hint.warning{border:1px solid #a77b40;background:rgba(174,125,50,.14);}
+.sec-import-choice .sec-import-hint strong{color:#d8ac65;}
+.sec-import-choice:has(input[value=replace]:checked) [data-import-hint=replace],
+.sec-import-choice:has(input[value=revision]:checked) [data-import-hint=revision],
+.sec-import-choice:has(input[value=overwrite]:checked) [data-import-hint=overwrite],
+.sec-import-choice:has(input[value=ask]:checked) [data-import-hint=ask],
+.sec-import-choice:has(input[value=skip]:checked) [data-import-hint=skip],
+.sec-import-choice:has(input[value=copy]:checked) [data-import-hint=copy]{display:block;}
+.sec-import-note{opacity:.8;}

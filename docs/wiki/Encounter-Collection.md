@@ -10,7 +10,7 @@ The engine includes three core sample encounters. The optional collection contai
 ## Install
 1. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.0.0/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
-3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose **Overwrite All (Archive Previous)** for the complete edition-2 revision, including the three bundled samples. See [Content Maintenance](Content-Maintenance.md) for the existing-world walkthrough.
+3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose **Overwrite All** for the complete edition-2 revision, including the three bundled samples. See [Content Maintenance](Content-Maintenance.md) for the existing-world walkthrough.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
 ## Workbook
@@ -95,4 +95,8 @@ For previously installed encounters, use the reviewed upgrade described in [Foun
 | Skipped — GM Selected | The GM chose Skip or declined a legacy review. |
 | Conflict | Actual GM edits or incompatible managed documents need review. |
 
-Overwrite All (Archive Previous) skips active/suspended runs and identical packages. Old documents and linked history remain accessible; the revised collection uses new document UUIDs. The collection is independently versioned at 2.0.0; do not reimport merely because the module version advances.
+Overwrite All skips active/suspended runs and identical packages. Matched document UUIDs and history remain; optional archival mode retains previous documents. The collection is independently versioned at 2.0.0; do not reimport merely because the module version advances.
+
+## Improved GM Guides
+
+Version 1.1.17 generates ordered native guide pages from the existing edition-2 packages; it applies targeted source errata when importing and when refreshing installed guides. See [GM Guides](GM-Guides.md).

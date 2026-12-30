@@ -71,7 +71,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Reliable archived revision imports; complete collection 2.0.0 upgrades, repeat-package protection and rollback."
+          notes="Clean overwrite without permanent archives, optional archival warning, ordered GM Guides with native links, hidden identities and safe guide refresh."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

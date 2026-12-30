@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.16](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.17](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -22,10 +22,10 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 ### Current build highlights
 
-- Recommended **Overwrite All (Archive Previous)** installs complete content revisions without deleting existing documents or GM notes.
-- Staged installation and rollback protect the previous revision; unchanged packages and active/suspended runs are skipped.
-- **Update in Place** remains available for compatible changes where original document UUIDs must be retained.
-- The separate [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0) contains 43 revised adventures.
+- Compact import dialog with contextual warnings; **Overwrite All** replaces managed content without keeping whole archived revisions. Optional **Overwrite All and Archive** retains previous versions.
+- Matching native documents and guide pages retain UUIDs; active/suspended encounters and unchanged packages are skipped. Stage, validate and roll back failed replacements.
+- Ordered, readable GM Guides with cast, phase-specific tactics, clues, relevant equipment, powers, rewards, roll tables and GM-only apparent/true item identities.
+- **Refresh GM Guides** updates installed generated guides and retains appended notes or edited pages; no collection reimport required.
 
 ## Symbaroum Encounter Console
 
@@ -130,7 +130,7 @@ Tabs: **Active Encounter · Library · History · Encounter Editor · GM Tools**
 
 New actor builds use original encounter-specific biographies and tactics with published ability names and native rule references where possible. At import, compatible world Items take priority over installed compendium Items. Fallback templates are marked (EC); original homebrew is marked separately. The intended Veteran build and Experienced reductions appear in GM scaling guidance.
 
-The core module retains three samples. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0), extract the collection ZIP, then use **Library → Import → Import Packages** to select its individual ZIPs. For an existing world, choose **Overwrite All (Archive Previous)**: the complete incoming revision becomes the current Library entry, with new document UUIDs, while previous documents, GM customizations and completed history remain accessible in archived folders. Active and suspended encounters are skipped, as are already imported identical packages. Choose **Update in Place** for conservative field-level updates that preserve UUIDs, or choose Ask, Skip, or Copy. See [Content Maintenance](docs/wiki/Content-Maintenance.md) for the walkthrough and result meanings.
+The core module retains three samples. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0), extract the ZIP, and select its individual packages in **Library → Import → Import Packages**. Choose **Overwrite All** for complete revisions without permanent archived copies, or **Overwrite All and Archive** to retain previous versions. Customizations to overwritten managed documents may be lost; back up first. Active/suspended and identical packages are skipped. For existing edition-2 imports, use **GM Tools → Reset and Maintenance → Refresh GM Guides** for the new journal layout and supported edition-2 errata; no reimport is necessary. See [Content Maintenance](docs/wiki/Content-Maintenance.md) and [GM Guides](docs/wiki/GM-Guides.md).
 
 ## Documentation
 
@@ -160,6 +160,12 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 **New:** [Item Recovery and Distribution](docs/wiki/Item-Recovery-and-Distribution.md) — reveal items explicitly, assign or claim without source permissions, review remaining quantities, and keep your independent encounter reward ledger. Phase and lifecycle cards remain GM-only; read-aloud and revealed items are separate player-facing cards.
 
 ## Recent changes
+
+### 1.1.17 — Clean imports and complete GM Guides
+
+- Recommended clean overwrite with matched UUID retention, optional archival, contextual warnings and compact dialog.
+- Explicit journal page sort and headings, phase-specific guidance, links to native equipment, abilities, rewards and both item identities.
+- Safe guide refresh with GM-note protection and targeted collection errata.
 
 ### 1.1.16 — Reliable collection revisions
 

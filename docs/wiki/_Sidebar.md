@@ -24,6 +24,7 @@
 
 - [Currency](Currency.md)
 - [Content Maintenance](Content-Maintenance.md)
+- [GM Guides](GM-Guides.md)
 
 ## Feedback
 - [Bug Reports & Suggestions](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues)

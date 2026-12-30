@@ -1,9 +1,10 @@
 // Conservative review of package revisions. Existing world-document IDs are retained.
 // Never rewrite live encounter snapshots, custom linked documents or unverified edits.
 import {ID,clone} from "./engine.mjs";
-import {groups,docType,importDocs,journalPages,linkedText,esc} from "./content.mjs";
+import {groups,docType,importDocs,journalPages,legacyJournalPages,linkedText,esc} from "./content.mjs";
 import {resolveActorItems,matchesAbility} from "./ability-items.mjs";
 import {variableTemplate} from "./value-rolls.mjs";
+import {readJournalContext} from "./journal-format.mjs";
 import {managedHtmlEqual,patchGeneratedParagraphs} from "./managed-html.mjs";
 const list=c=>Array.from(c?.contents??c??[]);
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
@@ -23,7 +24,7 @@ export function preserveInstalledAssets(old,next){
  return {definition:walk(next),missing:[...missing]};
 }
 export const definitionSignature=d=>{const text=stable(d);let h=2166136261;for(let i=0;i<text.length;i++)h=Math.imul(h^text.charCodeAt(i),16777619);return (h>>>0).toString(16)+":"+text.length;};
-export function packageMode(value){return ["ask","overwrite","revision","skip","copy"].includes(value)?value:"ask";}
+export function packageMode(value){return ["ask","overwrite","revision","replace","skip","copy"].includes(value)?value:"ask";}
 function diffFields(old,next,keys){return keys.filter(k=>!eq(old?.[k],next?.[k]));}
 function itemFieldMatches(key,actual,expected){
  if(key==="cost")return String(actual??"")===String(expected??"");
@@ -134,7 +135,7 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
  // preserving surrounding GM notes and older layout. Never replace edits to
  // the paragraph being revised or silently accept missing/ambiguous pages.
  for(const w of work.filter(w=>w.generated)){
-  const before=journalPages(old),after=journalPages(next),changes=[],pages=list(w.doc.pages);
+  const pages=list(w.doc.pages),modern=pages.some(p=>get(p,"guideLayout")===3||p.flags?.[ID]?.guideLayout===3);const render=modern?journalPages:legacyJournalPages;const ctx=modern?await readJournalContext(old):{};const before=render(old,ctx),after=render(next,ctx),changes=[];
   for(const b of before){
    const a=after.find(p=>p.name===b.name);
    if(!a||eq(b.text.content,a.text.content))continue;
@@ -144,6 +145,8 @@ export async function planPackageUpdate(s,incoming,{allowLegacy=false}={}){
    if(managedHtmlEqual(actual,a.text.content))continue;
    // Prefer surgical paragraph updates even for clean pages: no incidental
    // formatting rewrite. Fall back to whole-page only for a verified clean baseline.
+   const baseline=get(page,"guideBaseline")??page.flags?.[ID]?.guideBaseline??b.text.content;
+   if(modern&&typeof actual==="string"&&actual.startsWith(baseline)){changes.push({page,b:a.text.content+actual.slice(baseline.length),old:actual,baseline:a.text.content});continue;}
    const patched=patchGeneratedParagraphs(actual,b.text.content,a.text.content);
    if(patched!==null){if(patched!==actual)changes.push({page,b:patched,old:actual});continue;}
    if(managedHtmlEqual(actual,b.text.content))changes.push({page,b:a.text.content,old:actual});
@@ -173,7 +176,7 @@ export async function applyPackageUpdate(s,plan){
     undo.push(()=>w.doc.update(before));await w.doc.update(Object.fromEntries(w.keys.map(k=>["system."+k,w.after[k]])));
    }else if(w.k==="tables"){
     for(let i=0;i<w.rows.length;i++){const row=w.rows[i];if(w.x.entries[i]===w.y.entries[i])continue;const previous={name:row.name,description:row.description};undo.push(()=>row.update(previous));await row.update({name:w.y.entries[i],description:linkedText(next,w.y.entries[i])});}
-   }else if(w.generated){for(const c of w.changes){if(c.page.text?.content!==c.old)throw Error(c.page.name+": changed during update");undo.push(()=>c.page.update({"text.content":c.old}));await c.page.update({"text.content":c.b});}}
+   }else if(w.generated){for(const c of w.changes){if(c.page.text?.content!==c.old)throw Error(c.page.name+": changed during update");undo.push(()=>c.page.update({"text.content":c.old}));await c.page.update({"text.content":c.b,...(c.baseline?{["flags."+ID+".guideBaseline"]:c.baseline}:{})});}}
   }
   created=await importDocs(next,{repair:true});
   s.definitions[next.id]=next;(s.contentSignatures??={})[next.id]=definitionSignature(next);

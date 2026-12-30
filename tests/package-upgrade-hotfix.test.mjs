@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import {groups,docType,journalPages} from "../scripts/content.mjs";
+import {groups,docType,legacyJournalPages as journalPages} from "../scripts/content.mjs";
 import {planPackageUpdate,applyPackageUpdate,definitionSignature,importSummaryHTML} from "../scripts/content-updates.mjs";
 import {managedHtmlEqual,patchGeneratedParagraphs} from "../scripts/managed-html.mjs";
 import {variableTemplate} from "../scripts/value-rolls.mjs";
