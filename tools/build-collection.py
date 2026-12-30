@@ -23,6 +23,22 @@ def codes(d):
 ACTIONS={'Active':'A','Movement':'M','Full Turn':'T','Free':'F','Passive':'P','Reaction':'R','Special':'S','None':'-','Manual':'A'}
 def sentence(t):
  return t[:1].upper()+t[1:] if isinstance(t,str) and t else t
+valuations={(r['encounter_id'],r['item_id']):r['true_value'] for r in csv.DictReader((collection/'Item_Identity_Associations.csv').open())}
+def apply_values(d):
+ d['version']='1.4.0'
+ for item in d.get('items',[]):
+  sys=item['data']['system'];formula=valuations.get((d['id'],item['id']))
+  if formula:
+   if not re.search(r'Estimated Value \(thaler\)',sys.get('description',''),re.I):sys['description']=sys.get('description','')+f'<p><strong>Estimated Value (thaler):</strong> [[/roll {formula}]] [[{formula}]]</p>'
+   sys['cost']=formula
+   suffix=f' Estimated value (thaler, original appraisal): {formula}.'
+   for k in ('description','text'):
+    if 'Estimated value (thaler, original appraisal):' not in item.get(k,''):item[k]=item.get(k,'')+suffix
+  elif not sys.get('cost'):
+   # A mundane clue with no market price is not a sellable treasure.
+   sys['cost']='0'
+   if 'No sale value' not in sys.get('description',''):sys['description']=sys.get('description','')+'<p>No sale value; encounter clue.</p>'
+ return d
 def normalize(d):
  for a in d.get('actors',[]):
   for it in a.get('data',{}).get('items',[]):
@@ -106,7 +122,7 @@ for f in [root/'encounters'/n for n in ('bridge.json','stillroot.json','caravan.
   it['description']='A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.'
   it['text']=it['description']+' Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive.'
   it['data']['name']=it['name'];it['data']['system'].update(description=it['description'],isArtifact=True,power={'0':{'name':'Recognize the Route','action':'F','corruption':'1','description':it['text']}})
- normalize(d);revise_actors(d);codes(d);f.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+ normalize(d);revise_actors(d);apply_values(d);codes(d);f.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
  # copies packaged separately, preserving module-relative paths until package creation
  (out/(d['id']+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 # New encounters; no duplicated official stats. Each scenario has specific clue chain, dilemma, consequences and original role ability.
@@ -143,7 +159,7 @@ for idx,row in enumerate(rows,4):
  d={'schemaVersion':'1.2','id':eid,'title':title,'version':'1.1.2','author':'OCDrummer — AI-assisted original content','provenance':'AI-Assisted','region':region,'habitat':habitat,'type':', '.join(tags),'resistance':resistance,'duration':'30–60 min' if lvl<2 else '45–90 min','party':'3–5 PCs','preparation':'Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.','synopsis':premise,'background':premise+' '+motivation+' GM-only truth: '+twist,'scaling':f'For 2–3 inexperienced PCs, give one clue free, start {tracker} at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.','image':cover,'elements':elements,'phases':phases,'objectives':objectives,'counters':[{'id':'pressure','label':tracker,'min':0,'max':3,'initial':0}],'events':[{'id':'pressure-peaks','title':tracker+' Peaks','text':fail+' GM resolves once; no automatic sheet changes.','trigger':{'kind':'counter','id':'pressure','value':3},'phases':['decision']},{'id':'evidence','title':'Evidence Secured','text':'GM truth: '+twist+' Let the players act on the evidence, without automatically advancing the phase.','trigger':{'kind':'objectives','ids':['clue']},'phases':['search']}], 'actors':[actor],'items':[{'id':'reward','name':reward,'text':rewarddesc+'; mundane homebrew, '+value+' thaler.','description':rewarddesc+'; mundane, no supernatural power.','image':prize,'phases':['aftermath'],'data':equip(reward,rewarddesc+'; value '+value+' thaler. No supernatural effect.',prize)}],'tables':[table],'journals':[{'id':'guide','name':title+' — GM Guide','description':'Illustrated GM guide with phases, mechanics and outcomes.','text':premise+' '+twist,'generated':True}],'scenes':[],'resolutions':['Success: '+solution+' Reward: '+reward+' ('+value+' thaler), if earned.','Failure or retreat: '+fail+' Record the consequence; allow later return if appropriate.','Corruption: only as specifically described above; otherwise none.'],'sources':['Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted.']}
  magical_reward(d,idx);
  if idx in (20,23,40):d['version']='1.1.2'
- normalize(d);revise_actors(d);codes(d);(out/(eid+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+ normalize(d);revise_actors(d);apply_values(d);codes(d);(out/(eid+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 # Individual ZIPs include each asset in portable paths; JSON is standalone definition with relative artwork (ZIP recommended).
 packdir=collection/'packages';packdir.mkdir(exist_ok=True);index=[]
 for f in sorted(out.glob('*.json')):

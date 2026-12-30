@@ -7,3 +7,14 @@ test('missing package artwork is rejected prior to upload',async()=>{const enc=n
 test('status lookup scales linearly over history and preserves results',()=>{const s=defaults();for(const d of defs)s.definitions[d.id]=d;for(let i=0;i<10000;i++)s.runs['r'+i]={encounterId:defs[i%43].id,status:'Completed'};const t=performance.now();const result=statusIndex(s);const ms=performance.now()-t;assert.equal(Object.keys(result).length,43);assert.ok(Object.values(result).every(x=>x==='Completed'));console.log(`Status index: ${ms.toFixed(2)} ms for 10,000 runs (local Node, not Foundry FPS)`);});
 
 test('state delta writes only changed run and deletion, not entire library',()=>{const a=defaults();a.definitions=Object.fromEntries(defs.map(d=>[d.id,d]));a.available[defs[0].id]=true;const b=structuredClone(a);start(b,defs[0].id,'run-1');const patch=statePatch(a,b);assert.ok(Object.keys(patch).some(k=>k.endsWith('runs.run-1')));assert.ok(Object.keys(patch).some(k=>k.includes('available.-=')));assert.ok(!Object.keys(patch).some(k=>k.includes('.definitions')));assert.deepEqual(statePatch(a,a),{});});
+test("every magical reward has an independent true appraisal and native power",()=>{
+ const rows=JSON.parse(fs.readFileSync(new URL("../encounters/identity-associations.json",import.meta.url))).entries;
+ for(const row of rows){
+  assert.ok(row.true_value&&row.true_value!==row.apparent_value,row.association_id);
+  const d=JSON.parse(fs.readFileSync(new URL("../collection/encounters/"+row.encounter_id+".json",import.meta.url)));
+  const item=d.items.find(x=>x.id===row.item_id),sys=item.data.system;
+  assert.equal(sys.cost,row.true_value,row.true_name);
+  assert.match(sys.description,/Estimated Value \(thaler\)/i);
+  assert.ok(Object.values(sys.power??{}).some(p=>p.description&&p.action),row.true_name);
+ }
+});

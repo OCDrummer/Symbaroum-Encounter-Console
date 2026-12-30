@@ -104,6 +104,10 @@ def revise(d):
    bio['background']=d['background']
    bio['personalGoal']=tactics.split('.')[0]+'.'
   sys['money']={'thaler':0,'shilling':0,'orteg':0}  # Currency Items are the single source of funds.
+  if name=='Drimak':
+   for it in data.get('items',[]):
+    if it['type']=='weapon' and it['name']=='Mining Pick':
+     it['name']='Mining Pick';it['system'].update(reference='heavy',baseDamage='1d10',description='Heavy two-handed mining pick; NPC base fixed damage 5 before armor. Compatible with Two-handed Force.')
   existing=data.get('items',[])
   powers=[make(*x.strip().split(':'),name) for x in skills.split(',')]
   # Keep only encounter-defining original mechanics that still have a distinct role.

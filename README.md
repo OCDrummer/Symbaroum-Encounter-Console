@@ -1,6 +1,6 @@
-# Symbaroum Adventure & Encounter Consoles
+# Symbaroum Encounter Console
 
-**Current public release: [1.1.12](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.13](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -19,79 +19,15 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 **Wait until Foundry displays the installation completion messages before using the console.**
 
 
-**Testing note:** Automated regression checks pass. Live Foundry VTT v13 migration, GM/player popup and audio behavior, interrupted transactions, the single-encounter editor duplicate path, and full maintenance coverage require further testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-ROSTER-AND-DEATH-TESTS.md).
+**Testing note:** Automated regression checks pass. Live Foundry VTT v13 GM/player behavior, installed-world migration, audio output and live UI behavior require backed-up world testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-1.1.13.md).
 
 ### Current build highlights
 
-- Manual world Actor/NPC and token-backed roster membership in both standalone consoles; configurable automatic-party name exclusions with a named preview; linked roster synchronization.
-- Independent discovery and receipt sounds; concealed rare rewards are indistinguishable from mundane receipts.
-- New owner receipts, identification retry after transfer, tracked transformation-card reversal.
+- Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.
+- Header integration indicator, standalone Advance Day, merged expedition context, phase tooltips and GM journal link, compact editor and maintenance controls.
+- All 43 original magical rewards now have separate true appraisal formulas, including the Reed Mat; refreshed the portable collection, workbook and actor gear.
 
-**Walkthroughs:** [Party, discoveries and item ownership](docs/wiki/Party-Discovery-and-Ownership.md)
-
-### Integrated GM tools for Symbaroum 1e and Foundry VTT v13
-
-The **Symbaroum Adventure Console** and **Symbaroum Encounter Console** are complementary modules designed to streamline game preparation, automate complex game mechanics, reduce administrative overhead, and provide Game Masters with more time to focus on storytelling and player engagement. Both can operate independently or together.
-
-## 1. Symbaroum Adventure Console
-
-The Adventure Console provides a centralized environment for travel, wilderness exploration, expeditions, ruins, discoveries, corruption and character conditions.
-
-### Core capabilities
-
-**Travel and expedition management**
-- Automated daily travel and exploration sequences.
-- Orientation tests with modifiers, character selection and GM overrides.
-- Regional encounter probabilities and automated encounter generation.
-- Misfortunes, environmental hazards and vengeful terrain.
-- Bright, Wild and Dark Davokar, Ambria, mountains, waterways and the underworld.
-- Expedition day tracking and historical activity logs.
-- Individual event resolution or full-day automation.
-
-**Ruin exploration and discoveries**
-- Extensive library of ruins and exploration sites.
-- Automated character search and stationary exploration checks.
-- Tracking of maximum discoveries and remaining finds.
-- Support for sparse exploration sites.
-- Curiosities, mystical treasures, artifacts, books and debris.
-- Illustrated discoveries with descriptions, mechanical effects and GM guidance.
-
-**Character conditions and corruption**
-- Centralized party management.
-- Diseases, poisons, infestations and persistent conditions.
-- Automated daily attribute and Toughness adjustments.
-- Fixed-value and dice-based effects.
-- Optional resistance tests and character sheet integration.
-- Temporary and permanent corruption management.
-- Visual corruption tracking and threshold warnings.
-- Stigma assignment, management and removal.
-- Abomination transformation guidance and notifications.
-
-**Foundry integration and GM tools**
-- Interactive chat cards with expandable details.
-- Actor and item linking with drag-and-drop functionality.
-- Controlled item revelation, distribution and identification.
-- Player item requests and GM approval workflows.
-- Direct access to content libraries and rollable tables.
-- Actor-link auditing and management.
-- Configurable automation and persistent settings.
-- Integrated journals, illustrated content and user documentation.
-
-### Extensive ready-to-use content
-
-The Adventure Console includes hundreds of original and adapted content entries, packaged as native Foundry documents.
-
-| **2,228** | **608** | **1,949** |
-| :---: | :---: | :---: |
-| Roll table results | Discoverable items | Journal pages |
-| **44** | **68** | **50** |
-| Native roll tables | Illustrated stigmas | Original abomination transformations |
-
-[GitHub Repository](https://github.com/OCDrummer/Symbaroum-Adventure-Console) · [GM User Guide and Wiki](https://github.com/OCDrummer/Symbaroum-Adventure-Console/wiki)
-
----
-
-## 2. Symbaroum Encounter Console
+## Symbaroum Encounter Console
 
 The Encounter Console provides a structured environment for creating, importing, managing and running extended encounters featuring narrative developments, challenges, combat, exploration, meaningful decisions and rewards. It functions as both an encounter management tool and an expandable library of ready-to-run adventures.
 
@@ -163,9 +99,11 @@ The Encounter Console provides a structured environment for creating, importing,
 
 ---
 
-## 3. Integrated module experience
+## Companion module and integration
 
-Although both modules operate independently, connecting them creates a unified environment for managing wilderness adventures and extended narrative encounters.
+**[Symbaroum Adventure Console](https://github.com/OCDrummer/Symbaroum-Adventure-Console)** automates the expedition: travel, orientation, misfortunes, wilderness hazards, ruin excavation and discoveries, as well as party health, conditions and corruption. It manages the wider journey while Encounter Console manages individual extended stories.
+
+Optional integration allows Encounter Console to follow the Adventure Console expedition day, region, habitat and roster and share automatic exclusions and common sound preferences. Encounter phases, participants, objectives, events and rewards retain independent progress. Both can operate alone; see the [Adventure Console documentation](https://github.com/OCDrummer/Symbaroum-Adventure-Console/wiki) for its complete workflow.
 
 ```mermaid
 flowchart TD
@@ -178,80 +116,11 @@ flowchart TD
     style C fill:#f2e6d1,stroke:#b08b50,color:#382b17
 ```
 
-### Integration capabilities
-
-- Synchronized party roster and expedition context.
-- Shared region and habitat information.
-- Synchronized expedition-day progression.
-- Context-sensitive extended encounter selection.
-- Expedition-driven encounter deadlines and events.
-- Background synchronization even when console windows are closed.
-- Independent encounter progress and reward tracking.
-- Consistent GM and player chat-card experiences.
-- Optional integration through a single configuration setting.
-
-### At a glance
-
-| Capability | Adventure Console | Encounter Console |
-|---|:---:|:---:|
-| Wilderness travel | ✓ | — |
-| Random encounters | ✓ | ✓ |
-| Extended narrative encounters | — | ✓ |
-| Ruin exploration | ✓ | — |
-| Treasure generation | ✓ | Contextual |
-| Item recovery and distribution | ✓ | ✓ |
-| Item identification | ✓ | ✓ |
-| Disease and condition automation | ✓ | — |
-| Corruption management | ✓ | — |
-| Stigma and abomination management | ✓ | — |
-| Narrative phase management | — | ✓ |
-| Objectives and event triggers | — | ✓ |
-| Encounter creation and editing | — | ✓ |
-| Portable encounter packages | — | ✓ |
-| Interactive chat cards | ✓ | ✓ |
-| Native Foundry documents | ✓ | ✓ |
-| Persistent history | ✓ | ✓ |
-| Standalone operation | ✓ | ✓ |
-| Illustrated documentation | ✓ | ✓ |
-
-## 4. Benefits for Game Masters
-
-- **Less preparation:** Extensive libraries of ready-to-use encounters, discoveries and game content.
-- **Less administration:** Automation of repetitive mechanics, calculations and tracking.
-- **Smoother gameplay:** Immediate access to relevant information without constantly consulting rulebooks.
-- **Greater immersion:** Illustrated discoveries, atmospheric narration and detailed encounters.
-- **Greater GM control:** Configurable automation, manual overrides and protected GM information.
-- **Greater replayability:** Randomized content, flexible narrative progression and expandable encounter libraries.
-- **Extensibility:** Original content, customized encounters and community-created encounter packages.
-- **Persistent campaign continuity:** Retained expedition information, character conditions, encounter progress and historical records.
-
-**The Adventure Console manages the journey. The Encounter Console brings the stories along that journey to life.**
-
-Both are unofficial, complementary tools designed specifically for Symbaroum 1e and Foundry VTT v13.
-
----
-
-## Symbaroum Encounter Console — Installation and reference
-
-Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
-
-**1.1.12 — Package import policies and currency management** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
-
 ## Download statistics
 
 [![Module ZIP downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOCDrummer%2FSymbaroum-Encounter-Console%2Fmain%2Fstats%2Fdownloads.json&query=%24.total&label=Module%20ZIP%20downloads&color=blue)](stats/README.md) [![Latest release ZIP downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOCDrummer%2FSymbaroum-Encounter-Console%2Fmain%2Fstats%2Fdownloads.json&query=%24.latest_downloads&label=Latest%20release%20ZIP%20downloads&color=brightgreen)](stats/README.md) [![GitHub stars](https://img.shields.io/github/stars/OCDrummer/Symbaroum-Encounter-Console?label=GitHub%20stars)](https://github.com/OCDrummer/Symbaroum-Encounter-Console/stargazers)
 
 [View downloads by version, latest counts, and seven-day trends](stats/README.md). Statistics are refreshed daily via GitHub Actions and count only installable module ZIP files, not manifests or supplementary files. Downloads include updates and repeat downloads; they are not unique users.
-
-## Installation
-
-In Foundry Setup → Add-on Modules → Install Module paste:
-
-`https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json`
-
-Existing installations can use **Update All**. This manifest follows the latest published regular release; older manifest addresses remain available for upgrade discovery.
-
-Enable in your Symbaroum 1e v13 world. Drag **Symbaroum Encounter Console** to the hotbar. The three bundled original encounters install their documents on first GM startup. For existing worlds use **GM Tools → Reset and Maintenance → Repair Content**. Old journal pages are preserved during migration.
 
 ## Compact console
 
@@ -290,48 +159,21 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 **New:** [Item Recovery and Distribution](docs/wiki/Item-Recovery-and-Distribution.md) — reveal items explicitly, assign or claim without source permissions, review remaining quantities, and keep your independent encounter reward ledger. Phase and lifecycle cards remain GM-only; read-aloud and revealed items are separate player-facing cards.
 
+## Recent changes
 
+### 1.1.13 — Compact controls, linked exclusions and valuations
 
+- Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.
+- Header integration indicator, standalone Advance Day, merged expedition context, phase tooltips and GM journal link, compact editor and maintenance controls.
+- All 43 original magical rewards now have separate true appraisal formulas, including the Reed Mat; refreshed the portable collection, workbook and actor gear.
 
-### 1.1.12 — Package updates and currency
+### 1.1.12 — [Release details](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.12)
 
-- Start each package batch with Ask, Overwrite All, Skip All or Import as Copies; review duplicate revisions and conflict results.
-- Preserve active or suspended encounters and report unverified or customized documents.
-- Add currency award/removal planning and supported sound-event settings.
-- Refresh native actor rule metadata across the 43-encounter collection, package ZIPs, workbook and GM documentation.
+Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs. Automated checks and package verification run before publication; backed-up live Foundry testing is still required. See docs/RELEASE-ROSTER-AND-DEATH-TESTS.md.
 
-### 1.1.10 — Final compact alignment
+### 1.1.11 — [Release details](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.11)
 
-The active title banner is omitted on the Active Encounter tab, where the title is already shown. Other tabs retain the clickable banner while an encounter is active.
-
-### 1.1.9 — Compact interface and actor rebuild
-
-- Five reordered tabs, compact library and context, direct actions and a wider working area when needed; no redundant active count.
-- Revised 43 encounter definitions, 47 original native actor sheets, role-appropriate ability and trait selections, inventories, personal goals and tactics, scaling guidance and generated journals.
-- Reuse the first compatible existing world or compendium Item, preserving automation. Clearly marked standalone fallback Items and genuinely original AI-generated rules are organized in separate GM-only folders.
-- Existing worlds: back up first, open **GM Tools → Reset and Maintenance → Content Updates**, inspect eligible and skipped encounters, then confirm. Active, suspended, externally linked or edited actors are protected from this upgrade. Compare skipped encounters manually; importing the same package skips existing IDs.
-- The illustrated GM manual, Wiki, downloadable workbook and portable collection are regenerated together. Automated verification is not a guarantee of live system or third-party automation compatibility.
-
-### 1.1.8 — Sound Playback Hotfix
-
-- Fixed the Foundry V13 sound creation path used for the GM preview and event playback. The queue waits for each cue to finish, then leaves a 350 ms gap. Improved warnings identify missing or unreadable files. Existing sound settings are preserved.
-
-### 1.1.7 — Recovery and sound updates
-
-- Compact recovery header icons, distinct item sharing and true-identity controls, side-specific journal links, and a single identification review.
-- Independent item valuations and exact owned-item success links; no mundane price carried into an artifact.
-- Optional sound files, audiences, volume and local preview; a 350 ms gap between consecutive playback.
-- Bulk reveal of remaining discoveries from one resolved day or encounter; optional automatic reveal for future finds only.
-
-### 1.1.6 — Workflow refinements
-
-- Preserve variable-price source Items and roll once per acquired copy.
-- Restore custom hotbar launchers and organize managed documents without replacing UUIDs.
-- Remember chat-card expansion states automatically and keep private dice out of player chat.
-- Streamline GM Tools, history, the first phase card, and package import progress.
-- Synchronize roster membership and status with Adventure Console; manage it directly from the source console.
-
-Additional GM guide topics: [Currency](docs/wiki/Currency.md) · [Content Maintenance](docs/wiki/Content-Maintenance.md).
+Duplicate package policy and conflict-aware updates, currency planning, scoped sound events, revised native rule metadata for 43 encounters, updated collection, workbook, documentation and navigation. Public release authorized for testing. Automated checks pass; live Foundry migration, interrupted currency transaction recovery, single-encounter duplicate handling and complete maintenance coverage remain unverified/incomplete. Back up before upgrading. See docs/RELEASE-CANDIDATE-2026-12-29.md for regression status.
 
 ## Bug Reports & Suggestions
 
@@ -342,3 +184,5 @@ Feedback is welcome! If you encounter a problem, have an idea for a new feature,
 - [Browse bug reports](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues?q=is%3Aissue%20label%3Abug) · [Browse feature requests](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues?q=is%3Aissue%20label%3Aenhancement)
 
 For bug reports, include your module, Foundry VTT and Symbaroum system versions, whether integration is enabled, steps to reproduce, expected and actual results, and relevant screenshots or error messages. For suggestions, describe what you would like to change and how it would help your game. Please check existing issues before posting, and remove sensitive or private campaign information from attachments.
+
+[**Full build history and release notes**](https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Build-History)

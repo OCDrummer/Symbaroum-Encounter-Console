@@ -59,3 +59,7 @@ The individual ZIP contains `encounter.json` plus flat `assets/` images. An acce
 ---
 
 [← Previous: Events and Mechanics](Events-and-Mechanics.md) · [Next: History →](History.md)
+
+## Editor toolbar
+
+Encounter Creation Guide opens the creator reference; Copy Creation Template copies the creation brief; New Encounter begins a blank definition. The eraser (Clear Editor) explicitly confirms before clearing the working draft and leaves all saved encounters unchanged.

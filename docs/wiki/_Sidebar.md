@@ -29,3 +29,5 @@
 - [Bug Reports & Suggestions](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues)
 - [Report a bug](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues/new?template=bug_report.md)
 - [Request a feature](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues/new?template=feature_request.md)
+
+- [Build History — all releases](Build-History.md)

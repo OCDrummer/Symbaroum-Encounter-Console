@@ -6,3 +6,11 @@ test("status sorting keeps active then suspended then available",()=>{const s=de
 test("local finite finds are scoped to the current phase and once per run",async()=>{const {canFind,markFind,enter}=await import("../scripts/engine.mjs");const f=JSON.parse(fs.readFileSync(new URL("../collection/encounters/ee-020-the-glass-roof.json",import.meta.url)));const s=defaults();s.definitions[f.id]=f;const r=start(s,f.id,"find-test");const t=f.tables.find(x=>x.findCategory);assert.ok(t);assert.equal(canFind(r,t),false);enter(r,"aftermath");assert.equal(canFind(r,t),true);markFind(r,t);assert.equal(canFind(r,t),false);assert.throws(()=>markFind(r,t));closeRun(s,"Suspended");assert.equal(start(s,f.id).findDraws[t.id],true);});
 
 test("GM exclusions apply only in automatic mode; explicit membership and statuses synchronized",()=>{const a={id:"a",uuid:"Actor.a",name:"Arastor",hasPlayerOwner:true},party={id:"p",uuid:"Actor.p",name:"Party",hasPlayerOwner:true};let e={roster:null,autoExclusions:["Party"]};const user={id:"gm",getFlag:(_,k)=>k.includes("Expedition")?e:{}};assert.deepEqual(adventureContext(user,[a,party]).party,["a"]);e={roster:["Actor.a","Actor.p"],autoExclusions:["Party"],partyStatus:{"Actor.a":"Absent"}};const s=defaults();applyAdventureContext(s,adventureContext(user,[a,party]),tickDays);assert.deepEqual(s.context.party,["a","p"]);assert.equal(s.context.partyStatus.a,"Absent");assert.equal(s.context.partyStatus.p,"Active");e.roster=[];applyAdventureContext(s,adventureContext(user,[a,party]),tickDays);assert.deepEqual(s.context.party,[]);});
+test("linked roster comparison ignores order, normalizes names and detects status or membership changes",async()=>{
+ const {rostersEqual}=await import("../scripts/integration.mjs");
+ const a={party:["b","a"],partyStatus:{a:"Active",b:"Absent"},autoExclusions:["Party","Camp Guard"]};
+ assert.equal(rostersEqual(a,{party:["a","b"],partyStatus:{b:"Absent"},autoExclusions:["camp guard"," PARTY "]}),true);
+ assert.equal(rostersEqual(a,{...a,partyStatus:{b:"Active"}}),false);
+ assert.equal(rostersEqual(a,{...a,party:["a"]}),false);
+ assert.equal(rostersEqual(a,{...a,autoExclusions:[]}),false);
+});

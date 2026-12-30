@@ -41,10 +41,14 @@ Suspend an encounter on Day 9, then complete a downtime day in Adventure Console
 When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.
 
 
-**Connected** describes the module connection; **Synchronized** describes the roster. Hover on either status for an explanation. The standalone roster has editable membership checkboxes instead.
+**Connected** describes the module connection; **Synchronized** describes the roster. Hover on either status for an explanation. The standalone roster has editable membership, status and removal controls.
 
 ---
 
 [← Previous: Content Maintenance](Content-Maintenance.md) · [Next: Item Recovery and Distribution →](Item-Recovery-and-Distribution.md)
 
 Standalone Encounter membership and name exclusions are restored after unlinking. Use [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md) for the current roster example.
+
+## Header and connection example
+
+The link icon beside the expedition day shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. The Encounter Console Advance Day button is present only in standalone mode. Adventure Console's Advance Downtime Day remains available regardless of integration. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, **Open Encounter Console** is an independent launcher even when integration is unchecked.

@@ -1,0 +1,147 @@
+# Build History
+
+[Home](Home.md) / Build History
+
+Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
+
+## 1.1.13 — Compact controls, linked exclusions and valuations
+
+- Direct Actor/Token drop into roster/exclusion textboxes; separate shared exclusions, order-independent roster synchronization and retained party on disconnect.
+- Header integration indicator, standalone Advance Day, merged expedition context, phase tooltips and GM journal link, compact editor and maintenance controls.
+- All 43 original magical rewards now have separate true appraisal formulas, including the Reed Mat; refreshed the portable collection, workbook and actor gear.
+
+[Release verification](https://github.com/OCDrummer/Symbaroum-Encounter-Console/blob/main/docs/RELEASE-1.1.13.md)
+
+## 1.1.12 — 2026-12-30
+
+Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs. Automated checks and package verification run before publication; backed-up live Foundry testing is still required. See docs/RELEASE-ROSTER-AND-DEATH-TESTS.md.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.12)
+
+## 1.1.11 — 2026-12-29
+
+Duplicate package policy and conflict-aware updates, currency planning, scoped sound events, revised native rule metadata for 43 encounters, updated collection, workbook, documentation and navigation. Public release authorized for testing. Automated checks pass; live Foundry migration, interrupted currency transaction recovery, single-encounter duplicate handling and complete maintenance coverage remain unverified/incomplete. Back up before upgrading. See docs/RELEASE-CANDIDATE-2026-12-29.md for regression status.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.11)
+
+## 1.1.10 — 2026-12-29
+
+Final compact active-title banner alignment. Compact Encounter Console with reordered tabs, revised 43-encounter collection and 47 original actor builds, native Item reuse and marked fallbacks, updated journal guidance and workbook. GM-reviewed upgrade protects active and customized encounters. Refreshed illustrated GM handbook, README and Wiki. Back up before updating; live Foundry automation compatibility still needs GM verification.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.10)
+
+## 1.1.9 — 2026-12-29
+
+Compact Encounter Console with reordered tabs, revised 43-encounter collection and 47 original actor builds, native Item reuse and marked fallbacks, updated journal guidance and workbook. GM-reviewed upgrade protects active and customized encounters. Refreshed illustrated GM handbook, README and Wiki. Back up before updating; live Foundry automation compatibility still needs GM verification.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.9)
+
+## 1.1.8 — 2026-12-29
+
+Audio playback hotfix for Foundry V13: native Sound creation, reliable local previews and queued event sounds, improved file errors. Existing sound settings and world data are retained. Updated GM handbook and Wiki.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.8)
+
+## 1.1.7 — 2026-12-29
+
+Compact recovery and identification, identity-specific valuation, configured sound cues, scoped bulk reveal; includes the updated illustrated GM handbook.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.7)
+
+## 1.1.6 — 2026-12-28
+
+Stable upgrade for release-candidate installations. Retains the complete compact-card, recovery, identification, GM workflow and illustrated handbook release.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.6)
+
+## 1.1.5 — 2026-12-28
+
+Stable upgrade for release-candidate installations. Retains the complete compact-card, recovery, identification, GM workflow and illustrated handbook release.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.5)
+
+## 1.1.4-rc.1 — 2026-12-28
+
+Live release candidate made available through the normal Foundry module update path at the GM’s request. Binary identification and new GM walkthroughs are included. Live multiplayer verification is pending; use a backed-up test world. Artwork and association worksheet expansion remain under review.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.4-rc.1)
+
+## 1.1.4 — 2026-12-28
+
+Stable release: compact and consistent cards, shared presentation preferences, protected Item recovery and identification, updated GM workflows and illustrated handbook.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.4)
+
+## 1.1.3 — 2026-12-27
+
+Compact library and phase cards, linked rewards, shared card preferences, protected history archives and illustrated GM walkthroughs. Three bundled encounters and forty portable packs retained.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.3)
+
+## 1.1.2 — 2026-12-27
+
+Protected Item Recovery, separate encounter rewards, shared item distribution modes, quantity and recipient tracking, GM phase and lifecycle cards and illustrated walkthrough. Three bundled encounters and forty portable packs retained. Automated mock tests; verify live Foundry player and sheet behavior before campaign use.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.2)
+
+## 1.1.1 — 2026-12-27
+
+Compact Library and History, native Foundry duplication dialogs, editor validation previews, per-package import progress and GM summary, optional background Adventure Console synchronization, contextual mystical treasures and artifacts, native action codes, one-use contextual find tables, improved package previews, updated collection workbook and illustrated GM walkthroughs. Includes three bundled encounters and forty additional portable packs.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.1)
+
+## 1.1.0 — 2026-12-27
+
+Compact Library and History, native Foundry duplication dialogs, editor validation previews, per-package import progress and GM summary, optional background Adventure Console synchronization, contextual mystical treasures and artifacts, native action codes, updated collection workbook and illustrated GM walkthroughs. Includes three bundled encounters and forty additional portable packs.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.0)
+
+## 1.0.0 — 2026-12-27
+
+First regular release. Standard Foundry latest-release manifest and streamlined update discovery. Includes the compact phase-aware Encounter Console, native Foundry documents, SEEF 1.2 imports and exports, independent document duplication, 43 illustrated extended encounters, master workbook, creation kit and illustrated handbook.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.0.0)
+
+
+## Preserved detailed earlier build notes
+
+### 1.1.12 — Package updates and currency
+
+- Start each package batch with Ask, Overwrite All, Skip All or Import as Copies; review duplicate revisions and conflict results.
+- Preserve active or suspended encounters and report unverified or customized documents.
+- Add currency award/removal planning and supported sound-event settings.
+- Refresh native actor rule metadata across the 43-encounter collection, package ZIPs, workbook and GM documentation.
+
+### 1.1.10 — Final compact alignment
+
+The active title banner is omitted on the Active Encounter tab, where the title is already shown. Other tabs retain the clickable banner while an encounter is active.
+
+### 1.1.9 — Compact interface and actor rebuild
+
+- Five reordered tabs, compact library and context, direct actions and a wider working area when needed; no redundant active count.
+- Revised 43 encounter definitions, 47 original native actor sheets, role-appropriate ability and trait selections, inventories, personal goals and tactics, scaling guidance and generated journals.
+- Reuse the first compatible existing world or compendium Item, preserving automation. Clearly marked standalone fallback Items and genuinely original AI-generated rules are organized in separate GM-only folders.
+- Existing worlds: back up first, open **GM Tools → Reset and Maintenance → Content Updates**, inspect eligible and skipped encounters, then confirm. Active, suspended, externally linked or edited actors are protected from this upgrade. Compare skipped encounters manually; importing the same package skips existing IDs.
+- The illustrated GM manual, Wiki, downloadable workbook and portable collection are regenerated together. Automated verification is not a guarantee of live system or third-party automation compatibility.
+
+### 1.1.8 — Sound Playback Hotfix
+
+- Fixed the Foundry V13 sound creation path used for the GM preview and event playback. The queue waits for each cue to finish, then leaves a 350 ms gap. Improved warnings identify missing or unreadable files. Existing sound settings are preserved.
+
+### 1.1.7 — Recovery and sound updates
+
+- Compact recovery header icons, distinct item sharing and true-identity controls, side-specific journal links, and a single identification review.
+- Independent item valuations and exact owned-item success links; no mundane price carried into an artifact.
+- Optional sound files, audiences, volume and local preview; a 350 ms gap between consecutive playback.
+- Bulk reveal of remaining discoveries from one resolved day or encounter; optional automatic reveal for future finds only.
+
+### 1.1.6 — Workflow refinements
+
+- Preserve variable-price source Items and roll once per acquired copy.
+- Restore custom hotbar launchers and organize managed documents without replacing UUIDs.
+- Remember chat-card expansion states automatically and keep private dice out of player chat.
+- Streamline GM Tools, history, the first phase card, and package import progress.
+- Synchronize roster membership and status with Adventure Console; manage it directly from the source console.
+
+Additional GM guide topics: [Currency](docs/wiki/Currency.md) · [Content Maintenance](docs/wiki/Content-Maintenance.md).
+

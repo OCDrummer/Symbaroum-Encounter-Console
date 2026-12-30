@@ -15,3 +15,10 @@ test("standalone roster has search, drop, status and removal; connected roster i
  s.preferences.integration=true;h=renderConsoleHTML(s);assert.match(h,/Party/);assert.doesNotMatch(h,/data-roster-search|data-roster-drop|data-roster-status|data-action="rosterRemove"/);
  viewState.rosterSearch="";game.actors.contents=[];
 });
+test("separate editable exclusions in linked mode; header and context remain compact",()=>{
+ const s=defaults();s.preferences.integration=true;s.context.autoExclusions=["Party","Camp Guard"];viewState.tab="GM Tools";
+ const h=renderConsoleHTML(s);
+ assert.match(h,/data-section="automatic-exclusions"/);assert.match(h,/data-exclusion-name/);assert.match(h,/Camp Guard/);assert.match(h,/data-action="exclusionRemove"/);
+ assert.match(h,/data-action="integrationSettings"/);assert.match(h,/Expedition Context/);assert.doesNotMatch(h,/data-action="day"/);
+ assert.equal((h.match(/data-section="maintenance"/g)||[]).length,1);
+});

@@ -25,7 +25,7 @@ export const phaseRows=(d,k,p)=>(d[k]||[]).filter(x=>p==null?!x.phases?.length:x
 export const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit"];
 const glyphs=["fa-swords","fa-comments","fa-magnifying-glass","fa-compass","fa-triangle-exclamation","fa-campground","fa-scale-balanced","fa-puzzle-piece","fa-skull","fa-wand-sparkles","fa-eye-slash","fa-shoe-prints"];
 export const elementLabel=e=>e.potential?"Potential "+e.name:e.name;
-export function elementIcons(elements=[]){return elements.map(e=>{const i=elementNames.indexOf(e.name);return i<0?"":`<i class="fa-solid ${glyphs[i]}" title="${esc(elementLabel(e))}" aria-label="${esc(e.name)}"></i>`;}).join(" ");}
+export function elementIcons(elements=[]){return elements.map(e=>{const i=elementNames.indexOf(e.name);return i<0?"":`<i class="fa-solid ${glyphs[i]}" title="${esc(elementLabel(e))}" data-tooltip="${esc(elementLabel(e))}" aria-label="${esc(e.name)}"></i>`;}).join(" ");}
 export function elementLabels(elements=[]){return elements.map(e=>elementLabel(e)).join(" · ");}
 export function triggerLabel(t,d){return ({manual:"Manual Trigger",phase:"On Phase Entry",objectives:"Objectives Completed",counter:"Counter ≥ "+t.value,round:"Combat Round "+t.value,minutes:t.value+" Minutes Elapsed",day:t.value+" Day(s) · "+({active:"Active Only",suspended:"Suspended Only",always:"Active and Suspended"}[t.when]||"")})[t.kind]||"Custom Trigger";}
 export const refs=d=>groups.flatMap(k=>(d[k]||[]).map(x=>({...x,k})));

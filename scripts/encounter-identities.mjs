@@ -1,4 +1,4 @@
-import {variableTemplate} from "./value-rolls.mjs";
+import {variableTemplate,priceFormula} from "./value-rolls.mjs";
 import {ensureItemRoot,ensureItemParent} from "./item-hierarchy.mjs";
 const ID="symbaroum-encounter-console";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -9,7 +9,11 @@ export async function ensureEncounterIdentity(d,x,doc){
  const rows=(await associations()).entries,idx=rows.findIndex(r=>r.encounter_id===d.id&&r.item_id===x.id);
  if(idx<0)return;const row=rows[idx];
  if(Object.entries(doc.ownership??{}).some(([u,v])=>v>0&&(u==="default"||!game.users.get(u)?.isGM)))throw Error("Restrict the reward source to GM only before reimporting.");
- const sys=structuredClone(doc.system?.toObject?.()??doc.system),img=doc.img,mundaneImg="modules/"+ID+"/assets/identity-mundane/"+String(idx+1).padStart(4,"0")+".webp";
+ let sys=structuredClone(doc.system?.toObject?.()??doc.system);
+ if(row.true_value&&!String(sys.cost??"").trim()&&!priceFormula(sys)&&!/(?:estimated value|appraised value|value \(thaler\)|appraisal)/i.test(sys.description??"")){
+  const next=variableTemplate(sys,row.true_value);await doc.update({"system.cost":next.cost,"system.description":next.description});sys=next;
+ }
+ const img=doc.img,mundaneImg="modules/"+ID+"/assets/identity-mundane/"+String(idx+1).padStart(4,"0")+".webp";
  const plain={state:"other",number:1,cost:row.apparent_value,isArtifact:false,power:{},description:"<p>"+esc(row.ordinary_description)+"</p><p>Estimated value: "+esc(row.apparent_value)+" thaler</p>"};
  if(doc.type==="weapon")Object.assign(plain,{reference:sys.reference,baseDamage:({"short":"1d6","1handed":"1d8","long":"1d8","heavy":"1d10","thrown":"1d6","shield":"1d4","ranged":"1d8","unarmed":"1d4"})[sys.reference]??"1d6",bonusDamage:"",attribute:"accurate",qualities:{}});
  if(doc.type==="armor")Object.assign(plain,{reference:sys.reference,baseProtection:sys.baseProtection==="0"?"0":sys.baseProtection==="1d8"||sys.baseProtection==="1d10"?"1d8":sys.baseProtection==="1d6"?"1d6":"1d4",bonusProtection:"",impeding:sys.impeding,qualities:{}});

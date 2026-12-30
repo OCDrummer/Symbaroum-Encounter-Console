@@ -91,3 +91,8 @@
 .sec-root .sec-roster-row select{width:clamp(90px,28%,150px);min-width:0;flex:0 1 auto}
 .sec-root .sec-roster-row button{flex:0 0 auto}
 .sec-root .sec-roster-row .sec-grow{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sec-root input:not([type="checkbox"]):not([type="range"]):not([type="file"]),.sec-root select,.sec-root textarea{background:rgba(120,112,98,.10);border:1px solid #969588;border-radius:3px;box-shadow:none;color:inherit}
+.sec-root .sec-integration-icon{flex:none;width:26px;padding:0}
+.sec-root .phase-title .elements,.sec-root .phase-title i,.sec-root .elements i{pointer-events:auto;cursor:help}
+.sec-root [data-section="automatic-exclusions"] .sec-roster-row button{width:24px;padding:0;min-width:24px}
+.sec-root button:disabled{opacity:.48;cursor:not-allowed}

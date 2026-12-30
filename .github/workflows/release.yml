@@ -24,6 +24,7 @@ jobs:
           python -m pip install markdown openpyxl playwright jsonschema
           if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
           bash tools/extract-art.sh
+          python tools/sync-true-values.py
           python tools/build-collection.py
           python tools/materialize-identity-art.py
           python tools/refresh-workbook-metadata.py
@@ -46,7 +47,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/wiki/images docs/user-manual.html assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
+          git add encounters/bridge.json encounters/stillroot.json encounters/caravan.json collection/encounters collection/index.json "collection/Symbaroum Encounter Item Identity Associations.xlsx" docs/wiki/images docs/user-manual.html assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
           git diff --cached --quiet || git commit -m "Refresh illustrated stable GM handbook and catalog"
           git push origin HEAD:refs/heads/stable-rebuild-work
           git push origin HEAD:refs/heads/main
@@ -58,7 +59,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Configurable party exclusions, manual NPC and token-backed roster membership, discovery and receipt sound routing, identification and reversal refinements, compact interfaces and updated GM walkthroughs. Automated checks and package verification run before publication; backed-up live Foundry testing is still required. See docs/RELEASE-ROSTER-AND-DEATH-TESTS.md."
+          notes="Compact party entry and synchronized exclusions, connection indicator, UI and sound fixes, item appraisal audit and refreshed documentation. See docs/RELEASE-1.1.13.md for verification and live-world testing limitations."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

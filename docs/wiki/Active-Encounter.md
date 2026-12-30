@@ -104,3 +104,7 @@ Activating an encounter creates a single GM-only phase card with the encounter t
 ---
 
 [← Previous: Library](Library.md) · [Next: Events and Mechanics →](Events-and-Mechanics.md)
+
+## Access the encounter journal
+
+The GM-only phase card header includes a book icon next to the title when the generated encounter journal is linked. Hover for Open Encounter Journal and click to open it even when the card is collapsed. Phase element icons have tooltips describing their mechanics. Players are not sent GM-only journal links.
