@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-023-the-chapel-below-the-flood",
   "title": "The Chapel Below the Flood",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
@@ -494,8 +494,8 @@
     {
       "id": "reward",
       "name": "Medallion of the Drowned Dawn",
-      "text": "Artifact. A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.",
+      "text": "Artifact. A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "image": "assets/023-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +505,7 @@
         "type": "equipment",
         "img": "assets/023-rewards.webp",
         "system": {
-          "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -517,7 +517,8 @@
               "corruption": "1d4",
               "description": "Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "rewardClass": "Artifact",

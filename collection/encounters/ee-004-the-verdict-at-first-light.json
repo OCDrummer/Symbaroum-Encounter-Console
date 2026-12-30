@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-004-the-verdict-at-first-light",
   "title": "The Verdict at First Light",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -494,8 +494,8 @@
     {
       "id": "reward",
       "name": "Seal of Witness",
-      "text": "Mystical Treasure. Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.",
+      "text": "Mystical Treasure. Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/004-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +505,7 @@
         "type": "equipment",
         "img": "assets/004-rewards.webp",
         "system": {
-          "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.",
+          "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -517,7 +517,8 @@
               "corruption": "1",
               "description": "Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

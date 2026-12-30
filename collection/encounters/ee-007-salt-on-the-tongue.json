@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-007-salt-on-the-tongue",
   "title": "Salt on the Tongue",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -467,8 +467,8 @@
     {
       "id": "reward",
       "name": "Salt Compass",
-      "text": "Mystical Treasure. Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required.",
+      "text": "Mystical Treasure. Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/007-rewards.webp",
       "phases": [
         "aftermath"
@@ -478,7 +478,7 @@
         "type": "equipment",
         "img": "assets/007-rewards.webp",
         "system": {
-          "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required.",
+          "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -490,7 +490,8 @@
               "corruption": "1",
               "description": "Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

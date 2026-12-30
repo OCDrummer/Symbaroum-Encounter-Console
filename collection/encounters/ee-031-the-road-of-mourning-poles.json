@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-031-the-road-of-mourning-poles",
   "title": "The Road of Mourning Poles",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -477,8 +477,8 @@
     {
       "id": "reward",
       "name": "Bead of the Last Remembrance",
-      "text": "Mystical Treasure. Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.",
+      "text": "Mystical Treasure. Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/031-rewards.webp",
       "phases": [
         "aftermath"
@@ -488,7 +488,7 @@
         "type": "equipment",
         "img": "assets/031-rewards.webp",
         "system": {
-          "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.",
+          "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -500,7 +500,8 @@
               "corruption": "1",
               "description": "Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

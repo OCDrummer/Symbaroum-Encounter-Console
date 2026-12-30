@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-022-a-gate-of-borrowed-wood",
   "title": "A Gate of Borrowed Wood",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -523,8 +523,8 @@
     {
       "id": "reward",
       "name": "Bone Whistle of Safe Parley",
-      "text": "Mystical Treasure. A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required.",
+      "text": "Mystical Treasure. A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/022-rewards.webp",
       "phases": [
         "aftermath"
@@ -534,7 +534,7 @@
         "type": "equipment",
         "img": "assets/022-rewards.webp",
         "system": {
-          "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required.",
+          "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -546,7 +546,8 @@
               "corruption": "1",
               "description": "Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

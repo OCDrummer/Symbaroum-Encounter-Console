@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-019-the-sheep-that-face-north",
   "title": "The Sheep That Face North",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -467,8 +467,8 @@
     {
       "id": "reward",
       "name": "Shepherd Flute of Calm",
-      "text": "Mystical Treasure. Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.",
+      "text": "Mystical Treasure. Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/019-rewards.webp",
       "phases": [
         "aftermath"
@@ -478,7 +478,7 @@
         "type": "equipment",
         "img": "assets/019-rewards.webp",
         "system": {
-          "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.",
+          "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -490,7 +490,8 @@
               "corruption": "1",
               "description": "Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

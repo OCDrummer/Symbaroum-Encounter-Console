@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-001-bridge",
   "title": "The Weight of a Promise",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -803,18 +803,18 @@
     {
       "id": "scales",
       "name": "Scales of Unspoken Debt",
-      "text": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption.",
+      "text": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "phases": [
         "resolve"
       ],
       "image": "modules/symbaroum-encounter-console/assets/scales.webp",
-      "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air.",
+      "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "data": {
         "name": "Scales of Unspoken Debt",
         "type": "equipment",
         "img": "modules/symbaroum-encounter-console/assets/scales.webp",
         "system": {
-          "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Bind with 1 XP or 1 permanent Corruption.",
+          "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Bind with 1 XP or 1 permanent Corruption.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew",
           "isArtifact": true,
           "power": {
@@ -826,7 +826,8 @@
             }
           },
           "number": 1,
-          "state": "other"
+          "state": "other",
+          "cost": "1d1000+1000"
         }
       },
       "code": "EE-001-BRIDGE-ITEMS-SCALES",

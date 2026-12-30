@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-005-the-trees-that-count",
   "title": "The Trees That Count",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -488,8 +488,8 @@
     {
       "id": "reward",
       "name": "Ribbon of the True Trail",
-      "text": "Mystical Treasure. Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.",
+      "text": "Mystical Treasure. Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/005-rewards.webp",
       "phases": [
         "aftermath"
@@ -499,7 +499,7 @@
         "type": "equipment",
         "img": "assets/005-rewards.webp",
         "system": {
-          "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.",
+          "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -511,7 +511,8 @@
               "corruption": "1",
               "description": "Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

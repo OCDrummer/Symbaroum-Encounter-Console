@@ -123,6 +123,17 @@
 <li>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a></p>
 </li>
+</ul>
+<h2>Bug Reports &amp; Suggestions</h2>
+<p>Feedback is welcome! If you encounter a problem, have an idea for a new feature, or see an opportunity to improve the workflow, please use the GitHub Issues page for this module.</p>
+<ul>
+<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues/new?template=bug_report.md">Report a bug</a></li>
+<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues/new?template=feature_request.md">Request a feature</a></li>
+<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues?q=is%3Aissue%20label%3Abug">Browse bug reports</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues?q=is%3Aissue%20label%3Aenhancement">Browse feature requests</a></li>
+</ul>
+<p>For bug reports, include your module, Foundry VTT and Symbaroum system versions, whether integration is enabled, steps to reproduce, expected and actual results, and relevant screenshots or error messages. For suggestions, describe what you would like to change and how it would help your game. Please check existing issues before posting, and remove sensitive or private campaign information from attachments.</p>
+<ul>
+<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Build-History">Build History — all releases</a></li>
 </ul><hr><h1>Installation and Upgrade</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Installation</p>
 <p><strong>Important — Allow Installation to Complete</strong></p>
@@ -394,7 +405,9 @@
 <h2>First phase and narration</h2>
 <p>Activating an encounter creates a single GM-only phase card with the encounter title, current phase, day, artwork, Opening — Read Aloud, and GM Guidance. Later phase changes update the current phase card as appropriate; use the narration action to publish only the <strong>Scene Description</strong> to players. The GM-only guidance and roll details are not shared. Read Aloud is the action, Scene Description is the player-facing card title.</p>
 <hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">← Previous: Library</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Next: Events and Mechanics →</a></p><hr><h1>Events, Trackers and Time</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">← Previous: Library</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Next: Events and Mechanics →</a></p>
+<h2>Access the encounter journal</h2>
+<p>The GM-only phase card header includes a book icon next to the title when the generated encounter journal is linked. Hover for Open Encounter Journal and click to open it even when the card is collapsed. Phase element icons have tooltips describing their mechanics. Players are not sent GM-only journal links.</p><hr><h1>Events, Trackers and Time</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Events and Mechanics</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a></p>
 <h2>Events</h2>
@@ -541,7 +554,9 @@
 <h3>Artwork and Collection Imports</h3>
 <p>The individual ZIP contains <code>encounter.json</code> plus flat <code>assets/</code> images. An accept uploads the packed images to <code>worlds/&lt;world-id&gt;/encounter-console/&lt;encounter-id&gt;/</code> and rewrites references. Images remain after restart. Bare JSON with relative <code>assets/</code> references requires the matching ZIP; the application reports missing art instead of silently installing broken references. Existing <code>modules/</code>, <code>worlds/</code>, <code>systems/</code> and <code>icons/</code> paths are local to the target installation. Export Package collects local artwork; inspect custom journal HTML, scene thumbnails and manually linked references before sharing. Bulk import validates each ZIP, displays progress and reports imported, skipped and failed entries individually in GM chat. A bad ZIP does not block the other selections.</p>
 <hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">← Previous: Events and Mechanics</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">Next: History →</a></p><hr><h1>History — Suspend, Resume, Complete and Replay</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">← Previous: Events and Mechanics</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">Next: History →</a></p>
+<h2>Editor toolbar</h2>
+<p>Encounter Creation Guide opens the creator reference; Copy Creation Template copies the creation brief; New Encounter begins a blank definition. The eraser (Clear Editor) explicitly confirms before clearing the working draft and leaves all saved encounters unchanged.</p><hr><h1>History — Suspend, Resume, Complete and Replay</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / History</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a></p>
 <h2>What Gets Recorded?</h2>
@@ -765,10 +780,12 @@
 <p><strong>Expedition time</strong> counts completed travel, exploration and downtime days. <strong>Encounter time</strong> counts local minutes and linked combat rounds; those changes never advance Adventure Console. All deadline effects remain GM-adjudicated.</p>
 <h2>Technical Notes</h2>
 <p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p>
-<p><strong>Connected</strong> describes the module connection; <strong>Synchronized</strong> describes the roster. Hover on either status for an explanation. The standalone roster has editable membership checkboxes instead.</p>
+<p><strong>Connected</strong> describes the module connection; <strong>Synchronized</strong> describes the roster. Hover on either status for an explanation. The standalone roster has editable membership, status and removal controls.</p>
 <hr />
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">← Previous: Content Maintenance</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Next: Item Recovery and Distribution →</a></p>
-<p>Standalone Encounter membership and name exclusions are restored after unlinking. Use <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for the current roster example.</p><hr><h1>Recover, distribute and identify Items</h1>
+<p>Standalone Encounter membership and name exclusions are restored after unlinking. Use <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for the current roster example.</p>
+<h2>Header and connection example</h2>
+<p>The link icon beside the expedition day shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. The Encounter Console Advance Day button is present only in standalone mode. Adventure Console's Advance Downtime Day remains available regardless of integration. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, <strong>Open Encounter Console</strong> is an independent launcher even when integration is unchecked.</p><hr><h1>Recover, distribute and identify Items</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Item Recovery and Distribution</p>
 <p>A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
 <h2>Discover and distribute</h2>
@@ -938,7 +955,12 @@
 <p><strong>Example:</strong> three finds are recovered, and one has already been shared. At the end of the encounter, click Reveal All Items and confirm to share the other two. It does not identify or distribute them.</p>
 <hr />
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">← Previous: Integration</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents">Next: Foundry Documents →</a></p>
-<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for current receipt sounds, reassignment, identification, and reversal.</p><hr><h1>Party, discoveries and item ownership — walkthrough</h1>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for current receipt sounds, reassignment, identification, and reversal.</p>
+<h2>Appraisal example: Reed Mat of the Home Mooring</h2>
+<p>The ordinary sleeping mat and its revealed mystical form have independent values. The revealed item's original appraisal is 1d100+100 thaler, in its description as a clickable formula and a roll expression. The world template retains blank Cost. On assignment or successful identification, the owned Item receives its independently rolled monetary value in Cost (for example, 137 each); it is not copied from the mundane mat. Existing uniquely priced or GM-edited items must not be overwritten. The mat's navigation power is limited to its bearer’s marked mooring; it does not guarantee a safe route.</p>
+<h3>Valuation conventions</h3>
+<p>Variable-price source Items show paired inline rolls in the description and retain blank Cost; the awarded copy writes the result to Cost, with each where applicable. A unique unappraised artifact is explicitly labeled rather than assigned a misleading mundane price. Conditional trophy prices remain separate (good/poor). Original appraisals are GM estimates, not official prices.</p><hr><h1>Party, discoveries and item ownership — walkthrough</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Party Discovery and Ownership</p>
 <h2>1. Build the roster</h2>
 <p>Both consoles accept persistent world Actors, regardless of player ownership or character type. Open <strong>GM Tools → Party Roster</strong>, search for a world Actor or a current-scene token name, or drag an Actor or scene Token into the drop area. A synthetic/unlinked scene token resolves to its underlying world Actor. Duplicate adds are prevented. A token need not be on the map.</p>
 <table>
@@ -1018,7 +1040,7 @@
 </tr>
 </tbody>
 </table>
-<p>The Adventure search-day cue is emitted on day completion, including manual completion mode. It is not replayed for each individual find. Encounter rewards use discovery cues when revealed through recovery; they do not advance an Adventure search day. Use a private GM audience for discovery cues. With both modules enabled, common sound preferences are shared; module-specific event lists remain separate.</p>
+<p>The Adventure search-day cue is emitted on day completion, including manual completion mode. It is not replayed for each individual find. Encounter rewards use discovery cues when revealed through recovery; they do not advance an Adventure search day. Use a private GM audience for discovery cues. When both modules are linked, common sound preferences are shared; module-specific event lists remain separate.</p>
 <h2>3. Receipt and identification</h2>
 <p>The receiving actor's owners and GM receive a compact Item Received card with the acquired item's link, recipient, quantity and known value where applicable. A GM-only NPC has no player recipient. Open the item from the receipt or the recipient's sheet. A concealed item uses its ordinary name, artwork and receipt sound; it never gains an identifying player-facing badge or special cue merely because it has a hidden association.</p>
 <table>
@@ -1049,7 +1071,10 @@
 </table>
 <p>Reversal targets recorded physical grants, not items with matching names. If cards were already deleted, cleanup skips them. Older untracked or manually made chat messages may remain; reversal cannot undo information players already read.</p>
 <h2>4. Practical verification</h2>
-<p>Try a disposable world first. With GM plus two player clients, use a world NPC without a token, add and remove the excluded actor, toggle integration, assign and transfer ordinary and disguised rare finds, then reveal and reverse one. Check the inventory on the persistent Actor and compare the two player chat feeds. Verify actual audio with the intended clients unmuted and file permissions available.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p>Try a disposable world first. With GM plus two player clients, use a world NPC without a token, add and remove the excluded actor, toggle integration, assign and transfer ordinary and disguised rare finds, then reveal and reverse one. Check the inventory on the persistent Actor and compare the two player chat feeds. Verify actual audio with the intended clients unmuted and file permissions available.</p>
+<h2>Compact party selection example</h2>
+<p>Type an Actor name or UUID in <strong>Find and Add Character</strong>, then choose Add (or press Enter for a unique match). Alternatively drag the Actor or a scene Token directly onto the textbox. The token resolves to its persistent Actor; duplicates are not added. The GM can still manually include an excluded Actor.</p>
+<p>Open the separate <strong>Automatic Party Exclusions</strong> section. Enter an exact Actor name or drop the Actor/token directly in the smaller textbox. Press + to add a typed name, or × on its own row to remove it. Example names: Party, Pack Mule, and Camp Guard. Exclusions apply only to automatic party selection. Saved party rosters are unaffected. In linked mode either console edits the same list; manual roster membership is managed in Adventure Console. On disconnect Encounter Console retains its last roster and can manage it independently.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Foundry Documents</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></p>
 <h2>Why Use Native Documents?</h2>

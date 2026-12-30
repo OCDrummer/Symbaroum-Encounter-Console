@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-040-the-niche-of-quiet-bones",
   "title": "The Niche of Quiet Bones",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -417,8 +417,8 @@
     {
       "id": "reward",
       "name": "Toggle of the Quiet Passage",
-      "text": "Artifact. Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.",
+      "text": "Artifact. Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "image": "assets/040-rewards.webp",
       "phases": [
         "aftermath"
@@ -428,7 +428,7 @@
         "type": "equipment",
         "img": "assets/040-rewards.webp",
         "system": {
-          "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -440,7 +440,8 @@
               "corruption": "1d4",
               "description": "Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "rewardClass": "Artifact",

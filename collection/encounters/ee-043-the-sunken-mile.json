@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-043-the-sunken-mile",
   "title": "The Sunken Mile",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -463,8 +463,8 @@
     {
       "id": "reward",
       "name": "Coin of the Sunken Hour",
-      "text": "Artifact. Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power.",
+      "text": "Artifact. Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "image": "assets/043-rewards.webp",
       "phases": [
         "aftermath"
@@ -474,7 +474,7 @@
         "type": "equipment",
         "img": "assets/043-rewards.webp",
         "system": {
-          "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -486,7 +486,8 @@
               "corruption": "1d4",
               "description": "Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "rewardClass": "Artifact",

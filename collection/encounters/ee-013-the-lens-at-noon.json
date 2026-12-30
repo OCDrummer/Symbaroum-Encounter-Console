@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-013-the-lens-at-noon",
   "title": "The Lens at Noon",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -467,8 +467,8 @@
     {
       "id": "reward",
       "name": "Dial of the Unspent Moment",
-      "text": "Artifact. Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.",
+      "text": "Artifact. Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "image": "assets/013-rewards.webp",
       "phases": [
         "aftermath"
@@ -478,7 +478,7 @@
         "type": "equipment",
         "img": "assets/013-rewards.webp",
         "system": {
-          "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -490,7 +490,8 @@
               "corruption": "1d4",
               "description": "Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "rewardClass": "Artifact",

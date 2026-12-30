@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-003-caravan",
   "title": "The Last Caravan of Winter",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -834,18 +834,18 @@
     {
       "id": "seal",
       "name": "Caravan Seal of Safe Passage",
-      "text": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive.",
+      "text": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "phases": [
         "end"
       ],
       "image": "modules/symbaroum-encounter-console/assets/seal.webp",
-      "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.",
+      "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "data": {
         "name": "Caravan Seal of Safe Passage",
         "type": "equipment",
         "img": "modules/symbaroum-encounter-console/assets/seal.webp",
         "system": {
-          "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.",
+          "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew",
           "isArtifact": true,
           "power": {
@@ -855,7 +855,8 @@
               "corruption": "1",
               "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "code": "EE-003-CARAVAN-ITEMS-SEAL",

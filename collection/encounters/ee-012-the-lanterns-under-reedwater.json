@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-012-the-lanterns-under-reedwater",
   "title": "The Lanterns Under Reedwater",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -484,8 +484,8 @@
     {
       "id": "reward",
       "name": "Lantern Glass of the Safe Bank",
-      "text": "Mystical Treasure. A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.",
+      "text": "Mystical Treasure. A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/012-rewards.webp",
       "phases": [
         "aftermath"
@@ -495,7 +495,7 @@
         "type": "equipment",
         "img": "assets/012-rewards.webp",
         "system": {
-          "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.",
+          "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -507,7 +507,8 @@
               "corruption": "1",
               "description": "Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

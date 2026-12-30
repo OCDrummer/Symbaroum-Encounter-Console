@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-037-the-unmarked-third-grave",
   "title": "The Unmarked Third Grave",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -477,8 +477,8 @@
     {
       "id": "reward",
       "name": "Memorial Plaque of the Unforgotten",
-      "text": "Mystical Treasure. Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required. Active; Resolute; restore one voluntarily inscribed name from the previous day; cannot reveal the identity of unknown remains; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required.",
+      "text": "Mystical Treasure. Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required. Active; Resolute; restore one voluntarily inscribed name from the previous day; cannot reveal the identity of unknown remains; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/037-rewards.webp",
       "phases": [
         "aftermath"
@@ -488,7 +488,7 @@
         "type": "equipment",
         "img": "assets/037-rewards.webp",
         "system": {
-          "description": "Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required.",
+          "description": "Blank plaque for a respectful inscription. The brass retains the name voluntarily inscribed on it even when scraped. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -500,7 +500,8 @@
               "corruption": "1",
               "description": "Active; Resolute; restore one voluntarily inscribed name from the previous day; cannot reveal the identity of unknown remains; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

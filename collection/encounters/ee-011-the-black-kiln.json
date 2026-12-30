@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-011-the-black-kiln",
   "title": "The Black Kiln",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -458,8 +458,8 @@
     {
       "id": "reward",
       "name": "Tongs of the Last Ember",
-      "text": "Mystical Treasure. Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.",
+      "text": "Mystical Treasure. Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/011-rewards.webp",
       "phases": [
         "aftermath"
@@ -469,7 +469,7 @@
         "type": "equipment",
         "img": "assets/011-rewards.webp",
         "system": {
-          "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.",
+          "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -481,7 +481,8 @@
               "corruption": "1",
               "description": "Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

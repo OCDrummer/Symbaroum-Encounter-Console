@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-039-the-mill-that-turns-uphill",
   "title": "The Mill That Turns Uphill",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -498,8 +498,8 @@
     {
       "id": "reward",
       "name": "Millwheel of the Borrowed Turn",
-      "text": "Mystical Treasure. Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.",
+      "text": "Mystical Treasure. Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/039-rewards.webp",
       "phases": [
         "aftermath"
@@ -509,7 +509,7 @@
         "type": "equipment",
         "img": "assets/039-rewards.webp",
         "system": {
-          "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.",
+          "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -521,7 +521,8 @@
               "corruption": "1",
               "description": "Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

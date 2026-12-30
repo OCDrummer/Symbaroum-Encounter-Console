@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-035-the-statues-that-turn-away",
   "title": "The Statues That Turn Away",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
@@ -413,8 +413,8 @@
     {
       "id": "reward",
       "name": "Figurine of the Silent Procession",
-      "text": "Artifact. Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.",
+      "text": "Artifact. Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "image": "assets/035-rewards.webp",
       "phases": [
         "aftermath"
@@ -424,7 +424,7 @@
         "type": "equipment",
         "img": "assets/035-rewards.webp",
         "system": {
-          "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -436,7 +436,8 @@
               "corruption": "1d4",
               "description": "Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "rewardClass": "Artifact",

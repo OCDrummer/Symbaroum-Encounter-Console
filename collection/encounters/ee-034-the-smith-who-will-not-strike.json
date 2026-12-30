@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-034-the-smith-who-will-not-strike",
   "title": "The Smith Who Will Not Strike",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -494,8 +494,8 @@
     {
       "id": "reward",
       "name": "Hammer of the Patient Smith",
-      "text": "Mystical Treasure. Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required.",
+      "text": "Mystical Treasure. Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/034-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +505,7 @@
         "type": "equipment",
         "img": "assets/034-rewards.webp",
         "system": {
-          "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required.",
+          "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -517,7 +517,8 @@
               "corruption": "1",
               "description": "Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

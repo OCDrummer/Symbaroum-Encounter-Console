@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-028-the-market-of-quiet-knives",
   "title": "The Market of Quiet Knives",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -498,8 +498,8 @@
     {
       "id": "reward",
       "name": "Tin of Remembered Spice",
-      "text": "Mystical Treasure. Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required.",
+      "text": "Mystical Treasure. Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/028-rewards.webp",
       "phases": [
         "aftermath"
@@ -509,7 +509,7 @@
         "type": "equipment",
         "img": "assets/028-rewards.webp",
         "system": {
-          "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required.",
+          "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -521,7 +521,8 @@
               "corruption": "1",
               "description": "Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

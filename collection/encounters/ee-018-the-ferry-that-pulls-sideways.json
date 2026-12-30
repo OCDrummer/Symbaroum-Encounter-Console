@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-018-the-ferry-that-pulls-sideways",
   "title": "The Ferry That Pulls Sideways",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -494,8 +494,8 @@
     {
       "id": "reward",
       "name": "Ferry Rope of the Still Crossing",
-      "text": "Mystical Treasure. Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required. Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.",
+      "text": "Mystical Treasure. Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required. Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/018-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +505,7 @@
         "type": "equipment",
         "img": "assets/018-rewards.webp",
         "system": {
-          "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.",
+          "description": "Braided 20-meter rope salvaged from the spare tackle. The braid briefly stiffens against an unexpected pull. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -517,7 +517,8 @@
               "corruption": "1",
               "description": "Reaction; Strong; negate one mundane rope slip while the bearer holds it, not a severed rope or creature attack; 1 temporary Corruption; once per scene. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

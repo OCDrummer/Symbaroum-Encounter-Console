@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-025-the-well-that-knows-your-name",
   "title": "The Well That Knows Your Name",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -477,8 +477,8 @@
     {
       "id": "reward",
       "name": "Key of the Returning Echo",
-      "text": "Mystical Treasure. Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.",
+      "text": "Mystical Treasure. Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/025-rewards.webp",
       "phases": [
         "aftermath"
@@ -488,7 +488,7 @@
         "type": "equipment",
         "img": "assets/025-rewards.webp",
         "system": {
-          "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.",
+          "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -500,7 +500,8 @@
               "corruption": "1",
               "description": "Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

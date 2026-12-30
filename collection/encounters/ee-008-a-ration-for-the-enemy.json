@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-008-a-ration-for-the-enemy",
   "title": "A Ration for the Enemy",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
@@ -494,8 +494,8 @@
     {
       "id": "reward",
       "name": "Pouch of Shared Bread",
-      "text": "Mystical Treasure. Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.",
+      "text": "Mystical Treasure. Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/008-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +505,7 @@
         "type": "equipment",
         "img": "assets/008-rewards.webp",
         "system": {
-          "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.",
+          "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -517,7 +517,8 @@
               "corruption": "1",
               "description": "Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

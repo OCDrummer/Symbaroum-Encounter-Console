@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-010-the-orchard-of-pale-fruit",
   "title": "The Orchard of Pale Fruit",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
@@ -463,8 +463,8 @@
     {
       "id": "reward",
       "name": "Applewood Seed Charm",
-      "text": "Mystical Treasure. Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.",
+      "text": "Mystical Treasure. Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/010-rewards.webp",
       "phases": [
         "aftermath"
@@ -474,7 +474,7 @@
         "type": "equipment",
         "img": "assets/010-rewards.webp",
         "system": {
-          "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.",
+          "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -486,7 +486,8 @@
               "corruption": "1",
               "description": "Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

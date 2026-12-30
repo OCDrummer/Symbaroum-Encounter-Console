@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-030-the-valve-beneath-the-steps",
   "title": "The Valve Beneath the Steps",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -533,8 +533,8 @@
     {
       "id": "reward",
       "name": "Handle of the Held Current",
-      "text": "Mystical Treasure. Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.",
+      "text": "Mystical Treasure. Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/030-rewards.webp",
       "phases": [
         "aftermath"
@@ -544,7 +544,7 @@
         "type": "equipment",
         "img": "assets/030-rewards.webp",
         "system": {
-          "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.",
+          "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -556,7 +556,8 @@
               "corruption": "1",
               "description": "Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

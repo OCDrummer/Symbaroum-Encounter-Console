@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-036-the-road-above-the-thunder",
   "title": "The Road Above the Thunder",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
@@ -489,8 +489,8 @@
     {
       "id": "reward",
       "name": "Pin of the Storm's Pause",
-      "text": "Mystical Treasure. Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.",
+      "text": "Mystical Treasure. Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
+      "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
       "image": "assets/036-rewards.webp",
       "phases": [
         "aftermath"
@@ -500,7 +500,7 @@
         "type": "equipment",
         "img": "assets/036-rewards.webp",
         "system": {
-          "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.",
+          "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -512,7 +512,8 @@
               "corruption": "1",
               "description": "Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. No binding required."
             }
-          }
+          },
+          "cost": "1d100+100"
         }
       },
       "rewardClass": "Mystical Treasure",

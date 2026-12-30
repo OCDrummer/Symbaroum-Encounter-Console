@@ -2,7 +2,7 @@
   "schemaVersion": "1.2",
   "id": "ee-009-the-bells-without-tongues",
   "title": "The Bells Without Tongues",
-  "version": "1.1.2",
+  "version": "1.4.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
@@ -481,8 +481,8 @@
     {
       "id": "reward",
       "name": "Hollow Bell of Recall",
-      "text": "Artifact. A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter.",
-      "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.",
+      "text": "Artifact. A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
       "image": "assets/009-rewards.webp",
       "phases": [
         "aftermath"
@@ -492,7 +492,7 @@
         "type": "equipment",
         "img": "assets/009-rewards.webp",
         "system": {
-          "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.",
+          "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -504,7 +504,8 @@
               "corruption": "1d4",
               "description": "Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
-          }
+          },
+          "cost": "1d1000+1000"
         }
       },
       "rewardClass": "Artifact",
