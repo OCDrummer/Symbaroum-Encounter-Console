@@ -715,18 +715,61 @@
 <li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a></li>
 </ul>
 <h2>Current roster and sound workflow</h2>
-<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.</p><hr><h1>Award and Remove Currency</h1>
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Currency</p>
-<p>In <strong>GM Tools</strong>, select <strong>Award Currency</strong> or <strong>Remove Currency</strong>. The console uses separate native currency entries for Thaler, Shilling and Orteg. It does not convert denominations or treat an estimated item's value as cash.</p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.</p>
+<h2>Reset Encounter Console</h2>
+<p>In Reset and Maintenance, <strong>Reset Encounter Console</strong> clears all active, suspended, completed and abandoned runs, phase progress, objectives, events, counters, active/archived history and eligibility restrictions. All installed encounters become Available. Export history before confirming if you want an archive. There is no Undo for this operation.</p>
+<p>Installed and custom definitions and documents, party roster, exact-name exclusions, settings, audio, integration, chat and awards are preserved. The standalone expedition day returns to 1; linked time remains under Adventure Console authority and is never reset by this action. Use Reset Eligibility instead to change the availability of an individual resolved encounter.</p><hr><h1>Award and Remove Currency</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">GM Tools</a> / Currency</p>
+<p>In <strong>GM Tools → Item Recovery &amp; Distribution</strong>, expand <strong>Award / Remove Currency</strong>. The shared inline planner is identical in both modules; there is no recipient dropdown or opening dialog.</p>
 <ol>
-<li>Enter whole totals by denomination.</li>
-<li>Select one character, several characters, or the whole party. Choose Equal Split to distribute integer amounts, or enter amounts/percentages individually.</li>
-<li>Check the remaining amounts and review. Confirm the actual distribution. For awards, undistributed coins remain available through the recovery ledger. For removals, allocate the full amount; insufficient balances are rejected.</li>
-<li>Check the GM summary and recipients' sheets.</li>
+<li>Choose Award or Remove. Enter whole amounts in Thaler, Shilling and Orteg using the compact editable fields and −/+ buttons.</li>
+<li>Select one character, individual characters, or the whole party using the header checkbox. The character row shows their current coin balances beside their name. <strong>Party Distribution — N Selected</strong> updates as you select members.</li>
+<li>Select <strong>Equal Split</strong> or edit individual allocations or percentages. A single selected recipient has 100%. Unselected rows are disabled. The allocated and remaining totals line up beneath the denomination columns.</li>
+<li>Reconcile the highlighted remaining amount with the −/+ controls. It disappears when the amounts are fully allocated. <strong>Review Distribution</strong> opens the final confirmation only. No inventory changes occur until confirmation.</li>
 </ol>
-<p>Example: 11 Thaler divided equally between three PCs awards 3 each and leaves 2 in the recovery ledger. Allocate the remaining coins manually if appropriate. Do not repeat an award simply because a player has not opened their sheet; inspect the recovery card and balances first.</p>
-<p>Currency entries are checked during setup, repair and use. Back up before repairing a world containing custom currency items. Only the exact managed currency names are reconciled.</p>
-<hr />
+<table>
+<thead>
+<tr>
+<th>Award</th>
+<th style="text-align: right;">Recipients</th>
+<th style="text-align: right;">Equal split</th>
+<th style="text-align: right;">Remainder</th>
+<th>GM option</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9 Thaler</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0 each</td>
+<td style="text-align: right;">9 Thaler</td>
+<td>Allocate individual coins to selected PCs.</td>
+</tr>
+<tr>
+<td>10 Thaler</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">1 each</td>
+<td style="text-align: right;">1 Thaler</td>
+<td>Click + beside any checked PC's Thaler field.</td>
+</tr>
+<tr>
+<td>11 Thaler</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3 each</td>
+<td style="text-align: right;">2 Thaler</td>
+<td>Add 1 to two PCs, or retain the remainder.</td>
+</tr>
+<tr>
+<td>20 Thaler</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0</td>
+<td>Single recipient, 100%.</td>
+</tr>
+</tbody>
+</table>
+<p>For Awards, unallocated money can remain in the recovery ledger. For Removals, allocate the full amount; insufficient balances are rejected and checked again before applying changes. No automatic denomination conversion; appraisals do not create cash. Existing currency entries are reused; missing entries are created when needed. Inspect the GM summary and recipient sheets before repeating any operation.</p>
+<p><img alt="Inline currency distribution example" src="modules/symbaroum-encounter-console/docs/wiki/images/inline-currency.png" /></p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">← Previous: GM Tools</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Next: Content Maintenance →</a></p><hr><h1>Content Maintenance</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Content Maintenance</p>
 <p>Open <strong>GM Tools → Reset and Maintenance</strong>. Repair Content restores missing managed documents and performs supported legacy repairs; it does not install the separate collection. Validate Library reports missing links and invalid definitions. Content Updates offers the GM-reviewed actor and journal rebuild for recognized older collection versions. Back up first.</p>
@@ -741,7 +784,38 @@
 <p><img alt="Example: compact import summary with an active encounter protected" src="modules/symbaroum-encounter-console/docs/wiki/images/v114-import-summary.png" /></p>
 <p>An overwrite applies only supported, reviewed changes, retaining recognized world-document IDs. Conflicts, including genuine edits to the specific updated field/paragraph, unknown documents, incompatible equipment, missing/ambiguous generated pages or active/suspended encounters, are reported instead of forcibly replacing them. Unrelated notes remain intact. Revisit conflicts individually; do not delete campaign records merely to clear one.</p>
 <hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">← Previous: Currency</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Next: Integration →</a></p><hr><h1>Adventure Console Integration</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">← Previous: Currency</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Next: Integration →</a></p>
+<table>
+<thead>
+<tr>
+<th>Import outcome</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skipped — Active</td>
+<td>An active run is protected.</td>
+</tr>
+<tr>
+<td>Skipped — Suspended</td>
+<td>A suspended run is protected.</td>
+</tr>
+<tr>
+<td>Skipped — Review Required</td>
+<td>A legacy definition has no verified unchanged baseline. Review individually.</td>
+</tr>
+<tr>
+<td>Skipped — GM Selected</td>
+<td>The GM chose Skip or declined a legacy review.</td>
+</tr>
+<tr>
+<td>Conflict</td>
+<td>Actual GM edits or incompatible managed documents need review.</td>
+</tr>
+</tbody>
+</table>
+<p>Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.</p><hr><h1>Adventure Console Integration</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Integration</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">GM Tools</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Events and Mechanics</a></p>
 <p>The Encounter Console runs independently. If Symbaroum Adventure Console is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. Update both consoles together for the current roster and shared-card behavior.</p>
@@ -793,7 +867,7 @@
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">← Previous: Content Maintenance</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Next: Item Recovery and Distribution →</a></p>
 <p>Standalone Encounter membership and name exclusions are restored after unlinking. Use <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for the current roster example.</p>
 <h2>Header and connection example</h2>
-<p>The link icon beside the expedition day shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. The Encounter Console Advance Day button is present only in standalone mode. Adventure Console's Advance Downtime Day remains available regardless of integration. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, <strong>Open Encounter Console</strong> is an independent launcher even when integration is unchecked.</p><hr><h1>Recover, distribute and identify Items</h1>
+<p>The link icon on the right of the expedition header shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. The Encounter Console Advance Day button is present only in standalone mode. Adventure Console's Advance to Downtime Day remains available regardless of integration. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, <strong>Open Encounter Console</strong> is an independent launcher even when integration is unchecked.</p><hr><h1>Recover, distribute and identify Items</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Item Recovery and Distribution</p>
 <p>A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
 <h2>Discover and distribute</h2>
@@ -967,7 +1041,36 @@
 <h2>Appraisal example: Reed Mat of the Home Mooring</h2>
 <p>The ordinary sleeping mat and its revealed mystical form have independent values. The revealed item's original appraisal is 1d100+100 thaler, in its description as a clickable formula and a roll expression. The world template retains blank Cost. On assignment or successful identification, the owned Item receives its independently rolled monetary value in Cost (for example, 137 each); it is not copied from the mundane mat. Existing uniquely priced or GM-edited items must not be overwritten. The mat's navigation power is limited to its bearer’s marked mooring; it does not guarantee a safe route.</p>
 <h3>Valuation conventions</h3>
-<p>Variable-price source Items show paired inline rolls in the description and retain blank Cost; the awarded copy writes the result to Cost, with each where applicable. A unique unappraised artifact is explicitly labeled rather than assigned a misleading mundane price. Conditional trophy prices remain separate (good/poor). Original appraisals are GM estimates, not official prices.</p><hr><h1>Party, discoveries and item ownership — walkthrough</h1>
+<p>Variable-price source Items show paired inline rolls in the description and retain blank Cost; the awarded copy writes the result to Cost, with each where applicable. A unique unappraised artifact is explicitly labeled rather than assigned a misleading mundane price. Conditional trophy prices remain separate (good/poor). Original appraisals are GM estimates, not official prices.</p>
+<h2>Claim and receipt examples</h2>
+<p><strong>Reveal Item</strong> shares the discovery, without identifying it. <strong>Reveal True Identity</strong> makes the identified name, artwork, powers and appraisal visible before claiming. For example:</p>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Pending / approved claim</th>
+<th>Physical item received</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concealed</td>
+<td>Weathered Decorative Object</td>
+<td>Weathered Decorative Object</td>
+</tr>
+<tr>
+<td>Revealed before claim</td>
+<td>Minor Hymnal to Prios</td>
+<td>Minor Hymnal to Prios</td>
+</tr>
+<tr>
+<td>Concealed after a pending claim</td>
+<td>Weathered Decorative Object</td>
+<td>Weathered Decorative Object if approved now</td>
+</tr>
+</tbody>
+</table>
+<p>The GM and requesting player see the same claim. Approval/denial removes the decision controls. One item valued at 181 is shown as <strong>× 1 · 181 Thaler</strong>; multiple copies with the same unit value use <strong>181 Thaler each</strong>. Variable-price source templates stay unchanged, and each independent acquisition receives its own valuation. Assignment and receipt sounds never disclose hidden rarity.</p><hr><h1>Party, discoveries and item ownership — walkthrough</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Party Discovery and Ownership</p>
 <h2>1. Build the roster</h2>
 <p>Both consoles accept persistent world Actors, regardless of player ownership or character type. Open <strong>GM Tools → Party Roster</strong>, search for a world Actor or a current-scene token name, or drag an Actor or scene Token into the drop area. A synthetic/unlinked scene token resolves to its underlying world Actor. Duplicate adds are prevented. A token need not be on the map.</p>
@@ -1081,8 +1184,10 @@
 <h2>4. Practical verification</h2>
 <p>Try a disposable world first. With GM plus two player clients, use a world NPC without a token, add and remove the excluded actor, toggle integration, assign and transfer ordinary and disguised rare finds, then reveal and reverse one. Check the inventory on the persistent Actor and compare the two player chat feeds. Verify actual audio with the intended clients unmuted and file permissions available.</p>
 <h2>Compact party selection example</h2>
-<p>Type an Actor name or UUID in <strong>Find and Add Character</strong>, then choose Add (or press Enter for a unique match). Alternatively drag the Actor or a scene Token directly onto the textbox. The token resolves to its persistent Actor; duplicates are not added. The GM can still manually include an excluded Actor.</p>
-<p>Open the separate <strong>Automatic Party Exclusions</strong> section. Enter an exact Actor name or drop the Actor/token directly in the smaller textbox. Press + to add a typed name, or × on its own row to remove it. Example names: Party, Pack Mule, and Camp Guard. Exclusions apply only to automatic party selection. Saved party rosters are unaffected. In linked mode either console edits the same list; manual roster membership is managed in Adventure Console. On disconnect Encounter Console retains its last roster and can manage it independently.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p>Type an Actor name or drag &amp; drop token in <strong>Find and Add Character</strong>, then choose Add (or press Enter for a unique match). Alternatively drag the Actor or a scene Token directly onto the textbox. The token resolves to its persistent Actor; duplicates are not added. The GM can still manually include an excluded Actor.</p>
+<p>Open the separate <strong>Automatic Party Exclusions</strong> section. Enter an exact Actor name or drop the Actor/token directly in the smaller textbox. Press + to add a typed name, or × on its own row to remove it. Example names: Party, Pack Mule, and Camp Guard. Exclusions apply only to automatic party selection. Saved party rosters are unaffected. In linked mode either console edits the same list; manual roster membership is managed in Adventure Console. On disconnect Encounter Console retains its last roster and can manage it independently.</p>
+<h3>Compact actor entry</h3>
+<p>Both Party Roster and Automatic Party Exclusions use <strong>Actor name or drag &amp; drop token</strong>. A directory Actor can also be dropped directly. Scene tokens resolve to their persistent Actor; exclusions use exact Actor names. For example, a header of <strong>2 Excluded</strong> with Party and Test listed underneath means only automatic selection ignores those names. An explicitly saved member remains in the roster. When integrated, either module can edit the same exclusion list.</p><hr><h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Foundry Documents</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></p>
 <h2>Why Use Native Documents?</h2>
@@ -1597,7 +1702,38 @@ Actors
 <p>For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.</p>
 <p>For previously installed encounters, use the reviewed upgrade described in <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents#upgrade-an-existing-collection">Foundry Documents</a>. Choose a duplicate policy when starting a package import; review existing IDs before overwriting. The revised workbook and packages reflect the same 43 encounter definitions.</p>
 <hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Bundled-Encounters">← Previous: Bundled Encounters</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Creator-Guide">Next: Creator Guide →</a></p><hr><h1>Encounter Creator Guide</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Bundled-Encounters">← Previous: Bundled Encounters</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Creator-Guide">Next: Creator Guide →</a></p>
+<table>
+<thead>
+<tr>
+<th>Import outcome</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skipped — Active</td>
+<td>An active run is protected.</td>
+</tr>
+<tr>
+<td>Skipped — Suspended</td>
+<td>A suspended run is protected.</td>
+</tr>
+<tr>
+<td>Skipped — Review Required</td>
+<td>A legacy definition has no verified unchanged baseline. Review individually.</td>
+</tr>
+<tr>
+<td>Skipped — GM Selected</td>
+<td>The GM chose Skip or declined a legacy review.</td>
+</tr>
+<tr>
+<td>Conflict</td>
+<td>Actual GM edits or incompatible managed documents need review.</td>
+</tr>
+</tbody>
+</table>
+<p>Overwrite All does not overwrite active or suspended runs. Original bundled samples with a verified unchanged definition fingerprint can be updated without a separate legacy review; changed native documents still require review. The collection remains revision 1.4.0; there is no need to reimport an unchanged package solely because the module version advances.</p><hr><h1>Encounter Creator Guide</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Creator Guide</p>
 <p>Use SEEF 1.2 for new encounters. Supply the schema, this guide, the creation brief and a bundled sample to a writer or external AI. No API key or service connection is needed in Foundry.</p>
 <ol>
