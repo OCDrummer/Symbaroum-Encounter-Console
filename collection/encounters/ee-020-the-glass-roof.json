@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-020-the-glass-roof",
   "title": "The Glass Roof",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
   "habitat": "Cavern",
   "type": "Exploration, Hazards, Combat",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark.",
-  "background": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. GM-only truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Resonance at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Prism Skitter: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "A buried Symbarian passage collapsed into a quartz cavern. A territorial reptilian predator, Prism Skitter, hunts through vibration. A shattered roof hangs over the direct exit; a sandy side shelf muffles footsteps. An abandoned rope marks a previous explorer's failed attempt. The artifact quartz is loose near the far exit, not part of the living roof. This creature and relic are homebrew, not a canonical named species.\n\nCAST AND ROLEPLAY\nPrism Skitter: Prism Skitter has quartz growths embedded in its hide, sensitive forelimbs and a low predatory gait. It detects vibrations and lunges toward moving prey; Armored and Natural Weapon model its hide and jaws, Leap closes short gaps. It retreats when injured or when prey leaves its territory. Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
+  "scaling": "Novices get clear shelf and less predator Toughness; veterans must retrieve a separated companion from a second alcove.",
   "image": "assets/020-covers.webp",
   "elements": [
     {
@@ -34,89 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark.",
-      "narration": "Your torch divides into a hundred tiny flames overhead. A scratching noise travels around the chamber without a clear source.",
-      "guidance": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Resonance by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/020-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-PHASES-ARRIVAL"
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-ARRIVAL",
+      "name": "The Ceiling of Glass",
+      "summary": "The Ceiling of Glass",
+      "narration": "Your light catches a roof of interlocking quartz points above a black chamber. Every boot scrape produces a clear, brittle chime. A severed rope hangs near a sandy shelf, and the far side of the cavern opens into a low passage.",
+      "guidance": "Show both routes and retreat. No roll for recognizing fragile roof.",
+      "image": "assets/020-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A pebble rings across the chamber.",
-      "guidance": "Test echo zones with pebbles (Vigilant -1), identify the weak roof (Cunning +0), move beneath solid supports (Discreet -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-PHASES-SEARCH"
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-SEARCH",
+      "name": "The Quiet Edge",
+      "summary": "The Quiet Edge",
+      "narration": "Sand lies deep along the left wall, muffling your steps. On exposed quartz, a pebble rings and a low scratching answers from farther in the dark. Fresh claw marks cross the direct route.",
+      "guidance": "Vigilant +0 spots predator's route, Cunning +0 identifies safe shelf. Failure Resonance +1, predator approaches. Lay cloth or move singly to avoid noise."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Crystals tremble overhead.",
-      "guidance": "Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. If Resonance reaches 3, resolve the pressure event once: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Prism Skitter: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Natural Weapon.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Resonance tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-PHASES-DECISION"
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-DECISION",
+      "name": "The Listening Hunter",
+      "summary": "The Listening Hunter",
+      "narration": "A reptilian shape moves under the crystals. Its back glitters where your light reaches it, then its head turns toward the loudest sound. A narrow gap remains between the sandy shelf and the far passage.",
+      "guidance": "Discreet +0 crosses if exposed; clever distraction or muffled path avoids roll. Combat use sheet, creature flees when wounded below half Toughness. Resonance 3 causes small crystal fall, Quick +0 or 1d4 damage once; larger roof stays dangerous."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The echoes fade behind you.",
-      "guidance": "If successful, the party may search for Quartz of the Quiet Step (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The creature hunts vibration, not reflected light. Deliberate noise can redirect it. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. After securing a stable retreat from the crystal chamber, examine the loose crystal at the exit. Use the Recoverable Relic table once; do not award the relic separately.",
-      "code": "EE-020-THE-GLASS-ROOF-PHASES-AFTERMATH"
+      "code": "EE-020-THE-GLASS-ROOF-PHASES-AFTERMATH",
+      "name": "Beyond the Glitter",
+      "summary": "Beyond the Glitter",
+      "narration": "The far passage is lined with dull stone. Near its entrance lies a single loose piece of quartz beside an old traveler’s strap. The chimes behind you become fainter with every step.",
+      "guidance": "Allow local-find table once only after safe escape. No mining intact roof. Reward and provenance: Quiet Step quartz can silence footfalls briefly but not speech or attacks. Recover loose example from the safe landing using the existing optional find table, not as a double award. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Quiet Edge. Vigilant +0 spots predator's route, Cunning +0 identifies safe shelf.",
       "phases": [
         "search"
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Listening Hunter.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -132,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-020-THE-GLASS-ROOF-EVENTS-PRESSURE-PEAKS",
       "title": "Resonance Peaks",
-      "text": "A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. GM resolves once; no automatic sheet changes.",
+      "text": "Discreet +0 crosses if exposed; clever distraction or muffled path avoids roll. Combat use sheet, creature flees when wounded below half Toughness. Resonance 3 causes small crystal fall, Quick +0 or 1d4 damage once; larger roof stays dangerous. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-020-THE-GLASS-ROOF-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The creature hunts vibration, not reflected light. Deliberate noise can redirect it. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -156,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Prism Skitter",
-      "text": "Circles to the source of sharp echoes, lunges at separated prey and avoids steady distractions. Retreats when its prey regroups.",
+      "text": "Prism Skitter has quartz growths embedded in its hide, sensitive forelimbs and a low predatory gait. It detects vibrations and lunges toward moving prey; Armored and Natural Weapon model its hide and jaws, Leap closes short gaps. It retreats when injured or when prey leaves its territory. Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
       "phases": [
         "arrival",
         "search",
@@ -252,10 +222,10 @@
             "race": "Abomination",
             "occupation": "Crystal-encrusted cave predator",
             "resistance": "Strong",
-            "background": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
-            "personalGoal": "The Prism Skitter attacks loud intruders or prey separated from the group; it retreats from steady low noise.",
+            "background": "Prism Skitter has quartz growths embedded in its hide, sensitive forelimbs and a low predatory gait. It detects vibrations and lunges toward moving prey; Armored and Natural Weapon model its hide and jaws, Leap closes short gaps. It retreats when injured or when prey leaves its territory.",
+            "personalGoal": "Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
             "manner": "Conditional Hostility",
-            "tactics": "Circles to the source of sharp echoes, lunges at separated prey and avoids steady distractions. Retreats when its prey regroups.",
+            "tactics": "Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
             "age": "Unknown",
             "appearance": "A reptilian shape with quartzlike growths across its hide.",
             "shadow": "Dark, fractured hues",
@@ -277,7 +247,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +263,7 @@
             "system": {
               "baseProtection": "1d6",
               "state": "active",
-              "description": "NPC fixed protection 3. Homebrew encounter value.",
+              "description": "NPC fixed protection 3. Homebrew encounter value.\nEncounter use: Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -308,7 +278,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "armored",
-              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
               "novice": {
                 "isActive": true,
                 "description": "Armored — Novice. See the published rule.",
@@ -342,7 +312,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -376,7 +346,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leap",
-              "description": "Published Symbaroum 1e rule: Leap. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leap. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
               "novice": {
                 "isActive": true,
                 "description": "Leap — Novice. See the published rule.",
@@ -413,8 +383,8 @@
     {
       "id": "reward",
       "name": "Quartz of the Quiet Step",
-      "text": "Artifact. Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Quiet Step quartz can silence footfalls briefly but not speech or attacks. Recover loose example from the safe landing using the existing optional find table, not as a double award. Quartz of the Quiet Step: Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Quiet Step quartz can silence footfalls briefly but not speech or attacks. Recover loose example from the safe landing using the existing optional find table, not as a double award.",
       "image": "assets/020-rewards.webp",
       "phases": [
         "aftermath"
@@ -424,7 +394,7 @@
         "type": "equipment",
         "img": "assets/020-rewards.webp",
         "system": {
-          "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Glittering crystal suitable for jewelcraft. The crystal draws vibrations into a dull hum. Bind with 1 XP or 1 permanent Corruption before using any power. Quiet Step quartz can silence footfalls briefly but not speech or attacks. Recover loose example from the safe landing using the existing optional find table, not as a double award.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -437,7 +407,7 @@
               "description": "Active; Resolute; silence mundane footfalls of bearer and one companion within 2 m for one minute; voices and attacks audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -447,19 +417,19 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Glass Roof — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-020-THE-GLASS-ROOF-TABLES-DETAIL",
+      "name": "The Glass Roof — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Test echo zones with pebbles (Vigilant -1), identify the weak roof (Cunning +0), move beneath solid supports (Discreet -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Crystals tremble overhead. Advance Resonance by 1 only if the party delays or fails an attempt.",
-        "Alternative: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Reveal a safe opportunity without forcing this decision."
+        "A cloth strap catches a falling pebble without sound.",
+        "Predator shifts toward a drip on opposite wall.",
+        "Sand reveals old successful footprints."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-020-THE-GLASS-ROOF-TABLES-DETAIL"
+      ]
     },
     {
       "id": "local-find",
@@ -483,20 +453,22 @@
     {
       "id": "guide",
       "name": "The Glass Roof — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark. The creature hunts vibration, not reflected light. Deliberate noise can redirect it.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "A buried Symbarian passage collapsed into a quartz cavern. A territorial reptilian predator, Prism Skitter, hunts through vibration. A shattered roof hangs over the direct exit; a sandy side shelf muffles footsteps. An abandoned rope marks a previous explorer's failed attempt. The artifact quartz is loose near the far exit, not part of the living roof. This creature and relic are homebrew, not a canonical named species.\n\nCAST AND ROLEPLAY\nPrism Skitter: Prism Skitter has quartz growths embedded in its hide, sensitive forelimbs and a low predatory gait. It detects vibrations and lunges toward moving prey; Armored and Natural Weapon model its hide and jaws, Leap closes short gaps. It retreats when injured or when prey leaves its territory. Use actual sound and terrain cues; no omniscient tracking. It guards its den, not the PCs' possessions.",
       "generated": true,
       "code": "EE-020-THE-GLASS-ROOF-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Cross quietly in pairs; if attacked, draw the creature under solid stone before resisting it. Potential Find: Quartz of the Quiet Step (5 thaler), if earned.",
-    "Failure or retreat: A resonance fracture drops quartz shards: Quick -2 or 1d6 damage; after one collapse a new safe route is exposed. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Safe passage with creature undisturbed or repelled.",
+    "Partial success: Retreat with route mapped for later.",
+    "Failure or retreat: Noise blocks direct path; alternative shelf remains.",
+    "Reward: Quiet Step quartz can silence footfalls briefly but not speech or attacks. Recover loose example from the safe landing using the existing optional find table, not as a double award.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-020-THE-GLASS-ROOF"
 }

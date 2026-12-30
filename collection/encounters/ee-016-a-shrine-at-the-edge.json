@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-016-a-shrine-at-the-edge",
   "title": "A Shrine at the Edge",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
   "habitat": "Mountain",
   "type": "Exploration, Moral Dilemma, Hazards",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "45–60 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit.",
-  "background": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit. Rovelia will accept small replicas or a written record of names if the party takes her concern seriously. GM-only truth: The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fractures at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Rovelia: Veteran — use listed build. Experienced — reduce Steadfast to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Rovelia visits an isolated Prios shrine carrying votive plates commissioned by families unable to travel. A fissure after heavy rains threatens the altar platform. She refuses to leave until offerings are secured because one is her son's memorial. The plates are ordinary devotional objects, and a sturdy cairn higher on the trail can shelter them. No divine punishment follows abandonment.\n\nCAST AND ROLEPLAY\nRovelia: Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing. “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
+  "scaling": "Novices can retrieve all from safe ground; veterans choose between two separate loose plates and evacuation.",
   "image": "assets/016-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit.",
-      "narration": "Rain runs down the painted sun on a narrow overhang. A woman kneels where the floor is visibly splitting.",
-      "guidance": "Rovelia will accept small replicas or a written record of names if the party takes her concern seriously. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Fractures by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/016-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-ARRIVAL"
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-ARRIVAL",
+      "name": "The Edge of the Shrine",
+      "summary": "The Edge of the Shrine",
+      "narration": "A little shrine clings to a ledge above the valley. A pilgrim kneels beside a row of engraved metal plates, placing each in a cloth bag. A hairline crack runs across the paving, and loose pebbles fall from the far edge. She does not look up.",
+      "guidance": "Show visible hazard and upper cairn. Rovelia asks for help moving plates safely.",
+      "image": "assets/016-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "An engraved plate slips against a crack.",
-      "guidance": "Test the stone (Vigilant +0), find a stable ledge (Quick -1), copy names before the floor moves (Cunning +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-SEARCH"
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-SEARCH",
+      "name": "A Failing Ledge",
+      "summary": "A Failing Ledge",
+      "narration": "Rainwater threads through the crack and disappears beneath the altar. The trail above is dry enough for a shelter, but one plate has slipped beneath a loose stone near the edge.",
+      "guidance": "Vigilant +0 identifies unstable area; Strong +0 with rope frees plate. Failure increases Fractures and leaves plate reachable only from safer angle."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The shrine floor grinds underfoot.",
-      "guidance": "Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. If Fractures reaches 3, resolve the pressure event once: The lower platform falls; Quick -2 or 1d6 damage ignoring armor, then remaining plates are lost. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Rovelia: Veteran — use listed build. Experienced — reduce Steadfast to Novice.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Fractures tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-DECISION"
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-DECISION",
+      "name": "The Memorials",
+      "summary": "The Memorials",
+      "narration": "A small section of paving drops into the gorge. Rovelia clutches the cloth bag and looks at the remaining plates. The rope in your hands stretches toward the higher trail.",
+      "guidance": "Evacuate first; secure from stable ground. At Fractures 3 platform slides, Quick +0 or 1d4 damage to exposed person. No test for leaving remaining plates and remembering names."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Rain gathers on the cairn.",
-      "guidance": "If successful, grant Brooch of the Last Pilgrim (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day.",
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-AFTERMATH"
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-PHASES-AFTERMATH",
+      "name": "The Higher Cairn",
+      "summary": "The Higher Cairn",
+      "narration": "A sheltered cairn faces the valley from the higher path. Rovelia kneels there with whatever you have brought, then looks back toward the old shrine.",
+      "guidance": "If rescue succeeded transfer names, record lost ones from her list. Reward and provenance: The brooch once belonged to a pilgrim who used it to return to shrines already visited; Rovelia grants it in gratitude. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in A Failing Ledge. Vigilant +0 identifies unstable area.",
       "phases": [
         "search"
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Memorials.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-EVENTS-PRESSURE-PEAKS",
       "title": "Fractures Peaks",
-      "text": "The lower platform falls; Quick -2 or 1d6 damage ignoring armor, then remaining plates are lost. GM resolves once; no automatic sheet changes.",
+      "text": "At Fractures 3 platform slides, Quick +0 or 1d4 damage to exposed person. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Rovelia",
-      "text": "Protects fellow pilgrims with warnings and persuasion; raises her staff only to defend herself or an injured traveler.",
+      "text": "Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing. “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Pilgrim",
             "resistance": "Challenging",
-            "background": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit. The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
-            "personalGoal": "Rovelia will accept small replicas or a written record of names if the party takes her concern seriously.",
+            "background": "Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing.",
+            "personalGoal": "“These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
             "manner": "Non-hostile",
-            "tactics": "Protects fellow pilgrims with warnings and persuasion; raises her staff only to defend herself or an injured traveler.",
+            "tactics": "“These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
             "age": "73",
             "appearance": "A lined face under a faded headscarf, with a pilgrim shell.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Travel Cloak. Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the pilgrim.",
+              "description": "Prayer Beads. Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the pilgrim.",
+              "description": "Votive Bag. Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -372,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -406,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -440,7 +411,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "medicus",
-              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
@@ -477,8 +448,8 @@
     {
       "id": "reward",
       "name": "Brooch of the Last Pilgrim",
-      "text": "Mystical Treasure. Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. The brooch once belonged to a pilgrim who used it to return to shrines already visited; Rovelia grants it in gratitude. Brooch of the Last Pilgrim: Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. The brooch once belonged to a pilgrim who used it to return to shrines already visited; Rovelia grants it in gratitude.",
       "image": "assets/016-rewards.webp",
       "phases": [
         "aftermath"
@@ -488,7 +459,7 @@
         "type": "equipment",
         "img": "assets/016-rewards.webp",
         "system": {
-          "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Silver clasp with a simple sun engraving. The sun engraving glows faintly when a worn path rejoins a marked shrine. No binding required. The brooch once belonged to a pilgrim who used it to return to shrines already visited; Rovelia grants it in gratitude.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -501,7 +472,7 @@
               "description": "Free; Vigilant; on success orient toward a shrine personally visited within 1 km; only direction, not route; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -511,39 +482,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "A Shrine at the Edge — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-016-A-SHRINE-AT-THE-EDGE-TABLES-DETAIL",
+      "name": "A Shrine at the Edge — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Test the stone (Vigilant +0), find a stable ledge (Quick -1), copy names before the floor moves (Cunning +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The shrine floor grinds underfoot. Advance Fractures by 1 only if the party delays or fails an attempt.",
-        "Alternative: Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. Reveal a safe opportunity without forcing this decision."
+        "A dry rope loop is tied to a higher tree.",
+        "Rovelia recalls a missing inscription.",
+        "A passing pilgrim carries a spare cloth sack."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-016-A-SHRINE-AT-THE-EDGE-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "A Shrine at the Edge — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit. The site holds personal memorials rather than magical relics; no corruption penalty for respectful abandonment.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Rovelia visits an isolated Prios shrine carrying votive plates commissioned by families unable to travel. A fissure after heavy rains threatens the altar platform. She refuses to leave until offerings are secured because one is her son's memorial. The plates are ordinary devotional objects, and a sturdy cairn higher on the trail can shelter them. No divine punishment follows abandonment.\n\nCAST AND ROLEPLAY\nRovelia: Rovelia's faded scarf and pilgrim token show years on the road, her staff helps with climbing. “These are the only names some families have left.” Medicus tends slips, Steadfast supports evacuation rather than martyrdom.",
       "generated": true,
       "code": "EE-016-A-SHRINE-AT-THE-EDGE-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Save the pilgrim and carry only the light plates, or make an inscription elsewhere in safety. Reward: Brooch of the Last Pilgrim (3 thaler), if earned.",
-    "Failure or retreat: The lower platform falls; Quick -2 or 1d6 damage ignoring armor, then remaining plates are lost. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Rovelia and memorials safe.",
+    "Partial success: Rovelia safe, plates lost; names preserved.",
+    "Failure or retreat: Old shrine collapses; aid her return.",
+    "Reward: The brooch once belonged to a pilgrim who used it to return to shrines already visited; Rovelia grants it in gratitude.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-016-A-SHRINE-AT-THE-EDGE"
 }

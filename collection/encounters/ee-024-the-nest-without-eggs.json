@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-024-the-nest-without-eggs",
   "title": "The Nest Without Eggs",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
   "habitat": "Forest",
   "type": "Combat, Exploration, Corruption",
   "resistance": "Mighty",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache.",
-  "background": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. GM-only truth: The stolen supplies are spoiled; risking lives for them is pointless.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Alarm at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Hollowwing: Veteran — use listed build. Experienced — reduce Wings to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Hollowwing nests in a blighted canopy where a fallen branch crushed its normal prey's food cache. The featherless form is a homebrew corrupted bird, not an official species. Empty nests were abandoned when corruption made the eggs infertile. It attacks anything near its cache, not because it is protecting eggs. A marked tree below holds the possessions of a missing hunter who escaped; his token offers a reason to investigate without encouraging unnecessary slaughter.\n\nCAST AND ROLEPLAY\nHollowwing: Hollowwing is leathery, featherless and scarred; Wings, Leap and Natural Weapon fit its aerial lunges. It snatches carrion and retreats to high limbs when injured. Corrupting Attack applies only to its listed attacks. It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
+  "scaling": "Novices use obvious bypass; veterans rescue a snared hunter from under the branches, increasing danger only if they enter.",
   "image": "assets/024-covers.webp",
   "elements": [
     {
@@ -34,90 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache.",
-      "narration": "Empty nests hang like cages. Far above, something opens wings that have no feathers.",
-      "guidance": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Alarm by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/024-covers.webp",
-      "elements": [
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-ARRIVAL"
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-ARRIVAL",
+      "name": "The Empty Nests",
+      "summary": "The Empty Nests",
+      "narration": "A clearing opens beneath enormous crooked trees. Empty nests sag from the branches, and a torn satchel hangs just above the ground. A sound like leather rubbing against bark comes from somewhere overhead. Fresh tracks lead toward a fallen trunk.",
+      "guidance": "Show retreat path and satchel. A dry branch blocks direct trail; no mandatory fight.",
+      "image": "assets/024-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A nest swings above a torn sack.",
-      "guidance": "Find its blind side (Vigilant -2); mark a detour (Discreet -1); distinguish tainted food (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The stolen supplies are spoiled; risking lives for them is pointless.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-SEARCH"
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-SEARCH",
+      "name": "The Cache",
+      "summary": "The Cache",
+      "narration": "Beneath the trunk lie gnawed bones and dried provisions. Near them, a hunter's token is tangled in a strap, and scratch marks lead upward into the trees. The nests nearest the cache are empty.",
+      "guidance": "Vigilant +0 identifies cache defended from above; Beast Lore assesses behavior, Witchsight may reveal taint. Failure Alarm +1. Moving around cache avoids fight."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The shadow drops toward the clearing.",
-      "guidance": "Leave the cache and circle through brush, or fight from cover away from nests. If Alarm reaches 3, resolve the pressure event once: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Hollowwing: Veteran — use listed build. Experienced — reduce Wings to Novice and omit Natural Weapon.",
-      "elements": [
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        }
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-DECISION"
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-DECISION",
+      "name": "The Shadow Drops",
+      "summary": "The Shadow Drops",
+      "narration": "A broad featherless shape unfolds above the clearing. Its beak turns toward the satchel, then toward the movement below. The fallen trunk forms a low barrier along one side.",
+      "guidance": "Discreet +0 skirts cache, use decoy food from safety or retrieve satchel while partner distracts; fight only if provoked. At Alarm 3 swoop: Defense −1 against listed attack once, then normal initiative if combat. Retreat beneath dense cover."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The canopy swallows the last wingbeat.",
-      "guidance": "If successful, grant Feather of the Unfallen (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The stolen supplies are spoiled; risking lives for them is pointless. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition.",
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-AFTERMATH"
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-PHASES-AFTERMATH",
+      "name": "Leaving the Canopy",
+      "summary": "Leaving the Canopy",
+      "narration": "The trail beyond the clearing slopes toward denser trees. The empty nests are barely visible from here, and the scraping overhead fades behind you.",
+      "guidance": "If safe, examine loose featherlike relic near old hunter's strap; never take blighted living tissue as artifact. Reward and provenance: Feather of the Unfallen predates the bird and belonged to a hunter's protective charm. Its fall-arrest power has severe cost; ancillary powers mark safe footing and sense last use. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The stolen supplies are spoiled; risking lives for them is pointless.",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Cache. Vigilant +0 identifies cache defended from above.",
       "phases": [
         "search"
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Shadow Drops.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -133,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-EVENTS-PRESSURE-PEAKS",
       "title": "Alarm Peaks",
-      "text": "It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. GM resolves once; no automatic sheet changes.",
+      "text": "At Alarm 3 swoop: Defense −1 against listed attack once, then normal initiative if combat. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The stolen supplies are spoiled; risking lives for them is pointless. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -157,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Hollowwing",
-      "text": "Drops from the canopy onto exposed prey, withdraws after driving intruders from its cache, and avoids a prolonged fight on the ground.",
+      "text": "Hollowwing is leathery, featherless and scarred; Wings, Leap and Natural Weapon fit its aerial lunges. It snatches carrion and retreats to high limbs when injured. Corrupting Attack applies only to its listed attacks. It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +223,10 @@
             "race": "Abomination",
             "occupation": "Corrupted scavenger",
             "resistance": "Mighty",
-            "background": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. The stolen supplies are spoiled; risking lives for them is pointless.",
-            "personalGoal": "Hollowwing defends its feeding ground and tracks movement between nests, but ignores travelers leaving its cache.",
+            "background": "Hollowwing is leathery, featherless and scarred; Wings, Leap and Natural Weapon fit its aerial lunges. It snatches carrion and retreats to high limbs when injured. Corrupting Attack applies only to its listed attacks.",
+            "personalGoal": "It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
             "manner": "Conditional Hostility",
-            "tactics": "Drops from the canopy onto exposed prey, withdraws after driving intruders from its cache, and avoids a prolonged fight on the ground.",
+            "tactics": "It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
             "age": "Unknown",
             "appearance": "A featherless beaked form with leathery skin and distorted limbs.",
             "shadow": "Dark, fractured hues",
@@ -279,7 +248,7 @@
               "baseDamage": "1d12",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 6 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 6 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -295,7 +264,7 @@
             "system": {
               "baseProtection": "1d6",
               "state": "active",
-              "description": "NPC fixed protection 3. Homebrew encounter value.",
+              "description": "NPC fixed protection 3. Homebrew encounter value.\nEncounter use: It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -310,7 +279,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "wings",
-              "description": "Published Symbaroum 1e rule: Wings. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Wings. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
               "novice": {
                 "isActive": true,
                 "description": "Wings — Novice. See the published rule.",
@@ -344,7 +313,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -378,7 +347,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "corruptingattack",
-              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
@@ -412,7 +381,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leap",
-              "description": "Published Symbaroum 1e rule: Leap. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leap. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
               "novice": {
                 "isActive": true,
                 "description": "Leap — Novice. See the published rule.",
@@ -449,8 +418,8 @@
     {
       "id": "reward",
       "name": "Feather of the Unfallen",
-      "text": "Greater Artifact. Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Feather of the Unfallen predates the bird and belonged to a hunter's protective charm. Its fall-arrest power has severe cost; ancillary powers mark safe footing and sense last use. Feather of the Unfallen: Reaction; Resolute -5; move the bearer to the last stable footing within 10 m immediately before a mundane fall inflicts damage; no teleport through walls or undoing a completed death; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power. Trace of the Hour: Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required. Seal the Moment: Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required. Estimated value (thaler): 1d1000+1000.",
+      "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Feather of the Unfallen predates the bird and belonged to a hunter's protective charm. Its fall-arrest power has severe cost; ancillary powers mark safe footing and sense last use.",
       "image": "assets/024-rewards.webp",
       "phases": [
         "aftermath"
@@ -460,7 +429,7 @@
         "type": "equipment",
         "img": "assets/024-rewards.webp",
         "system": {
-          "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Old carved pendant found on a fallen nest branch. The feather-shaped pendant catches a moment before a fall. Bind with 1 XP or 1 permanent Corruption before using any power. Feather of the Unfallen predates the bird and belonged to a hunter's protective charm. Its fall-arrest power has severe cost; ancillary powers mark safe footing and sense last use.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -485,7 +454,7 @@
               "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Greater Artifact",
@@ -495,39 +464,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Nest Without Eggs — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-024-THE-NEST-WITHOUT-EGGS-TABLES-DETAIL",
+      "name": "The Nest Without Eggs — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Find its blind side (Vigilant -2). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The shadow drops toward the clearing. Advance Alarm by 1 only if the party delays or fails an attempt.",
-        "Alternative: Leave the cache and circle through brush, or fight from cover away from nests. Reveal a safe opportunity without forcing this decision."
+        "A loose strap becomes reachable from cover.",
+        "Bird turns toward carrion on opposite side.",
+        "Old hunter's prints show a dry path."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-024-THE-NEST-WITHOUT-EGGS-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Nest Without Eggs — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache. The stolen supplies are spoiled; risking lives for them is pointless.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Hollowwing nests in a blighted canopy where a fallen branch crushed its normal prey's food cache. The featherless form is a homebrew corrupted bird, not an official species. Empty nests were abandoned when corruption made the eggs infertile. It attacks anything near its cache, not because it is protecting eggs. A marked tree below holds the possessions of a missing hunter who escaped; his token offers a reason to investigate without encouraging unnecessary slaughter.\n\nCAST AND ROLEPLAY\nHollowwing: Hollowwing is leathery, featherless and scarred; Wings, Leap and Natural Weapon fit its aerial lunges. It snatches carrion and retreats to high limbs when injured. Corrupting Attack applies only to its listed attacks. It reacts to food and movement; no dialogue, no pursuit beyond canopy.",
       "generated": true,
       "code": "EE-024-THE-NEST-WITHOUT-EGGS-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Leave the cache and circle through brush, or fight from cover away from nests. Reward: Feather of the Unfallen (5 thaler), if earned.",
-    "Failure or retreat: It swoops at an isolated target; Defense -3 or take 7 damage before armor, then it retreats to the canopy. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Retrieve hunter's effects and leave predator.",
+    "Partial success: Leave cache but mark a safer trail.",
+    "Failure or retreat: Retreat injured; canopy remains dangerous.",
+    "Reward: Feather of the Unfallen predates the bird and belonged to a hunter's protective charm. Its fall-arrest power has severe cost; ancillary powers mark safe footing and sense last use.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-024-THE-NEST-WITHOUT-EGGS"
 }

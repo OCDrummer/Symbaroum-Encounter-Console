@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-035-the-statues-that-turn-away",
   "title": "The Statues That Turn Away",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
   "habitat": "Ruin",
   "type": "Puzzles, Mystical, Combat",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Three statues turn when their plinths receive weight; the last turn reveals an exit.",
-  "background": "Three statues turn when their plinths receive weight; the last turn reveals an exit. Mosswatch defends the threshold from destruction but permits visitors following the mechanism. GM-only truth: The turning mechanism commemorates a procession, not a verbal riddle.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Misalignment at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Mosswatch: Veteran — use listed build. Experienced — reduce Robust to Novice and omit Armored. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "An ancient Symbarian ceremonial courtyard contains three swivel statues recording a funeral procession. Weight moved toward the proper plinths turns figures away from a rear exit. A stone sentinel Mosswatch activates if a plinth is stripped or a face aligned toward exit against ritual direction; it restores the procession. Evidence includes worn footprints and a bas-relief showing mourners facing away. It is a homebrew guardian, not an official named monster.\n\nCAST AND ROLEPLAY\nMosswatch: Mosswatch is carved stone covered in centuries of moss. Weight-driven plates animate it, not a spirit's malice. Armored, Robust and Natural Weapon reflect body and hands. Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
+  "scaling": "Novices see all carvings clearly; veterans need use two helpers to move a heavy stone under safe conditions.",
   "image": "assets/035-covers.webp",
   "elements": [
     {
@@ -34,89 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Three statues turn when their plinths receive weight; the last turn reveals an exit.",
-      "narration": "Stone faces gaze into weeds except for one, which looks directly over your shoulder.",
-      "guidance": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Misalignment by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/035-covers.webp",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-ARRIVAL"
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-ARRIVAL",
+      "name": "The Turned Courtyard",
+      "summary": "The Turned Courtyard",
+      "narration": "Three statues stand on round plinths in a courtyard crowded by briars. Their faces point in different directions. A worn path leads to a blocked arch behind them, and a stone figure stands motionless beside it.",
+      "guidance": "Show entrance and possible retreat. Treasure seekers left a rope but no corpse; no attack on arrival.",
+      "image": "assets/035-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A plinth rotates a finger’s breadth.",
-      "guidance": "Compare wear (Vigilant +0); find missing counterweight (Cunning -1); place it on lightest plinth. Grant a concrete essential clue if the party investigates plausibly. GM truth: The turning mechanism commemorates a procession, not a verbal riddle.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-SEARCH"
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-SEARCH",
+      "name": "The Procession in Relief",
+      "summary": "The Procession in Relief",
+      "narration": "A wall carving depicts figures walking away from an open doorway, their backs turned toward it. The plinths bear worn sockets, and one displaced stone lies near a cluster of fresh scratches.",
+      "guidance": "Cunning with Loremaster reads procession, Vigilant +0 spots sockets. Failure Misalignment +1 and sentinel stirs. Move weight using stones, not people unless safe."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The guardian shakes moss from its head.",
-      "guidance": "Align faces away from exit and pass; if guardian rises, retreat and restore weight. If Misalignment reaches 3, resolve the pressure event once: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Mosswatch: Veteran — use listed build. Experienced — reduce Robust to Novice and omit Armored.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-DECISION"
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-DECISION",
+      "name": "Facing Away",
+      "summary": "Facing Away",
+      "narration": "One statue shifts with a grinding sound. The moss-covered figure near the arch turns its head toward the plinths. A narrow space begins to appear behind the rear pedestal.",
+      "guidance": "Align all faces away from arch with appropriate weight; no roll for correct reasoning. At Misalignment 3 sentinel strikes once (Defense −2) then combat only if interference continues; restore stone and retreat. Alternative find exposed gap after partial turn."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A passage appears between the statues.",
-      "guidance": "If successful, grant Figurine of the Silent Procession (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The turning mechanism commemorates a procession, not a verbal riddle. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene.",
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-AFTERMATH"
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-PHASES-AFTERMATH",
+      "name": "Beyond the Procession",
+      "summary": "Beyond the Procession",
+      "narration": "The rear arch, once concealed by stone, leads to a small passage. A fallen miniature figure lies beside the dry threshold, loose from a broken niche rather than part of the moving mechanism.",
+      "guidance": "Recover only if no further disturbance; don't take functioning statues. Reward and provenance: Figurine remembers direction of a recently traversed passage, built as a pilgrim's aid; cannot open locks or discover unknown exits. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The turning mechanism commemorates a procession, not a verbal riddle.",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Procession in Relief. Cunning with Loremaster reads procession, Vigilant +0 spots sockets.",
       "phases": [
         "search"
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Facing Away.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -132,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-EVENTS-PRESSURE-PEAKS",
       "title": "Misalignment Peaks",
-      "text": "One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. GM resolves once; no automatic sheet changes.",
+      "text": "At Misalignment 3 sentinel strikes once (Defense −2) then combat only if interference continues; restore stone and retreat. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The turning mechanism commemorates a procession, not a verbal riddle. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -156,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Mosswatch",
-      "text": "Stands between intruders and the exit mechanism. Holds attacks against those completing the plinth sequence and does not pursue beyond the threshold.",
+      "text": "Mosswatch is carved stone covered in centuries of moss. Weight-driven plates animate it, not a spirit's malice. Armored, Robust and Natural Weapon reflect body and hands. Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
       "phases": [
         "arrival",
         "search",
@@ -252,10 +222,10 @@
             "race": "Rune Guardian",
             "occupation": "Woodland sentinel",
             "resistance": "Strong",
-            "background": "Three statues turn when their plinths receive weight; the last turn reveals an exit. The turning mechanism commemorates a procession, not a verbal riddle.",
-            "personalGoal": "Mosswatch defends the threshold from destruction but permits visitors following the mechanism.",
+            "background": "Mosswatch is carved stone covered in centuries of moss. Weight-driven plates animate it, not a spirit's malice. Armored, Robust and Natural Weapon reflect body and hands.",
+            "personalGoal": "Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
             "manner": "Conditional Hostility",
-            "tactics": "Stands between intruders and the exit mechanism. Holds attacks against those completing the plinth sequence and does not pursue beyond the threshold.",
+            "tactics": "Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
             "age": "Unknown",
             "appearance": "A weathered carved stone figure covered in moss and ancient marks.",
             "shadow": "Pale gray",
@@ -277,7 +247,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +263,7 @@
             "system": {
               "baseProtection": "1d8",
               "state": "active",
-              "description": "NPC fixed protection 4. Homebrew encounter value.",
+              "description": "NPC fixed protection 4. Homebrew encounter value.\nEncounter use: Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -308,7 +278,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "robust",
-              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
@@ -342,7 +312,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "armored",
-              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
               "novice": {
                 "isActive": true,
                 "description": "Armored — Novice. See the published rule.",
@@ -376,7 +346,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -413,8 +383,8 @@
     {
       "id": "reward",
       "name": "Figurine of the Silent Procession",
-      "text": "Artifact. Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Figurine remembers direction of a recently traversed passage, built as a pilgrim's aid; cannot open locks or discover unknown exits. Figurine of the Silent Procession: Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Figurine remembers direction of a recently traversed passage, built as a pilgrim's aid; cannot open locks or discover unknown exits.",
       "image": "assets/035-rewards.webp",
       "phases": [
         "aftermath"
@@ -424,7 +394,7 @@
         "type": "equipment",
         "img": "assets/035-rewards.webp",
         "system": {
-          "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Fallen miniature from the courtyard. The small figurine turns toward an opening once traversed by its bearer. Bind with 1 XP or 1 permanent Corruption before using any power. Figurine remembers direction of a recently traversed passage, built as a pilgrim's aid; cannot open locks or discover unknown exits.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -437,7 +407,7 @@
               "description": "Active; Resolute; reveal direction to one passage within 30 m that bearer traversed in the past day; cannot open it or reveal traps; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -447,39 +417,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Statues That Turn Away — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-TABLES-DETAIL",
+      "name": "The Statues That Turn Away — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Compare wear (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The guardian shakes moss from its head. Advance Misalignment by 1 only if the party delays or fails an attempt.",
-        "Alternative: Align faces away from exit and pass; if guardian rises, retreat and restore weight. Reveal a safe opportunity without forcing this decision."
+        "Worn footprints reveal ritual orientation.",
+        "A loose stone fits an empty socket.",
+        "Sentinel pauses when a plinth returns to balance."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Statues That Turn Away — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Three statues turn when their plinths receive weight; the last turn reveals an exit. The turning mechanism commemorates a procession, not a verbal riddle.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "An ancient Symbarian ceremonial courtyard contains three swivel statues recording a funeral procession. Weight moved toward the proper plinths turns figures away from a rear exit. A stone sentinel Mosswatch activates if a plinth is stripped or a face aligned toward exit against ritual direction; it restores the procession. Evidence includes worn footprints and a bas-relief showing mourners facing away. It is a homebrew guardian, not an official named monster.\n\nCAST AND ROLEPLAY\nMosswatch: Mosswatch is carved stone covered in centuries of moss. Weight-driven plates animate it, not a spirit's malice. Armored, Robust and Natural Weapon reflect body and hands. Blocks rear exit until order restored. One warning gesture, then attacks only active disruptors; returns to plinth after restoration.",
       "generated": true,
       "code": "EE-035-THE-STATUES-THAT-TURN-AWAY-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Align faces away from exit and pass; if guardian rises, retreat and restore weight. Reward: Figurine of the Silent Procession (4 thaler), if earned.",
-    "Failure or retreat: One retaliatory strike: Defense -2 or 5 damage before armor; guardian returns if stones restored. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Exit open and sentinel dormant.",
+    "Partial success: Escape through gap with no damage to shrine.",
+    "Failure or retreat: Guardian remains active, retreat.",
+    "Reward: Figurine remembers direction of a recently traversed passage, built as a pilgrim's aid; cannot open locks or discover unknown exits.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-035-THE-STATUES-THAT-TURN-AWAY"
 }

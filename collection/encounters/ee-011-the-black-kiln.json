@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-011-the-black-kiln",
   "title": "The Black Kiln",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
   "habitat": "Mountain",
   "type": "Hazards, Negotiation, Survival",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke.",
-  "background": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. Saledia wants her winter income kept intact and can help if shown the shelter's danger. GM-only truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Smoke at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Saledia: Veteran — use listed build. Experienced — reduce Axe Artist to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Saledia runs a charcoal kiln on an isolated pass where winter travelers depend on her shelter. A cracked flue sends smoke into the guest room. She cannot abandon the burn without losing a season's income and fears her apprentice will be blamed. Her father designed the kiln with an emergency vent. The travelers can save lives and some charcoal by opening it, or extinguish the burn at a cost.\n\nCAST AND ROLEPLAY\nSaledia: Saledia's soot and bound hair are occupational; her axe prepares fuel, not a threat. Her pride hides debts to an ironworker. “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
+  "scaling": "Novices can evacuate through two doors; veterans must carry one incapacitated guest and preserve supplies during snowfall.",
   "image": "assets/011-covers.webp",
   "elements": [
     {
@@ -33,83 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke.",
-      "narration": "A low stone furnace coughs sparks into the blue evening. Someone cries from behind a shuttered door.",
-      "guidance": "Saledia wants her winter income kept intact and can help if shown the shelter's danger. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Smoke by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/011-covers.webp",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Smoke tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-011-THE-BLACK-KILN-PHASES-ARRIVAL"
+      "code": "EE-011-THE-BLACK-KILN-PHASES-ARRIVAL",
+      "name": "Smoke on the Snow",
+      "summary": "Smoke on the Snow",
+      "narration": "A squat kiln glows beneath a blanket of snow. A woman carrying an axe struggles to open a shelter shutter, then coughs and steps away. Voices call from inside. A stack of wood stands against the outer wall, and smoke leaks from a seam toward the roof.",
+      "guidance": "Four guests are inside, apprentice Ilen is outside. Saledia asks to evacuate them without wasting fuel. Let PCs enter from upwind or open shutters from outside.",
+      "image": "assets/011-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Smoke coils around the floorboards.",
-      "guidance": "Track smoke (Vigilant +1), find the cracked channel (Cunning +0), and persuade her to close one vent (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
-      "elements": [],
-      "code": "EE-011-THE-BLACK-KILN-PHASES-SEARCH"
+      "code": "EE-011-THE-BLACK-KILN-PHASES-SEARCH",
+      "name": "The Old Chimney",
+      "summary": "The Old Chimney",
+      "narration": "The shelter has a low ceiling and a blocked upper shutter. Outside, a thin fracture runs from the kiln's flue toward the chimney. An iron lever lies half buried under wood.",
+      "guidance": "Vigilant +0 locates crack; Cunning +0 identifies the emergency vent. Failure costs Smoke +1, not clue. Ilen remembers it was closed for winter to retain heat."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The shelter shutter rattles.",
-      "guidance": "Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. If Smoke reaches 3, resolve the pressure event once: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Saledia: Veteran — use listed build. Experienced — reduce Axe Artist to Novice.",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Smoke tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Negotiation",
-          "description": "Saledia wants her winter income kept intact and can help if shown the shelter's danger."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        }
-      ],
-      "code": "EE-011-THE-BLACK-KILN-PHASES-DECISION"
+      "code": "EE-011-THE-BLACK-KILN-PHASES-DECISION",
+      "name": "Air Before Charcoal",
+      "summary": "Air Before Charcoal",
+      "narration": "Smoke thickens at the doorway as a guest calls out hoarsely. Saledia holds her axe above the wood stack, looking toward the buried lever. “Tell me where to cut.”",
+      "guidance": "Evacuate before repair, then clear and open vent (Strong +0, help +2); alternatively extinguish by closing fuel intake after evacuating. At Smoke 3 exposed guests suffer 1d4 Toughness; fresh air prevents further exposure. No ordinary smoke corruption."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The kiln settles into a low glow.",
-      "guidance": "If successful, grant Tongs of the Last Ember (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene.",
-      "code": "EE-011-THE-BLACK-KILN-PHASES-AFTERMATH"
+      "code": "EE-011-THE-BLACK-KILN-PHASES-AFTERMATH",
+      "name": "Outside the Kiln",
+      "summary": "Outside the Kiln",
+      "narration": "The guests gather beneath a rocky overhang. Beyond them stands the kiln, and Saledia surveys the shutter and chimney in the falling snow.",
+      "guidance": "Treat guests, agree whether to salvage charcoal after safety. Ilen need not be blamed. Reward and provenance: Saledia's ember tongs were a traveling charcoal-worker's spare, valuable for safely transporting a coal; she gives them after lives are saved. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Old Chimney. Vigilant +0 locates crack.",
       "phases": [
         "search"
-      ],
-      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Air Before Charcoal.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-011-THE-BLACK-KILN-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -125,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-011-THE-BLACK-KILN-EVENTS-PRESSURE-PEAKS",
       "title": "Smoke Peaks",
-      "text": "Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. GM resolves once; no automatic sheet changes.",
+      "text": "At Smoke 3 exposed guests suffer 1d4 Toughness; fresh air prevents further exposure. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-011-THE-BLACK-KILN-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-011-THE-BLACK-KILN-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -149,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-011-THE-BLACK-KILN-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Saledia",
-      "text": "Herds bystanders into the open, uses the axe to bar pursuit and refuses to fight amid the burning stacks.",
+      "text": "Saledia's soot and bound hair are occupational; her axe prepares fuel, not a threat. Her pride hides debts to an ironworker. “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
       "phases": [
         "arrival",
         "search",
@@ -245,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Charcoal burner",
             "resistance": "Challenging",
-            "background": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
-            "personalGoal": "Saledia wants her winter income kept intact and can help if shown the shelter's danger.",
+            "background": "Saledia's soot and bound hair are occupational; her axe prepares fuel, not a threat. Her pride hides debts to an ironworker.",
+            "personalGoal": "“I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
             "manner": "Non-hostile",
-            "tactics": "Herds bystanders into the open, uses the axe to bar pursuit and refuses to fight amid the burning stacks.",
+            "tactics": "“I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
             "age": "37",
             "appearance": "Soot-stained cheeks and tightly bound hair, carrying a working axe.",
             "shadow": "Natural, earthy tones",
@@ -270,7 +246,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -286,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -300,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the charcoal burner.",
+              "description": "Kiln Hook. Saledia's soot and bound hair are occupational; her axe prepares fuel, not a threat. Her pride hides debts to an ironworker.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -316,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the charcoal burner.",
+              "description": "Water Flask. Saledia's soot and bound hair are occupational; her axe prepares fuel, not a threat. Her pride hides debts to an ironworker.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -367,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "axeartist",
-              "description": "Published Symbaroum 1e rule: Axe Artist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Axe Artist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
               "novice": {
                 "isActive": true,
                 "description": "Axe Artist — Novice. See the published rule.",
@@ -401,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "ironfist",
-              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
@@ -458,8 +434,8 @@
     {
       "id": "reward",
       "name": "Tongs of the Last Ember",
-      "text": "Mystical Treasure. Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Saledia's ember tongs were a traveling charcoal-worker's spare, valuable for safely transporting a coal; she gives them after lives are saved. Tongs of the Last Ember: Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Saledia's ember tongs were a traveling charcoal-worker's spare, valuable for safely transporting a coal; she gives them after lives are saved.",
       "image": "assets/011-rewards.webp",
       "phases": [
         "aftermath"
@@ -469,7 +445,7 @@
         "type": "equipment",
         "img": "assets/011-rewards.webp",
         "system": {
-          "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Sturdy steel tongs with a long handle. The steel can grip a single hot coal without transferring its heat. No binding required. Saledia's ember tongs were a traveling charcoal-worker's spare, valuable for safely transporting a coal; she gives them after lives are saved.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -482,7 +458,7 @@
               "description": "Active; Quick; hold one ember for up to ten minutes; no protection from surrounding flame or smoke; 1 temporary Corruption; once per scene. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -492,39 +468,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Black Kiln — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-011-THE-BLACK-KILN-TABLES-DETAIL",
+      "name": "The Black Kiln — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Track smoke (Vigilant +1), find the cracked channel (Cunning +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The shelter shutter rattles. Advance Smoke by 1 only if the party delays or fails an attempt.",
-        "Alternative: Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. Reveal a safe opportunity without forcing this decision."
+        "A loose shutter can be propped with a branch.",
+        "A guest reaches an opening without help.",
+        "An ironworker offers replacement flue material."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-011-THE-BLACK-KILN-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Black Kiln — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke. The kiln was repaired with porous stone, not sabotaged; blaming a rival wastes time.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Saledia runs a charcoal kiln on an isolated pass where winter travelers depend on her shelter. A cracked flue sends smoke into the guest room. She cannot abandon the burn without losing a season's income and fears her apprentice will be blamed. Her father designed the kiln with an emergency vent. The travelers can save lives and some charcoal by opening it, or extinguish the burn at a cost.\n\nCAST AND ROLEPLAY\nSaledia: Saledia's soot and bound hair are occupational; her axe prepares fuel, not a threat. Her pride hides debts to an ironworker. “I can lose the charcoal or the shelter. Don't tell me I must lose both.” Bushcraft and axe work help clear the vent.",
       "generated": true,
       "code": "EE-011-THE-BLACK-KILN-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Open the shelter's upper vent while controlling the kiln; or put out the burn, compensate her and lead travelers through. Reward: Tongs of the Last Ember (3 thaler), if earned.",
-    "Failure or retreat: Smoke exposure: Strong -1 or 1d4 damage ignoring armor; travel delayed while the fire subsides. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Guests safe, vent repaired.",
+    "Partial success: Guests safe, burn lost; Saledia needs fuel or compensation.",
+    "Failure or retreat: Shelter closed and travelers detour.",
+    "Reward: Saledia's ember tongs were a traveling charcoal-worker's spare, valuable for safely transporting a coal; she gives them after lives are saved.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-011-THE-BLACK-KILN"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-009-the-bells-without-tongues",
   "title": "The Bells Without Tongues",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
   "habitat": "Cavern",
   "type": "Puzzles, Mystical, Exploration",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch.",
-  "background": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. GM-only truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Air at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Ulmo: Veteran — use listed build. Experienced — reduce Sixth Sense to Novice and omit Steadfast. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Ulmo tended a small Prios roadside refuge built into an older Symbarian shelter. Years ago a collapsed intake drove abrasive dust into his eyes, permanently clouding his sight. Linen wraps protect the scarred eyes from grit and glare; he learned to orient himself by wall echoes, a staff and threads tied near vents. Last night three pilgrims sought shelter from a rockfall. A fresh blockage changed the airflow and jammed the old pressure lock. The three clapperless bells operate diaphragms, not musical tones. The correct sequence is weakest outward air current, middle, strongest; an upper maintenance crawlspace provides rescue without the lock. Dust carries a trace of old ruin corruption, not ordinary clay.\n\nCAST AND ROLEPLAY\nUlmo: Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment. “The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. His practiced navigation is narrative expertise, not magical sight.\n\nSUPPORTING CAST\nLeria — Ambrian artisan and pilgrim. Get both companions out alive. Supports Edar and reports where the inner latch lies.\nEdar — Elderly pilgrim. Escape the refuge and recover. Can be carried when faint; knows one prayer from the shrine.",
+  "scaling": "Novices get the wave diagram and Ulmo can secure the rope; veterans confront a cramped two-person crawlspace and unconscious pilgrim, requiring parallel rescue work rather than extra corruption.",
   "image": "assets/009-covers.webp",
   "elements": [
     {
@@ -33,92 +33,70 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch.",
-      "narration": "The chamber is silent until you exhale. A clay bell shivers and dust falls from the vaulted ceiling.",
-      "guidance": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Air by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/009-covers.webp",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-ARRIVAL"
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-ARRIVAL",
+      "name": "The Keeper at the Silent Shrine",
+      "summary": "The Keeper at the Silent Shrine",
+      "narration": "The path descends between moss-covered pillars toward a shrine half swallowed by the hillside. Three enormous clay bells hang beneath its crumbling archway, their hollow mouths empty. An elderly man with linen over his eyes turns toward your footsteps and rises on a staff. “Travelers? Prios be praised. There are people below, and I cannot reach them.” Faint knocking comes from beyond a sealed stone door.",
+      "guidance": "Introduce Ulmo and three trapped pilgrims: artisan Leria, her brother Alvero, and an elderly traveler Edar. All are conscious initially. Show door, three vent mouths, access ledge and keeper's thread. He explains the wraps freely if asked.",
+      "image": "assets/009-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Dust trails toward a hollow in the wall.",
-      "guidance": "Observe dust paths (Vigilant +0), test the shafts with thread (Cunning -1), then arrange bells from weakest current to strongest. Grant a concrete essential clue if the party investigates plausibly. GM truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-SEARCH"
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-SEARCH",
+      "name": "The Breath of Stone",
+      "summary": "The Breath of Stone",
+      "narration": "Dust drifts across the threshold in uneven lines. A scrap of cloth tied near the left vent flutters faintly; the one in the middle barely stirs, while the right-hand opening sends a steady current into the chamber. Ulmo holds out a length of thread. “Can you tell me how each opening is breathing?”",
+      "guidance": "Essential clue from thread or dust: middle is weakest, left intermediate, right strongest. Vigilant +0 spots loose stone blocking intake; Cunning −1 identifies diaphragms linked to bell lips; failure reveals clue but Air +1. Clear intake with a pole from outside, then retest currents. The original engraved diagram is visible above lintel: small, medium, large wave."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The clay lips tremble in the moving air.",
-      "guidance": "Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. If Air reaches 3, resolve the pressure event once: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Ulmo: Veteran — use listed build. Experienced — reduce Sixth Sense to Novice and omit Steadfast.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-DECISION"
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-DECISION",
+      "name": "The Three Hollow Bells",
+      "summary": "The Three Hollow Bells",
+      "narration": "The clay lips tremble in moving air. Each bell has a worn place along its rim where a hand once struck it. The knocking beyond the door comes again, slower now. High above the bells, a narrow shelf leads toward a dark opening.",
+      "guidance": "Choose tap middle-left-right after confirming currents (no test for correct solution); the door opens. If blockage remains, opening buys time but chamber still needs fresh air. Or rope climb Quick +0 with anchor +2, crawl to internal latch. Incorrect sequence resets and increases Air, never destroys clue. At Air 3 dust vents once: exposed PCs Resolute +0 or 1 temporary Corruption; pilgrims faint but can be revived with fresh air. Allow both approaches."
+    },
+    {
+      "id": "rescue",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-RESCUE",
+      "name": "The Inner Refuge",
+      "summary": "The Inner Refuge",
+      "narration": "Beyond the opening, a low chamber holds three bedrolls and a cold lamp. A woman props an older man against the wall while another reaches toward the entrance. The air tastes of stone, and a narrow shaft above the bedding leads upward.",
+      "guidance": "Use only once party physically sees inside. Carry people via chosen exit or open internal latch. Strong +0 if hauling a limp pilgrim alone; two helpers succeed without test. Medicus Cunning +0 treats collapse; fresh air stabilizes, magic is optional. Ulmo directs from outside."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The stone door exhales.",
-      "guidance": "If successful, grant Hollow Bell of Recall (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day.",
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-AFTERMATH"
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-PHASES-AFTERMATH",
+      "name": "A Bell with a Voice",
+      "summary": "A Bell with a Voice",
+      "narration": "Outside, the old keeper rests beside the arch while the pilgrims catch their breath. He turns a small clay bell in his hands, feeling the rounded lip. “There is another voice in this refuge,” he says softly. “Perhaps it is time someone carried it farther than I can.”",
+      "guidance": "Use this passage only if all rescued and Ulmo freely offers the heirloom. Otherwise describe quiet refuge; do not narrate success if they retreat. Ulmo asks that the blocked intake be marked for repair and offers lodging. Reward and provenance: The Hollow Bell of Recall was made by a former refuge keeper to replay a short warning call when rescuers were out of sight. Ulmo kept it wrapped because he could not safely bind to it; he awards it for rescuing pilgrims, not for solving a riddle alone. Its recorded sound may lure, signal or distract but never compels, damages or reveals unknown sounds. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Breath of Stone. Essential clue from thread or dust: middle is weakest, left intermediate, right strongest.",
       "phases": [
         "search"
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Three Hollow Bells.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +112,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-EVENTS-PRESSURE-PEAKS",
       "title": "Air Peaks",
-      "text": "A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. GM resolves once; no automatic sheet changes.",
+      "text": "At Air 3 dust vents once: exposed PCs Resolute +0 or 1 temporary Corruption; pilgrims faint but can be revived with fresh air. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +134,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Ulmo",
-      "text": "Uses familiar passages and wall echoes to keep away from danger; braces his staff and directs companions to shelter.",
+      "text": "Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment. “The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. Sixth Sense is not magical sight and is only used with compatible gear; do not use it to diagnose the lock.",
       "phases": [
         "arrival",
         "search",
@@ -175,7 +150,6 @@
       "description": "Shrine keeper · Non-hostile",
       "disposition": "Non-hostile",
       "abilities": [
-        "Sixth Sense (EC)",
         "Steadfast (EC)",
         "Staff Fighting (EC)"
       ],
@@ -254,10 +228,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Shrine keeper",
             "resistance": "Strong",
-            "background": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
-            "personalGoal": "Ulmo navigates by air currents and asks the party to read the chamber while keeping the air shafts open.",
+            "background": "Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment.",
+            "personalGoal": "“The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. Sixth Sense is not magical sight and is only used with compatible gear; do not use it to diagnose the lock.",
             "manner": "Non-hostile",
-            "tactics": "Uses familiar passages and wall echoes to keep away from danger; braces his staff and directs companions to shelter.",
+            "tactics": "“The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. His practiced navigation is narrative expertise, not magical sight.",
             "age": "67",
             "appearance": "A long gray beard and a cloth over clouded eyes.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +253,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. Sixth Sense is not magical sight and is only used with compatible gear; do not use it to diagnose the lock.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +267,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Wool Robes. Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +283,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the blind keeper.",
+              "description": "Airflow Thread. Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +299,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the blind keeper.",
+              "description": "Clay Bell. Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -371,46 +345,12 @@
             }
           },
           {
-            "name": "Sixth Sense (EC)",
-            "type": "ability",
-            "img": "icons/svg/book.svg",
-            "system": {
-              "reference": "sixthsense",
-              "description": "Published Symbaroum 1e rule: Sixth Sense. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
-              "novice": {
-                "isActive": true,
-                "description": "Sixth Sense — Novice. See the published rule.",
-                "action": "P"
-              },
-              "adept": {
-                "isActive": true,
-                "description": "Sixth Sense — Adept. See the published rule.",
-                "action": "P"
-              },
-              "master": {
-                "isActive": false,
-                "description": "Sixth Sense — Master. See the published rule.",
-                "action": "P"
-              }
-            },
-            "flags": {
-              "symbaroum-encounter-console": {
-                "abilityTemplate": {
-                  "name": "Sixth Sense",
-                  "reference": "sixthsense",
-                  "homebrew": false
-                },
-                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED-ITEM-07"
-              }
-            }
-          },
-          {
             "name": "Steadfast (EC)",
             "type": "ability",
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. Sixth Sense is not magical sight and is only used with compatible gear; do not use it to diagnose the lock.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -444,7 +384,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. Sixth Sense is not magical sight and is only used with compatible gear; do not use it to diagnose the lock.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -475,14 +415,250 @@
         ]
       },
       "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-FEATURED"
+    },
+    {
+      "id": "leria",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-LERIA",
+      "name": "Leria",
+      "description": "Ambrian artisan and pilgrim — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Get both companions out alive. Supports Edar and reports where the inner latch lies.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision",
+        "rescue"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Leria",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Leria",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Ambrian artisan and pilgrim",
+            "age": "Adult",
+            "appearance": "Travel cloak and dusty sleeves",
+            "background": "Get both companions out alive",
+            "personalGoal": "Get both companions out alive",
+            "tactics": "Supports Edar and reports where the inner latch lies",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Travel cord",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary short cord for bundling supplies.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-LERIA-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "edar",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-EDAR",
+      "name": "Edar",
+      "description": "Elderly pilgrim — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Escape the refuge and recover. Can be carried when faint; knows one prayer from the shrine.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision",
+        "rescue"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Edar",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Edar",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Elderly pilgrim",
+            "age": "Adult",
+            "appearance": "Worn cloak and pilgrim staff",
+            "background": "Escape the refuge and recover",
+            "personalGoal": "Escape the refuge and recover",
+            "tactics": "Can be carried when faint; knows one prayer from the shrine",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Pilgrim satchel",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Water and ordinary devotional tokens.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-ACTORS-EDAR-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Hollow Bell of Recall",
-      "text": "Artifact. A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. The Hollow Bell of Recall was made by a former refuge keeper to replay a short warning call when rescuers were out of sight. Ulmo kept it wrapped because he could not safely bind to it; he awards it for rescuing pilgrims, not for solving a riddle alone. Its recorded sound may lure, signal or distract but never compels, damages or reveals unknown sounds. Hollow Bell of Recall: Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. The Hollow Bell of Recall was made by a former refuge keeper to replay a short warning call when rescuers were out of sight. Ulmo kept it wrapped because he could not safely bind to it; he awards it for rescuing pilgrims, not for solving a riddle alone. Its recorded sound may lure, signal or distract but never compels, damages or reveals unknown sounds.",
       "image": "assets/009-rewards.webp",
       "phases": [
         "aftermath"
@@ -492,7 +668,7 @@
         "type": "equipment",
         "img": "assets/009-rewards.webp",
         "system": {
-          "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "A clay bell with an unusual resonant lip. The resonant lip remembers a sound and releases it without a source. Bind with 1 XP or 1 permanent Corruption before using any power. The Hollow Bell of Recall was made by a former refuge keeper to replay a short warning call when rescuers were out of sight. Ulmo kept it wrapped because he could not safely bind to it; he awards it for rescuing pilgrims, not for solving a riddle alone. Its recorded sound may lure, signal or distract but never compels, damages or reveals unknown sounds.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -505,7 +681,7 @@
               "description": "Active; Resolute; record one sound of up to a minute, replay within one day at a point within 10 m; no damage or compulsion; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -515,39 +691,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Bells Without Tongues — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-TABLES-DETAIL",
+      "name": "The Bells Without Tongues — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Observe dust paths (Vigilant +0), test the shafts with thread (Cunning -1), then arrange bells from weakest current to strongest. Give the first clue without rolling, then let a PC act.",
-        "Pressure: The clay lips tremble in the moving air. Advance Air by 1 only if the party delays or fails an attempt.",
-        "Alternative: Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. Reveal a safe opportunity without forcing this decision."
+        "Leria taps a repeated three-beat signal that identifies her location.",
+        "A gap in fallen stone admits a thin current and reveals the intake position.",
+        "Ulmo's practice bell demonstrates that pitch has no link to bell order; a rope anchor is accessible."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Bells Without Tongues — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch. The bells are a ventilation lock, not an oracle; a blocked vent is the real hazard.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Ulmo tended a small Prios roadside refuge built into an older Symbarian shelter. Years ago a collapsed intake drove abrasive dust into his eyes, permanently clouding his sight. Linen wraps protect the scarred eyes from grit and glare; he learned to orient himself by wall echoes, a staff and threads tied near vents. Last night three pilgrims sought shelter from a rockfall. A fresh blockage changed the airflow and jammed the old pressure lock. The three clapperless bells operate diaphragms, not musical tones. The correct sequence is weakest outward air current, middle, strongest; an upper maintenance crawlspace provides rescue without the lock. Dust carries a trace of old ruin corruption, not ordinary clay.\n\nCAST AND ROLEPLAY\nUlmo: Ulmo is 67, a devoted Ambrian refuge keeper. His wool robes are warm and unarmored; his staff is a walking aid and defensive weapon, thread tests air flow, a clay practice bell helps teach newcomers the mechanism. His eyes are not a stigma or punishment. “The cloth keeps the dust from the scars. I know every turn by the air, until today.” Steadfast reflects his service; Staff Fighting protects pilgrims if attacked. His practiced navigation is narrative expertise, not magical sight.\n\nSUPPORTING CAST\nLeria — Ambrian artisan and pilgrim. Get both companions out alive. Supports Edar and reports where the inner latch lies.\nEdar — Elderly pilgrim. Escape the refuge and recover. Can be carried when faint; knows one prayer from the shrine.",
       "generated": true,
       "code": "EE-009-THE-BELLS-WITHOUT-TONGUES-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Open the shelter by tapping in that order; or use ropes to access a narrow upper passage. Reward: Hollow Bell of Recall (4 thaler), if earned.",
-    "Failure or retreat: A false sequence releases dust; Resolute +0 or 1 temporary Corruption (homebrew), then the bell mechanism resets. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: All pilgrims rescued and intake marked or repaired; Ulmo becomes a contact and offers the bell.",
+    "Partial success: Pilgrims evacuated but refuge unsafe; return with masons or arrange shelter elsewhere.",
+    "Failure or retreat: PCs retreat; Ulmo seeks rescue help. No reward for leaving captives behind.",
+    "Reward: The Hollow Bell of Recall was made by a former refuge keeper to replay a short warning call when rescuers were out of sight. Ulmo kept it wrapped because he could not safely bind to it; he awards it for rescuing pilgrims, not for solving a riddle alone. Its recorded sound may lure, signal or distract but never compels, damages or reveals unknown sounds.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-009-THE-BELLS-WITHOUT-TONGUES"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-010-the-orchard-of-pale-fruit",
   "title": "The Orchard of Pale Fruit",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
   "habitat": "Forest Edge",
   "type": "Investigation, Survival, Moral Dilemma",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit.",
-  "background": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit. Nerelia needs enough healthy fruit to save next year's grafts; she refuses to burn the trees before evidence. GM-only truth: The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Spoilage at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "background": "Nerelia cultivates an orchard at a Bright Davokar trading settlement. To save young trees from a fungus she mixed ordinary ash wash with a potent extract bought from a passing alchemist; the combination bleached leaves and killed many roots. The affected fruit is bitter, not inherently corrupt. A healthy graft beyond the treated row and the labeled jars distinguish chemical harm from blight; a neighbor demands immediate burning to prevent spreading disease. A surviving seed can sustain next year's nursery.\n\nCAST AND ROLEPLAY\nNerelia: Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal. “I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
+  "scaling": "For novices evidence is concentrated at the shed; for experienced parties add a genuine unrelated corrupted plant beyond the orchard to require careful distinction.",
   "image": "assets/010-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit.",
-      "narration": "The branches are heavy with fruit as pale as bone. Under a ladder, a basket crawls with tiny insects.",
-      "guidance": "Nerelia needs enough healthy fruit to save next year's grafts; she refuses to burn the trees before evidence. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Spoilage by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/010-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-ARRIVAL"
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-ARRIVAL",
+      "name": "The Pale Orchard",
+      "summary": "The Pale Orchard",
+      "narration": "Rows of trees stand beneath a green forest canopy, their leaves white as old bone. Baskets of pale fruit lie untouched near a shed. A gardener cuts into a fruit with a pruning knife, then sets it aside. “They say I poisoned the harvest. Please look before they burn it.”",
+      "guidance": "Offer examine orchard, reassure or speak to neighbor. Nobody must taste unknown fruit. Spoilage advances for major delay or destructive experimentation.",
+      "image": "assets/010-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A green shoot stands among white leaves.",
-      "guidance": "Separate healthy and spoiled fruit (Vigilant +1), inspect the mixed wash (Cunning +0), compare a shaded tree (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-SEARCH"
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-SEARCH",
+      "name": "Two Jars, One Remedy",
+      "summary": "Two Jars, One Remedy",
+      "narration": "The workbench holds two jars, one gray with ash and one dark beneath a strip of wax. A scratched tally marks which rows were sprayed. Through the window, an unsprayed sapling carries green leaves and a ripe red fruit.",
+      "guidance": "Cunning +0 compares labels and affected rows; Vigilant +0 checks healthy graft. Witchsight may assess shadow if available, not determine chemistry. Failure gives evidence with Spoilage +1 or one spoiled basket."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The fruit falls one by one.",
-      "guidance": "Wash affected branches with clean water and isolate spoiled fruit; alternatively evacuate grafts and burn only dead trees. If Spoilage reaches 3, resolve the pressure event once: The harvest fails; eating suspect fruit causes 1d4 damage ignoring armor, no corruption unless GM adds a separate threat. For combat, use the native actor sheet and retreat conditions in its motivation.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        }
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-DECISION"
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-DECISION",
+      "name": "Save the Living Roots",
+      "summary": "Save the Living Roots",
+      "narration": "Neighbors gather with bundles of dry brush at the orchard gate. Nerelia sets the green sapling in front of them and waits. “If you burn it all, what will we plant next year?”",
+      "guidance": "Isolate treated rows, discard suspect fruit, rinse soil where viable and safeguard seeds; Persuasive −1 with evidence calms neighbors. At Spoilage 3 a storm spreads wash through one adjacent row; protect remaining nursery. Burning is optional and costly."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The saplings wait in their baskets.",
-      "guidance": "If successful, grant Applewood Seed Charm (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day.",
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-AFTERMATH"
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-PHASES-AFTERMATH",
+      "name": "A Season Deferred",
+      "summary": "A Season Deferred",
+      "narration": "The pale leaves rustle along the orchard path. Empty baskets stand beside the shed, and a few green saplings wait beneath an awning, ready to be moved to clean soil.",
+      "guidance": "Account food and replacement seeds; no instant regrowth. A healer checks anyone who ate fruit; use mundane illness adjudication. Reward and provenance: Nerelia's seed charm tests viability and cannot diagnose every supernatural affliction; she offers it after a plan preserves her nursery. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge.",
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Two Jars, One Remedy. Cunning +0 compares labels and affected rows.",
       "phases": [
         "search"
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Save the Living Roots.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-EVENTS-PRESSURE-PEAKS",
       "title": "Spoilage Peaks",
-      "text": "The harvest fails; eating suspect fruit causes 1d4 damage ignoring armor, no corruption unless GM adds a separate threat. GM resolves once; no automatic sheet changes.",
+      "text": "At Spoilage 3 a storm spreads wash through one adjacent row; protect remaining nursery. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Nerelia",
-      "text": "Stays between strangers and the grafts, tries persuasion first and calls for help; abandons the orchard if lives are at stake.",
+      "text": "Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal. “I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Orchard gardener",
             "resistance": "Ordinary",
-            "background": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit. The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge.",
-            "personalGoal": "Nerelia needs enough healthy fruit to save next year's grafts; she refuses to burn the trees before evidence.",
+            "background": "Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal.",
+            "personalGoal": "“I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
             "manner": "Non-hostile",
-            "tactics": "Stays between strangers and the grafts, tries persuasion first and calls for help; abandons the orchard if lives are at stake.",
+            "tactics": "“I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
             "age": "66",
             "appearance": "A deeply lined face and a work coat smelling of fruit and soil.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Work Clothes. Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the orchard gardener.",
+              "description": "Grafting Kit. Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the orchard gardener.",
+              "description": "Seed Basket. Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -392,7 +363,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "beastlore",
-              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
@@ -426,7 +397,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "medicus",
-              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
@@ -463,8 +434,8 @@
     {
       "id": "reward",
       "name": "Applewood Seed Charm",
-      "text": "Mystical Treasure. Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Nerelia's seed charm tests viability and cannot diagnose every supernatural affliction; she offers it after a plan preserves her nursery. Applewood Seed Charm: Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Nerelia's seed charm tests viability and cannot diagnose every supernatural affliction; she offers it after a plan preserves her nursery.",
       "image": "assets/010-rewards.webp",
       "phases": [
         "aftermath"
@@ -474,7 +445,7 @@
         "type": "equipment",
         "img": "assets/010-rewards.webp",
         "system": {
-          "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Carved pomander holding safe seeds. The carved pomander warms near living, healthy seeds. No binding required. Nerelia's seed charm tests viability and cannot diagnose every supernatural affliction; she offers it after a plan preserves her nursery.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -487,7 +458,7 @@
               "description": "Free; Cunning; distinguish viable from dead seeds in one handful; no diagnosis of supernatural corruption; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -497,39 +468,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Orchard of Pale Fruit — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-TABLES-DETAIL",
+      "name": "The Orchard of Pale Fruit — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Separate healthy and spoiled fruit (Vigilant +1), inspect the mixed wash (Cunning +0), compare a shaded tree (Cunning -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The fruit falls one by one. Advance Spoilage by 1 only if the party delays or fails an attempt.",
-        "Alternative: Wash affected branches with clean water and isolate spoiled fruit; alternatively evacuate grafts and burn only dead trees. Reveal a safe opportunity without forcing this decision."
+        "An unsprayed branch retains green leaves.",
+        "A jar's maker mark identifies a merchant who can clarify contents.",
+        "A neighbor offers a clean plot for grafting."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Orchard of Pale Fruit — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit. The malady is caused by a careless mundane mixture, not corruption; avoid an unwarranted purge.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Nerelia cultivates an orchard at a Bright Davokar trading settlement. To save young trees from a fungus she mixed ordinary ash wash with a potent extract bought from a passing alchemist; the combination bleached leaves and killed many roots. The affected fruit is bitter, not inherently corrupt. A healthy graft beyond the treated row and the labeled jars distinguish chemical harm from blight; a neighbor demands immediate burning to prevent spreading disease. A surviving seed can sustain next year's nursery.\n\nCAST AND ROLEPLAY\nNerelia: Nerelia learned gardening from her late mother; her soil-stained coat and pruning knife reflect daily work. She fears losing the settlement's winter sale and admits the mixture if not treated as a criminal. “I wanted to save the trees before the leaves turned. I should have tested one branch.” Green Thumb, Beast Lore and Medicus support plant and safety assessment, not miraculous fruit cures.",
       "generated": true,
       "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Wash affected branches with clean water and isolate spoiled fruit; alternatively evacuate grafts and burn only dead trees. Reward: Applewood Seed Charm (2 thaler), if earned.",
-    "Failure or retreat: The harvest fails; eating suspect fruit causes 1d4 damage ignoring armor, no corruption unless GM adds a separate threat. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Save nursery, prevent illness and protect Nerelia from false blame.",
+    "Partial success: Harvest lost but viable seeds remain.",
+    "Failure or retreat: Orchard burned or abandoned, settlement needs food relief.",
+    "Reward: Nerelia's seed charm tests viability and cannot diagnose every supernatural affliction; she offers it after a plan preserves her nursery.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-010-THE-ORCHARD-OF-PALE-FRUIT"
 }

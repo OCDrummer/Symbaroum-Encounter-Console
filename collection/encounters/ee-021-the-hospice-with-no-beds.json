@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-021-the-hospice-with-no-beds",
   "title": "The Hospice With No Beds",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Settlement",
   "type": "Negotiation, Survival, Moral Dilemma",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent.",
-  "background": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent. Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority. GM-only truth: The supplier mislabeled a package while distracted; the apparent theft was an error.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Care at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Seradia: Veteran — use listed build. Experienced — reduce Medicus to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "A roadside hospice has one fresh fever dose for two urgent patients: a local woodcutter and a refugee teamster. Their illnesses can be stabilized through different mundane measures until replacement herbs arrive. Seradia is a Medicus, not a saint dispensing miracle cures; she wants triage based on need without favoring wealth. A delayed supplier at a farm may have fresh ingredients.\n\nCAST AND ROLEPLAY\nSeradia: Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose. “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.\n\nSUPPORTING CAST\nArvilo — Feverish woodcutter. Survive fever and see family. Accepts assigned care and cannot fight.\nSelina — Refugee teamster. Recover and continue journey. Asks for water and accepts treatment.",
+  "scaling": "Novices receive a nearby supplier; veterans face a transport delay and opposing family demands.",
   "image": "assets/021-covers.webp",
   "elements": [
     {
@@ -33,83 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent.",
-      "narration": "A warm lamp burns behind a linen curtain. On either side of it, two patients ask the same quiet question: when will the fever break?",
-      "guidance": "Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Care by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/021-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority."
-        }
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-ARRIVAL"
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-ARRIVAL",
+      "name": "No Empty Beds",
+      "summary": "No Empty Beds",
+      "narration": "Cots fill every corner of a low hospice. A healer closes a small medicine case as two anxious families speak at once. A woodcutter coughs beneath a blanket, and a traveler shakes beside the hearth. “There is one fresh dose,” she says. “I need another before night.”",
+      "guidance": "Introduce families and limited stocks; allow PCs source ingredients, give healing, or help nursing. No need to choose by wealth.",
+      "image": "assets/021-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The healer sets two bowls side by side.",
-      "guidance": "Check symptoms and stock (Cunning +0), question the supplier (Persuasive +0), locate the package on the outbound cart (Vigilant -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The supplier mislabeled a package while distracted; the apparent theft was an error.",
-      "elements": [],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-SEARCH"
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-SEARCH",
+      "name": "The Medicine Shelf",
+      "summary": "The Medicine Shelf",
+      "narration": "On the shelf stand two jars: one fresh and one cloudy. The healer lays out a list of herbs with the name of a farm nearby. One patient's breathing eases when a window is opened, while the other asks for water.",
+      "guidance": "Medicus Cunning +0 identifies stabilizing measures; failure Care +1 and supplies used. Fresh air, fluids and rest may buy time within fictional scenario. Farm delivery can be fetched."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Hooves sound on the road outside.",
-      "guidance": "Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. If Care reaches 3, resolve the pressure event once: One patient deteriorates and needs transport; avoid automatic death or corruption; the decision is about resources, not hidden villainy. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Seradia: Veteran — use listed build. Experienced — reduce Medicus to Novice.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        }
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-DECISION"
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-DECISION",
+      "name": "The Next Dose",
+      "summary": "The Next Dose",
+      "narration": "Footsteps sound outside, but the door opens only onto a worried relative. Seradia places the fresh dose beside her list and asks, “Who can fetch the rest, and who will stay with me?”",
+      "guidance": "Send runners to farm and helpers to patients. Strong +0 for hard journey only if haste matters; mundane treatment or native healing spells can supplement. Care 3 one patient worsens by 1 Toughness, not automatic death."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A clean cloth is laid on the bedside table.",
-      "guidance": "If successful, grant Mortar of the Clear Draught (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The supplier mislabeled a package while distracted; the apparent theft was an error. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day.",
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-AFTERMATH"
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-PHASES-AFTERMATH",
+      "name": "Two Families Waiting",
+      "summary": "Two Families Waiting",
+      "narration": "The hearth burns low. The families have made room beside the beds, watching Seradia as she checks the patients again. The medicine case rests open on the table.",
+      "guidance": "Read after adjudication, explain patient status, preserve agency. Arrange follow-up rather than proclaim cure. Reward and provenance: Mortar identifies spoiled plant material before use, crucial to safe care; Seradia offers spare after supply crisis. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The supplier mislabeled a package while distracted; the apparent theft was an error.",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Medicine Shelf. Medicus Cunning +0 identifies stabilizing measures.",
       "phases": [
         "search"
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Next Dose.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -125,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-EVENTS-PRESSURE-PEAKS",
       "title": "Care Peaks",
-      "text": "One patient deteriorates and needs transport; avoid automatic death or corruption; the decision is about resources, not hidden villainy. GM resolves once; no automatic sheet changes.",
+      "text": "Send runners to farm and helpers to patients. Strong +0 for hard journey only if haste matters; mundane treatment or native healing spells can supplement. Care 3 one patient worsens by 1 Toughness, not automatic death. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The supplier mislabeled a package while distracted; the apparent theft was an error. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -149,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Seradia",
-      "text": "Moves the injured behind cover, calls for cooperation and refuses to abandon a patient to win a duel.",
+      "text": "Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose. “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
       "phases": [
         "arrival",
         "search",
@@ -245,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Healer",
             "resistance": "Ordinary",
-            "background": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent. The supplier mislabeled a package while distracted; the apparent theft was an error.",
-            "personalGoal": "Seradia seeks a reliable second dose and refuses a wealthy visitor's attempt to buy priority.",
+            "background": "Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose.",
+            "personalGoal": "“I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
             "manner": "Non-hostile",
-            "tactics": "Moves the injured behind cover, calls for cooperation and refuses to abandon a patient to win a duel.",
+            "tactics": "“I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
             "age": "65",
             "appearance": "An elderly woman with capable hands and a small medicine case.",
             "shadow": "Natural, earthy tones",
@@ -270,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -284,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Linen Robes. Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -300,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the healer.",
+              "description": "Bandage Roll. Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -316,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the healer.",
+              "description": "Medicine Case. Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -384,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "medicus",
-              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
@@ -418,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "alchemy",
-              "description": "Published Symbaroum 1e rule: Alchemy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Alchemy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
               "novice": {
                 "isActive": true,
                 "description": "Alchemy — Novice. See the published rule.",
@@ -452,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -483,14 +459,248 @@
         ]
       },
       "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-FEATURED"
+    },
+    {
+      "id": "woodcutter",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-WOODCUTTER",
+      "name": "Arvilo",
+      "description": "Feverish woodcutter — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Survive fever and see family. Accepts assigned care and cannot fight.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Arvilo",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Arvilo",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Feverish woodcutter",
+            "age": "Adult",
+            "appearance": "Pale face, rough blanket",
+            "background": "Survive fever and see family",
+            "personalGoal": "Survive fever and see family",
+            "tactics": "Accepts assigned care and cannot fight",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Family token",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "A simple carved token, not loot.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-WOODCUTTER-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "teamster",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-TEAMSTER",
+      "name": "Selina",
+      "description": "Refugee teamster — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Recover and continue journey. Asks for water and accepts treatment.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Selina",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Selina",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Refugee teamster",
+            "age": "Adult",
+            "appearance": "Travel cloak and fever-flushed face",
+            "background": "Recover and continue journey",
+            "personalGoal": "Recover and continue journey",
+            "tactics": "Asks for water and accepts treatment",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Road papers",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Identify the teamster; not valuable.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-ACTORS-TEAMSTER-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Mortar of the Clear Draught",
-      "text": "Mystical Treasure. Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Mortar identifies spoiled plant material before use, crucial to safe care; Seradia offers spare after supply crisis. Mortar of the Clear Draught: Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Mortar identifies spoiled plant material before use, crucial to safe care; Seradia offers spare after supply crisis.",
       "image": "assets/021-rewards.webp",
       "phases": [
         "aftermath"
@@ -500,7 +710,7 @@
         "type": "equipment",
         "img": "assets/021-rewards.webp",
         "system": {
-          "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Stone mortar suitable for herb preparation. The stone warms when crushed herbs include a spoiled ingredient. No binding required. Mortar identifies spoiled plant material before use, crucial to safe care; Seradia offers spare after supply crisis.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -513,7 +723,7 @@
               "description": "Active; Cunning; identify whether mundane plant material in one dose has spoiled; no cure or poison identification; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -523,39 +733,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Hospice With No Beds — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-TABLES-DETAIL",
+      "name": "The Hospice With No Beds — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Check symptoms and stock (Cunning +0), question the supplier (Persuasive +0), locate the package on the outbound cart (Vigilant -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Hooves sound on the road outside. Advance Care by 1 only if the party delays or fails an attempt.",
-        "Alternative: Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. Reveal a safe opportunity without forcing this decision."
+        "A farmhand arrives with fresh leaves.",
+        "A retired healer offers to tend one patient.",
+        "A pantry contains clean cloth and water."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Hospice With No Beds — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent. The supplier mislabeled a package while distracted; the apparent theft was an error.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "A roadside hospice has one fresh fever dose for two urgent patients: a local woodcutter and a refugee teamster. Their illnesses can be stabilized through different mundane measures until replacement herbs arrive. Seradia is a Medicus, not a saint dispensing miracle cures; she wants triage based on need without favoring wealth. A delayed supplier at a farm may have fresh ingredients.\n\nCAST AND ROLEPLAY\nSeradia: Seradia wears a small medicine case because she works beside the beds all day. She once lost a patient to spoiled stock and now tests every dose. “I will not guess whose life matters more.” Medicus and Alchemy aid triage; never promise outcomes.\n\nSUPPORTING CAST\nArvilo — Feverish woodcutter. Survive fever and see family. Accepts assigned care and cannot fight.\nSelina — Refugee teamster. Recover and continue journey. Asks for water and accepts treatment.",
       "generated": true,
       "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Recover the unopened second dose or arrange transport for a patient to a staffed hospice; prioritize need, not wealth. Reward: Mortar of the Clear Draught (2 thaler), if earned.",
-    "Failure or retreat: One patient deteriorates and needs transport; avoid automatic death or corruption; the decision is about resources, not hidden villainy. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Both stabilized and fresh medicine secured.",
+    "Partial success: One stabilizes, second needs further treatment.",
+    "Failure or retreat: Hospice seeks urgent aid elsewhere, PCs can return.",
+    "Reward: Mortar identifies spoiled plant material before use, crucial to safe care; Seradia offers spare after supply crisis.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-021-THE-HOSPICE-WITH-NO-BEDS"
 }

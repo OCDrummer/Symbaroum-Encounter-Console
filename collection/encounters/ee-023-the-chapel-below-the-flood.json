@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-023-the-chapel-below-the-flood",
   "title": "The Chapel Below the Flood",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
   "habitat": "Wetland",
   "type": "Mystical, Exploration, Corruption",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut.",
-  "background": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut. Calerio fears being blamed for disturbing the site; he wants a witness to the rope's removal. GM-only truth: The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Flood at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Calerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Steadfast. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Calerio serves Prios and once survived a chapel flood; his pale mask covers scarring from collapsing masonry and is his personal devotional practice, not standard dress of all theurgs. The chapel submerged after an old river embankment failed. Tension on its bell rope vibrates through a ruined Symbarian chamber beneath, repeating fragments of old worship. Calerio thinks spirits need release; the real risk is a collapsing beam and tainted chamber. Cut the rope only after securing it to prevent recoil and collapse.\n\nCAST AND ROLEPLAY\nCalerio: Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility. “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.\n\nSUPPORTING CAST\nIrenia — Visiting pilgrim. Preserve family memorial without risking lives. Remembers where the dry pier leads.",
+  "scaling": "Novices use shore-only route; veterans may secure a second unstable pier to protect a pilgrim memorial.",
   "image": "assets/023-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut.",
-      "narration": "The chapel roof protrudes from stagnant water. A voice repeats a prayer from behind a door that has no air above it.",
-      "guidance": "Calerio fears being blamed for disturbing the site; he wants a witness to the rope's removal. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Flood by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/023-covers.webp",
-      "elements": [
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        }
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-ARRIVAL"
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-ARRIVAL",
+      "name": "Prayers in the Water",
+      "summary": "Prayers in the Water",
+      "narration": "Dark water fills a broken chapel to its windows. A masked cleric stands on a half-submerged stair, listening to a faint rhythm from below. The bell's rope stretches across a ruined beam. “I thought this place had been silent for years.”",
+      "guidance": "Show intact bank and rope attachment. Calerio asks to investigate without desecrating remains; diving optional.",
+      "image": "assets/023-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The rope disappears beneath a beam.",
-      "guidance": "Locate safe stone steps (Vigilant -1), inspect the rope from above (Cunning +0), use hooks instead of diving (Strong -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-SEARCH"
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-SEARCH",
+      "name": "A Rope Under Strain",
+      "summary": "A Rope Under Strain",
+      "narration": "From a dry ledge you see the rope vanish beneath a cracked beam. Each pulse of water draws it tight, and a sound like distant syllables echoes through a hollow pier. The surrounding stones carry older carvings.",
+      "guidance": "Vigilant +0 sees strain; Cunning with Loremaster recognizes resonant chamber. Witchsight may detect localized taint. Failure Flood +1. Map rope and safe ledge; no need to breathe underwater."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The bell vibrates beneath the water.",
-      "guidance": "Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. If Flood reaches 3, resolve the pressure event once: While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Calerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Steadfast.",
-      "elements": [
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        }
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-DECISION"
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-DECISION",
+      "name": "Silencing the Chapel",
+      "summary": "Silencing the Chapel",
+      "narration": "The beam dips, then rises as a wave passes. Calerio grips his prayer cord, looking at the stone pier and the rope. The words seem to emerge from the same opening each time.",
+      "guidance": "Anchor rope from dry bank, release tension and cut (Strong +0); alternatively brace beam and divert flow. Flood 3 breaks beam, Quick +0 or 1d4 damage to exposed PC; near tainted opening Resolute +0 or 1 temporary Corruption once. Close access afterward."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The chapel falls quiet.",
-      "guidance": "If successful, the party may search for Medallion of the Drowned Dawn (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. After sealing the dangerous opening, search the exposed landing from a secured position. Use the Recoverable Relic table once; do not award the relic separately.",
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-AFTERMATH"
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-PHASES-AFTERMATH",
+      "name": "The Dry Landing",
+      "summary": "The Dry Landing",
+      "narration": "The bank is covered in wet leaves and stone fragments. Calerio watches the chapel entrance and begins a quiet prayer, leaving room for others to observe or depart.",
+      "guidance": "If safe, search dry landing using local-find table once. No reward for looting graves. Reward and provenance: Medallion of the Drowned Dawn is a relic in an exposed secure niche; it creates underwater light but not breathing. Its function suits search and rescue, not automatically combat. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in A Rope Under Strain. Vigilant +0 sees strain.",
       "phases": [
         "search"
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Silencing the Chapel.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-EVENTS-PRESSURE-PEAKS",
       "title": "Flood Peaks",
-      "text": "While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. GM resolves once; no automatic sheet changes.",
+      "text": "Anchor rope from dry bank, release tension and cut (Strong +0); alternatively brace beam and divert flow. Flood 3 breaks beam, Quick +0 or 1d4 damage to exposed PC; near tainted opening Resolute +0 or 1 temporary Corruption once. Close access afterward. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Calerio",
-      "text": "Keeps the rope and retreat route visible, stands behind the front line and steadies frightened allies; uses the staff only if pressed.",
+      "text": "Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility. “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Masked cleric",
             "resistance": "Strong",
-            "background": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
-            "personalGoal": "Calerio fears being blamed for disturbing the site; he wants a witness to the rope's removal.",
+            "background": "Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility.",
+            "personalGoal": "“I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
             "manner": "Non-hostile",
-            "tactics": "Keeps the rope and retreat route visible, stands behind the front line and steadies frightened allies; uses the staff only if pressed.",
+            "tactics": "“I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
             "age": "41",
             "appearance": "A rain-dark cloak, pale ceremonial mask and a prayer cord.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Robes. Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the masked cleric.",
+              "description": "Prayer Cord. Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the masked cleric.",
+              "description": "Lantern. Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -389,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "theurgy",
-              "description": "Published Symbaroum 1e rule: Theurgy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Theurgy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
               "novice": {
                 "isActive": true,
                 "description": "Theurgy — Novice. See the published rule.",
@@ -423,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -457,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -488,14 +459,131 @@
         ]
       },
       "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-FEATURED"
+    },
+    {
+      "id": "pilgrim",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-PILGRIM",
+      "name": "Irenia",
+      "description": "Visiting pilgrim — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Preserve family memorial without risking lives. Remembers where the dry pier leads.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Irenia",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Irenia",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Visiting pilgrim",
+            "age": "Adult",
+            "appearance": "Waterproof cloak and old prayer cord",
+            "background": "Preserve family memorial without risking lives",
+            "personalGoal": "Preserve family memorial without risking lives",
+            "tactics": "Remembers where the dry pier leads",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Prayer cloth",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Mundane memorial cloth.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-ACTORS-PILGRIM-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Medallion of the Drowned Dawn",
-      "text": "Artifact. A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Medallion of the Drowned Dawn is a relic in an exposed secure niche; it creates underwater light but not breathing. Its function suits search and rescue, not automatically combat. Medallion of the Drowned Dawn: Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Medallion of the Drowned Dawn is a relic in an exposed secure niche; it creates underwater light but not breathing. Its function suits search and rescue, not automatically combat.",
       "image": "assets/023-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +593,7 @@
         "type": "equipment",
         "img": "assets/023-rewards.webp",
         "system": {
-          "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "A tarnished devotional symbol. The tarnished bronze medallion casts a pale circle of light beneath water. Bind with 1 XP or 1 permanent Corruption before using any power. Medallion of the Drowned Dawn is a relic in an exposed secure niche; it creates underwater light but not breathing. Its function suits search and rescue, not automatically combat.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -518,7 +606,7 @@
               "description": "Active; Resolute; light a 5 m radius underwater for ten minutes; breathing and movement unchanged; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -528,19 +616,19 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Chapel Below the Flood — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-TABLES-DETAIL",
+      "name": "The Chapel Below the Flood — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Locate safe stone steps (Vigilant -1), inspect the rope from above (Cunning +0), use hooks instead of diving (Strong -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The bell vibrates beneath the water. Advance Flood by 1 only if the party delays or fails an attempt.",
-        "Alternative: Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. Reveal a safe opportunity without forcing this decision."
+        "A dry stone pier offers an anchor.",
+        "Wave briefly reveals a carving on rope housing.",
+        "Calerio remembers safe bank route."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-TABLES-DETAIL"
+      ]
     },
     {
       "id": "local-find",
@@ -564,20 +652,22 @@
     {
       "id": "guide",
       "name": "The Chapel Below the Flood — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut. The prayer is an echo from a waterlogged bell mechanism and corrupted residue; there is no trapped congregation.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Calerio serves Prios and once survived a chapel flood; his pale mask covers scarring from collapsing masonry and is his personal devotional practice, not standard dress of all theurgs. The chapel submerged after an old river embankment failed. Tension on its bell rope vibrates through a ruined Symbarian chamber beneath, repeating fragments of old worship. Calerio thinks spirits need release; the real risk is a collapsing beam and tainted chamber. Cut the rope only after securing it to prevent recoil and collapse.\n\nCAST AND ROLEPLAY\nCalerio: Calerio carries prayer cord and staff, wears a mask to conceal scars and focus on humility. “I heard the prayer I said when the water came in.” Theurgy reflects training; do not assume additional spells absent from sheet. He can invoke native healing only if explicitly equipped.\n\nSUPPORTING CAST\nIrenia — Visiting pilgrim. Preserve family memorial without risking lives. Remembers where the dry pier leads.",
       "generated": true,
       "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Retrieve the rope and seal the unstable opening, or abandon the site after marking the hazard. Potential Find: Medallion of the Drowned Dawn (4 thaler), if earned.",
-    "Failure or retreat: While inside the nave, Resolute -1 or 1d4 temporary Corruption; an additional collapse closes the entrance. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Rope safe, chamber sealed and chapel honored.",
+    "Partial success: Echo quiet but collapse prevents future exploration.",
+    "Failure or retreat: Retreat and warn others of flood.",
+    "Reward: Medallion of the Drowned Dawn is a relic in an exposed secure niche; it creates underwater light but not breathing. Its function suits search and rescue, not automatically combat.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-023-THE-CHAPEL-BELOW-THE-FLOOD"
 }

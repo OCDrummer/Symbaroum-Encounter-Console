@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-029-a-harvest-of-spores",
   "title": "A Harvest of Spores",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
   "habitat": "Forest",
   "type": "Hazards, Investigation, Corruption",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food.",
-  "background": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food. The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. GM-only truth: The illness comes from spores, not possession; clear air prevents further exposure.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Spore Density at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Sporebound Walker: Veteran — use listed build. Experienced — reduce Natural Weapon to Novice and omit Infectious. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "A fungal colony in Wild Davokar has spread from a rotten Symbarian burial log to a dead gatherer, animating its corpse. Foragers use nearby ordinary mushrooms as winter food and do not understand the danger. The infected log's spores are distinct from untainted fungi on live trees. A gatherer named Sarela left a basket and fled deeper into the grove. Rescue her, isolate colony, and avoid burning spores into the wind.\n\nCAST AND ROLEPLAY\nSporebound Walker: Sporebound Walker resembles the missing gatherer beneath barklike growths. It has no speech or independent will. Armored models fungal crust, Natural Weapon models grasping limbs, Infectious only applies as listed. Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.\n\nSUPPORTING CAST\nSarela — Forest gatherer. Escape the spore grove. Whistles from sheltered hollow, warns against powder.",
+  "scaling": "Novices can rescue without combat; veterans recover two separated foragers and contain colony.",
   "image": "assets/029-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food.",
-      "narration": "The log cracks like rotten fruit. A figure pushes free, leaving powder suspended in the air.",
-      "guidance": "The walker follows damp air and strikes when cornered; the grove itself is the urgent threat. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Spore Density by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/029-covers.webp",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Spore Density tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-ARRIVAL"
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-ARRIVAL",
+      "name": "The Rotten Log",
+      "summary": "The Rotten Log",
+      "narration": "Mushrooms crowd the base of an enormous fallen log. A basket lies overturned, and something shaped like a person staggers from the rotten wood. A forager calls from behind a tree, “Don't touch the white dust!”",
+      "guidance": "Show clean escape and endangered person. Ordinary mushrooms farther away are not automatically contaminated.",
+      "image": "assets/029-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Powder hangs in a shaft of light.",
-      "guidance": "Find prevailing wind (Vigilant +0); cover mouths and back away (Discreet +0); find safe fungi elsewhere (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The illness comes from spores, not possession; clear air prevents further exposure.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-SEARCH"
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-SEARCH",
+      "name": "Two Kinds of Growth",
+      "summary": "Two Kinds of Growth",
+      "narration": "Pale powder hangs in the air near the log, while healthy mushrooms grow in shade beneath a living tree. A torn sleeve and footprints lead toward a small hollow behind the fallen trunk.",
+      "guidance": "Vigilant +0 identifies tracks and wind, Cunning/Medicus identifies infected vs normal patches. Failure Spore Density +1; reveal distinction. Wet cloth reduces contact if plausible, no immunity."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The log shifts like wet parchment.",
-      "guidance": "Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. If Spore Density reaches 3, resolve the pressure event once: Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Sporebound Walker: Veteran — use listed build. Experienced — reduce Natural Weapon to Novice and omit Infectious.",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Spore Density tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        }
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-DECISION"
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-DECISION",
+      "name": "Against the Wind",
+      "summary": "Against the Wind",
+      "narration": "The figure lurches between the log and the hollow. Its limbs brush fungal clusters, sending a cloud toward the clearing. A strip of open ground extends along the upwind side.",
+      "guidance": "Rescue Sarela by upwind route (Discreet +0 if exposed); sever root link from safe distance or lure away briefly; combat with sheet only when approached. At Spore Density 3 exposed character Strong +0 or 1d4 temporary Corruption once; actual infection from attacks separate."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Clean air moves through the clearing.",
-      "guidance": "If successful, grant Vial of the Clear Breath (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The illness comes from spores, not possession; clear air prevents further exposure. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene.",
-      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-AFTERMATH"
+      "code": "EE-029-A-HARVEST-OF-SPORES-PHASES-AFTERMATH",
+      "name": "Back Among Living Trees",
+      "summary": "Back Among Living Trees",
+      "narration": "The wind moves through healthy leaves. Sarela sits beside the basket, checking the mushrooms and looking back toward the fallen log. There is a dry path away from the grove.",
+      "guidance": "Discard exposed provisions, warn gatherers, mark source. No blanket condemnation of fungus. Reward and provenance: Vial is a sealed alchemical relic from old collector's kit; clears spores briefly but cannot cure illness or negate blighted land. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The illness comes from spores, not possession; clear air prevents further exposure.",
+      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Two Kinds of Growth. Vigilant +0 identifies tracks and wind, Cunning/Medicus identifies infected vs normal patches.",
       "phases": [
         "search"
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Against the Wind.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-029-A-HARVEST-OF-SPORES-EVENTS-PRESSURE-PEAKS",
       "title": "Spore Density Peaks",
-      "text": "Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. GM resolves once; no automatic sheet changes.",
+      "text": "At Spore Density 3 exposed character Strong +0 or 1d4 temporary Corruption once; actual infection from attacks separate. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-029-A-HARVEST-OF-SPORES-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The illness comes from spores, not possession; clear air prevents further exposure. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Sporebound Walker",
-      "text": "Blocks the damp path, lashes out if cornered and follows drifting spores. The party can retreat into clean air without pursuing it.",
+      "text": "Sporebound Walker resembles the missing gatherer beneath barklike growths. It has no speech or independent will. Armored models fungal crust, Natural Weapon models grasping limbs, Infectious only applies as listed. Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Abomination",
             "occupation": "Fungus-colonized humanoid",
             "resistance": "Strong",
-            "background": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food. The illness comes from spores, not possession; clear air prevents further exposure.",
-            "personalGoal": "The walker follows damp air and strikes when cornered; the grove itself is the urgent threat.",
+            "background": "Sporebound Walker resembles the missing gatherer beneath barklike growths. It has no speech or independent will. Armored models fungal crust, Natural Weapon models grasping limbs, Infectious only applies as listed.",
+            "personalGoal": "Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
             "manner": "Conditional Hostility",
-            "tactics": "Blocks the damp path, lashes out if cornered and follows drifting spores. The party can retreat into clean air without pursuing it.",
+            "tactics": "Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
             "age": "Unknown",
             "appearance": "A barklike figure carrying clusters of mushrooms and mottled flesh.",
             "shadow": "Dark, fractured hues",
@@ -275,7 +246,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -291,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -306,7 +277,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "armored",
-              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
               "novice": {
                 "isActive": true,
                 "description": "Armored — Novice. See the published rule.",
@@ -340,7 +311,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -374,7 +345,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "infectious",
-              "description": "Published Symbaroum 1e rule: Infectious. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Infectious. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.",
               "novice": {
                 "isActive": true,
                 "description": "Infectious — Novice. See the published rule.",
@@ -405,14 +376,131 @@
         ]
       },
       "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-FEATURED"
+    },
+    {
+      "id": "sarela",
+      "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-SARELA",
+      "name": "Sarela",
+      "description": "Forest gatherer — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Escape the spore grove. Whistles from sheltered hollow, warns against powder.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Sarela",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Sarela",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Forest gatherer",
+            "age": "Adult",
+            "appearance": "Woven basket, dusty cloak",
+            "background": "Escape the spore grove",
+            "personalGoal": "Escape the spore grove",
+            "tactics": "Whistles from sheltered hollow, warns against powder",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Foraging basket",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Contaminated if left in cloud; not a reward.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-029-A-HARVEST-OF-SPORES-ACTORS-SARELA-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Vial of the Clear Breath",
-      "text": "Artifact. Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Vial is a sealed alchemical relic from old collector's kit; clears spores briefly but cannot cure illness or negate blighted land. Vial of the Clear Breath: Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Vial is a sealed alchemical relic from old collector's kit; clears spores briefly but cannot cure illness or negate blighted land.",
       "image": "assets/029-rewards.webp",
       "phases": [
         "aftermath"
@@ -422,7 +510,7 @@
         "type": "equipment",
         "img": "assets/029-rewards.webp",
         "system": {
-          "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Sealed sample vial for a qualified herbalist. The sealed specimen draws suspended spores toward its glass. Bind with 1 XP or 1 permanent Corruption before using any power. Vial is a sealed alchemical relic from old collector's kit; clears spores briefly but cannot cure illness or negate blighted land.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -435,7 +523,7 @@
               "description": "Active; Resolute; clear a 2 m radius of ordinary airborne spores briefly, for one round; no cure of existing illness; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -445,39 +533,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "A Harvest of Spores — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-029-A-HARVEST-OF-SPORES-TABLES-DETAIL",
+      "name": "A Harvest of Spores — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Find prevailing wind (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The log shifts like wet parchment. Advance Spore Density by 1 only if the party delays or fails an attempt.",
-        "Alternative: Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. Reveal a safe opportunity without forcing this decision."
+        "A clean wind shift reveals safe route.",
+        "Sarela whistles from sheltered hollow.",
+        "A basket strap marks path away."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-029-A-HARVEST-OF-SPORES-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "A Harvest of Spores — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food. The illness comes from spores, not possession; clear air prevents further exposure.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "A fungal colony in Wild Davokar has spread from a rotten Symbarian burial log to a dead gatherer, animating its corpse. Foragers use nearby ordinary mushrooms as winter food and do not understand the danger. The infected log's spores are distinct from untainted fungi on live trees. A gatherer named Sarela left a basket and fled deeper into the grove. Rescue her, isolate colony, and avoid burning spores into the wind.\n\nCAST AND ROLEPLAY\nSporebound Walker: Sporebound Walker resembles the missing gatherer beneath barklike growths. It has no speech or independent will. Armored models fungal crust, Natural Weapon models grasping limbs, Infectious only applies as listed. Moves toward warm bodies, cannot chase far from dense colony; retreats or collapses when root connection severed.\n\nSUPPORTING CAST\nSarela — Forest gatherer. Escape the spore grove. Whistles from sheltered hollow, warns against powder.",
       "generated": true,
       "code": "EE-029-A-HARVEST-OF-SPORES-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Lead it downwind with wet cloth, mark the grove and fight only if escape is blocked. Reward: Vial of the Clear Breath (4 thaler), if earned.",
-    "Failure or retreat: Strong -1 or 1d4 damage ignoring armor and 1 temporary Corruption if in the cloud. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Rescue and isolate contaminated grove.",
+    "Partial success: Rescue only; warn others, seek trained witch.",
+    "Failure or retreat: Retreat, foragers require aid.",
+    "Reward: Vial is a sealed alchemical relic from old collector's kit; clears spores briefly but cannot cure illness or negate blighted land.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-029-A-HARVEST-OF-SPORES"
 }

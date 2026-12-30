@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-036-the-road-above-the-thunder",
   "title": "The Road Above the Thunder",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
   "habitat": "Mountain",
   "type": "Hazards, Survival, Negotiation",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A storm damages a suspension bridge; only enough iron remains for one repair.",
-  "background": "A storm damages a suspension bridge; only enough iron remains for one repair. Orelio prioritizes people before cargo, but both sides insist their wagons are essential. GM-only truth: The pin was lost during repair, not taken by thieves.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Wind at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Orelio: Veteran — use listed build. Experienced — reduce Leader to Novice and omit Polearm Mastery. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Orelio maintains an isolated mountain suspension bridge. After a storm a main deck support pin was lost when workers retreated; a spare pin can restore the pedestrian deck but cannot immediately repair a separate cargo brace. A merchant wants a loaded wagon across before weather worsens. Orelio insists people first. A rope-assisted bypass offers safe passage if repair fails.\n\nCAST AND ROLEPLAY\nOrelio: Orelio is a young bridge warden in a bronze clasp, responsible for travelers. Spear and padded armor deter theft, but his hammer and spare rope are crucial. “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.\n\nSUPPORTING CAST\nJevalo — Caravan merchant. Avoid ruinous loss of loaded cargo. Offers labor and accepts safe delayed cargo transfer.",
+  "scaling": "Novices can work off deck; veterans coordinate two groups arriving from opposite banks.",
   "image": "assets/036-covers.webp",
   "elements": [
     {
@@ -33,83 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A storm damages a suspension bridge; only enough iron remains for one repair.",
-      "narration": "Thunder rolls below your feet. Wooden slats twist as travelers wait on both sides.",
-      "guidance": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Wind by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/036-covers.webp",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Wind tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-ARRIVAL"
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-ARRIVAL",
+      "name": "The Road Above the Storm",
+      "summary": "The Road Above the Storm",
+      "narration": "Thunder rolls below a narrow suspension bridge, its deck swaying over a gorge. A loaded wagon waits on the near bank while a warden kneels beside an empty pin hole. “I can make this take feet,” he says. “I cannot promise it will take wheels.”",
+      "guidance": "Show pedestrians, wagon cargo and alternate retreat. Merchant Jevalo presses for crossing but can be persuaded.",
+      "image": "assets/036-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The bridge pin lies beside an empty hole.",
-      "guidance": "Inspect pin (Vigilant +0); choose dry anchor (Cunning +0); persuade travelers to unload (Persuasive -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The pin was lost during repair, not taken by thieves.",
-      "elements": [],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-SEARCH"
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-SEARCH",
+      "name": "The Missing Iron",
+      "summary": "The Missing Iron",
+      "narration": "One pin hole at the deck brace is empty. A retaining chain dangles beneath the plank, and the spare iron lies on a repair mat. A separate broken cargo brace is split beyond immediate repair.",
+      "guidance": "Vigilant +0 confirms pin fell rather than stolen; Cunning +0 assesses capacity. Failure Wind +1. Agree pedestrians only; no roll if merchant accepts."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Wind catches the loaded wagon.",
-      "guidance": "Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. If Wind reaches 3, resolve the pressure event once: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Orelio: Veteran — use listed build. Experienced — reduce Leader to Novice and omit Polearm Mastery.",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Wind tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        },
-        {
-          "name": "Negotiation",
-          "description": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential."
-        }
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-DECISION"
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-DECISION",
+      "name": "Crossing Between Gusts",
+      "summary": "Crossing Between Gusts",
+      "narration": "The wind pulls the bridge sideways. Orelio holds the spare pin over the brace while the merchant looks from his wagon to the far bank. A rope lies coiled beside the posts.",
+      "guidance": "Secure deck from stable bank Strong +0, cross singly anchored (Quick +0 only exposed). At Wind 3 plank breaks; Quick −1 or 1d4 damage to unsecured person; close bridge. Shuttle light goods after pedestrians or retreat."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The far bank lies within reach.",
-      "guidance": "If successful, grant Pin of the Storm's Pause (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The pin was lost during repair, not taken by thieves. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene.",
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-AFTERMATH"
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-PHASES-AFTERMATH",
+      "name": "The Far Road",
+      "summary": "The Far Road",
+      "narration": "The road on either side of the bridge is clear of the broken cargo brace. Orelio checks the repaired pin and begins writing a restriction notice.",
+      "guidance": "Record whether route open to pedestrians or closed; no wagon if unsafe. Reward and provenance: Pin of Storm's Pause is a spare magical wind-warning tool, not essential structural pin; offered once repair is documented. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The pin was lost during repair, not taken by thieves.",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Missing Iron. Vigilant +0 confirms pin fell rather than stolen.",
       "phases": [
         "search"
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Crossing Between Gusts.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -125,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-EVENTS-PRESSURE-PEAKS",
       "title": "Wind Peaks",
-      "text": "A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. GM resolves once; no automatic sheet changes.",
+      "text": "At Wind 3 plank breaks; Quick −1 or 1d4 damage to unsecured person; close bridge. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The pin was lost during repair, not taken by thieves. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -149,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Orelio",
-      "text": "Orders wagons to halt and controls a narrow approach with his spear; prioritizes rescue over pursuit.",
+      "text": "Orelio is a young bridge warden in a bronze clasp, responsible for travelers. Spear and padded armor deter theft, but his hammer and spare rope are crucial. “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
       "phases": [
         "arrival",
         "search",
@@ -245,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Bridge warden",
             "resistance": "Challenging",
-            "background": "A storm damages a suspension bridge; only enough iron remains for one repair. The pin was lost during repair, not taken by thieves.",
-            "personalGoal": "Orelio prioritizes people before cargo, but both sides insist their wagons are essential.",
+            "background": "Orelio is a young bridge warden in a bronze clasp, responsible for travelers. Spear and padded armor deter theft, but his hammer and spare rope are crucial.",
+            "personalGoal": "“Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
             "manner": "Non-hostile",
-            "tactics": "Orders wagons to halt and controls a narrow approach with his spear; prioritizes rescue over pursuit.",
+            "tactics": "“Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
             "age": "28",
             "appearance": "A square-jawed young warden with a brown cloak and a bronze clasp.",
             "shadow": "Natural, earthy tones",
@@ -270,7 +246,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -286,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -300,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the bridge warden.",
+              "description": "Spare Rope. Orelio is a young bridge warden in a bronze clasp, responsible for travelers. Spear and padded armor deter theft, but his hammer and spare rope are crucial.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -316,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the bridge warden.",
+              "description": "Pin Hammer. Orelio is a young bridge warden in a bronze clasp, responsible for travelers. Spear and padded armor deter theft, but his hammer and spare rope are crucial.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -384,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -418,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "polearmmastery",
-              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
               "novice": {
                 "isActive": true,
                 "description": "Polearm Mastery — Novice. See the published rule.",
@@ -452,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "manatarms",
-              "description": "Published Symbaroum 1e rule: Man-at-Arms. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Man-at-Arms. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.",
               "novice": {
                 "isActive": true,
                 "description": "Man-at-Arms — Novice. See the published rule.",
@@ -483,14 +459,131 @@
         ]
       },
       "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-FEATURED"
+    },
+    {
+      "id": "jevalo",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-JEVALO",
+      "name": "Jevalo",
+      "description": "Caravan merchant — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Avoid ruinous loss of loaded cargo. Offers labor and accepts safe delayed cargo transfer.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Jevalo",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Jevalo",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Caravan merchant",
+            "age": "Adult",
+            "appearance": "Heavy cloak, ledger pouch",
+            "background": "Avoid ruinous loss of loaded cargo",
+            "personalGoal": "Avoid ruinous loss of loaded cargo",
+            "tactics": "Offers labor and accepts safe delayed cargo transfer",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Cargo ledger",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "List of crates and owners.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-ACTORS-JEVALO-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Pin of the Storm's Pause",
-      "text": "Mystical Treasure. Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Pin of Storm's Pause is a spare magical wind-warning tool, not essential structural pin; offered once repair is documented. Pin of the Storm's Pause: Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Pin of Storm's Pause is a spare magical wind-warning tool, not essential structural pin; offered once repair is documented.",
       "image": "assets/036-rewards.webp",
       "phases": [
         "aftermath"
@@ -500,7 +593,7 @@
         "type": "equipment",
         "img": "assets/036-rewards.webp",
         "system": {
-          "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Forged spare pin offered after repairs. The forged pin dulls its vibration shortly before a gust. No binding required. Pin of Storm's Pause is a spare magical wind-warning tool, not essential structural pin; offered once repair is documented.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -513,7 +606,7 @@
               "description": "Free; Vigilant; sense the approach of one local gust within the next round; no weather control; 1 temporary Corruption; once per scene. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -523,39 +616,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Road Above the Thunder — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-TABLES-DETAIL",
+      "name": "The Road Above the Thunder — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Inspect pin (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Wind catches the loaded wagon. Advance Wind by 1 only if the party delays or fails an attempt.",
-        "Alternative: Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. Reveal a safe opportunity without forcing this decision."
+        "An extra rope is found among wagon gear.",
+        "A lull provides safe working time.",
+        "The merchant offers labor when shown broken brace."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Road Above the Thunder — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A storm damages a suspension bridge; only enough iron remains for one repair. The pin was lost during repair, not taken by thieves.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Orelio maintains an isolated mountain suspension bridge. After a storm a main deck support pin was lost when workers retreated; a spare pin can restore the pedestrian deck but cannot immediately repair a separate cargo brace. A merchant wants a loaded wagon across before weather worsens. Orelio insists people first. A rope-assisted bypass offers safe passage if repair fails.\n\nCAST AND ROLEPLAY\nOrelio: Orelio is a young bridge warden in a bronze clasp, responsible for travelers. Spear and padded armor deter theft, but his hammer and spare rope are crucial. “Iron enough for people, not for wagons.” Leader organizes staggered crossing; Polearm Mastery only in defense.\n\nSUPPORTING CAST\nJevalo — Caravan merchant. Avoid ruinous loss of loaded cargo. Offers labor and accepts safe delayed cargo transfer.",
       "generated": true,
       "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Secure for pedestrians, stagger crossings and shuttle cargo later or retreat. Reward: Pin of the Storm's Pause (2 thaler), if earned.",
-    "Failure or retreat: A plank breaks; Quick -1 or 1d4 damage to an unsecured person; bridge closes. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Pedestrians cross safely, cargo delayed.",
+    "Partial success: All sheltered but bridge shut.",
+    "Failure or retreat: Bridge damaged further; arrange alternate route.",
+    "Reward: Pin of Storm's Pause is a spare magical wind-warning tool, not essential structural pin; offered once repair is documented.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-036-THE-ROAD-ABOVE-THE-THUNDER"
 }

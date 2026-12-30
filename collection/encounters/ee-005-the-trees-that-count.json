@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-005-the-trees-that-count",
   "title": "The Trees That Count",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
   "habitat": "Forest",
   "type": "Exploration, Investigation, Stealth",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands.",
-  "background": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands. Sarnio will not trust strangers with the route until they identify the counterfeit marks. GM-only truth: The false marks were laid by a hungry former courier, not a supernatural forest curse.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Exposure at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Sarnio: Veteran — use listed build. Experienced — reduce Acrobatics to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Sarnio ferries medicine between Ambrian settlements and a forest-edge trading post, using innocent-looking ribbon intervals to keep buyers from following him to supply caches. Raiders intercepted a delivery and tied a decoy trail toward a narrow ravine. His apprentice Lerna has already followed it. A double knot on the wrong side of the tree identifies tampering; the original route follows old woodcutters' blazes. Raiders want supplies rather than a massacre. The forest itself is dangerous, even close to civilization.\n\nCAST AND ROLEPLAY\nSarnio: Sarnio's weathered hood hides his courier badge; he runs medicine because a distant relative once died waiting for it. His satchel and cord carry practical route markers; he would rather evade than fight. “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.\n\nSUPPORTING CAST\nLerna — Courier apprentice. Deliver fever medicine and survive the ambush. Leaves scratched trail clues; retreats rather than fights.",
+  "scaling": "Novices face one nervous raider and an obvious old blaze; veterans can discover the raiders' employer from a second cache without forcing combat.",
   "image": "assets/005-covers.webp",
   "elements": [
     {
@@ -33,96 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands.",
-      "narration": "Each ash bears a ribbon. Wind turns every strip in the same direction except the one immediately before you.",
-      "guidance": "Sarnio will not trust strangers with the route until they identify the counterfeit marks. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Exposure by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/005-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-ARRIVAL"
+      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-ARRIVAL",
+      "name": "Eight White Ribbons",
+      "summary": "Eight White Ribbons",
+      "narration": "White strips of cloth hang from saplings beside the forest path. A lean, hooded traveler stands counting them, holding a satchel against his chest. He looks down a narrow side trail where fresh boot prints disappear. “I sent my apprentice ahead. Something about these markers is wrong.”",
+      "guidance": "Show ribbon intervals and ask whether PCs help find Lerna. She has the medicine for two fever patients. Sarnio can explain system but not who changed it.",
+      "image": "assets/005-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A frayed ribbon catches on a low branch.",
-      "guidance": "Find fibers different from the originals (Vigilant +1); reconstruct the original count (Cunning -1); follow bootprints while avoiding the marked path (Discreet +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The false marks were laid by a hungry former courier, not a supernatural forest curse.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-SEARCH"
+      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-SEARCH",
+      "name": "The Wrong Knot",
+      "summary": "The Wrong Knot",
+      "narration": "The next ribbon is tied to a young birch. Its knot faces the trail instead of the trunk. Beyond it the ground drops into tangled brush, while faded cuts mark older trees along the broader path.",
+      "guidance": "Vigilant +0 spots boot prints toward ravine and a dropped medicine wrapper; Cunning +0 sees knot reversed. Failure still finds marks, but Exposure +1. Bushcraft or careful tracking identifies old route. Raiders watch the strangled birch."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "A twig breaks beyond the false trail.",
-      "guidance": "Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. If Exposure reaches 3, resolve the pressure event once: A stolen supply crate is lost and the courier needs a new hiding place; pursuers can be evaded with Discreet -2. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Sarnio: Veteran — use listed build. Experienced — reduce Acrobatics to Novice.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-DECISION"
+      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-DECISION",
+      "name": "The Ravine Meeting",
+      "summary": "The Ravine Meeting",
+      "narration": "Leaves rustle below a narrow ledge. A young woman sits beside a satchel on a flat rock while two travelers with drawn blades stand farther down the slope. One calls up, “Leave the pack and walk away.”",
+      "guidance": "Lerna is unhurt and wants to deliver medicine. Negotiate trade (Persuasive −2), distract from original path (Discreet +0), or flank and rescue. Use two ordinary human bandits if combat starts; they flee once one is wounded. At Exposure 3 they move Lerna toward a second exit; track freely."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The last knot vanishes into the leaves.",
-      "guidance": "If successful, grant Ribbon of the True Trail (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The false marks were laid by a hungry former courier, not a supernatural forest curse. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene.",
-      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-AFTERMATH"
+      "code": "EE-005-THE-TREES-THAT-COUNT-PHASES-AFTERMATH",
+      "name": "Back to the Blazed Trees",
+      "summary": "Back to the Blazed Trees",
+      "narration": "The older tree markings lead toward a clearing where the path broadens again. Sarnio stops beside a white ribbon, looking first at the knot and then back toward the ravine.",
+      "guidance": "Remove decoys, recover medicine; if delivery missed arrange alternative carrier. Never expose cache publicly without Sarnio's consent. Reward and provenance: Sarnio gives a spare marked ribbon treated by a forest charm-maker; its navigational power follows a known trail, not a promise of safe passage. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The false marks were laid by a hungry former courier, not a supernatural forest curse.",
+      "code": "EE-005-THE-TREES-THAT-COUNT-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Wrong Knot. Vigilant +0 spots boot prints toward ravine and a dropped medicine wrapper.",
       "phases": [
         "search"
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-005-THE-TREES-THAT-COUNT-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Ravine Meeting.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-005-THE-TREES-THAT-COUNT-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -138,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-005-THE-TREES-THAT-COUNT-EVENTS-PRESSURE-PEAKS",
       "title": "Exposure Peaks",
-      "text": "A stolen supply crate is lost and the courier needs a new hiding place; pursuers can be evaded with Discreet -2. GM resolves once; no automatic sheet changes.",
+      "text": "At Exposure 3 they move Lerna toward a second exit; track freely. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-005-THE-TREES-THAT-COUNT-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The false marks were laid by a hungry former courier, not a supernatural forest curse. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -162,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Sarnio",
-      "text": "Stays off the open path and watches the flanks; breaks contact rather than contesting a superior force. Uses trail signs to lead allies away.",
+      "text": "Sarnio's weathered hood hides his courier badge; he runs medicine because a distant relative once died waiting for it. His satchel and cord carry practical route markers; he would rather evade than fight. “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
       "phases": [
         "arrival",
         "search",
@@ -258,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Forest courier",
             "resistance": "Challenging",
-            "background": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands. The false marks were laid by a hungry former courier, not a supernatural forest curse.",
-            "personalGoal": "Sarnio will not trust strangers with the route until they identify the counterfeit marks.",
+            "background": "Sarnio's weathered hood hides his courier badge; he runs medicine because a distant relative once died waiting for it. His satchel and cord carry practical route markers; he would rather evade than fight.",
+            "personalGoal": "“We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
             "manner": "Non-hostile",
-            "tactics": "Stays off the open path and watches the flanks; breaks contact rather than contesting a superior force. Uses trail signs to lead allies away.",
+            "tactics": "“We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
             "age": "24",
             "appearance": "A lean traveler with a weather-darkened hood and a guarded expression.",
             "shadow": "Natural, earthy tones",
@@ -283,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -299,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -313,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the forest courier.",
+              "description": "Satchel. Sarnio's weathered hood hides his courier badge; he runs medicine because a distant relative once died waiting for it. His satchel and cord carry practical route markers; he would rather evade than fight.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -329,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the forest courier.",
+              "description": "Trail Cord. Sarnio's weathered hood hides his courier badge; he runs medicine because a distant relative once died waiting for it. His satchel and cord carry practical route markers; he would rather evade than fight.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -417,7 +380,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "acrobatics",
-              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
@@ -451,7 +414,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "backstab",
-              "description": "Published Symbaroum 1e rule: Backstab. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Backstab. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.",
               "novice": {
                 "isActive": true,
                 "description": "Backstab — Novice. See the published rule.",
@@ -482,14 +445,131 @@
         ]
       },
       "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-FEATURED"
+    },
+    {
+      "id": "lerna",
+      "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-LERNA",
+      "name": "Lerna",
+      "description": "Courier apprentice — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Deliver fever medicine and survive the ambush. Leaves scratched trail clues; retreats rather than fights.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Lerna",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Lerna",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Courier apprentice",
+            "age": "Adult",
+            "appearance": "Mud-stained cloak and medicine satchel",
+            "background": "Deliver fever medicine and survive the ambush",
+            "personalGoal": "Deliver fever medicine and survive the ambush",
+            "tactics": "Leaves scratched trail clues; retreats rather than fights",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Medicine satchel",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Two patients await the wrapped medicine; not automatic loot.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-005-THE-TREES-THAT-COUNT-ACTORS-LERNA-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Ribbon of the True Trail",
-      "text": "Mystical Treasure. Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Sarnio gives a spare marked ribbon treated by a forest charm-maker; its navigational power follows a known trail, not a promise of safe passage. Ribbon of the True Trail: Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Sarnio gives a spare marked ribbon treated by a forest charm-maker; its navigational power follows a known trail, not a promise of safe passage.",
       "image": "assets/005-rewards.webp",
       "phases": [
         "aftermath"
@@ -499,7 +579,7 @@
         "type": "equipment",
         "img": "assets/005-rewards.webp",
         "system": {
-          "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Folded cloth map coded in knots. Knots tighten toward the last path the bearer personally marked. No binding required. Sarnio gives a spare marked ribbon treated by a forest charm-maker; its navigational power follows a known trail, not a promise of safe passage.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -512,7 +592,7 @@
               "description": "Active; Resolute; on success identify the direction of that marked trail within 300 m; no indication of safety; 1 temporary Corruption; once per scene. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -522,39 +602,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Trees That Count — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-005-THE-TREES-THAT-COUNT-TABLES-DETAIL",
+      "name": "The Trees That Count — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Find fibers different from the originals (Vigilant +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: A twig breaks beyond the false trail. Advance Exposure by 1 only if the party delays or fails an attempt.",
-        "Alternative: Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. Reveal a safe opportunity without forcing this decision."
+        "A dropped strip has sap fresher than the other markers.",
+        "Lerna leaves a scratched arrow on bark.",
+        "Raiders argue about keeping the medicine, offering a window for negotiation."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-005-THE-TREES-THAT-COUNT-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Trees That Count — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands. The false marks were laid by a hungry former courier, not a supernatural forest curse.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Sarnio ferries medicine between Ambrian settlements and a forest-edge trading post, using innocent-looking ribbon intervals to keep buyers from following him to supply caches. Raiders intercepted a delivery and tied a decoy trail toward a narrow ravine. His apprentice Lerna has already followed it. A double knot on the wrong side of the tree identifies tampering; the original route follows old woodcutters' blazes. Raiders want supplies rather than a massacre. The forest itself is dangerous, even close to civilization.\n\nCAST AND ROLEPLAY\nSarnio: Sarnio's weathered hood hides his courier badge; he runs medicine because a distant relative once died waiting for it. His satchel and cord carry practical route markers; he would rather evade than fight. “We agreed seven trees. I counted eight. She is already ahead of us.” Bushcraft reads cuts, Acrobatics keeps him mobile, Backstab only when a hostile ambush cannot be avoided.\n\nSUPPORTING CAST\nLerna — Courier apprentice. Deliver fever medicine and survive the ambush. Leaves scratched trail clues; retreats rather than fights.",
       "generated": true,
       "code": "EE-005-THE-TREES-THAT-COUNT-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Guide Sarnio along the true route or leave decoy ribbons to draw the pursuers away. Reward: Ribbon of the True Trail (4 thaler), if earned.",
-    "Failure or retreat: A stolen supply crate is lost and the courier needs a new hiding place; pursuers can be evaded with Discreet -2. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Lerna and medicine returned safely.",
+    "Partial success: Lerna rescued but supplies traded; find replacements.",
+    "Failure or retreat: Raiders escape with cargo; Sarnio offers a renewed tracking expedition.",
+    "Reward: Sarnio gives a spare marked ribbon treated by a forest charm-maker; its navigational power follows a known trail, not a promise of safe passage.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-005-THE-TREES-THAT-COUNT"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-030-the-valve-beneath-the-steps",
   "title": "The Valve Beneath the Steps",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
   "habitat": "Flooded Ruin",
   "type": "Puzzles, Exploration, Hazards",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber.",
-  "background": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber. Gordrek wants access without flooding the escape tunnel. GM-only truth: The mechanism drains water; the marks indicate flow direction.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Pressure at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Gordrek: Veteran — use listed build. Experienced — reduce Hammer Rhythm to Novice and omit Blacksmith. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Gordrek is a dwarf engineer examining a flooded Symbarian stair chamber. Its old hydraulic system is under pressure after debris clogged a drain. Three valves control bypass, drain, and intake; the correct sequence is close intake, open bypass to equalize, open drain. Opening drain under full pressure threatens a chamber wall. He wears goggles against spray, not magic. A route above water can leave the ruin intact if repairs are too risky.\n\nCAST AND ROLEPLAY\nGordrek: Gordrek's goggles and braided beard suit underground engineering; his hammer and tools are for pins and fittings, not automatic magic. “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
+  "scaling": "Novices get diagram read by Gordrek; veterans clear a second debris trap without changing sequence.",
   "image": "assets/030-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber.",
-      "narration": "Water slides backward over the stair. A bronze pipe throbs like a sleeping animal.",
-      "guidance": "Gordrek wants access without flooding the escape tunnel. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Pressure by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/030-covers.webp",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-ARRIVAL"
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-ARRIVAL",
+      "name": "Water on the Steps",
+      "summary": "Water on the Steps",
+      "narration": "A stone stair plunges into dark water. Three brass-capped valves stand beneath old carved arrows. A dwarf with goggles perched on his brow watches bubbles climb a side wall. “The water should be lower than that. Something is still feeding it.”",
+      "guidance": "Show valves and upper walkway, explain no requirement to drain chamber.",
+      "image": "assets/030-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A pressure arrow points toward a narrow pipe.",
-      "guidance": "Inspect pressure arrows (Cunning +0); sound lower pipe (Vigilant -1); identify overflow (Cunning +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The mechanism drains water; the marks indicate flow direction.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-SEARCH"
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-SEARCH",
+      "name": "The Flow Diagram",
+      "summary": "The Flow Diagram",
+      "narration": "A stone plate above the valves bears three pictograms: an inward arrow, two linked circles and a downward arrow. A faint vibration runs through the drain valve, while the bypass pipe is cool.",
+      "guidance": "Cunning +0 interprets close intake, equalize, drain. Vigilant +0 spots pressure at drain; failure Pressure +1. Gordrek confirms diagram; no duplicate rolls for sequence."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The lower valve rattles.",
-      "guidance": "Open overflow, release pressure, then lower gate; if stuck, choose an upper route. If Pressure reaches 3, resolve the pressure event once: Quick -1 or 1d4 damage, then close all valves and reset. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Gordrek: Veteran — use listed build. Experienced — reduce Hammer Rhythm to Novice and omit Blacksmith.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Pressure tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-DECISION"
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-DECISION",
+      "name": "The Three Valves",
+      "summary": "The Three Valves",
+      "narration": "The lower valve trembles in its housing. A column of bubbles rises beside the stair, and water laps at the edge of an equipment shelf. Gordrek raises a hand to wait for your signal.",
+      "guidance": "Correct order no test if valve moves; Strong +0 only if stuck. Clear debris after equalizing; use upper route alternatively. At Pressure 3 pipe bursts once, Quick +0 or 1d4 damage to exposed PC; repair needed, retreat remains."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The stair emerges from the receding water.",
-      "guidance": "If successful, grant Handle of the Held Current (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The mechanism drains water; the marks indicate flow direction. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day.",
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-AFTERMATH"
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-PHASES-AFTERMATH",
+      "name": "The Receding Stair",
+      "summary": "The Receding Stair",
+      "narration": "The upper shelf is dry enough for tools. Gordrek checks the walls and listens to the pipes before turning toward you. A spare valve fitting sits in a recessed tool box.",
+      "guidance": "If water remains, describe shelf and exit only, no false success. Reward and provenance: Handle of Held Current detects rising pressure on ordinary valves; Gordrek offers spare after rescue/repair. It cannot control water. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The mechanism drains water; the marks indicate flow direction.",
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Flow Diagram. Cunning +0 interprets close intake, equalize, drain.",
       "phases": [
         "search"
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Three Valves.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-EVENTS-PRESSURE-PEAKS",
       "title": "Pressure Peaks",
-      "text": "Quick -1 or 1d4 damage, then close all valves and reset. GM resolves once; no automatic sheet changes.",
+      "text": "At Pressure 3 pipe bursts once, Quick +0 or 1d4 damage to exposed PC; repair needed, retreat remains. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The mechanism drains water; the marks indicate flow direction. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Gordrek",
-      "text": "Directs others to the valves, shields the escape route and delivers measured hammer blows if attacked.",
+      "text": "Gordrek's goggles and braided beard suit underground engineering; his hammer and tools are for pins and fittings, not automatic magic. “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
       "phases": [
         "arrival",
         "search",
@@ -255,10 +222,10 @@
             "race": "Dwarf",
             "occupation": "Engineer",
             "resistance": "Challenging",
-            "background": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber. The mechanism drains water; the marks indicate flow direction.",
-            "personalGoal": "Gordrek wants access without flooding the escape tunnel.",
+            "background": "Gordrek's goggles and braided beard suit underground engineering; his hammer and tools are for pins and fittings, not automatic magic.",
+            "personalGoal": "“A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
             "manner": "Non-hostile",
-            "tactics": "Directs others to the valves, shields the escape route and delivers measured hammer blows if attacked.",
+            "tactics": "“A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
             "age": "61",
             "appearance": "A braided beard, sturdy coat and goggles pushed up on his brow.",
             "shadow": "Not applicable — Earth Bound",
@@ -280,7 +247,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -296,7 +263,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -310,7 +277,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the dwarf engineer.",
+              "description": "Valve Spanner. Gordrek's goggles and braided beard suit underground engineering; his hammer and tools are for pins and fittings, not automatic magic.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -326,7 +293,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the dwarf engineer.",
+              "description": "Oil Lantern. Gordrek's goggles and braided beard suit underground engineering; his hammer and tools are for pins and fittings, not automatic magic.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -394,7 +361,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "earthbound",
-              "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
               "novice": {
                 "isActive": true,
                 "description": "Earth Bound — Novice. See the published rule.",
@@ -428,7 +395,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "hammerrhythm",
-              "description": "Published Symbaroum 1e rule: Hammer Rhythm. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Hammer Rhythm. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
               "novice": {
                 "isActive": true,
                 "description": "Hammer Rhythm — Novice. See the published rule.",
@@ -462,7 +429,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "blacksmith",
-              "description": "Published Symbaroum 1e rule: Blacksmith. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Blacksmith. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
               "novice": {
                 "isActive": true,
                 "description": "Blacksmith — Novice. See the published rule.",
@@ -496,7 +463,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -533,8 +500,8 @@
     {
       "id": "reward",
       "name": "Handle of the Held Current",
-      "text": "Mystical Treasure. Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Handle of Held Current detects rising pressure on ordinary valves; Gordrek offers spare after rescue/repair. It cannot control water. Handle of the Held Current: Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Handle of Held Current detects rising pressure on ordinary valves; Gordrek offers spare after rescue/repair. It cannot control water.",
       "image": "assets/030-rewards.webp",
       "phases": [
         "aftermath"
@@ -544,7 +511,7 @@
         "type": "equipment",
         "img": "assets/030-rewards.webp",
         "system": {
-          "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Removable spare engineering handle. The bronze handle hums when water pressure rises. No binding required. Handle of Held Current detects rising pressure on ordinary valves; Gordrek offers spare after rescue/repair. It cannot control water.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -557,7 +524,7 @@
               "description": "Free; Vigilant; detect rising pressure in the attached ordinary valve for one minute; no automatic control or repair; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -567,39 +534,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Valve Beneath the Steps — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-TABLES-DETAIL",
+      "name": "The Valve Beneath the Steps — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Inspect pressure arrows (Cunning +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The lower valve rattles. Advance Pressure by 1 only if the party delays or fails an attempt.",
-        "Alternative: Open overflow, release pressure, then lower gate; if stuck, choose an upper route. Reveal a safe opportunity without forcing this decision."
+        "The intake arrow is visible beneath mineral crust.",
+        "A spare wrench fits bypass.",
+        "An upper walkway remains above surge."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Valve Beneath the Steps — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber. The mechanism drains water; the marks indicate flow direction.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Gordrek is a dwarf engineer examining a flooded Symbarian stair chamber. Its old hydraulic system is under pressure after debris clogged a drain. Three valves control bypass, drain, and intake; the correct sequence is close intake, open bypass to equalize, open drain. Opening drain under full pressure threatens a chamber wall. He wears goggles against spray, not magic. A route above water can leave the ruin intact if repairs are too risky.\n\nCAST AND ROLEPLAY\nGordrek: Gordrek's goggles and braided beard suit underground engineering; his hammer and tools are for pins and fittings, not automatic magic. “A door does not know a prayer from a pressure surge.” Earth Bound reflects heritage, Blacksmith and Hammer Rhythm assist fittings.",
       "generated": true,
       "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Open overflow, release pressure, then lower gate; if stuck, choose an upper route. Reward: Handle of the Held Current (4 thaler), if earned.",
-    "Failure or retreat: Quick -1 or 1d4 damage, then close all valves and reset. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Stair drained without collapse.",
+    "Partial success: Alternative upper route found, ruin not drained.",
+    "Failure or retreat: Pipe damaged; mark and return with tools.",
+    "Reward: Handle of Held Current detects rising pressure on ordinary valves; Gordrek offers spare after rescue/repair. It cannot control water.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-030-THE-VALVE-BENEATH-THE-STEPS"
 }

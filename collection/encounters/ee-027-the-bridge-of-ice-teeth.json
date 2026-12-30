@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-027-the-bridge-of-ice-teeth",
   "title": "The Bridge of Ice Teeth",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
   "habitat": "Mountain",
   "type": "Hazards, Survival, Exploration",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises.",
-  "background": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. Kaldra wants everyone safe including her pack animal; she is prepared to retreat. GM-only truth: The bridge never was permanent; retreat may be best.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Thaw at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Kaldra: Veteran — use listed build. Experienced — reduce Axe Artist to Novice and omit Acrobatics. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Kaldra guides caravans along the Titans. Overnight freezing formed a narrow ice span while the lower detour remains choked with snow. The rising sun will weaken ice; escort two pilgrims before thaw or make a slower protected route. The guide lost a client previously and refuses to cross without a fixed rope.\n\nCAST AND ROLEPLAY\nKaldra: Kaldra's frostburned cheeks and fur collar show mountain experience. Axe cuts anchor points in wood, rope and crampons enable safe traverse. “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
+  "scaling": "Novices use a fixed anchor and optional detour; veteran groups escort fragile cargo while maintaining safety.",
   "image": "assets/027-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises.",
-      "narration": "The gorge breathes cold air upward through blue ice. Needle-like crystals fall from the underside.",
-      "guidance": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Thaw by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/027-covers.webp",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Thaw tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-ARRIVAL"
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-ARRIVAL",
+      "name": "The Ice Teeth",
+      "summary": "The Ice Teeth",
+      "narration": "A gorge opens between two ridges. An ice span hangs across it, fringed with sharp white teeth. A mountain guide tests the near bank with her staff while two pilgrims watch the sunlight reach the opposite rocks.",
+      "guidance": "Show span, lower detour, anchor tree. Kaldra explains thaw risk; PCs can wait for cold or detour.",
+      "image": "assets/027-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A crack threads across the ice.",
-      "guidance": "Probe thick ice (Vigilant -1); rig ropes on rock (Strong -1); locate alternate ridge (Cunning +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The bridge never was permanent; retreat may be best.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-SEARCH"
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-SEARCH",
+      "name": "Reading the Thaw",
+      "summary": "Reading the Thaw",
+      "narration": "Small droplets fall from the ice toward the ravine. A line of old rope marks the near bank. Below, a narrow shelf follows the gorge beneath windblown snow.",
+      "guidance": "Vigilant +0 checks cracks, Cunning +0 identifies stable anchor. Failure Thaw +1. Guide knows detour; assess time without unnecessary rolls."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The sun edges above the ridge.",
-      "guidance": "Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. If Thaw reaches 3, resolve the pressure event once: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Kaldra: Veteran — use listed build. Experienced — reduce Axe Artist to Novice and omit Acrobatics.",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Thaw tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-DECISION"
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-DECISION",
+      "name": "One at a Time",
+      "summary": "One at a Time",
+      "narration": "A faint crack crosses the ice. Kaldra winds a rope around the anchor and waits beside the first pilgrim. The sun is rising behind the opposite ridge.",
+      "guidance": "Use secured crossing singly (Quick +0, rope +2); failure drops gear or 1d4 Toughness from slip, rope prevents fall. Thaw 3 closes span, take detour; don't force crossing. Strong +0 clears lower obstruction."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The rope slackens on solid rock.",
-      "guidance": "If successful, grant Crampons of the Anchored Step (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The bridge never was permanent; retreat may be best. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene.",
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-AFTERMATH"
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-PHASES-AFTERMATH",
+      "name": "The Far Ridge",
+      "summary": "The Far Ridge",
+      "narration": "The trail curves behind a ridge where sunlight no longer reaches the snow. Kaldra checks the rope and looks back toward the crossing.",
+      "guidance": "Mark closed route, warm travelers and note delay. If not crossed, narrate safe detour instead. Reward and provenance: Crampons arrest a slip on ordinary ice, not collapsing span. Kaldra gives her spare protective set after safe escort. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The bridge never was permanent; retreat may be best.",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Reading the Thaw. Vigilant +0 checks cracks, Cunning +0 identifies stable anchor.",
       "phases": [
         "search"
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at One at a Time.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-EVENTS-PRESSURE-PEAKS",
       "title": "Thaw Peaks",
-      "text": "Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. GM resolves once; no automatic sheet changes.",
+      "text": "Use secured crossing singly (Quick +0, rope +2); failure drops gear or 1d4 Toughness from slip, rope prevents fall. Thaw 3 closes span, take detour; don't force crossing. Strong +0 clears lower obstruction. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The bridge never was permanent; retreat may be best. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Kaldra",
-      "text": "Commands a rope team, watches for unstable snow and uses her axe to hold back attackers until the others reach safe footing.",
+      "text": "Kaldra's frostburned cheeks and fur collar show mountain experience. Axe cuts anchor points in wood, rope and crampons enable safe traverse. “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
       "phases": [
         "arrival",
         "search",
@@ -251,10 +222,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Mountain guide",
             "resistance": "Strong",
-            "background": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. The bridge never was permanent; retreat may be best.",
-            "personalGoal": "Kaldra wants everyone safe including her pack animal; she is prepared to retreat.",
+            "background": "Kaldra's frostburned cheeks and fur collar show mountain experience. Axe cuts anchor points in wood, rope and crampons enable safe traverse.",
+            "personalGoal": "“A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
             "manner": "Non-hostile",
-            "tactics": "Commands a rope team, watches for unstable snow and uses her axe to hold back attackers until the others reach safe footing.",
+            "tactics": "“A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
             "age": "35",
             "appearance": "Windburned cheeks, braided hair and a thick fur collar.",
             "shadow": "Natural, earthy tones",
@@ -276,7 +247,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -292,7 +263,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -306,7 +277,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the mountain guide.",
+              "description": "Climbing Rope. Kaldra's frostburned cheeks and fur collar show mountain experience. Axe cuts anchor points in wood, rope and crampons enable safe traverse.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -322,7 +293,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the mountain guide.",
+              "description": "Ice Pick. Kaldra's frostburned cheeks and fur collar show mountain experience. Axe cuts anchor points in wood, rope and crampons enable safe traverse.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -410,7 +381,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "axeartist",
-              "description": "Published Symbaroum 1e rule: Axe Artist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Axe Artist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
               "novice": {
                 "isActive": true,
                 "description": "Axe Artist — Novice. See the published rule.",
@@ -444,7 +415,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "acrobatics",
-              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
@@ -478,7 +449,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -515,8 +486,8 @@
     {
       "id": "reward",
       "name": "Crampons of the Anchored Step",
-      "text": "Artifact. Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Crampons arrest a slip on ordinary ice, not collapsing span. Kaldra gives her spare protective set after safe escort. Crampons of the Anchored Step: Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Crampons arrest a slip on ordinary ice, not collapsing span. Kaldra gives her spare protective set after safe escort.",
       "image": "assets/027-rewards.webp",
       "phases": [
         "aftermath"
@@ -526,7 +497,7 @@
         "type": "equipment",
         "img": "assets/027-rewards.webp",
         "system": {
-          "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Pair of boot grips for icy footing. The iron teeth bite briefly into ice beyond normal strength. Bind with 1 XP or 1 permanent Corruption before using any power. Crampons arrest a slip on ordinary ice, not collapsing span. Kaldra gives her spare protective set after safe escort.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -539,7 +510,7 @@
               "description": "Reaction; Quick; arrest one slipping movement on ordinary ice; stay anchored for one round; no effect on falling ice or forced movement by a creature; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -549,39 +520,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Bridge of Ice Teeth — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-TABLES-DETAIL",
+      "name": "The Bridge of Ice Teeth — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Probe thick ice (Vigilant -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The sun edges above the ridge. Advance Thaw by 1 only if the party delays or fails an attempt.",
-        "Alternative: Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. Reveal a safe opportunity without forcing this decision."
+        "Frozen branch offers a rope guide.",
+        "A pilgrim offers spare cord.",
+        "Snow settles, revealing the lower shelf."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Bridge of Ice Teeth — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises. The bridge never was permanent; retreat may be best.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Kaldra guides caravans along the Titans. Overnight freezing formed a narrow ice span while the lower detour remains choked with snow. The rising sun will weaken ice; escort two pilgrims before thaw or make a slower protected route. The guide lost a client previously and refuses to cross without a fixed rope.\n\nCAST AND ROLEPLAY\nKaldra: Kaldra's frostburned cheeks and fur collar show mountain experience. Axe cuts anchor points in wood, rope and crampons enable safe traverse. “A bridge is never safe simply because it held yesterday.” Bushcraft, Acrobatics, Leader guide and organize movement.",
       "generated": true,
       "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Cross one at a time secured by rope, or choose the longer ridge and spend four extra hours. Reward: Crampons of the Anchored Step (4 thaler), if earned.",
-    "Failure or retreat: Quick -2 or 1d6 damage ignoring armor and hang from a rope until rescued. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: All reach safe ridge.",
+    "Partial success: Detour costs hours and supplies.",
+    "Failure or retreat: Bridge closes, party returns to shelter.",
+    "Reward: Crampons arrest a slip on ordinary ice, not collapsing span. Kaldra gives her spare protective set after safe escort.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-027-THE-BRIDGE-OF-ICE-TEETH"
 }

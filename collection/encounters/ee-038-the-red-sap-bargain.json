@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-038-the-red-sap-bargain",
   "title": "The Red Sap Bargain",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
   "habitat": "Forest",
   "type": "Corruption, Survival, Combat",
   "resistance": "Mighty",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "3–4 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies.",
-  "background": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. GM-only truth: The warmth is a lure, not a bargain. Escape is safest.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Drain at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Gorebark: Veteran — use listed build. Experienced — reduce Root Wall to Novice and omit Robust. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "In Dark Davokar a towering blighted tree exudes warmth and red sap that lulls exhausted travelers. Roots drain sleeping bodies to feed corrupted tissue. A small party was drawn to shelter beneath its crown; two escaped, one named Riala remains wrapped in roots. The lure is a physical manifestation of blight, not a genuine bargain. Escape beyond crown ends its immediate reach; killing trunk is unnecessary, and cutting feeding roots creates a narrow rescue window. A sealed resin specimen from an earlier expedition lies outside root line.\n\nCAST AND ROLEPLAY\nGorebark: Gorebark is a homebrew corrupted rooted creature, gaping trunk and warm sap, unable to travel. Root Wall and Robust fit its immobility; Corrupting Attack and Regeneration model blight. It pulls sleeping prey toward feeding roots, ignores people beyond reach. Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.\n\nSUPPORTING CAST\nRiala — Exhausted traveler. Leave the corrupted tree alive. Wakes when called, assists escape when able.",
+  "scaling": "Novices get clear rope approach and only one mobile root threat; veterans rescue a second exhausted traveler while managing distance and retreat.",
   "image": "assets/038-covers.webp",
   "elements": [
     {
@@ -34,84 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies.",
-      "narration": "Red droplets fall onto leaves. Beneath the crown is a patch of warm dry soil despite bitter wind.",
-      "guidance": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Drain by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/038-covers.webp",
-      "elements": [
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        }
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-ARRIVAL"
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-ARRIVAL",
+      "name": "Warmth Under the Red Crown",
+      "summary": "Warmth Under the Red Crown",
+      "narration": "A sudden warmth gathers beneath a huge twisted tree. Red droplets run down its fissured trunk, and the ground underneath is strangely free of frost. Two exhausted travelers crouch beyond the crown. “Our friend fell asleep in there. We couldn't wake her.”",
+      "guidance": "Show cold outside and red sap; ask PCs how they approach. Riala alive, on root bank. Avoid compulsory sleep.",
+      "image": "assets/038-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Roots shift beneath the dry leaves.",
-      "guidance": "Identify root paths (Vigilant -2); test warmth outside (Cunning -1); wake sleepers (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The warmth is a lure, not a bargain. Escape is safest.",
-      "elements": [],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-SEARCH"
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-SEARCH",
+      "name": "The Feeding Roots",
+      "summary": "The Feeding Roots",
+      "narration": "A line of leaves marks where the warm ground ends. Beyond it lie abandoned blankets and a trail of dragged footprints. Roots move faintly beneath one blanket, while the red droplets quicken near the trunk.",
+      "guidance": "Vigilant +0 maps root reach, Cunning/Beast Lore recognizes feeding pattern. Witchsight may detect deep taint. Failure Drain +1. Anchor rope outside crown, wake Riala from distance if possible."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The red drops fall faster.",
-      "guidance": "Leave the crown and roots, or cut feeding root while a companion distracts it. If Drain reaches 3, resolve the pressure event once: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Gorebark: Veteran — use listed build. Experienced — reduce Root Wall to Novice and omit Robust.",
-      "elements": [
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-DECISION"
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-DECISION",
+      "name": "Pulling Free",
+      "summary": "Pulling Free",
+      "narration": "Riala stirs beneath a root arch. The trunk shudders, and a loop of root tightens around her coat. A narrow strip separates the feeding roots from the dark trees beyond the crown.",
+      "guidance": "Wake and pull with two helpers Strong +0; cut single root while decoy draws attention, or use native magic from safe point. At Drain 3 an exposed sleeping target tests Resolute −2 or 1d4 temporary Corruption and 1d4 damage ignoring armor once; awaken after event. Attacks use sheet only if root range entered."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Cold air touches your face beyond the crown.",
-      "guidance": "If successful, grant Resin of the Forsaken Tomorrow (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The warmth is a lure, not a bargain. Escape is safest. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition.",
-      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-AFTERMATH"
+      "code": "EE-038-THE-RED-SAP-BARGAIN-PHASES-AFTERMATH",
+      "name": "Cold Air Again",
+      "summary": "Cold Air Again",
+      "narration": "Beyond the crown, the air is sharply cold. The two survivors reach toward their companion while the red tree stands in the distance. A sealed container protrudes from an abandoned field satchel beyond the roots.",
+      "guidance": "Treat rescued traveler; mark site for experienced mystics. Search safe satchel only, no harvesting live sap. Reward and provenance: Resin of Forsaken Tomorrow is a sealed older specimen shaped into a costly divination relic. It offers a possible near-future consequence, not certain truth; secondary abilities mark camp and check prior use. Award only recovered outside crown. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The warmth is a lure, not a bargain. Escape is safest.",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Feeding Roots. Vigilant +0 maps root reach, Cunning/Beast Lore recognizes feeding pattern.",
       "phases": [
         "search"
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Pulling Free.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -127,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-EVENTS-PRESSURE-PEAKS",
       "title": "Drain Peaks",
-      "text": "Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. GM resolves once; no automatic sheet changes.",
+      "text": "At Drain 3 an exposed sleeping target tests Resolute −2 or 1d4 temporary Corruption and 1d4 damage ignoring armor once; awaken after event. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The warmth is a lure, not a bargain. Escape is safest. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -151,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Gorebark",
-      "text": "Waits for travelers to settle near the trunk, then lashes out at anyone cutting its feeding roots. Cannot pursue beyond its rooted reach.",
+      "text": "Gorebark is a homebrew corrupted rooted creature, gaping trunk and warm sap, unable to travel. Root Wall and Robust fit its immobility; Corrupting Attack and Regeneration model blight. It pulls sleeping prey toward feeding roots, ignores people beyond reach. Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
       "phases": [
         "arrival",
         "search",
@@ -248,10 +223,10 @@
             "race": "Abomination",
             "occupation": "Corrupted rooted flora",
             "resistance": "Mighty",
-            "background": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. The warmth is a lure, not a bargain. Escape is safest.",
-            "personalGoal": "Gorebark strikes when feeding roots are cut; it weakens sleepers near its trunk.",
+            "background": "Gorebark is a homebrew corrupted rooted creature, gaping trunk and warm sap, unable to travel. Root Wall and Robust fit its immobility; Corrupting Attack and Regeneration model blight. It pulls sleeping prey toward feeding roots, ignores people beyond reach.",
+            "personalGoal": "Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
             "manner": "Conditional Hostility",
-            "tactics": "Waits for travelers to settle near the trunk, then lashes out at anyone cutting its feeding roots. Cannot pursue beyond its rooted reach.",
+            "tactics": "Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
             "age": "Unknown",
             "appearance": "A cracked trunk with red sap dripping from a gaping fissure.",
             "shadow": "Dark, fractured hues",
@@ -273,7 +248,7 @@
               "baseDamage": "1d12",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 6 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 6 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +264,7 @@
             "system": {
               "baseProtection": "1d8",
               "state": "active",
-              "description": "NPC fixed protection 4. Homebrew encounter value.",
+              "description": "NPC fixed protection 4. Homebrew encounter value.\nEncounter use: Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -304,7 +279,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "rootwall",
-              "description": "Published Symbaroum 1e rule: Root Wall. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Root Wall. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
               "novice": {
                 "isActive": true,
                 "description": "Root Wall — Novice. See the published rule.",
@@ -338,7 +313,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "robust",
-              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
@@ -372,7 +347,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "corruptingattack",
-              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
@@ -406,7 +381,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "regeneration",
-              "description": "Published Symbaroum 1e rule: Regeneration. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Regeneration. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.",
               "novice": {
                 "isActive": true,
                 "description": "Regeneration — Novice. See the published rule.",
@@ -437,14 +412,131 @@
         ]
       },
       "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-FEATURED"
+    },
+    {
+      "id": "riala",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-RIALA",
+      "name": "Riala",
+      "description": "Exhausted traveler — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Leave the corrupted tree alive. Wakes when called, assists escape when able.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Riala",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Riala",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Exhausted traveler",
+            "age": "Adult",
+            "appearance": "Root-tangled travel coat",
+            "background": "Leave the corrupted tree alive",
+            "personalGoal": "Leave the corrupted tree alive",
+            "tactics": "Wakes when called, assists escape when able",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Travel blanket",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Caught in root arch; not a treasure.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-038-THE-RED-SAP-BARGAIN-ACTORS-RIALA-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Resin of the Forsaken Tomorrow",
-      "text": "Greater Artifact. Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Resin of Forsaken Tomorrow is a sealed older specimen shaped into a costly divination relic. It offers a possible near-future consequence, not certain truth; secondary abilities mark camp and check prior use. Award only recovered outside crown. Resin of the Forsaken Tomorrow: Full Turn; Resolute -5; GM narrates one plausible consequence of a stated action in the next hour; the vision is not guaranteed and cannot be repeated for the same choice; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power. Trace of the Hour: Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required. Seal the Moment: Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required. Estimated value (thaler): 1d1000+1000.",
+      "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Resin of Forsaken Tomorrow is a sealed older specimen shaped into a costly divination relic. It offers a possible near-future consequence, not certain truth; secondary abilities mark camp and check prior use. Award only recovered outside crown.",
       "image": "assets/038-rewards.webp",
       "phases": [
         "aftermath"
@@ -454,7 +546,7 @@
         "type": "equipment",
         "img": "assets/038-rewards.webp",
         "system": {
-          "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Sealed specimen, unsafe to burn or touch. The sealed resin flows upward when a possible future approaches. Bind with 1 XP or 1 permanent Corruption before using any power. Resin of Forsaken Tomorrow is a sealed older specimen shaped into a costly divination relic. It offers a possible near-future consequence, not certain truth; secondary abilities mark camp and check prior use. Award only recovered outside crown.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -479,7 +571,7 @@
               "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Greater Artifact",
@@ -489,39 +581,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Red Sap Bargain — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-038-THE-RED-SAP-BARGAIN-TABLES-DETAIL",
+      "name": "The Red Sap Bargain — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Identify root paths (Vigilant -2). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The red drops fall faster. Advance Drain by 1 only if the party delays or fails an attempt.",
-        "Alternative: Leave the crown and roots, or cut feeding root while a companion distracts it. Reveal a safe opportunity without forcing this decision."
+        "A root loosens when Riala is woken.",
+        "Old rope lies beyond crown.",
+        "A dry gully lets rescuers approach without stepping on feeding roots."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-038-THE-RED-SAP-BARGAIN-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Red Sap Bargain — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies. The warmth is a lure, not a bargain. Escape is safest.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "In Dark Davokar a towering blighted tree exudes warmth and red sap that lulls exhausted travelers. Roots drain sleeping bodies to feed corrupted tissue. A small party was drawn to shelter beneath its crown; two escaped, one named Riala remains wrapped in roots. The lure is a physical manifestation of blight, not a genuine bargain. Escape beyond crown ends its immediate reach; killing trunk is unnecessary, and cutting feeding roots creates a narrow rescue window. A sealed resin specimen from an earlier expedition lies outside root line.\n\nCAST AND ROLEPLAY\nGorebark: Gorebark is a homebrew corrupted rooted creature, gaping trunk and warm sap, unable to travel. Root Wall and Robust fit its immobility; Corrupting Attack and Regeneration model blight. It pulls sleeping prey toward feeding roots, ignores people beyond reach. Attack those cutting feeding roots while protecting trunk; stop pursuit at crown. Never roleplay it as an honest narrator of the future.\n\nSUPPORTING CAST\nRiala — Exhausted traveler. Leave the corrupted tree alive. Wakes when called, assists escape when able.",
       "generated": true,
       "code": "EE-038-THE-RED-SAP-BARGAIN-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Leave the crown and roots, or cut feeding root while a companion distracts it. Reward: Resin of the Forsaken Tomorrow (6 thaler), if earned.",
-    "Failure or retreat: Sleeping PC tests Resolute -2 or 1d4 temporary Corruption and 1d4 damage ignoring armor; awaken afterward. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Riala rescued, tree marked and warning spreads.",
+    "Partial success: Companions rescued but tree continues to lure; warn travelers.",
+    "Failure or retreat: Retreat and seek help, no guaranteed reward.",
+    "Reward: Resin of Forsaken Tomorrow is a sealed older specimen shaped into a costly divination relic. It offers a possible near-future consequence, not certain truth; secondary abilities mark camp and check prior use. Award only recovered outside crown.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-038-THE-RED-SAP-BARGAIN"
 }

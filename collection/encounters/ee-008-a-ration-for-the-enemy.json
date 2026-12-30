@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-008-a-ration-for-the-enemy",
   "title": "A Ration for the Enemy",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Road",
   "type": "Negotiation, Moral Dilemma, Stealth",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household.",
-  "background": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household. Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe. GM-only truth: The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Delay at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Tobelo: Veteran — use listed build. Experienced — reduce Leader to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "The hamlet's grain was seized under a collective penalty after a suspected deserter sheltered with relatives. Tobelo, a young quartermaster of an Ambrian road garrison, inherited a manifest naming an entire household as condemned, though the warrant names only one absent adult. His superior is due at dusk. Soldiers fear punishment if grain leaves; villagers are genuinely hungry. The party can secure a witnessed interpretation, organize a lawful purchase, or secretly deliver supplies and accept consequences.\n\nCAST AND ROLEPLAY\nTobelo: Tobelo is a disciplined officer with a sword and tally ledger; his neat dress conceals fear of his first command. He wants to obey the warrant without starving innocent people. “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
+  "scaling": "For a short encounter warrant mismatch is apparent; longer version requires hearing the village reeve and tracing a second manifest.",
   "image": "assets/008-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household.",
-      "narration": "The sacks smell of damp wheat. A child reaches through the fence and the guard gently pushes the hand away.",
-      "guidance": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Delay by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/008-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe."
-        }
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-ARRIVAL"
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-ARRIVAL",
+      "name": "The Grain at the Gate",
+      "summary": "The Grain at the Gate",
+      "narration": "Sacks of grain stand beneath an awning beside a road barricade. A woman with an empty bowl argues with a guard while children wait beyond the ditch. The quartermaster closes his ledger as you approach. “The manifest forbids release to this household. That is the order I have.”",
+      "guidance": "Introduce hungry villagers and Tobelo, not necessarily enemies. Offer inspection, alternative food, appeal or passage.",
+      "image": "assets/008-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "An ink blot covers a name on the manifest.",
-      "guidance": "Compare wagon weights (Cunning +0), ask who amended the manifest (Persuasive -1), locate a lawful alternative recipient (Vigilant +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
-      "elements": [
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-SEARCH"
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-SEARCH",
+      "name": "Read the Warrant",
+      "summary": "Read the Warrant",
+      "narration": "The quartermaster lays a sealed warrant beside his grain tally. A family name appears on both, but the warrant carries a smaller line beneath it. Outside, one of the soldiers watches the waiting villagers and rubs his hands together.",
+      "guidance": "Read the line freely: names only the absent adult. Cunning +0 identifies legal mismatch; failure clerk confirms later, Delay +1. Persuasive +0 gains testimony from soldier who knows deliveries."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The gate hinges groan.",
-      "guidance": "Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. If Delay reaches 3, resolve the pressure event once: The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Tobelo: Veteran — use listed build. Experienced — reduce Leader to Novice.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-DECISION"
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-DECISION",
+      "name": "Before the Relief Patrol",
+      "summary": "Before the Relief Patrol",
+      "narration": "A horn sounds faintly from farther up the road. Tobelo turns toward the sacks, then toward the villagers. “I have to record whatever leaves this gate. Who will witness it?”",
+      "guidance": "Choose documented emergency release, pay for separately owned sacks, or sneak rations past and risk report; Persuasive −1 with corroboration. At Delay 3 supervisor arrives and demands written proof; no fight without aggression."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Hands gather around the sacks.",
-      "guidance": "If successful, grant Pouch of Shared Bread (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The condemned name was copied from a dead man's register; the guards can be convinced with proof. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use.",
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-AFTERMATH"
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-PHASES-AFTERMATH",
+      "name": "The Ration Line",
+      "summary": "The Ration Line",
+      "narration": "The villagers stand beside their empty bowls in a line that runs past the barricade. Tobelo has opened his ledger to a fresh page. A guard waits for his next order.",
+      "guidance": "If release approved, count households and distribute; if not, buy or carry food and arrange appeal. No accusation of corruption without evidence. Reward and provenance: The Pouch of Shared Bread belonged to Tobelo's former supply mentor; it preserves a single ration, cannot feed a crowd. He offers it after a witnessed solution. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Read the Warrant. Read the line freely: names only the absent adult.",
       "phases": [
         "search"
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Before the Relief Patrol.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-EVENTS-PRESSURE-PEAKS",
       "title": "Delay Peaks",
-      "text": "The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. GM resolves once; no automatic sheet changes.",
+      "text": "At Delay 3 supervisor arrives and demands written proof; no fight without aggression. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The condemned name was copied from a dead man's register; the guards can be convinced with proof. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Tobelo",
-      "text": "Organizes guards around the supplies and talks first. If a fight starts, protects the ledger and gives clear orders instead of charging.",
+      "text": "Tobelo is a disciplined officer with a sword and tally ledger; his neat dress conceals fear of his first command. He wants to obey the warrant without starving innocent people. “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Quartermaster",
             "resistance": "Challenging",
-            "background": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household. The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
-            "personalGoal": "Tobelo fears punishment for a missing allocation and wants his ledger reconciled, not a bribe.",
+            "background": "Tobelo is a disciplined officer with a sword and tally ledger; his neat dress conceals fear of his first command. He wants to obey the warrant without starving innocent people.",
+            "personalGoal": "“Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
             "manner": "Non-hostile",
-            "tactics": "Organizes guards around the supplies and talks first. If a fight starts, protects the ledger and gives clear orders instead of charging.",
+            "tactics": "“Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
             "age": "25",
             "appearance": "Young, neatly dressed, with an anxious jaw and an ink-stained cuff.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -291,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the quartermaster.",
+              "description": "Grain Tally. Tobelo is a disciplined officer with a sword and tally ledger; his neat dress conceals fear of his first command. He wants to obey the warrant without starving innocent people.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the quartermaster.",
+              "description": "Key Ring. Tobelo is a disciplined officer with a sword and tally ledger; his neat dress conceals fear of his first command. He wants to obey the warrant without starving innocent people.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -389,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -423,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "tactician",
-              "description": "Published Symbaroum 1e rule: Tactician. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Tactician. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
               "novice": {
                 "isActive": true,
                 "description": "Tactician — Novice. See the published rule.",
@@ -457,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "swordsaint",
-              "description": "Published Symbaroum 1e rule: Sword Saint. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Sword Saint. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
               "novice": {
                 "isActive": true,
                 "description": "Sword Saint — Novice. See the published rule.",
@@ -494,8 +465,8 @@
     {
       "id": "reward",
       "name": "Pouch of Shared Bread",
-      "text": "Mystical Treasure. Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. The Pouch of Shared Bread belonged to Tobelo's former supply mentor; it preserves a single ration, cannot feed a crowd. He offers it after a witnessed solution. Pouch of Shared Bread: Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. The Pouch of Shared Bread belonged to Tobelo's former supply mentor; it preserves a single ration, cannot feed a crowd. He offers it after a witnessed solution.",
       "image": "assets/008-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +476,7 @@
         "type": "equipment",
         "img": "assets/008-rewards.webp",
         "system": {
-          "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Sealed travel pouch containing three meals. The inner stitching preserves a ration against ordinary spoilage. No binding required. The Pouch of Shared Bread belonged to Tobelo's former supply mentor; it preserves a single ration, cannot feed a crowd. He offers it after a witnessed solution.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -518,7 +489,7 @@
               "description": "Free; store one ration for up to seven days; no test; no extra food is created and existing poison remains; 1 temporary Corruption per use. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -528,39 +499,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "A Ration for the Enemy — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-008-A-RATION-FOR-THE-ENEMY-TABLES-DETAIL",
+      "name": "A Ration for the Enemy — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Compare wagon weights (Cunning +0), ask who amended the manifest (Persuasive -1), locate a lawful alternative recipient (Vigilant +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The gate hinges groan. Advance Delay by 1 only if the party delays or fails an attempt.",
-        "Alternative: Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. Reveal a safe opportunity without forcing this decision."
+        "A guard offers personal rations.",
+        "A merchant offers a partial sack at cost.",
+        "A copied warrant arrives with the same individual name."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-008-A-RATION-FOR-THE-ENEMY-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "A Ration for the Enemy — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household. The condemned name was copied from a dead man's register; the guards can be convinced with proof.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "The hamlet's grain was seized under a collective penalty after a suspected deserter sheltered with relatives. Tobelo, a young quartermaster of an Ambrian road garrison, inherited a manifest naming an entire household as condemned, though the warrant names only one absent adult. His superior is due at dusk. Soldiers fear punishment if grain leaves; villagers are genuinely hungry. The party can secure a witnessed interpretation, organize a lawful purchase, or secretly deliver supplies and accept consequences.\n\nCAST AND ROLEPLAY\nTobelo: Tobelo is a disciplined officer with a sword and tally ledger; his neat dress conceals fear of his first command. He wants to obey the warrant without starving innocent people. “Show me what I can sign and still answer for tomorrow.” Leader coordinates guards; Tactician and Sword Saint are defensive if the checkpoint is attacked.",
       "generated": true,
       "code": "EE-008-A-RATION-FOR-THE-ENEMY-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Arrange a witnessed redistribution or escort the grain around the checkpoint without harming the guards. Reward: Pouch of Shared Bread (2 thaler), if earned.",
-    "Failure or retreat: The grain is held until tomorrow; the hamlet needs a replacement meal and the party incurs a delay. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Families fed, Tobelo gains confidence to apply lawful judgment.",
+    "Partial success: Only temporary supplies are secured, appeal pending.",
+    "Failure or retreat: Grain remains withheld; party may arrange a new delivery.",
+    "Reward: The Pouch of Shared Bread belonged to Tobelo's former supply mentor; it preserves a single ration, cannot feed a crowd. He offers it after a witnessed solution.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-008-A-RATION-FOR-THE-ENEMY"
 }

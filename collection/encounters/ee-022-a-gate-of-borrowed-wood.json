@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-022-a-gate-of-borrowed-wood",
   "title": "A Gate of Borrowed Wood",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
   "habitat": "Forest Edge",
   "type": "Negotiation, Investigation, Stealth",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester.",
-  "background": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester. Skrib wants protection for his community and has receipts for some, but not all, of the lumber. GM-only truth: The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Tension at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Skrib: Veteran — use listed build. Experienced — reduce Polearm Mastery to Novice and omit Acrobatics. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Goblin families erected a palisade at the forest edge from wood cut on land an Ambrian forester claims for his employer. Old storm-fallen timber was legitimately collected under a previous oral agreement, but fresh fence repairs used two disputed trees. Skrib wants safety from forest predators; the forester wants proof to avoid retaliation by his employer. Neither group is inherently villainous. Find receipts, witness testimony and a workable boundary.\n\nCAST AND ROLEPLAY\nSkrib: Skrib's patched leather and spear mark a village guard who protects his neighbors, not a raider. His short-lived heritage makes family obligations urgent. “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.\n\nSUPPORTING CAST\nValero — Ambrian forester. Account for disputed wood and secure future agreement. Accepts compensation and corroboration of old permission.",
+  "scaling": "Novices have an available elder; veterans mediate compensation without weakening defense.",
   "image": "assets/022-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester.",
-      "narration": "A sentry peers over damp wooden spikes and raises an empty hand. Fresh saw marks gleam beside old moss.",
-      "guidance": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Tension by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/022-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber."
-        }
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-ARRIVAL"
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-ARRIVAL",
+      "name": "The Borrowed Palisade",
+      "summary": "The Borrowed Palisade",
+      "narration": "A wooden gate blocks the narrow trail. A goblin sentry holds a spear across the opening. On the other side, a forester points at fresh-cut posts and waves a marked tally. Small homes and drying herbs are visible beyond the fence.",
+      "guidance": "Skrib offers parley. Forester Valero asks recognition of wood rights. Do not treat goblins as automatic enemies.",
+      "image": "assets/022-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Fresh sawdust sticks to the gate hinges.",
-      "guidance": "Compare the saw marks (Vigilant +0), ask for woodcutting records (Persuasive +0), inspect the disputed boundary posts (Cunning -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-SEARCH"
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-SEARCH",
+      "name": "Old Wood, Fresh Stumps",
+      "summary": "Old Wood, Fresh Stumps",
+      "narration": "The fence posts differ in color. Some are weathered and scarred with water marks, others still glisten with sap. A nearby stump bears a charcoal mark, and a village elder holds an old merchant's token.",
+      "guidance": "Vigilant +0 distinguishes storm wood and fresh repairs; Cunning +0 connects tally to two disputed trees. Failure Tension +1, elder can confirm oral deal. Forester did not witness original agreement."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "A sentry calls down to the road.",
-      "guidance": "Negotiate replacement lumber and safe passage, or offer labor under both groups' supervision. If Tension reaches 3, resolve the pressure event once: The gate remains closed; find a different path costing 1d6 hours and settle the dispute later. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Skrib: Veteran — use listed build. Experienced — reduce Polearm Mastery to Novice and omit Acrobatics.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-DECISION"
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-DECISION",
+      "name": "A Gate Left Open",
+      "summary": "A Gate Left Open",
+      "narration": "Several villagers gather behind Skrib. Valero lowers his tally but does not step away. From the forest beyond the gate comes the rustle of something large moving in brush.",
+      "guidance": "Negotiate payment/replacement for two trees and renew stormwood agreement; Persuasive −1 with evidence. At Tension 3 gate closes; reopen with neutral witness, no automatic battle. Predator sign reinforces need for defense, not forced attack."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The palisade door swings inward.",
-      "guidance": "If successful, grant Bone Whistle of Safe Parley (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The boundary posts were moved by erosion, so both parties sincerely believe they are right. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day.",
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-AFTERMATH"
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-PHASES-AFTERMATH",
+      "name": "The Marked Timber",
+      "summary": "The Marked Timber",
+      "narration": "The gate remains between the village and road. A fresh piece of wood rests beside the tally, ready to carry whatever mark the two parties agree upon.",
+      "guidance": "Secure witnessed boundary, safe public passage, and future dispute process. Reward and provenance: Skrib offers a whistle used to signal willing watch partners without alerting predators; practical and limited. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Old Wood, Fresh Stumps. Vigilant +0 distinguishes storm wood and fresh repairs.",
       "phases": [
         "search"
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at A Gate Left Open.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-EVENTS-PRESSURE-PEAKS",
       "title": "Tension Peaks",
-      "text": "The gate remains closed; find a different path costing 1d6 hours and settle the dispute later. GM resolves once; no automatic sheet changes.",
+      "text": "At Tension 3 gate closes; reopen with neutral witness, no automatic battle. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The boundary posts were moved by erosion, so both parties sincerely believe they are right. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Skrib",
-      "text": "Calls the other sentries before committing, controls the gate with a spear and offers a truce if the community is safe.",
+      "text": "Skrib's patched leather and spear mark a village guard who protects his neighbors, not a raider. His short-lived heritage makes family obligations urgent. “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
       "phases": [
         "arrival",
         "search",
@@ -256,10 +223,10 @@
             "race": "Goblin",
             "occupation": "Village sentry",
             "resistance": "Challenging",
-            "background": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester. The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
-            "personalGoal": "Skrib wants protection for his community and has receipts for some, but not all, of the lumber.",
+            "background": "Skrib's patched leather and spear mark a village guard who protects his neighbors, not a raider. His short-lived heritage makes family obligations urgent.",
+            "personalGoal": "“A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
             "manner": "Non-hostile",
-            "tactics": "Calls the other sentries before committing, controls the gate with a spear and offers a truce if the community is safe.",
+            "tactics": "“A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
             "age": "19",
             "appearance": "Angular features, green skin and a patched leather vest.",
             "shadow": "Natural, earthy tones",
@@ -281,7 +248,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -297,7 +264,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -311,7 +278,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the goblin sentry.",
+              "description": "Signal Whistle. Skrib's patched leather and spear mark a village guard who protects his neighbors, not a raider. His short-lived heritage makes family obligations urgent.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -327,7 +294,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the goblin sentry.",
+              "description": "Woodcutting Receipts. Skrib's patched leather and spear mark a village guard who protects his neighbors, not a raider. His short-lived heritage makes family obligations urgent.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -418,7 +385,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "polearmmastery",
-              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
               "novice": {
                 "isActive": true,
                 "description": "Polearm Mastery — Novice. See the published rule.",
@@ -452,7 +419,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "acrobatics",
-              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
@@ -486,7 +453,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -517,14 +484,131 @@
         ]
       },
       "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-FEATURED"
+    },
+    {
+      "id": "valero",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-VALERO",
+      "name": "Valero",
+      "description": "Ambrian forester — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Account for disputed wood and secure future agreement. Accepts compensation and corroboration of old permission.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Valero",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Valero",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Ambrian forester",
+            "age": "Adult",
+            "appearance": "Weathered hat and tally board",
+            "background": "Account for disputed wood and secure future agreement",
+            "personalGoal": "Account for disputed wood and secure future agreement",
+            "tactics": "Accepts compensation and corroboration of old permission",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Wood tally",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Lists two marked trees and employer claim.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-022-A-GATE-OF-BORROWED-WOOD-ACTORS-VALERO-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Bone Whistle of Safe Parley",
-      "text": "Mystical Treasure. A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Skrib offers a whistle used to signal willing watch partners without alerting predators; practical and limited. Bone Whistle of Safe Parley: Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Skrib offers a whistle used to signal willing watch partners without alerting predators; practical and limited.",
       "image": "assets/022-rewards.webp",
       "phases": [
         "aftermath"
@@ -534,7 +618,7 @@
         "type": "equipment",
         "img": "assets/022-rewards.webp",
         "system": {
-          "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "A carved whistle gifted for peaceful approach. The whistle repeats one agreed signal in the bearer's own voice. No binding required. Skrib offers a whistle used to signal willing watch partners without alerting predators; practical and limited.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -547,7 +631,7 @@
               "description": "Free; choose a willing listener within 30 m; signal once without speaking; no test; cannot compel compliance; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -557,39 +641,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "A Gate of Borrowed Wood — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-TABLES-DETAIL",
+      "name": "A Gate of Borrowed Wood — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Compare the saw marks (Vigilant +0), ask for woodcutting records (Persuasive +0), inspect the disputed boundary posts (Cunning -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: A sentry calls down to the road. Advance Tension by 1 only if the party delays or fails an attempt.",
-        "Alternative: Negotiate replacement lumber and safe passage, or offer labor under both groups' supervision. Reveal a safe opportunity without forcing this decision."
+        "Elder remembers who witnessed earlier agreement.",
+        "Forester admits storm wood wasn't on his tally.",
+        "A distant animal call persuades all to keep the fence intact."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-022-A-GATE-OF-BORROWED-WOOD-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "A Gate of Borrowed Wood — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester. The boundary posts were moved by erosion, so both parties sincerely believe they are right.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Goblin families erected a palisade at the forest edge from wood cut on land an Ambrian forester claims for his employer. Old storm-fallen timber was legitimately collected under a previous oral agreement, but fresh fence repairs used two disputed trees. Skrib wants safety from forest predators; the forester wants proof to avoid retaliation by his employer. Neither group is inherently villainous. Find receipts, witness testimony and a workable boundary.\n\nCAST AND ROLEPLAY\nSkrib: Skrib's patched leather and spear mark a village guard who protects his neighbors, not a raider. His short-lived heritage makes family obligations urgent. “A gate is cheaper than burying another child.” Polearm Mastery defends gate, Acrobatics helps patrol; Pariah is social prejudice, not moral character.\n\nSUPPORTING CAST\nValero — Ambrian forester. Account for disputed wood and secure future agreement. Accepts compensation and corroboration of old permission.",
       "generated": true,
       "code": "EE-022-A-GATE-OF-BORROWED-WOOD-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Negotiate replacement lumber and safe passage, or offer labor under both groups' supervision. Reward: Bone Whistle of Safe Parley (2 thaler), if earned.",
-    "Failure or retreat: The gate remains closed; find a different path costing 1d6 hours and settle the dispute later. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Fair timber agreement, gate remains safe.",
+    "Partial success: Temporary truce while ownership hearing proceeds.",
+    "Failure or retreat: Road closed, both sides seek allies.",
+    "Reward: Skrib offers a whistle used to signal willing watch partners without alerting predators; practical and limited.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-022-A-GATE-OF-BORROWED-WOOD"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-014-the-watch-that-was-never-relieved",
   "title": "The Watch That Was Never Relieved",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Road",
   "type": "Negotiation, Investigation, Moral Dilemma",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order.",
-  "background": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. GM-only truth: The watch was disbanded months ago, but the notice never reached this isolated tower.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fatigue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Eraldo: Veteran — use listed build. Experienced — reduce Polearm Mastery to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Eraldo has guarded this abandoned Ambrian watchtower for months. An order relieving him was lost when a messenger died during a storm; the garrison moved, assuming he received it. He fears desertion charges and remembers comrades punished for leaving a post. His whistle once signaled relief. A dated tally and the garrison's new roster can establish legitimate handover without humiliating him.\n\nCAST AND ROLEPLAY\nEraldo: Eraldo is an exhausted veteran; spear and armor are maintained despite hunger. His cloak and whistle keep him functioning on lonely shifts. “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
+  "scaling": "Novices find messenger evidence near tower; veterans negotiate a dispute with an officer who fears responsibility.",
   "image": "assets/014-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order.",
-      "narration": "A man with a rusted whistle watches an empty road. His hands shake as he checks a folded note again.",
-      "guidance": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Fatigue by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/014-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness."
-        }
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-ARRIVAL"
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-ARRIVAL",
+      "name": "The Unanswered Signal",
+      "summary": "The Unanswered Signal",
+      "narration": "A single guard stands at a ruined tower, spear upright in the drizzle. His unshaven face turns toward you as he raises a whistle, then lowers it. “State your business. The relief patrol is late.” A nearly empty ration sack rests beside his chair.",
+      "guidance": "Eraldo is wary, does not attack peaceful visitors. He will accept food without abandoning post.",
+      "image": "assets/014-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "An old tally ends without a final mark.",
-      "guidance": "Read the obsolete orders (Cunning +1), check a dated signal log (Vigilant +0), and seek a traveling patrol witness (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The watch was disbanded months ago, but the notice never reached this isolated tower.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-SEARCH"
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-SEARCH",
+      "name": "The Tally of Days",
+      "summary": "The Tally of Days",
+      "narration": "Inside the tower, chalk marks cover a board beside an unfinished watch roster. A folded note mentions a relief unit, but no acknowledgment follows. An old trail runs toward the new road.",
+      "guidance": "Read dates freely; Cunning +0 checks seal or identify courier route. Persuasive +0 gains confidence; failure Fatigue +1. A nearby charcoal burner saw the messenger's wrecked horse and carries the unopened order."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The whistle trembles in his fingers.",
-      "guidance": "Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. If Fatigue reaches 3, resolve the pressure event once: He collapses; the road is unguarded for a night and the party must choose whether to stay. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Eraldo: Veteran — use listed build. Experienced — reduce Polearm Mastery to Novice.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        }
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-DECISION"
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-DECISION",
+      "name": "Handing Over the Watch",
+      "summary": "Handing Over the Watch",
+      "narration": "Eraldo stands by the tower door, holding the whistle and a battered spear. “Who will stand here until I am relieved?” he asks. Farther down the road, the newer watch post is barely visible through mist.",
+      "guidance": "Retrieve order, arrange relay/witness or temporarily take watch with his consent. At Fatigue 3 Eraldo collapses from exhaustion; help to shelter, no corruption. Do not invent military authority or force confession."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The watch road lies open.",
-      "guidance": "If successful, grant Whistle of the Last Watch (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The watch was disbanded months ago, but the notice never reached this isolated tower. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day.",
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-AFTERMATH"
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-PHASES-AFTERMATH",
+      "name": "The Road Away",
+      "summary": "The Road Away",
+      "narration": "The tower's stair is quiet. On the road below, a traveler can see the newer watch post and the old tower at the same time. Eraldo looks toward each in turn.",
+      "guidance": "Proper handover brings rest; if proof unavailable arrange escort while someone watches. Reward and provenance: Whistle was used by Eraldo and a trusted relief partner so they could signal across wind. It is given only after a legitimate handover. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Tally of Days. Read dates freely.",
       "phases": [
         "search"
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Handing Over the Watch.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-EVENTS-PRESSURE-PEAKS",
       "title": "Fatigue Peaks",
-      "text": "He collapses; the road is unguarded for a night and the party must choose whether to stay. GM resolves once; no automatic sheet changes.",
+      "text": "At Fatigue 3 Eraldo collapses from exhaustion; help to shelter, no corruption. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The watch was disbanded months ago, but the notice never reached this isolated tower. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Eraldo",
-      "text": "Holds a narrow approach with his spear and signals allies; will surrender rather than abandon the post without a witness.",
+      "text": "Eraldo is an exhausted veteran; spear and armor are maintained despite hunger. His cloak and whistle keep him functioning on lonely shifts. “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Watchman",
             "resistance": "Ordinary",
-            "background": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. The watch was disbanded months ago, but the notice never reached this isolated tower.",
-            "personalGoal": "Eraldo fears abandoning his post more than exhaustion; he seeks a legitimate witness.",
+            "background": "Eraldo is an exhausted veteran; spear and armor are maintained despite hunger. His cloak and whistle keep him functioning on lonely shifts.",
+            "personalGoal": "“I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
             "manner": "Non-hostile",
-            "tactics": "Holds a narrow approach with his spear and signals allies; will surrender rather than abandon the post without a witness.",
+            "tactics": "“I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
             "age": "42",
             "appearance": "Unshaven, weary, with a worn cloak over his watch equipment.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -291,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the watchman.",
+              "description": "Signal Log. Eraldo is an exhausted veteran; spear and armor are maintained despite hunger. His cloak and whistle keep him functioning on lonely shifts.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the watchman.",
+              "description": "Lantern. Eraldo is an exhausted veteran; spear and armor are maintained despite hunger. His cloak and whistle keep him functioning on lonely shifts.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -389,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "polearmmastery",
-              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Polearm Mastery. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
               "novice": {
                 "isActive": true,
                 "description": "Polearm Mastery — Novice. See the published rule.",
@@ -423,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "manatarms",
-              "description": "Published Symbaroum 1e rule: Man-at-Arms. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Man-at-Arms. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
               "novice": {
                 "isActive": true,
                 "description": "Man-at-Arms — Novice. See the published rule.",
@@ -457,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -494,8 +465,8 @@
     {
       "id": "reward",
       "name": "Whistle of the Last Watch",
-      "text": "Mystical Treasure. Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Whistle was used by Eraldo and a trusted relief partner so they could signal across wind. It is given only after a legitimate handover. Whistle of the Last Watch: Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Whistle was used by Eraldo and a trusted relief partner so they could signal across wind. It is given only after a legitimate handover.",
       "image": "assets/014-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +476,7 @@
         "type": "equipment",
         "img": "assets/014-rewards.webp",
         "system": {
-          "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Iron whistle with a distinctly loud sound. The iron whistle carries a distinctive note to an agreed listener. No binding required. Whistle was used by Eraldo and a trusted relief partner so they could signal across wind. It is given only after a legitimate handover.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -518,7 +489,7 @@
               "description": "Active; no test; one willing listener named at dawn can hear the whistle within 100 m even through ordinary wind; lasts one call; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -528,39 +499,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Watch That Was Never Relieved — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-TABLES-DETAIL",
+      "name": "The Watch That Was Never Relieved — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Read the obsolete orders (Cunning +1), check a dated signal log (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The whistle trembles in his fingers. Advance Fatigue by 1 only if the party delays or fails an attempt.",
-        "Alternative: Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. Reveal a safe opportunity without forcing this decision."
+        "A courier recognizes the unit stamp.",
+        "Rain exposes a dropped wax fragment near the road.",
+        "A farmer remembers the moved patrol."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Watch That Was Never Relieved — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order. The watch was disbanded months ago, but the notice never reached this isolated tower.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Eraldo has guarded this abandoned Ambrian watchtower for months. An order relieving him was lost when a messenger died during a storm; the garrison moved, assuming he received it. He fears desertion charges and remembers comrades punished for leaving a post. His whistle once signaled relief. A dated tally and the garrison's new roster can establish legitimate handover without humiliating him.\n\nCAST AND ROLEPLAY\nEraldo: Eraldo is an exhausted veteran; spear and armor are maintained despite hunger. His cloak and whistle keep him functioning on lonely shifts. “I haven't been relieved. That is all I know.” Polearm Mastery is defensive; Steadfast explains duty.",
       "generated": true,
       "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Create a witnessed relief record and escort the guard to the next post, or take a watch shift while he rests. Reward: Whistle of the Last Watch (1 thaler), if earned.",
-    "Failure or retreat: He collapses; the road is unguarded for a night and the party must choose whether to stay. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Eraldo relieved and old post documented.",
+    "Partial success: Temporary cover pending confirmation.",
+    "Failure or retreat: Guard remains; village provides food and seeks orders.",
+    "Reward: Whistle was used by Eraldo and a trusted relief partner so they could signal across wind. It is given only after a legitimate handover.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-014-THE-WATCH-THAT-WAS-NEVER-RELIEVED"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-012-the-lanterns-under-reedwater",
   "title": "The Lanterns Under Reedwater",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
   "habitat": "Wetland",
   "type": "Investigation, Mystical, Exploration",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them.",
-  "background": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them. Mirela fears the lights will guide people into sinkholes; she knows safe reed channels. GM-only truth: The lights are harmless echoes until someone willingly follows them off the safe channel.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Drift at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Mirela: Veteran — use listed build. Experienced — reduce Alchemy to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Mirela returns from collecting marsh herbs to treat fever in a timber camp. The drifting lights are weak echoes of funeral lanterns bound to old posts, displaced in a flood; their movement draws her boat toward deeper channels. She mistook them for current markers and is tethered to a sunk post. A local barbarian burial custom is honored by avoiding the posts, not claiming the lights as treasure.\n\nCAST AND ROLEPLAY\nMirela: Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment. “Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
+  "scaling": "Novices have a spare punt; veterans must safeguard fragile medicines while hauling her.",
   "image": "assets/012-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them.",
-      "narration": "Amber lights wander through tall reeds. One pauses directly beneath a ripple, then rises with no sound at all.",
-      "guidance": "Mirela fears the lights will guide people into sinkholes; she knows safe reed channels. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Drift by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/012-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-ARRIVAL"
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-ARRIVAL",
+      "name": "Lights on Black Water",
+      "summary": "Lights on Black Water",
+      "narration": "Little lights move across a black reedbed without wind. A boat lies still between them, its occupant holding a pole crosswise. “Stay on the bank!” she calls. “The rope has caught, and there is no bottom where those lights are going.”",
+      "guidance": "Introduce Mirela and safe dry landing. Ask whether PCs rescue, investigate or bypass. The lights never give direct instructions.",
+      "image": "assets/012-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A light circles a broken post.",
-      "guidance": "Trace the lights against posts (Vigilant -1), map the boat route (Cunning +0), and recall the direction of the current (Vigilant +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The lights are harmless echoes until someone willingly follows them off the safe channel.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-SEARCH"
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-SEARCH",
+      "name": "The Buried Posts",
+      "summary": "The Buried Posts",
+      "narration": "On the nearest bank, a half-sunken post bears weathered carvings and a rag of old cloth. A second light circles another post farther out. Mirela's line disappears beneath water, pulling the bow sideways.",
+      "guidance": "Cunning with Loremaster or local knowledge identifies memorial posts; Vigilant +0 finds snag and shallow shelf. Failure reveals shelf with Drift +1. Do not disturb graves."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Reeds bow toward deeper water.",
-      "guidance": "Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. If Drift reaches 3, resolve the pressure event once: A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Mirela: Veteran — use listed build. Experienced — reduce Alchemy to Novice.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-DECISION"
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-DECISION",
+      "name": "The Boat in the Reeds",
+      "summary": "The Boat in the Reeds",
+      "narration": "The lantern-like glows move apart. Mirela braces herself as her bow slews toward open water. A short strip of firm bank lies opposite the boat, separated by reeds and one dark channel.",
+      "guidance": "Anchor rope from shelf, cut tether then guide boat (Strong +0), or approach by second punt. At Drift 3 boat slips; Quick +0 or lose herb case to water. A direct approach to lights risks losing footing, not inevitable corruption."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The boat noses toward solid ground.",
-      "guidance": "If successful, grant Lantern Glass of the Safe Bank (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lights are harmless echoes until someone willingly follows them off the safe channel. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene.",
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-AFTERMATH"
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-PHASES-AFTERMATH",
+      "name": "A Lantern on Land",
+      "summary": "A Lantern on Land",
+      "narration": "The bank rises above the reeds beside a weathered marker. Mirela checks her medicine case and looks back at the glows, now moving farther out among the posts.",
+      "guidance": "Offer alternate herbs if case lost, mark respectful route around graves. Reward and provenance: Her ancestral lantern glass reveals solid shore but not hidden predators; freely gifted for saving her and her patients. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Buried Posts. Cunning with Loremaster or local knowledge identifies memorial posts.",
       "phases": [
         "search"
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Boat in the Reeds.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-EVENTS-PRESSURE-PEAKS",
       "title": "Drift Peaks",
-      "text": "A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. GM resolves once; no automatic sheet changes.",
+      "text": "At Drift 3 boat slips; Quick +0 or lose herb case to water. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The lights are harmless echoes until someone willingly follows them off the safe channel. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Mirela",
-      "text": "Falls back along firm reed beds, aids injured companions and avoids fighting on soft ground.",
+      "text": "Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment. “Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Marsh herbalist",
             "resistance": "Challenging",
-            "background": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them. The lights are harmless echoes until someone willingly follows them off the safe channel.",
-            "personalGoal": "Mirela fears the lights will guide people into sinkholes; she knows safe reed channels.",
+            "background": "Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment.",
+            "personalGoal": "“Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
             "manner": "Non-hostile",
-            "tactics": "Falls back along firm reed beds, aids injured companions and avoids fighting on soft ground.",
+            "tactics": "“Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
             "age": "32",
             "appearance": "A damp leaf-green hood and small bundles of flowering marsh herbs.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Travel Coat. Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the marsh herbalist.",
+              "description": "Herb Pouch. Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the marsh herbalist.",
+              "description": "Reed Pole. Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -393,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "alchemy",
-              "description": "Published Symbaroum 1e rule: Alchemy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Alchemy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
               "novice": {
                 "isActive": true,
                 "description": "Alchemy — Novice. See the published rule.",
@@ -427,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "medicus",
-              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
@@ -484,8 +451,8 @@
     {
       "id": "reward",
       "name": "Lantern Glass of the Safe Bank",
-      "text": "Mystical Treasure. A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Her ancestral lantern glass reveals solid shore but not hidden predators; freely gifted for saving her and her patients. Lantern Glass of the Safe Bank: Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Her ancestral lantern glass reveals solid shore but not hidden predators; freely gifted for saving her and her patients.",
       "image": "assets/012-rewards.webp",
       "phases": [
         "aftermath"
@@ -495,7 +462,7 @@
         "type": "equipment",
         "img": "assets/012-rewards.webp",
         "system": {
-          "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "A light-filtering amber lens. The amber glass sharpens the outline of solid banks through mist. No binding required. Her ancestral lantern glass reveals solid shore but not hidden predators; freely gifted for saving her and her patients.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -508,7 +475,7 @@
               "description": "Active; Vigilant; reveal solid shoreline within 20 m for one minute on success; does not expose hidden creatures or guarantee passage; 1 temporary Corruption; once per scene. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -518,39 +485,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Lanterns Under Reedwater — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-TABLES-DETAIL",
+      "name": "The Lanterns Under Reedwater — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Trace the lights against posts (Vigilant -1), map the boat route (Cunning +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Reeds bow toward deeper water. Advance Drift by 1 only if the party delays or fails an attempt.",
-        "Alternative: Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. Reveal a safe opportunity without forcing this decision."
+        "A light outlines a post above shallow ground.",
+        "A bundle of floating reeds catches the loose rope.",
+        "Mirela remembers a bend with a sheltered landing."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Lanterns Under Reedwater — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them. The lights are harmless echoes until someone willingly follows them off the safe channel.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Mirela returns from collecting marsh herbs to treat fever in a timber camp. The drifting lights are weak echoes of funeral lanterns bound to old posts, displaced in a flood; their movement draws her boat toward deeper channels. She mistook them for current markers and is tethered to a sunk post. A local barbarian burial custom is honored by avoiding the posts, not claiming the lights as treasure.\n\nCAST AND ROLEPLAY\nMirela: Mirela wears herb bundles on her hood to keep them dry; her medicines and sounding pole matter to the rescue. She is worried her patients will miss treatment. “Follow the sound of my pole, not those lights.” Alchemy and Medicus identify medicine; Bushcraft reads water.",
       "generated": true,
       "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Use grounded stakes to move the boat without following the lights; extinguish the broken lamp at the old post if desired. Reward: Lantern Glass of the Safe Bank (3 thaler), if earned.",
-    "Failure or retreat: A light draws a boat off course: Quick -1 or lose 1d6 equipment value in ortegs and take 1 temporary Corruption. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Boat and herbs recovered.",
+    "Partial success: Mirela safe, herbs lost; collect substitutes.",
+    "Failure or retreat: Boat drifts; arrange downstream rescue.",
+    "Reward: Her ancestral lantern glass reveals solid shore but not hidden predators; freely gifted for saving her and her patients.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-012-THE-LANTERNS-UNDER-REEDWATER"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-019-the-sheep-that-face-north",
   "title": "The Sheep That Face North",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Grassland",
   "type": "Exploration, Investigation, Survival",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "45–60 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture.",
-  "background": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture. Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial. GM-only truth: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Panic at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Jorilo: Veteran — use listed build. Experienced — reduce Beast Lore to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Jorilo's flock faces north and refuses a pasture by an old stone ring. A low, unfamiliar vibration originates from a hollow standing stone and an underground spring after a landslip; animals detect it before humans. No proof of a curse exists. His neighbors want to smash the stones, but a local herder remembers safe pasture north of the ring. Find the cause and arrange alternate grazing.\n\nCAST AND ROLEPLAY\nJorilo: Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve. “They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
+  "scaling": "Novices move whole flock easily; veterans mediate competing grazing rights.",
   "image": "assets/019-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture.",
-      "narration": "Every sheep faces north, motionless. Beyond them stand seven squat stones with frost gathered only on their northern faces.",
-      "guidance": "Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Panic by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/019-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-ARRIVAL"
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-ARRIVAL",
+      "name": "A Flock in the Wind",
+      "summary": "A Flock in the Wind",
+      "narration": "A flock stands motionless in a grassy hollow, every animal facing the same distant ridge. A shepherd raises his staff but none of them follows. Beyond the sheep, worn standing stones circle a patch of bare earth.",
+      "guidance": "Show flock and empty pasture. Jorilo asks for help finding why sheep refuse grass.",
+      "image": "assets/019-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The animals turn their ears toward the ridge.",
-      "guidance": "Observe wind direction (Vigilant +1), inspect the shallow burrows (Cunning +0), lead a single sheep onto a safe route (Persuasive +0 homebrew). Grant a concrete essential clue if the party investigates plausibly. GM truth: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-SEARCH"
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-SEARCH",
+      "name": "The Singing Stone",
+      "summary": "The Singing Stone",
+      "narration": "One standing stone has a dark gap at its base. The grass bends where cold air flows from it, and small ripples cross a pool nearby. A few sheep graze normally beyond the northern ridge.",
+      "guidance": "Vigilant +0 hears vibration; Cunning +0 connects hollow to spring; failure Panic +1. Do not touch or open unknown ruin unnecessarily."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "A gust shakes the distant roof.",
-      "guidance": "Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. If Panic reaches 3, resolve the pressure event once: A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Jorilo: Veteran — use listed build. Experienced — reduce Beast Lore to Novice.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        }
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-DECISION"
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-DECISION",
+      "name": "The Better Pasture",
+      "summary": "The Better Pasture",
+      "narration": "The shepherd's neighbors approach carrying tools, looking at the ring. Jorilo raises a hand to stop them as the sheep crowd closer to the northern track.",
+      "guidance": "Persuasive +0 proposes alternate pasture and inspection; Beast Lore or calm herding moves flock without test. At Panic 3 one sheep bolts; Quick +0 or follow tracks later."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The first sheep lowers its head to graze.",
-      "guidance": "If successful, grant Shepherd Flute of Calm (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene.",
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-AFTERMATH"
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-PHASES-AFTERMATH",
+      "name": "A Place to Graze",
+      "summary": "A Place to Graze",
+      "narration": "Beyond the ridge the grass grows thickly beside a short wall. Jorilo checks the flock one by one while the stone ring remains in the distance.",
+      "guidance": "Agree pasture sharing with neighbors; avoid unnecessary damage to site. Reward and provenance: His shepherd flute calms one nonhostile domestic animal without controlling it; given for saving flock. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Singing Stone. Vigilant +0 hears vibration.",
       "phases": [
         "search"
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Better Pasture.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-EVENTS-PRESSURE-PEAKS",
       "title": "Panic Peaks",
-      "text": "A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. GM resolves once; no automatic sheet changes.",
+      "text": "At Panic 3 one sheep bolts; Quick +0 or follow tracks later. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Jorilo",
-      "text": "Calls the flock away, uses his staff to hold distance and asks the party for protection rather than starting a fight.",
+      "text": "Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve. “They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Shepherd",
             "resistance": "Ordinary",
-            "background": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
-            "personalGoal": "Jorilo worries his sheep sense corruption; he will follow evidence if offered a safe trial.",
+            "background": "Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve.",
+            "personalGoal": "“They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
             "manner": "Non-hostile",
-            "tactics": "Calls the flock away, uses his staff to hold distance and asks the party for protection rather than starting a fight.",
+            "tactics": "“They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
             "age": "21",
             "appearance": "Tousled brown hair and a rough sheepskin vest.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Wool Coat. Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the shepherd.",
+              "description": "Herding Cord. Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the shepherd.",
+              "description": "Travel Rations. Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -376,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "beastlore",
-              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
@@ -410,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -467,8 +434,8 @@
     {
       "id": "reward",
       "name": "Shepherd Flute of Calm",
-      "text": "Mystical Treasure. Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. His shepherd flute calms one nonhostile domestic animal without controlling it; given for saving flock. Shepherd Flute of Calm: Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. His shepherd flute calms one nonhostile domestic animal without controlling it; given for saving flock.",
       "image": "assets/019-rewards.webp",
       "phases": [
         "aftermath"
@@ -478,7 +445,7 @@
         "type": "equipment",
         "img": "assets/019-rewards.webp",
         "system": {
-          "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Wooden whistle used for basic herding calls. The wooden flute steadies a familiar domestic animal. No binding required. His shepherd flute calms one nonhostile domestic animal without controlling it; given for saving flock.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -491,7 +458,7 @@
               "description": "Active; Persuasive; calm one frightened nonhostile domestic animal within 10 m for one minute; does not control it or end combat; 1 temporary Corruption; once per scene. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -501,39 +468,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Sheep That Face North — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-TABLES-DETAIL",
+      "name": "The Sheep That Face North — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Observe wind direction (Vigilant +1), inspect the shallow burrows (Cunning +0), lead a single sheep onto a safe route (Persuasive +0 homebrew). Give the first clue without rolling, then let a PC act.",
-        "Pressure: A gust shakes the distant roof. Advance Panic by 1 only if the party delays or fails an attempt.",
-        "Alternative: Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. Reveal a safe opportunity without forcing this decision."
+        "A lamb grazes just outside ring's reach.",
+        "An older herder recalls spring sounds after rain.",
+        "A dry wall offers a useful corral."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Sheep That Face North — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture. The animals hear a vibrating metal sheet beyond human hearing; the ring is unrelated.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Jorilo's flock faces north and refuses a pasture by an old stone ring. A low, unfamiliar vibration originates from a hollow standing stone and an underground spring after a landslip; animals detect it before humans. No proof of a curse exists. His neighbors want to smash the stones, but a local herder remembers safe pasture north of the ring. Find the cause and arrange alternate grazing.\n\nCAST AND ROLEPLAY\nJorilo: Jorilo's sheepskin vest and staff distinguish a shepherd; he has lost several sheep to predators and fears the family will starve. “They face the same way every morning. I can't make them eat.” Beast Lore assesses flock; Bushcraft finds grass.",
       "generated": true,
       "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Move a noisy loose roofing sheet from the ridge and reintroduce the flock gradually. Reward: Shepherd Flute of Calm (1 thaler), if earned.",
-    "Failure or retreat: A panicked flock scatters; spend 1d6 hours rounding it up, with no supernatural consequence. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Flock safe and stones undisturbed.",
+    "Partial success: Flock scattered but recovered later.",
+    "Failure or retreat: Pasture remains unusable until new access negotiated.",
+    "Reward: His shepherd flute calms one nonhostile domestic animal without controlling it; given for saving flock.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-019-THE-SHEEP-THAT-FACE-NORTH"
 }

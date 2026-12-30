@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-025-the-well-that-knows-your-name",
   "title": "The Well That Knows Your Name",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Ruined Farm",
   "type": "Investigation, Moral Dilemma, Mystical",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter.",
-  "background": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. Pelario wants to descend but will stop if the party proves his child never came to the farm. GM-only truth: The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Echoes at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "background": "Farmer Pelario returned to his burned farm after an attack by ordinary brigands. His daughter Leria fled to a neighboring farm, but Pelario hears her name from the well and fears she drowned. An ancient stone resonator built into the well repeats sounds spoken near it; it cannot impersonate unspoken secrets. A fresh child's footprint leads from the back wall to a hidden trail. Her wool ribbon is caught on a fence, not floating in the well.\n\nCAST AND ROLEPLAY\nPelario: Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter. “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
+  "scaling": "Novices find clear tracks; veterans must resolve distrust of the neighbor accused of hiding her.",
   "image": "assets/025-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter.",
-      "narration": "A chain moves in a blackened well. A whispered name rises from the opening, then the chain becomes still.",
-      "guidance": "Pelario wants to descend but will stop if the party proves his child never came to the farm. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Echoes by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/025-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-ARRIVAL"
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-ARRIVAL",
+      "name": "The Well at the Burned Farm",
+      "summary": "The Well at the Burned Farm",
+      "narration": "Charred beams rise from a collapsed farmhouse. A farmer kneels beside a stone well, calling a girl's name into the darkness. A moment later a faint voice repeats the name. He looks up. “Did you hear her? Please help me look.”",
+      "guidance": "Offer investigation, ask daughter’s name and age, check nearby trail. Do not say drowned or alive prematurely.",
+      "image": "assets/025-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The pump chain jerks once.",
-      "guidance": "Search outside tracks (Vigilant +0); compare names to scorched records (Cunning +0); lower a lantern on a chain (Quick +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-SEARCH"
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-SEARCH",
+      "name": "Names in the Stone",
+      "summary": "Names in the Stone",
+      "narration": "Around the well rim, shallow carvings form a broken circle. A drop of water falls, and a fragment of the farmer's last word returns from below. Across the yard a small footprint marks soft ash beside a snagged ribbon.",
+      "guidance": "Speak different short phrase to confirm echo freely. Vigilant +0 follows prints; Cunning +0 identifies resonator. Failure Echoes +1, father becomes frantic. Local farmer heard child days ago."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The whisper repeats from below.",
-      "guidance": "Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. If Echoes reaches 3, resolve the pressure event once: Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. For combat, use the native actor sheet and retreat conditions in its motivation.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        }
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-DECISION"
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-DECISION",
+      "name": "Following the Ribbon",
+      "summary": "Following the Ribbon",
+      "narration": "The ribbon flutters on a blackened fence. Beyond it a footpath winds toward a green hedgerow. Pelario stands between the path and the well, his fists clenched.",
+      "guidance": "Persuasive +0 reassures with evidence, follow trail to neighboring farm; alternative rope sounding confirms no child safely. At Echoes 3 Pelario attempts to climb, call him back or Strong +0 hold rope; no supernatural harm required."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A narrow trail leads beyond the farm.",
-      "guidance": "If successful, grant Key of the Returning Echo (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The girl escaped toward a settlement. The well cannot reveal any person's true secrets. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day.",
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-AFTERMATH"
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-PHASES-AFTERMATH",
+      "name": "At the Farm Gate",
+      "summary": "At the Farm Gate",
+      "narration": "A low farmhouse stands beyond a hedgerow. A familiar scrap of cloth hangs on the gate, and someone inside calls toward the road. Pelario waits for an answer.",
+      "guidance": "Read only when reaching refuge; Leria safe with neighbor, reunion optional if father chooses. If not found arrange search. Reward and provenance: Key belonged to well's old charm-worker; replaying a known phrase demonstrates echo's limits. Found in exposed rim niche with owner consent. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Names in the Stone. Speak different short phrase to confirm echo freely.",
       "phases": [
         "search"
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Following the Ribbon.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-EVENTS-PRESSURE-PEAKS",
       "title": "Echoes Peaks",
-      "text": "Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. GM resolves once; no automatic sheet changes.",
+      "text": "At Echoes 3 Pelario attempts to climb, call him back or Strong +0 hold rope; no supernatural harm required. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The girl escaped toward a settlement. The well cannot reveal any person's true secrets. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Pelario",
-      "text": "Protects the well and calls for the missing child; if threatened retreats toward the farm rather than fighting to the death.",
+      "text": "Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter. “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Farmer",
             "resistance": "Challenging",
-            "background": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
-            "personalGoal": "Pelario wants to descend but will stop if the party proves his child never came to the farm.",
+            "background": "Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter.",
+            "personalGoal": "“She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
             "manner": "Non-hostile",
-            "tactics": "Protects the well and calls for the missing child; if threatened retreats toward the farm rather than fighting to the death.",
+            "tactics": "“She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
             "age": "43",
             "appearance": "A haggard face, unkempt beard and worn farm clothes.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Work Clothes. Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the farmer.",
+              "description": "Well Rope. Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the farmer.",
+              "description": "Lamp. Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -372,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -406,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "medicus",
-              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
@@ -440,7 +411,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "ironfist",
-              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
@@ -477,8 +448,8 @@
     {
       "id": "reward",
       "name": "Key of the Returning Echo",
-      "text": "Mystical Treasure. Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Key belonged to well's old charm-worker; replaying a known phrase demonstrates echo's limits. Found in exposed rim niche with owner consent. Key of the Returning Echo: Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Key belonged to well's old charm-worker; replaying a known phrase demonstrates echo's limits. Found in exposed rim niche with owner consent.",
       "image": "assets/025-rewards.webp",
       "phases": [
         "aftermath"
@@ -488,7 +459,7 @@
         "type": "equipment",
         "img": "assets/025-rewards.webp",
         "system": {
-          "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Bronze key to the old pump hatch. The bronze key repeats a sound uttered into its bow. No binding required. Key belonged to well's old charm-worker; replaying a known phrase demonstrates echo's limits. Found in exposed rim niche with owner consent.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -501,7 +472,7 @@
               "description": "Active; Resolute; replay one phrase the bearer heard in the last hour, audible within 3 m; no ability to hear unknown secrets; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -511,39 +482,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Well That Knows Your Name — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-TABLES-DETAIL",
+      "name": "The Well That Knows Your Name — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Search outside tracks (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The whisper repeats from below. Advance Echoes by 1 only if the party delays or fails an attempt.",
-        "Alternative: Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. Reveal a safe opportunity without forcing this decision."
+        "A neighbor recalls a child running past.",
+        "The well repeats a newly spoken phrase word for word.",
+        "A footprint is sheltered beneath a broken plank."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Well That Knows Your Name — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter. The girl escaped toward a settlement. The well cannot reveal any person's true secrets.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Farmer Pelario returned to his burned farm after an attack by ordinary brigands. His daughter Leria fled to a neighboring farm, but Pelario hears her name from the well and fears she drowned. An ancient stone resonator built into the well repeats sounds spoken near it; it cannot impersonate unspoken secrets. A fresh child's footprint leads from the back wall to a hidden trail. Her wool ribbon is caught on a fence, not floating in the well.\n\nCAST AND ROLEPLAY\nPelario: Pelario's worn clothes and rough hands conceal weeks of sleepless searching. His farm implements and medicine pouch are practical; he fears abandoning his daughter. “She called from down there. I know the sound.” Steadfast reflects devotion, Medicus helps check injuries.",
       "generated": true,
       "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Prove the echo repeats names from a broken ritual tile, then follow the real tracks toward a safe road. Reward: Key of the Returning Echo (3 thaler), if earned.",
-    "Failure or retreat: Resolute -1 or 1 temporary Corruption; a fruitless search costs 1d6 hours. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Child reunited; well marked.",
+    "Partial success: Father calmed and location known, reunion later.",
+    "Failure or retreat: Unsafe descent injures or delays rescue, child still at farm.",
+    "Reward: Key belonged to well's old charm-worker; replaying a known phrase demonstrates echo's limits. Found in exposed rim niche with owner consent.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-025-THE-WELL-THAT-KNOWS-YOUR-NAME"
 }

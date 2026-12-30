@@ -2,117 +2,67 @@
   "schemaVersion": "1.2",
   "id": "ee-002-stillroot",
   "title": "The Forest That Holds Its Breath",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
   "habitat": "Forest",
   "type": "Ecological horror / combat",
   "resistance": "Strong",
-  "duration": "60–120 min",
-  "party": "3–5 PCs",
-  "preparation": "Review homebrew mechanics and native documents before play.",
+  "duration": "3–4 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A wounded treasure hunter cannot die; ancient fungi preserve and consume the forest.",
-  "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
+  "background": "A small treasure-seeking company unearthed a sealed Symbarian vessel, hoping its preserved seed would fetch a fortune in Thistle Hold. The fungus escaped and attached to roots. It preserves bodies while replacing their living functions; five companions became husks, and Hadrik's punctured abdomen remains closed only because the fungus repairs it. Three white root nodes feed the seed and the Palehart, a once ordinary stag turned guardian. The ancient vessel is a containment device, not a cure. Hadrik can survive separation only after treatment.\n\nCAST AND ROLEPLAY\nHadrik Venn: An experienced treasure hunter who ignored a companion's warning; he is ashamed and terrified of being left behind. His field notes map the excavation and the three nodes. He carries foraging gear because the expedition was expected to last weeks. “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.\nPalehart: A blighted stag controlled by fungal roots. Its antlers and hide collect white filaments; it protects nodes instinctively and regenerates while they remain attached. Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.\nRootbound Husk: One of Hadrik's dead expedition members. Its ruined tools and coat still carry identifying marks. It has no independent wishes; the fungus moves it toward warmth. Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
   "phases": [
     {
       "id": "approach",
-      "name": "Approach",
-      "summary": "Find the silent forest.",
-      "narration": "The forest is soundless. A dead fox lies untouched by decay; fine white threads run from its nostrils into the earth.",
-      "guidance": "Show evidence of preservation; bare contact requires Strong or infection (track manually).",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Investigate clues and uncover the cause.",
-          "potential": false
-        },
-        {
-          "name": "Exploration",
-          "description": "Explore the affected terrain.",
-          "potential": false
-        }
-      ],
-      "code": "EE-002-STILLROOT-PHASES-APPROACH"
+      "code": "EE-002-STILLROOT-PHASES-APPROACH",
+      "name": "The Silence at the Boundary",
+      "summary": "The Silence at the Boundary",
+      "narration": "The forest grows strangely quiet. No insects stir in a fox's open mouth, and its coat looks almost newly groomed despite the ribs showing beneath it. White threads run from its nostrils into the soil. Nearby, a broken expedition marker points deeper between the trees.",
+      "guidance": "Give the clue that nothing is decaying. A route around the grove remains available. Bare exposure: Strong +0 or one infection level, maximum one per contact; covered handling avoids the test. Track infection separately.",
+      "image": "assets/stillroot-cover.webp"
     },
     {
       "id": "investigate",
-      "name": "Investigation",
-      "summary": "Question Hadrik and find the roots.",
-      "narration": "A wounded man sits against a tree, a broken spear in his abdomen. 'I cannot seem to die.'",
-      "guidance": "Journal reveals the opened vessel; Medicus identifies supernatural repair. Hadrik has 2 Toughness; healing or successful Medicus Cunning stabilizes before severing.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Investigate clues and uncover the cause.",
-          "potential": false
-        }
-      ],
-      "code": "EE-002-STILLROOT-PHASES-INVESTIGATE"
+      "code": "EE-002-STILLROOT-PHASES-INVESTIGATE",
+      "name": "The Man Who Cannot Die",
+      "summary": "The Man Who Cannot Die",
+      "narration": "A man in a ruined coat sits against a trunk, clutching the shaft of a broken spear. Pale strands thread through his bloodstained clothing. “Please. I have tried to stand, and it won't let me.” A water flask and scattered notes lie just beyond his reach.",
+      "guidance": "Hadrik has 2 Toughness. Notes give three node positions and vessel drawing freely. A Medicus Cunning +0 treatment or ordinary healing stabilizes him before severing; failure consumes supplies or time, not the essential diagnosis."
     },
     {
       "id": "escalate",
-      "name": "Escalation",
-      "summary": "The organism responds.",
-      "narration": "White filaments move beneath the leaves. An enormous stag watches from the trees.",
-      "guidance": "Increase activity when the party disturbs a node, fails an exposure test, uses fire, disconnects Hadrik or spends ten minutes investigating.",
-      "elements": [
-        {
-          "name": "Corruption",
-          "description": "Resolve corruption using the stated homebrew tests.",
-          "potential": false
-        },
-        {
-          "name": "Hazards",
-          "description": "Manage environmental danger.",
-          "potential": false
-        }
-      ],
-      "code": "EE-002-STILLROOT-PHASES-ESCALATE"
+      "code": "EE-002-STILLROOT-PHASES-ESCALATE",
+      "name": "Three White Hearts",
+      "summary": "Three White Hearts",
+      "narration": "The threads rise above the ground in three broad tangles: one beneath a dead oak, another in a shallow pool, and a third around a split stone. An antlered shape moves silently between them. The soil flexes under its feet.",
+      "guidance": "Activity +1 for each disturbed node, significant ten-minute delay or failed exposure (once per action). At 2 the guardian appears; at 4 husks converge. PCs may isolate nodes without battle with careful scouting, rope and fire used from safety."
     },
     {
       "id": "fight",
-      "name": "Confrontation",
-      "summary": "Defeat or evade the guardian; destroy nodes.",
-      "narration": "White roots tighten around the stag's bones. Every tree shudders as it lowers its head.",
-      "guidance": "Three nodes: Toughness 8 Armor 2. Seed: Toughness 18 Armor 3, protected until all nodes destroyed. Fire ignores node armor. Palehart regenerates one per intact node; fire suppresses it until end of next turn.",
-      "elements": [
-        {
-          "name": "Combat",
-          "description": "Hostile confrontation may require native Foundry combat.",
-          "potential": false
-        },
-        {
-          "name": "Corruption",
-          "description": "Resolve corruption using the stated homebrew tests.",
-          "potential": false
-        }
-      ],
-      "code": "EE-002-STILLROOT-PHASES-FIGHT"
+      "code": "EE-002-STILLROOT-PHASES-FIGHT",
+      "name": "Breaking the Root Network",
+      "summary": "Breaking the Root Network",
+      "narration": "The stag lowers its head. White strands pull taut from its limbs toward the root tangles. Behind it, figures in torn expedition clothes begin to move as one, while the air fills with a smell of damp flour.",
+      "guidance": "Each node Toughness 8 Armor 2; fire ignores node armor. Seed Toughness 18 Armor 3 and protected until three nodes disabled. Palehart regenerates one per intact node per round, fire suppresses until end of next turn. Use listed attacks; focus on containment rather than killing every husk."
     },
     {
       "id": "resolve",
-      "name": "Resolution",
-      "summary": "Neutralize the organism and rescue Hadrik.",
-      "narration": "The tree splits, revealing ivory tissue. For the first time, wind moves through the forest.",
-      "guidance": "If Hadrik is not stabilized, his wound reopens. Failed treatment costs 1 Toughness. Once seed dies husks collapse and infections stop progressing.",
-      "elements": [],
-      "code": "EE-002-STILLROOT-PHASES-RESOLVE"
+      "code": "EE-002-STILLROOT-PHASES-RESOLVE",
+      "name": "The Last Thread",
+      "summary": "The Last Thread",
+      "narration": "In the hollow beneath the roots, an ivory mass pulses beside a cracked vessel. Hadrik's voice carries from above. “If this goes wrong, tell them I tried to bring the others home.”",
+      "guidance": "Stabilize before disconnecting. Seal the seed in the intact vessel if feasible or destroy it. Failed separation treatment costs 1 Toughness; another helper can hold and treat Hadrik. Husks collapse once the network ends. Retreat with stabilized Hadrik is partial success."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Distribute rewards.",
-      "narration": "A bird begins to sing in the distance.",
-      "guidance": "Record remaining infection and recovery; one successful Strong test or Medicus treatment per day removes one dormant infection level.",
-      "elements": [
-        {
-          "name": "Corruption",
-          "description": "Resolve corruption using the stated homebrew tests.",
-          "potential": false
-        }
-      ],
-      "code": "EE-002-STILLROOT-PHASES-AFTERMATH"
+      "code": "EE-002-STILLROOT-PHASES-AFTERMATH",
+      "name": "A Forest Exhales",
+      "summary": "A Forest Exhales",
+      "narration": "The edge of the clearing is alive with small sounds again whenever the wind moves. Hadrik looks toward the scattered equipment of his companions, then lowers his head. The ruined expedition marker is still standing.",
+      "guidance": "Recover personal effects only with permission. Dormant infection: one successful Strong +0 or Medicus treatment per day removes one level. Surviving spores warrant a camp away from the grove; do not restore the forest overnight. Reward and provenance: An intact cleaned containment vessel can preserve nonliving organic samples for scholars; it cannot preserve a dying person. Hadrik offers it after the network ends; the unfallen leaf is evidence, not an additional guaranteed treasure. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
@@ -170,18 +120,18 @@
     {
       "id": "guardian",
       "title": "Palehart Attacks",
-      "text": "Introduce guardian; use the linked Foundry combat.",
+      "text": "Palehart approaches from an intact node; apply the phase guidance without a forced fight.",
       "trigger": {
         "kind": "counter",
         "id": "activity",
-        "value": 3
+        "value": 2
       },
       "code": "EE-002-STILLROOT-EVENTS-GUARDIAN"
     },
     {
       "id": "husks",
       "title": "Husks Emerge",
-      "text": "Roll 1D3 Rootbound Husks once.",
+      "text": "Husks converge at Activity 4. Do not duplicate enemies already present.",
       "trigger": {
         "kind": "counter",
         "id": "activity",
@@ -208,12 +158,12 @@
     {
       "id": "hadrik-actor",
       "name": "Hadrik Venn",
-      "text": "Warns the party about the organism, calls directions from cover and cannot sustain melee while badly injured.",
+      "text": "An experienced treasure hunter who ignored a companion's warning; he is ashamed and terrified of being left behind. His field notes map the excavation and the three nodes. He carries foraging gear because the expedition was expected to last weeks. “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.",
       "phases": [
         "investigate",
         "resolve"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/hadrik-actor.webp",
+      "image": "assets/hadrik-actor.webp",
       "disposition": "Injured",
       "description": "Injured treasure hunter · Injured",
       "abilities": [
@@ -225,11 +175,11 @@
       "data": {
         "name": "Hadrik Venn",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/hadrik-actor.webp",
+        "img": "assets/hadrik-actor.webp",
         "prototypeToken": {
           "name": "Hadrik Venn",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/hadrik-actor-token.webp"
+            "src": "assets/hadrik-actor-token.webp"
           },
           "actorLink": false
         },
@@ -290,12 +240,12 @@
             }
           },
           "bio": {
-            "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
-            "tactics": "Warns the party about the organism, calls directions from cover and cannot sustain melee while badly injured.",
+            "background": "An experienced treasure hunter who ignored a companion's warning; he is ashamed and terrified of being left behind. His field notes map the excavation and the three nodes. He carries foraging gear because the expedition was expected to last weeks.",
+            "tactics": "“Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.",
             "manner": "Injured",
             "resistance": "Strong",
             "occupation": "Injured treasure hunter",
-            "personalGoal": "Warns the party about the organism, calls directions from cover and cannot sustain melee while badly injured.",
+            "personalGoal": "“Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.",
             "race": "Human (Ambrian)",
             "age": "31",
             "appearance": "Pale, injured, with dirt on his clothes and a strained expression.",
@@ -321,7 +271,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -336,7 +286,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "Homebrew fixed protection 2; check the GM Guide."
+              "description": "Homebrew fixed protection 2; check the GM Guide.\nEncounter use: “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -453,7 +403,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -487,7 +437,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "beastlore",
-              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.",
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
@@ -522,12 +472,12 @@
     {
       "id": "palehart",
       "name": "Palehart",
-      "text": "Charges isolated targets, backs toward roots to recover and drives intruders away from the vessel. Stops pursuing when they leave the grove.",
+      "text": "A blighted stag controlled by fungal roots. Its antlers and hide collect white filaments; it protects nodes instinctively and regenerates while they remain attached. Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
       "phases": [
         "escalate",
         "fight"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/palehart.webp",
+      "image": "assets/palehart.webp",
       "disposition": "Hostile",
       "description": "Corrupted stag · Hostile",
       "abilities": [
@@ -540,11 +490,11 @@
       "data": {
         "name": "Palehart",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/palehart.webp",
+        "img": "assets/palehart.webp",
         "prototypeToken": {
           "name": "Palehart",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/palehart-token.webp"
+            "src": "assets/palehart-token.webp"
           },
           "actorLink": false
         },
@@ -605,12 +555,12 @@
             }
           },
           "bio": {
-            "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
-            "tactics": "Charges isolated targets, backs toward roots to recover and drives intruders away from the vessel. Stops pursuing when they leave the grove.",
+            "background": "A blighted stag controlled by fungal roots. Its antlers and hide collect white filaments; it protects nodes instinctively and regenerates while they remain attached.",
+            "tactics": "Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
             "manner": "Hostile",
             "resistance": "Strong",
             "occupation": "Corrupted stag",
-            "personalGoal": "Charges isolated targets, backs toward roots to recover and drives intruders away from the vessel.",
+            "personalGoal": "Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
             "race": "Abomination",
             "age": "Unknown",
             "appearance": "A large antlered beast with corruption-distorted flesh.",
@@ -636,7 +586,7 @@
               "baseDamage": "1d12",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -651,7 +601,7 @@
             "system": {
               "baseProtection": "1d8",
               "state": "active",
-              "description": "Homebrew fixed protection 4; check the GM Guide."
+              "description": "Homebrew fixed protection 4; check the GM Guide.\nEncounter use: Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -665,7 +615,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -699,7 +649,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "robust",
-              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
@@ -733,7 +683,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "regeneration",
-              "description": "Published Symbaroum 1e rule: Regeneration. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Regeneration. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
               "novice": {
                 "isActive": true,
                 "description": "Regeneration — Novice. See the published rule.",
@@ -767,7 +717,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "corruptingattack",
-              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.",
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
@@ -802,11 +752,11 @@
     {
       "id": "husk",
       "name": "Rootbound Husk",
-      "text": "Closes on anyone near the vessel; claws exposed targets and blocks the path while the larger beast attacks. Does not pursue beyond the grove.",
+      "text": "One of Hadrik's dead expedition members. Its ruined tools and coat still carry identifying marks. It has no independent wishes; the fungus moves it toward warmth. Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
       "phases": [
         "fight"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/husk.webp",
+      "image": "assets/husk.webp",
       "disposition": "Hostile",
       "description": "Root-bound corpse · Hostile",
       "abilities": [
@@ -818,11 +768,11 @@
       "data": {
         "name": "Rootbound Husk",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/husk.webp",
+        "img": "assets/husk.webp",
         "prototypeToken": {
           "name": "Rootbound Husk",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/husk-token.webp"
+            "src": "assets/husk-token.webp"
           },
           "actorLink": false
         },
@@ -883,12 +833,12 @@
             }
           },
           "bio": {
-            "background": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.",
-            "tactics": "Closes on anyone near the vessel; claws exposed targets and blocks the path while the larger beast attacks. Does not pursue beyond the grove.",
+            "background": "One of Hadrik's dead expedition members. Its ruined tools and coat still carry identifying marks. It has no independent wishes; the fungus moves it toward warmth.",
+            "tactics": "Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
             "manner": "Hostile",
             "resistance": "Strong",
             "occupation": "Root-bound corpse",
-            "personalGoal": "Closes on anyone near the vessel; claws exposed targets and blocks the path while the larger beast attacks.",
+            "personalGoal": "Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
             "race": "Undead",
             "age": "Unknown",
             "appearance": "A dead treasure hunter animated by roots, with torn clothing and infected claws.",
@@ -914,7 +864,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -929,7 +879,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "Homebrew fixed protection 2; check the GM Guide."
+              "description": "Homebrew fixed protection 2; check the GM Guide.\nEncounter use: Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -943,7 +893,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "undead",
-              "description": "Published Symbaroum 1e rule: Undead. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Undead. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
               "novice": {
                 "isActive": true,
                 "description": "Undead — Novice. See the published rule.",
@@ -977,7 +927,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "infectious",
-              "description": "Published Symbaroum 1e rule: Infectious. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Infectious. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
               "novice": {
                 "isActive": true,
                 "description": "Infectious — Novice. See the published rule.",
@@ -1011,7 +961,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -1048,18 +998,18 @@
     {
       "id": "vessel",
       "name": "Vessel of the Unfading Seed",
-      "text": "Homebrew artifact: bind 1 XP or 1 permanent corruption; preserves nonliving organic material up to 7 days, 1 temporary corruption per use. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Homebrew artifact: bind 1 XP or 1 permanent corruption An intact cleaned containment vessel can preserve nonliving organic samples for scholars; it cannot preserve a dying person. Hadrik offers it after the network ends; the unfallen leaf is evidence, not an additional guaranteed treasure. Preserve Material: Homebrew artifact: bind 1 XP or 1 permanent corruption; preserves nonliving organic material up to 7 days, 1 temporary corruption per use. Estimated value (thaler): 1d1000+1000.",
       "phases": [
         "aftermath"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/vessel.webp",
-      "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "image": "assets/vessel.webp",
+      "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption An intact cleaned containment vessel can preserve nonliving organic samples for scholars; it cannot preserve a dying person. Hadrik offers it after the network ends; the unfallen leaf is evidence, not an additional guaranteed treasure.",
       "data": {
         "name": "Vessel of the Unfading Seed",
         "type": "equipment",
-        "img": "modules/symbaroum-encounter-console/assets/vessel.webp",
+        "img": "assets/vessel.webp",
         "system": {
-          "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption Bind with 1 XP or 1 permanent Corruption.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Homebrew artifact: bind 1 XP or 1 permanent corruption An intact cleaned containment vessel can preserve nonliving organic samples for scholars; it cannot preserve a dying person. Hadrik offers it after the network ends; the unfallen leaf is evidence, not an additional guaranteed treasure.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew",
           "isArtifact": true,
           "power": {
@@ -1072,7 +1022,7 @@
           },
           "number": 1,
           "state": "other",
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "code": "EE-002-STILLROOT-ITEMS-VESSEL",
@@ -1085,12 +1035,12 @@
       "phases": [
         "aftermath"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/leaf.webp",
+      "image": "assets/leaf.webp",
       "description": "Curiosity, no mechanical effect, 2 thaler.",
       "data": {
         "name": "An Unfallen Leaf",
         "type": "equipment",
-        "img": "modules/symbaroum-encounter-console/assets/leaf.webp",
+        "img": "assets/leaf.webp",
         "system": {
           "description": "Curiosity, no mechanical effect, 2 thaler.<p>No sale value; encounter clue.</p>",
           "reference": "Original Homebrew",
@@ -1103,42 +1053,19 @@
   "tables": [
     {
       "id": "signs",
-      "name": "Signs of the Stillroot",
+      "code": "EE-002-STILLROOT-TABLES-SIGNS",
+      "name": "The Forest That Holds Its Breath — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "Warm dead hare",
-        "Motionless butterflies",
-        "Footprint fills with threads",
-        "Sap flows into a wound",
-        "Inactive husk",
-        "Preserved meal: Strong -3 or infection"
+        "A dead explorer's journal gives an alternate path to the pool node.",
+        "A wind gust reveals a dry exposed seam where roots can be isolated.",
+        "A husk is temporarily tangled in its own trailing roots; use the opening to withdraw."
       ],
       "phases": [
-        "approach",
         "investigate"
-      ],
-      "description": "Signs of unnatural preservation.",
-      "rollWhen": "When the party examines the affected forest.",
-      "frequency": "Once per relevant attempt, at GM discretion.",
-      "code": "EE-002-STILLROOT-TABLES-SIGNS"
-    },
-    {
-      "id": "complications",
-      "name": "The Forest Responds",
-      "entries": [
-        "Quick -3 or entangled",
-        "Strong or infection",
-        "Quick or 1D6 damage before armor",
-        "Node +2 armor for one round",
-        "Stillness",
-        "Palehart armor -2 for one round"
-      ],
-      "phases": [
-        "fight"
-      ],
-      "description": "The forest’s reaction to interference.",
-      "rollWhen": "When the party disturbs a node or the GM escalates activity.",
-      "frequency": "Once per relevant attempt, at GM discretion.",
-      "code": "EE-002-STILLROOT-TABLES-COMPLICATIONS"
+      ]
     }
   ],
   "counters": [
@@ -1152,23 +1079,25 @@
     }
   ],
   "resolutions": [
-    "Seed destroyed, Hadrik rescued",
-    "Seed destroyed, Hadrik lost",
-    "Party withdraws; organism persists"
+    "Success: All nodes are ended and Hadrik survives; surviving expedition records can be returned to families.",
+    "Partial success: Hadrik rescued but source remains contained or marked for a later expedition.",
+    "Failure or retreat: The party flees an active grove and reports the hazard to local scouts or witches.",
+    "Reward: An intact cleaned containment vessel can preserve nonliving organic samples for scholars; it cannot preserve a dying person. Hadrik offers it after the network ends; the unfallen leaf is evidence, not an additional guaranteed treasure.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "journals": [
     {
       "id": "gm",
       "name": "The Forest That Holds Its Breath — GM Guide",
-      "text": "Six treasure hunters opened a Symbarian vessel. Five became husks. Hadrik remains conscious because the organism repairs his wound. Three nodes sustain a guardian and protect the seed mass.\n\nApproach: Show evidence of preservation; bare contact requires Strong or infection (track manually).\nRead aloud: The forest is soundless. A dead fox lies untouched by decay; fine white threads run from its nostrils into the earth.\n\nInvestigation: Journal reveals the opened vessel; Medicus identifies supernatural repair. Hadrik has 2 Toughness; healing or successful Medicus Cunning stabilizes before severing.\nRead aloud: A wounded man sits against a tree, a broken spear in his abdomen. 'I cannot seem to die.'\n\nEscalation: Increase activity when the party disturbs a node, fails an exposure test, uses fire, disconnects Hadrik or spends ten minutes investigating.\nRead aloud: White filaments move beneath the leaves. An enormous stag watches from the trees.\n\nConfrontation: Three nodes: Toughness 8 Armor 2. Seed: Toughness 18 Armor 3, protected until all nodes destroyed. Fire ignores node armor. Palehart regenerates one per intact node; fire suppresses it until end of next turn.\nRead aloud: White roots tighten around the stag's bones. Every tree shudders as it lowers its head.\n\nResolution: If Hadrik is not stabilized, his wound reopens. Failed treatment costs 1 Toughness. Once seed dies husks collapse and infections stop progressing.\nRead aloud: The tree splits, revealing ivory tissue. For the first time, wind moves through the forest.\n\nAftermath: Record remaining infection and recovery; one successful Strong test or Medicus treatment per day removes one dormant infection level.\nRead aloud: A bird begins to sing in the distance.\n\nOutcomes:\nSeed destroyed, Hadrik rescued\nSeed destroyed, Hadrik lost\nParty withdraws; organism persists",
-      "description": "A wounded treasure hunter cannot die; ancient fungi preserve and consume the forest.",
+      "text": "A small treasure-seeking company unearthed a sealed Symbarian vessel, hoping its preserved seed would fetch a fortune in Thistle Hold. The fungus escaped and attached to roots. It preserves bodies while replacing their living functions; five companions became husks, and Hadrik's punctured abdomen remains closed only because the fungus repairs it. Three white root nodes feed the seed and the Palehart, a once ordinary stag turned guardian. The ancient vessel is a containment device, not a cure. Hadrik can survive separation only after treatment.\n\nCAST AND ROLEPLAY\nHadrik Venn: An experienced treasure hunter who ignored a companion's warning; he is ashamed and terrified of being left behind. His field notes map the excavation and the three nodes. He carries foraging gear because the expedition was expected to last weeks. “Cut it out, but not before you know what keeps my heart beating.” Bushcraft and Beast Lore identify natural absences; Loremaster helps interpret the containment marks.\nPalehart: A blighted stag controlled by fungal roots. Its antlers and hide collect white filaments; it protects nodes instinctively and regenerates while they remain attached. Charge anyone approaching an active root node. It withdraws to a different node rather than pursuing beyond the affected grove.\nRootbound Husk: One of Hadrik's dead expedition members. Its ruined tools and coat still carry identifying marks. It has no independent wishes; the fungus moves it toward warmth. Stand between the seed and intruders. Infectious claws expose a target only on the listed attack, not again on the same contact.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
       "generated": true,
       "code": "EE-002-STILLROOT-JOURNALS-GM"
     }
   ],
   "scenes": [],
   "sources": [
-    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "elements": [
     {
@@ -1197,7 +1126,7 @@
       "potential": false
     }
   ],
-  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.\nActor scaling — Hadrik Venn: Veteran — use listed build. Experienced — reduce Loremaster to Novice. Palehart: Veteran — use listed build. Experienced — reduce Natural Weapon to Novice and omit Robust. Rootbound Husk: Veteran — use listed build. Experienced — reduce Undead to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "scaling": "For novice groups use one husk and lower node Toughness to 6; for veterans give each node a different access obstacle, never inflate Corruption arbitrarily.",
   "code": "EE-002-STILLROOT",
-  "image": "modules/symbaroum-encounter-console/assets/stillroot-cover.webp"
+  "image": "assets/stillroot-cover.webp"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-028-the-market-of-quiet-knives",
   "title": "The Market of Quiet Knives",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Settlement",
   "type": "Investigation, Negotiation, Stealth",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A market closes after threats tied to a missing spice shipment.",
-  "background": "A market closes after threats tied to a missing spice shipment. Alviero wants his shipment back without accusing innocent traders; he is in debt himself. GM-only truth: The porter hid the shipment to prevent an illegal seizure, not to steal it for profit.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Market Tension at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Alviero: Veteran — use listed build. Experienced — reduce Dominate to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Alviero's spice shipment disappeared en route to market. A storehouse clerk diverted it to conceal gambling debts; competing merchants blame each other. Threats closed the market and one apprentice was injured in a scuffle. A saffron-stained wrapper and mismatched warehouse seal point to a nearby unused storehouse. The trader wants his goods, but a public suspect may be unconnected.\n\nCAST AND ROLEPLAY\nAlviero: Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation. “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.\n\nSUPPORTING CAST\nEstario — Warehouse clerk. Return goods and face proportionate restitution. Confesses when confronted privately with proof.",
+  "scaling": "Novices find goods in one room; veterans follow one shipment sold to an innocent third party.",
   "image": "assets/028-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A market closes after threats tied to a missing spice shipment.",
-      "narration": "Shutters slam. A pile of saffron lies untouched beside a knife mark.",
-      "guidance": "Alviero wants his shipment back without accusing innocent traders; he is in debt himself. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Market Tension by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/028-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-ARRIVAL"
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-ARRIVAL",
+      "name": "Shutters in the Market",
+      "summary": "Shutters in the Market",
+      "narration": "Stalls stand shuttered beneath bright awnings. Two merchants argue beside a crate with broken seals while a man in a red head wrap waves you over. “No one will open until we learn who stole my shipment. They are blaming the wrong people.”",
+      "guidance": "Reveal opposing claims and injured apprentice; PCs may reopen market with temporary truce or investigate.",
+      "image": "assets/028-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A corner of saffron-stained cloth protrudes from a crate.",
-      "guidance": "Look for wrapping (Vigilant +0); compare debts (Cunning +0); talk to the porter (Persuasive -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The porter hid the shipment to prevent an illegal seizure, not to steal it for profit.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-SEARCH"
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-SEARCH",
+      "name": "Saffron on the Cloth",
+      "summary": "Saffron on the Cloth",
+      "narration": "A strip of cloth stained yellow protrudes from an empty crate. The wax on its seal is stamped with an unfamiliar warehouse number. A clerk glances toward an unused lane of storehouses before looking away.",
+      "guidance": "Vigilant +0 finds wrapper; Cunning +0 compares numbers. Failure Market Tension +1; apprentice still recalls cart. Clerk Estario can confess if offered fair hearing and evidence."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Another shutter falls closed.",
-      "guidance": "Exchange the shipment for a written debt schedule, or present evidence to the market council. If Market Tension reaches 3, resolve the pressure event once: Merchants suspend trade for a day, delaying resupply. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Alviero: Veteran — use listed build. Experienced — reduce Dominate to Novice.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Negotiation",
-          "description": "Alviero wants his shipment back without accusing innocent traders; he is in debt himself."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-DECISION"
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-DECISION",
+      "name": "The Quiet Storehouse",
+      "summary": "The Quiet Storehouse",
+      "narration": "A closed storehouse stands at the end of the lane. The smell of spices escapes through a cracked shutter. Footsteps inside stop as you approach, and someone calls, “Who is there?”",
+      "guidance": "Seek key/witness from market authority, negotiate return and repayment, or open with lawful consent. At Tension 3 rival merchants approach; Persuasive −1 with proof prevents fight. If combat, ordinary desperate guards flee on injury."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Someone lifts the market bar.",
-      "guidance": "If successful, grant Tin of Remembered Spice (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The porter hid the shipment to prevent an illegal seizure, not to steal it for profit. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day.",
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-AFTERMATH"
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-PHASES-AFTERMATH",
+      "name": "The Open Stalls",
+      "summary": "The Open Stalls",
+      "narration": "The market lane holds an uneasy crowd. A crate rests on the weighing table, and Alviero opens his ledger beside it. The merchants wait to hear how the missing goods will be accounted for.",
+      "guidance": "Return actual cargo and document debt, don't reward collective punishment. Reward and provenance: Tin remembers scent to match a sample but cannot identify thief or origin; trader rewards recovery and fair process. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The porter hid the shipment to prevent an illegal seizure, not to steal it for profit.",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Saffron on the Cloth. Vigilant +0 finds wrapper.",
       "phases": [
         "search"
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Quiet Storehouse.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-EVENTS-PRESSURE-PEAKS",
       "title": "Market Tension Peaks",
-      "text": "Merchants suspend trade for a day, delaying resupply. GM resolves once; no automatic sheet changes.",
+      "text": "At Tension 3 rival merchants approach; Persuasive −1 with proof prevents fight. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The porter hid the shipment to prevent an illegal seizure, not to steal it for profit. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Alviero",
-      "text": "Bargains from a position with an escape route; uses the dagger only if cornered and avoids becoming the focus of a brawl.",
+      "text": "Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation. “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Spice trader",
             "resistance": "Challenging",
-            "background": "A market closes after threats tied to a missing spice shipment. The porter hid the shipment to prevent an illegal seizure, not to steal it for profit.",
-            "personalGoal": "Alviero wants his shipment back without accusing innocent traders; he is in debt himself.",
+            "background": "Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation.",
+            "personalGoal": "“One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
             "manner": "Non-hostile",
-            "tactics": "Bargains from a position with an escape route; uses the dagger only if cornered and avoids becoming the focus of a brawl.",
+            "tactics": "“One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
             "age": "61",
             "appearance": "A gray beard, red head wrap and hands scented with spices.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Travel Coat. Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the spice trader.",
+              "description": "Cargo List. Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the spice trader.",
+              "description": "Spice Pouch. Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -393,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -427,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "dominate",
-              "description": "Published Symbaroum 1e rule: Dominate. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Dominate. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
               "novice": {
                 "isActive": true,
                 "description": "Dominate — Novice. See the published rule.",
@@ -461,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "feint",
-              "description": "Published Symbaroum 1e rule: Feint. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Feint. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.",
               "novice": {
                 "isActive": true,
                 "description": "Feint — Novice. See the published rule.",
@@ -492,14 +459,131 @@
         ]
       },
       "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-ACTORS-FEATURED"
+    },
+    {
+      "id": "clerk",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-ACTORS-CLERK",
+      "name": "Estario",
+      "description": "Warehouse clerk — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Return goods and face proportionate restitution. Confesses when confronted privately with proof.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Estario",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Estario",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Warehouse clerk",
+            "age": "Adult",
+            "appearance": "Plain vest, yellow-stained cuff",
+            "background": "Return goods and face proportionate restitution",
+            "personalGoal": "Return goods and face proportionate restitution",
+            "tactics": "Confesses when confronted privately with proof",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Warehouse receipt",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Links the diverted shipment to storage.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-ACTORS-CLERK-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Tin of Remembered Spice",
-      "text": "Mystical Treasure. Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Tin remembers scent to match a sample but cannot identify thief or origin; trader rewards recovery and fair process. Tin of Remembered Spice: Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Tin remembers scent to match a sample but cannot identify thief or origin; trader rewards recovery and fair process.",
       "image": "assets/028-rewards.webp",
       "phases": [
         "aftermath"
@@ -509,7 +593,7 @@
         "type": "equipment",
         "img": "assets/028-rewards.webp",
         "system": {
-          "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Sealed tin of aromatic imported spices. The tin remembers a scent after its contents have gone. No binding required. Tin remembers scent to match a sample but cannot identify thief or origin; trader rewards recovery and fair process.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -522,7 +606,7 @@
               "description": "Free; Cunning; compare a remembered scent against a nearby mundane sample; identify a match, not origin or owner; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -532,39 +616,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Market of Quiet Knives — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-TABLES-DETAIL",
+      "name": "The Market of Quiet Knives — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Look for wrapping (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Another shutter falls closed. Advance Market Tension by 1 only if the party delays or fails an attempt.",
-        "Alternative: Exchange the shipment for a written debt schedule, or present evidence to the market council. Reveal a safe opportunity without forcing this decision."
+        "Apprentice identifies cart's wheel mark.",
+        "A storehouse receipt bears the right seal.",
+        "Clerk offers to return remaining spices quietly."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Market of Quiet Knives — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A market closes after threats tied to a missing spice shipment. The porter hid the shipment to prevent an illegal seizure, not to steal it for profit.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Alviero's spice shipment disappeared en route to market. A storehouse clerk diverted it to conceal gambling debts; competing merchants blame each other. Threats closed the market and one apprentice was injured in a scuffle. A saffron-stained wrapper and mismatched warehouse seal point to a nearby unused storehouse. The trader wants his goods, but a public suspect may be unconnected.\n\nCAST AND ROLEPLAY\nAlviero: Alviero's red head wrap and spice-scented hands reflect his trade; his knife is for opening packages, not intimidation. “One lost crate has turned neighbors into enemies.” Loremaster recognizes seals; Dominate and Feint are defensive if assaulted.\n\nSUPPORTING CAST\nEstario — Warehouse clerk. Return goods and face proportionate restitution. Confesses when confronted privately with proof.",
       "generated": true,
       "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Exchange the shipment for a written debt schedule, or present evidence to the market council. Reward: Tin of Remembered Spice (4 thaler), if earned.",
-    "Failure or retreat: Merchants suspend trade for a day, delaying resupply. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Cargo recovered and market reopens.",
+    "Partial success: Some cargo gone, restitution negotiated.",
+    "Failure or retreat: Crowd disperses, market remains closed; witness inquiry continues.",
+    "Reward: Tin remembers scent to match a sample but cannot identify thief or origin; trader rewards recovery and fair process.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-028-THE-MARKET-OF-QUIET-KNIVES"
 }

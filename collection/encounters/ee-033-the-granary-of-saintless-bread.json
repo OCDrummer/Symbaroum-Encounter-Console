@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-033-the-granary-of-saintless-bread",
   "title": "The Granary of Saintless Bread",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Settlement",
   "type": "Negotiation, Moral Dilemma, Investigation",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A temple official locks an emergency ration granary pending a disputed blessing.",
-  "background": "A temple official locks an emergency ration granary pending a disputed blessing. Porerio fears losing temple aid if he distributes without authorization. GM-only truth: The approving official died; the paperwork is incomplete and the ritual never required.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Queue at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Porerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Leader. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "A temple emergency granary was established for winter shortages. Its last approving priest died before signing a release form. Porerio believes the unsigned order requires a blessing, but the mundane granary charter allows witnessed ration release. Hungry people fear the church's refusal. Local Prios worship is sincere; the divine rite is not a mechanical lock.\n\nCAST AND ROLEPLAY\nPorerio: Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds. “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
+  "scaling": "Novices find charter quickly; veterans reconcile ration counts among two settlements.",
   "image": "assets/033-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A temple official locks an emergency ration granary pending a disputed blessing.",
-      "narration": "Loaves cool behind iron bars. People wait in rain while a priest studies an unsigned sheet.",
-      "guidance": "Porerio fears losing temple aid if he distributes without authorization. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Queue by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/033-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Porerio fears losing temple aid if he distributes without authorization."
-        }
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-ARRIVAL"
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-ARRIVAL",
+      "name": "The Locked Granary",
+      "summary": "The Locked Granary",
+      "narration": "A line of families waits outside a heavy granary door. Above it hangs a sun emblem darkened by rain. A priest stands with keys and an unsigned paper, speaking gently to a woman with an empty sack. “I cannot release this until the order is witnessed.”",
+      "guidance": "Show queues, priest and grain. Offer negotiation, alternate supplies or assist documentation.",
+      "image": "assets/033-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A baker sets a loaf beside the tally.",
-      "guidance": "Read order (Cunning +1); interview baker (Persuasive +0); verify tally (Vigilant +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The approving official died; the paperwork is incomplete and the ritual never required.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-SEARCH"
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-SEARCH",
+      "name": "The Charter and Seal",
+      "summary": "The Charter and Seal",
+      "narration": "Inside the temple office, the unsigned release lies beside an older charter. Two witness lines are still blank. Outside, the queue grows longer as a child sits on the steps.",
+      "guidance": "Read charter freely; Cunning +0 identifies emergency clause. Persuasive +0 obtains neutral witnesses; failure Queue +1. No magic required."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The waiting crowd falls silent.",
-      "guidance": "Have witnesses attest emergency release or organize a separate ration purchase. If Queue reaches 3, resolve the pressure event once: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Porerio: Veteran — use listed build. Experienced — reduce Theurgy to Novice and omit Leader.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Porerio fears losing temple aid if he distributes without authorization."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-DECISION"
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-DECISION",
+      "name": "Bread Before Dusk",
+      "summary": "Bread Before Dusk",
+      "narration": "The priest holds the key above the lock. Two village elders wait nearby, while a voice from the queue asks how long the children must wait. Porerio looks down at the witness lines.",
+      "guidance": "Witness emergency release, prevent duplicate rationing, or purchase separately owned grain. At Queue 3 tempers rise; open a stopgap meal or secure escorted distribution. No supernatural consequences."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The granary door creaks.",
-      "guidance": "If successful, grant Token of the Honest Loaf (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The approving official died; the paperwork is incomplete and the ritual never required. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day.",
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-AFTERMATH"
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-PHASES-AFTERMATH",
+      "name": "The First Loaves",
+      "summary": "The First Loaves",
+      "narration": "The granary door and the ration line stand before you. Porerio opens his ledger to a blank page, ready to record the decision you have helped him reach.",
+      "guidance": "If open, document fair measures; otherwise arrange next supply. Reward and provenance: Token of Honest Loaf tests grain moisture to prevent spoilage, not create food. Spare token from temple steward may be gifted. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The approving official died; the paperwork is incomplete and the ritual never required.",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Charter and Seal. Read charter freely.",
       "phases": [
         "search"
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Bread Before Dusk.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-EVENTS-PRESSURE-PEAKS",
       "title": "Queue Peaks",
-      "text": "Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. GM resolves once; no automatic sheet changes.",
+      "text": "At Queue 3 tempers rise; open a stopgap meal or secure escorted distribution. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The approving official died; the paperwork is incomplete and the ritual never required. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Porerio",
-      "text": "Rallies the frightened and works through the helpers; protects the food and the sick rather than chasing attackers.",
+      "text": "Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds. “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Priest",
             "resistance": "Challenging",
-            "background": "A temple official locks an emergency ration granary pending a disputed blessing. The approving official died; the paperwork is incomplete and the ritual never required.",
-            "personalGoal": "Porerio fears losing temple aid if he distributes without authorization.",
+            "background": "Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds.",
+            "personalGoal": "“I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
             "manner": "Non-hostile",
-            "tactics": "Rallies the frightened and works through the helpers; protects the food and the sick rather than chasing attackers.",
+            "tactics": "“I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
             "age": "62",
             "appearance": "A gray-haired man in worn red temple robes.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Robes. Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the priest.",
+              "description": "Ration Register. Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the priest.",
+              "description": "Key Ring. Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -389,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "theurgy",
-              "description": "Published Symbaroum 1e rule: Theurgy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Theurgy. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
               "novice": {
                 "isActive": true,
                 "description": "Theurgy — Novice. See the published rule.",
@@ -423,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -457,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "medicus",
-              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Medicus. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
               "novice": {
                 "isActive": true,
                 "description": "Medicus — Novice. See the published rule.",
@@ -494,8 +465,8 @@
     {
       "id": "reward",
       "name": "Token of the Honest Loaf",
-      "text": "Mystical Treasure. Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Token of Honest Loaf tests grain moisture to prevent spoilage, not create food. Spare token from temple steward may be gifted. Token of the Honest Loaf: Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Token of Honest Loaf tests grain moisture to prevent spoilage, not create food. Spare token from temple steward may be gifted.",
       "image": "assets/033-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +476,7 @@
         "type": "equipment",
         "img": "assets/033-rewards.webp",
         "system": {
-          "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Admission token for one later meal. The copper ration token warms near damp grain. No binding required. Token of Honest Loaf tests grain moisture to prevent spoilage, not create food. Spare token from temple steward may be gifted.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -518,7 +489,7 @@
               "description": "Free; Cunning; distinguish damp from dry grain in one nearby measure; no food creation or detection of poison; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -528,39 +499,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Granary of Saintless Bread — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-TABLES-DETAIL",
+      "name": "The Granary of Saintless Bread — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Read order (Cunning +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The waiting crowd falls silent. Advance Queue by 1 only if the party delays or fails an attempt.",
-        "Alternative: Have witnesses attest emergency release or organize a separate ration purchase. Reveal a safe opportunity without forcing this decision."
+        "Elder recalls original emergency clause.",
+        "Baker offers bread for children while forms signed.",
+        "A merchant donates grain if ledger records it."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Granary of Saintless Bread — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A temple official locks an emergency ration granary pending a disputed blessing. The approving official died; the paperwork is incomplete and the ritual never required.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "A temple emergency granary was established for winter shortages. Its last approving priest died before signing a release form. Porerio believes the unsigned order requires a blessing, but the mundane granary charter allows witnessed ration release. Hungry people fear the church's refusal. Local Prios worship is sincere; the divine rite is not a mechanical lock.\n\nCAST AND ROLEPLAY\nPorerio: Porerio wears worn red temple robes, keeps a ledger and medicine kit for poor parishioners. He fears wrongful use of sacred funds. “I will not deny the hungry if the charter permits it.” Theurgy and Medicus reflect his vocation; no spell is assumed.",
       "generated": true,
       "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Have witnesses attest emergency release or organize a separate ration purchase. Reward: Token of the Honest Loaf (1 thaler), if earned.",
-    "Failure or retreat: Grain remains locked for a day; arrange stopgap meals, no supernatural punishment. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Rations distributed fairly.",
+    "Partial success: Stopgap meals, formal release tomorrow.",
+    "Failure or retreat: Granary locked, seek another supply source.",
+    "Reward: Token of Honest Loaf tests grain moisture to prevent spoilage, not create food. Spare token from temple steward may be gifted.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-033-THE-GRANARY-OF-SAINTLESS-BREAD"
 }

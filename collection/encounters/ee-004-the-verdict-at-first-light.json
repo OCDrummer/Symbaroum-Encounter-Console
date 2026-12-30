@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-004-the-verdict-at-first-light",
   "title": "The Verdict at First Light",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Settlement",
   "type": "Negotiation, Investigation, Moral Dilemma",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed.",
-  "background": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. GM-only truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Deadline at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Madelia: Veteran — use listed build. Experienced — reduce Leader to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "A landholder's agent has substituted a boundary deed after a refugee widow's husband died. Madelia is a conscientious village magistrate whose reputation depends on settling every case by sunrise. Both claimants possess plausible documents because the forged copy uses a genuine broken seal. The church's old tithe register and an immovable boundary stone corroborate the widow's original claim. Confiscation would take her family's winter food; publicly accusing the agent without evidence risks retaliation.\n\nCAST AND ROLEPLAY\nMadelia: Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence. “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.\n\nSUPPORTING CAST\nAlia — Widowed farmer. Recover family field and winter food. Offers original tithe receipt; refuses to accuse someone without proof.",
+  "scaling": "For novices the widow brings her original receipt; veteran parties face a second disputed claimant who also needs access to water but is not party to the forgery.",
   "image": "assets/004-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed.",
-      "narration": "A cold wind lifts a wax seal from the bench as a woman in a rain-dark cloak calls the names of the dead landowners.",
-      "guidance": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Deadline by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/004-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives."
-        }
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-ARRIVAL"
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-ARRIVAL",
+      "name": "Before the First Bell",
+      "summary": "Before the First Bell",
+      "narration": "In a muddy court yard, a woman grips a bundle of grain stalks while a clerk reads a notice nailed to the door. A silver-haired magistrate asks the crowd to clear a path. “At dawn these fields change hands. If you have evidence against that order, I will hear it now.”",
+      "guidance": "The widow Alia wants a fair hearing, clerk Estaro fears the agent. PCs can inspect records, speak to claimants, or decline. At each significant delay or public accusation increase Deadline.",
+      "image": "assets/004-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A fresh seal glistens against old parchment.",
-      "guidance": "Compare seal impressions (Cunning +1); interview both witnesses independently (Persuasive -1); visit the boundary stone (Vigilant +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-SEARCH"
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-SEARCH",
+      "name": "The Two Copies",
+      "summary": "The Two Copies",
+      "narration": "Inside the court chamber, two folded parchments lie on a table. Both bear red wax, although one crease passes through a seal. Beyond the shutter you can see a stone marker beside the harvested fields.",
+      "guidance": "Vigilant +0 finds reused wax (free on inspection). Cunning +0 compares original tithe register; failure requires a witness. Examine field stone freely: original boundary carved deep beneath recent paint. Estaro can attest to the substitution if promised protection."
     },
     {
-      "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The bailiff’s boots sound outside the door.",
-      "guidance": "Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. If Deadline reaches 3, resolve the pressure event once: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Madelia: Veteran — use listed build. Experienced — reduce Leader to Novice.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        }
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-DECISION"
+      "id": "hearing",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-HEARING",
+      "name": "Witnesses at Dawn",
+      "summary": "Witnesses at Dawn",
+      "narration": "The court bell rings once. A well-dressed agent enters with two retainers, and Alia stands alone beside the witness rail. Madelia turns to you. “Which evidence do you ask me to enter into the record?”",
+      "guidance": "Persuasive +0 with two independent proofs wins stay; with one, −2 and a partial investigation. Do not resolve by dueling. If Deadline 3, eviction starts but a stay can stop it; spend one hour returning grain."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The courtyard waits to hear the verdict.",
-      "guidance": "If successful, grant Seal of Witness (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day.",
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-AFTERMATH"
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-PHASES-AFTERMATH",
+      "name": "The Written Judgment",
+      "summary": "The Written Judgment",
+      "narration": "Madelia dips her pen. The people outside have grown quiet, waiting to hear whether the fields and the winter grain will stay with the family or be taken away.",
+      "guidance": "Read only after judgment announced. Protect witnesses or arrange appeal; don't publicly disclose evidence source without consent. Reward and provenance: Madelia's old witness seal was used to deter tampering with depositions; she gives it with a letter of thanks only for a fair hearing, not bribery. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Two Copies. Vigilant +0 finds reused wax (free on inspection).",
       "phases": [
         "search"
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Witnesses at Dawn.",
       "phases": [
-        "decision"
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-SAFE"
+        "hearing"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-EVENTS-PRESSURE-PEAKS",
       "title": "Deadline Peaks",
-      "text": "The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. GM resolves once; no automatic sheet changes.",
+      "text": "Persuasive +0 with two independent proofs wins stay; with one, −2 and a partial investigation. Do not resolve by dueling. If Deadline 3, eviction starts but a stay can stop it; spend one hour returning grain. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,19 +126,18 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Madelia",
-      "text": "Keeps witnesses apart until their accounts have been heard. If threatened, calls for the bailiff, retreats behind the bench and protects the ledger.",
+      "text": "Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence. “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
       "phases": [
         "arrival",
         "search",
-        "decision"
+        "hearing"
       ],
       "description": "Magistrate · Non-hostile",
       "disposition": "Non-hostile",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Magistrate",
             "resistance": "Ordinary",
-            "background": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
-            "personalGoal": "Two field witnesses and an older survey mark contradict the deed; the magistrate must decide before the bailiff arrives.",
+            "background": "Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence.",
+            "personalGoal": "“Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
             "manner": "Non-hostile",
-            "tactics": "Keeps witnesses apart until their accounts have been heard. If threatened, calls for the bailiff, retreats behind the bench and protects the ledger.",
+            "tactics": "“Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
             "age": "53",
             "appearance": "Silver-streaked hair, fur-lined court dress and an appraising gaze.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Court Robes. Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the magistrate.",
+              "description": "Court Ledger. Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the magistrate.",
+              "description": "Ink and Stylus. Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -389,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -423,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -457,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -488,14 +459,131 @@
         ]
       },
       "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-FEATURED"
+    },
+    {
+      "id": "alia",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-ALIA",
+      "name": "Alia",
+      "description": "Widowed farmer — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Recover family field and winter food. Offers original tithe receipt; refuses to accuse someone without proof.",
+      "phases": [
+        "arrival",
+        "search",
+        "hearing"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Alia",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Alia",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Widowed farmer",
+            "age": "Adult",
+            "appearance": "Plain wool dress, work-worn hands",
+            "background": "Recover family field and winter food",
+            "personalGoal": "Recover family field and winter food",
+            "tactics": "Offers original tithe receipt; refuses to accuse someone without proof",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Field receipt",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Records the original boundary and tithe payments.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-ACTORS-ALIA-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Seal of Witness",
-      "text": "Mystical Treasure. Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Madelia's old witness seal was used to deter tampering with depositions; she gives it with a letter of thanks only for a fair hearing, not bribery. Seal of Witness: Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Madelia's old witness seal was used to deter tampering with depositions; she gives it with a letter of thanks only for a fair hearing, not bribery.",
       "image": "assets/004-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +593,7 @@
         "type": "equipment",
         "img": "assets/004-rewards.webp",
         "system": {
-          "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Bronze seal used to authenticate copies of the verdict. Pressed into wax after witnesses agree, the seal produces a faint second impression if that same seal is subsequently broken. No binding required. Madelia's old witness seal was used to deter tampering with depositions; she gives it with a letter of thanks only for a fair hearing, not bribery.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -518,7 +606,7 @@
               "description": "Free; touch one sealed document; lasts seven days; no test; cannot judge truth or identify the breaker; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -528,39 +616,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Verdict at First Light — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-TABLES-DETAIL",
+      "name": "The Verdict at First Light — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Compare seal impressions (Cunning +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The bailiff’s boots sound outside the door. Advance Deadline by 1 only if the party delays or fails an attempt.",
-        "Alternative: Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. Reveal a safe opportunity without forcing this decision."
+        "A church tithe keeper arrives with a receipt.",
+        "Estaro quietly offers a blank original form to compare.",
+        "A retainer admits the agent paid for haste rather than proof."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Verdict at First Light — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed. Sections of the deed were altered to pay the village's tax debt; exposing the fraud endangers the harvest fund.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "A landholder's agent has substituted a boundary deed after a refugee widow's husband died. Madelia is a conscientious village magistrate whose reputation depends on settling every case by sunrise. Both claimants possess plausible documents because the forged copy uses a genuine broken seal. The church's old tithe register and an immovable boundary stone corroborate the widow's original claim. Confiscation would take her family's winter food; publicly accusing the agent without evidence risks retaliation.\n\nCAST AND ROLEPLAY\nMadelia: Madelia wears court robes inherited from her predecessor and guards the village's faith in legal procedure. She fears being called weak by the local landholder, but will issue a stay when shown real evidence. “Do not bring me a rumor. Bring me somebody prepared to stand behind it.” Loremaster examines documents; Steadfast resists pressure; Leader calls a public hearing.\n\nSUPPORTING CAST\nAlia — Widowed farmer. Recover family field and winter food. Offers original tithe receipt; refuses to accuse someone without proof.",
       "generated": true,
       "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Present the true survey publicly or persuade Madelia to adjourn; the widow accepts arbitration but refuses exile. Reward: Seal of Witness (3 thaler), if earned.",
-    "Failure or retreat: The bailiff takes one field into custody, giving the party one day to seek review; no forced fight. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Stay granted and fraudulent deed impounded.",
+    "Partial success: Temporary stay pending an outside hearing.",
+    "Failure or retreat: Agent prevails initially; testimony survives and the family needs refuge or an appeal.",
+    "Reward: Madelia's old witness seal was used to deter tampering with depositions; she gives it with a letter of thanks only for a fair hearing, not bribery.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-004-THE-VERDICT-AT-FIRST-LIGHT"
 }

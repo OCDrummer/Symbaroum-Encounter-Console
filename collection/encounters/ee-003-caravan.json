@@ -2,98 +2,51 @@
   "schemaVersion": "1.2",
   "id": "ee-003-caravan",
   "title": "The Last Caravan of Winter",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Mountain",
   "type": "Social / survival",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review homebrew mechanics and native documents before play.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save.",
-  "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
+  "background": "Varda's trade caravan was caught in a rockslide crossing the Titans toward Ambria. Two teamsters are injured, the remaining pack animals cannot pull all the wagons, and worsening snow threatens everyone. Varda owes investors for the cargo and fears ruin; Rhen knows a shepherd shelter above the pass with room for the people, not the wagons. A narrow ledge connects it to the road. The dilemma is whose losses the group accepts, not whether cold is supernatural.\n\nCAST AND ROLEPLAY\nVarda: Merchant responsible for her crew, afraid that abandoning cargo will mean debt and dismissal. The ledger contains ownership marks and a list of family debts; her seal identifies her consignments. “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.\nRhen: Guide who lost a brother on a winter crossing. His rope, map and blankets are his survival kit; he will guide a rescue even when Varda objects. “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
   "phases": [
     {
       "id": "meet",
-      "name": "Approach",
-      "summary": "Discover the stranded caravan.",
-      "narration": "Snow whips around the abandoned wagons. Two figures argue beside a dying fire.",
-      "guidance": "Introduce Varda and Rhen. The storm grows worse in one hour.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Use dialogue and persuasion to find an alternative.",
-          "potential": false
-        },
-        {
-          "name": "Survival",
-          "description": "Protect people and dwindling resources.",
-          "potential": false
-        }
-      ],
-      "code": "EE-003-CARAVAN-PHASES-MEET"
+      "code": "EE-003-CARAVAN-PHASES-MEET",
+      "name": "The Broken Caravan",
+      "summary": "The Broken Caravan",
+      "narration": "Snow drives across a line of leaning wagons. One wheel lies shattered against the rock. A woman with a ledger argues with a guide beside a sputtering fire, while two wrapped figures shiver beneath a blanket. A narrow track disappears into the white above them.",
+      "guidance": "Introduce the two positions. Count six teamsters and two injured (included), plus Varda and Rhen. Offer inspection, supplies or detour. One hour before the pass becomes impassable.",
+      "image": "assets/caravan-cover.webp"
     },
     {
       "id": "negotiate",
-      "name": "Negotiation",
-      "summary": "Find a workable agreement.",
-      "narration": "A merchant clutches her ledger. The guide points to the distant silhouette of a stone shelter.",
-      "guidance": "Persuasive opposed by Varda's Resolute 13 (-3) or Rhen's 11 (-1). Successful tests gain trust; roleplaying can substitute. Supplies can be shared or cargo sacrificed.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Use dialogue and persuasion to find an alternative.",
-          "potential": false
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Choices have enduring consequences.",
-          "potential": false
-        }
-      ],
-      "code": "EE-003-CARAVAN-PHASES-NEGOTIATE"
+      "code": "EE-003-CARAVAN-PHASES-NEGOTIATE",
+      "name": "What Can Be Saved?",
+      "summary": "What Can Be Saved?",
+      "narration": "The merchant opens her ledger with stiff hands, pointing to rows of goods. The guide draws a route in the snow, ending at a small square above the road. Behind them a pack animal noses an empty feed bag.",
+      "guidance": "Varda's Resolute 13 gives Persuasive −3; Rhen's 11 gives −1 only if needed. Offer redistribution, leave marked cargo in cache or move high-value light goods. Strong +0 frees an injured person pinned by a load; failure costs ten minutes. No test for agreement when costs are fairly covered."
     },
     {
       "id": "cross",
-      "name": "Crossing",
-      "summary": "Lead the teamsters toward shelter.",
-      "narration": "The wind rises; the trail vanishes in drifting snow.",
-      "guidance": "Quick +0 to cross safely; failure costs 1D4 Toughness before armor or abandon equipment to avoid it. A successful Strong test clears debris.",
-      "elements": [
-        {
-          "name": "Survival",
-          "description": "Protect people and dwindling resources.",
-          "potential": false
-        },
-        {
-          "name": "Hazards",
-          "description": "Manage environmental danger.",
-          "potential": false
-        }
-      ],
-      "code": "EE-003-CARAVAN-PHASES-CROSS"
+      "code": "EE-003-CARAVAN-PHASES-CROSS",
+      "name": "The White Ledge",
+      "summary": "The White Ledge",
+      "narration": "Wind tears the guide's words away. A narrow shelf skirts a steep drift, and beyond it a low roof breaks the skyline. The lead animal refuses to step over a fallen branch. Rhen ties his rope around a rock and gestures for someone to follow.",
+      "guidance": "One Quick +0 for exposed crossing, failure 1d4 Toughness before armor or sacrifice carried load to regain balance. Anchored rope grants +2; Strong +0 clears branch. Leave pack animals at road with shelter and feed if unsafe to lead them. No repeated tests on same safe route."
     },
     {
       "id": "end",
-      "name": "Resolution",
-      "summary": "Secure refuge and settle the dispute.",
-      "narration": "The shelter's stone walls hold against the storm. For the first time, the caravan falls quiet.",
-      "guidance": "If trust and path are secured, all survive. If delayed, supplies diminish. Reward fair solutions with contacts.",
-      "elements": [
-        {
-          "name": "Survival",
-          "description": "Protect people and dwindling resources.",
-          "potential": false
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Choices have enduring consequences.",
-          "potential": false
-        }
-      ],
-      "code": "EE-003-CARAVAN-PHASES-END"
+      "code": "EE-003-CARAVAN-PHASES-END",
+      "name": "Shelter Before the Storm",
+      "summary": "Shelter Before the Storm",
+      "narration": "The shepherd shelter smells of old wool and smoke. Rough benches line its stone walls, and a cold fireplace waits in the corner. The storm is gathering outside. Inside, the travelers begin counting each other by name.",
+      "guidance": "Check wounded, supplies and who is missing. Negotiate a future recovery expedition rather than instant cargo rescue. If PCs retreat Varda and Rhen follow their own plan. Reward and provenance: Varda gives her personal route seal after crew survival; she used it to recognize familiar trail markers on previous expeditions. Preserve existing power and unit appraisal. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
@@ -138,12 +91,12 @@
     {
       "id": "varda",
       "name": "Varda",
-      "text": "Keeps the caravan together while arguing for the cargo; gives orders from behind the wagons rather than risking a melee.",
+      "text": "Merchant responsible for her crew, afraid that abandoning cargo will mean debt and dismissal. The ledger contains ownership marks and a list of family debts; her seal identifies her consignments. “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.",
       "phases": [
         "meet",
         "negotiate"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/varda.webp",
+      "image": "assets/varda.webp",
       "disposition": "Negotiable",
       "description": "Caravan merchant · Negotiable",
       "abilities": [
@@ -155,11 +108,11 @@
       "data": {
         "name": "Varda",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/varda.webp",
+        "img": "assets/varda.webp",
         "prototypeToken": {
           "name": "Varda",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/varda-token.webp"
+            "src": "assets/varda-token.webp"
           },
           "actorLink": false
         },
@@ -220,12 +173,12 @@
             }
           },
           "bio": {
-            "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
-            "tactics": "Keeps the caravan together while arguing for the cargo; gives orders from behind the wagons rather than risking a melee.",
+            "background": "Merchant responsible for her crew, afraid that abandoning cargo will mean debt and dismissal. The ledger contains ownership marks and a list of family debts; her seal identifies her consignments.",
+            "tactics": "“If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.",
             "manner": "Negotiable",
             "resistance": "Ordinary",
             "occupation": "Caravan merchant",
-            "personalGoal": "Keeps the caravan together while arguing for the cargo; gives orders from behind the wagons rather than risking a melee.",
+            "personalGoal": "“If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.",
             "race": "Human (Ambrian)",
             "age": "46",
             "appearance": "A bundled merchant protecting her ledger from the snow.",
@@ -251,7 +204,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -266,7 +219,7 @@
             "system": {
               "baseProtection": "1d2",
               "state": "active",
-              "description": "Homebrew fixed protection 1; check the GM Guide."
+              "description": "Homebrew fixed protection 1; check the GM Guide.\nEncounter use: “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -363,7 +316,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "dominate",
-              "description": "Published Symbaroum 1e rule: Dominate. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Dominate. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.",
               "novice": {
                 "isActive": true,
                 "description": "Dominate — Novice. See the published rule.",
@@ -397,7 +350,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -431,7 +384,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -466,13 +419,13 @@
     {
       "id": "rhen",
       "name": "Rhen",
-      "text": "Places the injured between capable walkers, holds the retreat route with his staff and abandons cargo if it slows the rescue.",
+      "text": "Guide who lost a brother on a winter crossing. His rope, map and blankets are his survival kit; he will guide a rescue even when Varda objects. “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
       "phases": [
         "meet",
         "negotiate",
         "cross"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/rhen.webp",
+      "image": "assets/rhen.webp",
       "disposition": "Negotiable",
       "description": "Winter guide · Negotiable",
       "abilities": [
@@ -485,11 +438,11 @@
       "data": {
         "name": "Rhen",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/rhen.webp",
+        "img": "assets/rhen.webp",
         "prototypeToken": {
           "name": "Rhen",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/rhen-token.webp"
+            "src": "assets/rhen-token.webp"
           },
           "actorLink": false
         },
@@ -550,12 +503,12 @@
             }
           },
           "bio": {
-            "background": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.",
-            "tactics": "Places the injured between capable walkers, holds the retreat route with his staff and abandons cargo if it slows the rescue.",
+            "background": "Guide who lost a brother on a winter crossing. His rope, map and blankets are his survival kit; he will guide a rescue even when Varda objects.",
+            "tactics": "“Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
             "manner": "Negotiable",
             "resistance": "Ordinary",
             "occupation": "Winter guide",
-            "personalGoal": "Places the injured between capable walkers, holds the retreat route with his staff and abandons cargo if it slows the rescue.",
+            "personalGoal": "“Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
             "race": "Human (Ambrian)",
             "age": "37",
             "appearance": "A hardened traveler in heavy winter layers.",
@@ -581,7 +534,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -596,7 +549,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "Homebrew fixed protection 2; check the GM Guide."
+              "description": "Homebrew fixed protection 2; check the GM Guide.\nEncounter use: “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -729,7 +682,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -763,7 +716,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "acrobatics",
-              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
@@ -797,7 +750,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "leader",
-              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Leader. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
               "novice": {
                 "isActive": true,
                 "description": "Leader — Novice. See the published rule.",
@@ -834,18 +787,18 @@
     {
       "id": "seal",
       "name": "Caravan Seal of Safe Passage",
-      "text": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Varda gives her personal route seal after crew survival; she used it to recognize familiar trail markers on previous expeditions. Preserve existing power and unit appraisal. Recognize the Route: A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive. Estimated value (thaler): 1d1000+1000.",
       "phases": [
         "end"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/seal.webp",
-      "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "image": "assets/seal.webp",
+      "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Varda gives her personal route seal after crew survival; she used it to recognize familiar trail markers on previous expeditions. Preserve existing power and unit appraisal.",
       "data": {
         "name": "Caravan Seal of Safe Passage",
         "type": "equipment",
-        "img": "modules/symbaroum-encounter-console/assets/seal.webp",
+        "img": "assets/seal.webp",
         "system": {
-          "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Varda gives her personal route seal after crew survival; she used it to recognize familiar trail markers on previous expeditions. Preserve existing power and unit appraisal.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew",
           "isArtifact": true,
           "power": {
@@ -856,7 +809,7 @@
               "description": "A worn metal caravan seal that warms when pressed to a route marker personally placed by its bearer. Free, Resolute; recognize one previously marked trail post within 10 m. Once per day; 1 temporary Corruption; no binding. Earned by helping the caravan survive."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "code": "EE-003-CARAVAN-ITEMS-SEAL",
@@ -866,43 +819,42 @@
   "tables": [
     {
       "id": "weather",
-      "name": "Mountain Complications",
+      "code": "EE-003-CARAVAN-TABLES-WEATHER",
+      "name": "The Last Caravan of Winter — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "Broken sled",
-        "Wind extinguishes fire",
-        "Fresh tracks",
-        "Loose stone",
-        "Clear skies briefly",
-        "Hidden dry shelter"
+        "A teamster has dry tinder in a boot.",
+        "A wagon contains a spare blanket under the cargo.",
+        "One pack animal knows the track and calms when unburdened."
       ],
       "phases": [
-        "cross"
-      ],
-      "description": "Complications as the caravan crosses the pass.",
-      "rollWhen": "When the group attempts the hazardous crossing.",
-      "frequency": "Once per relevant attempt, at GM discretion.",
-      "code": "EE-003-CARAVAN-TABLES-WEATHER"
+        "negotiate"
+      ]
     }
   ],
   "counters": [],
   "resolutions": [
-    "All rescued; rivals reconcile",
-    "Partial rescue; debt or resentment remains",
-    "Party withdraws"
+    "Success: All eight reach shelter and agree on cargo recovery.",
+    "Partial success: Lives saved but debts or lost cargo strain the merchant relationship; crew remain allies.",
+    "Failure or retreat: If no rescue proceeds the caravan breaks up; later contact survivors, not an automatic total-party loss.",
+    "Reward: Varda gives her personal route seal after crew survival; she used it to recognize familiar trail markers on previous expeditions. Preserve existing power and unit appraisal.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "journals": [
     {
       "id": "gm",
       "name": "The Last Caravan of Winter — GM Guide",
-      "text": "A landslip blocked the pass. Merchant Varda wants to preserve cargo; guide Rhen wants to abandon it and save the stranded teamsters. A nearby shepherd shelter can hold everyone if the party clears a path.\n\nApproach: Introduce Varda and Rhen. The storm grows worse in one hour.\nRead aloud: Snow whips around the abandoned wagons. Two figures argue beside a dying fire.\n\nNegotiation: Persuasive opposed by Varda's Resolute 13 (-3) or Rhen's 11 (-1). Successful tests gain trust; roleplaying can substitute. Supplies can be shared or cargo sacrificed.\nRead aloud: A merchant clutches her ledger. The guide points to the distant silhouette of a stone shelter.\n\nCrossing: Quick +0 to cross safely; failure costs 1D4 Toughness before armor or abandon equipment to avoid it. A successful Strong test clears debris.\nRead aloud: The wind rises; the trail vanishes in drifting snow.\n\nResolution: If trust and path are secured, all survive. If delayed, supplies diminish. Reward fair solutions with contacts.\nRead aloud: The shelter's stone walls hold against the storm. For the first time, the caravan falls quiet.\n\nOutcomes:\nAll rescued; rivals reconcile\nPartial rescue; debt or resentment remains\nParty withdraws",
-      "description": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save.",
+      "text": "Varda's trade caravan was caught in a rockslide crossing the Titans toward Ambria. Two teamsters are injured, the remaining pack animals cannot pull all the wagons, and worsening snow threatens everyone. Varda owes investors for the cargo and fears ruin; Rhen knows a shepherd shelter above the pass with room for the people, not the wagons. A narrow ledge connects it to the road. The dilemma is whose losses the group accepts, not whether cold is supernatural.\n\nCAST AND ROLEPLAY\nVarda: Merchant responsible for her crew, afraid that abandoning cargo will mean debt and dismissal. The ledger contains ownership marks and a list of family debts; her seal identifies her consignments. “If I return empty-handed, who will feed them next winter?” Leader organizes willing helpers; Dominate is only relevant if attacked.\nRhen: Guide who lost a brother on a winter crossing. His rope, map and blankets are his survival kit; he will guide a rescue even when Varda objects. “Count the people first, wagons second.” Bushcraft finds the sheltered route; Acrobatics helps lead the ledge, staff braces on ice.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
       "generated": true,
       "code": "EE-003-CARAVAN-JOURNALS-GM"
     }
   ],
   "scenes": [],
   "sources": [
-    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "elements": [
     {
@@ -926,7 +878,7 @@
       "potential": false
     }
   ],
-  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.\nActor scaling — Varda: Veteran — use listed build. Experienced — reduce Dominate to Novice. Rhen: Veteran — use listed build. Experienced — reduce Staff Fighting to Novice and omit Acrobatics. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "scaling": "Two or three PCs can ask teamsters to carry the wounded; experienced parties can additionally recover medicine shipments by returning after the storm.",
   "code": "EE-003-CARAVAN",
-  "image": "modules/symbaroum-encounter-console/assets/caravan-cover.webp"
+  "image": "assets/caravan-cover.webp"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-043-the-sunken-mile",
   "title": "The Sunken Mile",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Wild Davokar",
   "habitat": "Lake",
   "type": "Exploration, Mystical, Hazards",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop.",
-  "background": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop. Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration. GM-only truth: The road submerged naturally; glow is homebrew, not proof of buried treasure.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Depth at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Evelio: Veteran — use listed build. Experienced — reduce Acrobatics to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Evelio fishes near an ancient submerged causeway in Wild Davokar. The road sank as the lake level changed; a remnant Symbarian luminous marker glows at dusk, suggesting a shallow road but ending abruptly at a deep shelf. Two salvage seekers followed the glow, and one is stranded on a shallow stone. A sealed silver coin was found near shore from prior salvage; not proof of buried riches. Recover traveler and mark safe limits.\n\nCAST AND ROLEPLAY\nEvelio: Evelio's net and hood reflect fishing, sounding line measures depth. “The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.\n\nSUPPORTING CAST\nMarilo — Stranded salvage seeker. Return to shore. Throws pack aside when asked, holds stone.",
+  "scaling": "Novices use short anchored route; veterans rescue separated travelers from two shallow shelves before dusk.",
   "image": "assets/043-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop.",
-      "narration": "A straight road glimmers through clear shallows. Farther out, stones vanish into a blue-black drop.",
-      "guidance": "Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Depth by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/043-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-PHASES-ARRIVAL"
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-ARRIVAL",
+      "name": "The Lake Road",
+      "summary": "The Lake Road",
+      "narration": "At dusk a line of faint lights appears beneath the lake, stretching toward open water. A fisherman draws his net in and points to a solitary figure standing knee-deep beyond the shore. “There is a drop beyond him. Don't follow the light without sounding the bottom.”",
+      "guidance": "Show punt, shore path, stranded salvage seeker. Second seeker is on shore, frightened. No mandatory underwater expedition.",
+      "image": "assets/043-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The paving slopes toward a dark shelf.",
-      "guidance": "Sound depth (Vigilant +0); chart shore (Cunning +0); identify paving limit (Vigilant -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The road submerged naturally; glow is homebrew, not proof of buried treasure.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-PHASES-SEARCH"
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-SEARCH",
+      "name": "Where the Stones End",
+      "summary": "Where the Stones End",
+      "narration": "Flat stones are visible just below the surface near shore. Farther out the glow continues over dark water where a sounding pole no longer touches bottom. A snapped strap floats near the shallow edge.",
+      "guidance": "Vigilant +0 determines drop, Cunning +0 reads existing route. Failure Depth +1; still identify safe shelf. Witchsight can assess local taint but does not reveal safe footing."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The glow spreads past the boat hook.",
-      "guidance": "Follow shore or explore only shallow stones from a secured boat; return before dark. If Depth reaches 3, resolve the pressure event once: Quick -1 or fall into deep water for 1d4 damage if not rescued; Resolute +0 or 1 temporary Corruption from glow. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Evelio: Veteran — use listed build. Experienced — reduce Acrobatics to Novice.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Depth tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-PHASES-DECISION"
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-DECISION",
+      "name": "Across the Shallows",
+      "summary": "Across the Shallows",
+      "narration": "The stranded traveler holds his pack over his head. Ripples spread toward the dark shelf, while Evelio keeps his punt close to a fixed post. The light beneath the lake grows brighter as dusk deepens.",
+      "guidance": "Anchor boat, approach along sounded stones and throw rope (Strong +0). Alternative shout clear route from shore. Depth 3 one unsecured person slips: Quick −1 or 1d4 damage if not promptly rescued; exposed PC near luminous marker Resolute +0 or 1 temporary Corruption once. Retreat before darkness."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Ripples swallow the last light.",
-      "guidance": "If successful, grant Coin of the Sunken Hour (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The road submerged naturally; glow is homebrew, not proof of buried treasure. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day.",
-      "code": "EE-043-THE-SUNKEN-MILE-PHASES-AFTERMATH"
+      "code": "EE-043-THE-SUNKEN-MILE-PHASES-AFTERMATH",
+      "name": "A Marker on the Bank",
+      "summary": "A Marker on the Bank",
+      "narration": "The bank rises above the lake beside a weathered post. Evelio coils the sounding line and watches the submerged lights. There is room to dry clothes and mark a safe landing before the night closes in.",
+      "guidance": "If recovered, treat traveler and mark depth; otherwise return with better boat. Don't promise buried treasure. Reward and provenance: Coin of Sunken Hour belongs to older salvage and gives uncertain local water-level visions at corruption cost; Evelio offers it after rescue, not for risking lives to seek treasure. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in Where the Stones End. Vigilant +0 determines drop, Cunning +0 reads existing route.",
       "phases": [
         "search"
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Across the Shallows.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-043-THE-SUNKEN-MILE-EVENTS-PRESSURE-PEAKS",
       "title": "Depth Peaks",
-      "text": "Quick -1 or fall into deep water for 1d4 damage if not rescued; Resolute +0 or 1 temporary Corruption from glow. GM resolves once; no automatic sheet changes.",
+      "text": "Anchor boat, approach along sounded stones and throw rope (Strong +0). Alternative shout clear route from shore. Depth 3 one unsecured person slips: Quick −1 or 1d4 damage if not promptly rescued; exposed PC near luminous marker Resolute +0 or 1 temporary Corruption once. Retreat before darkness. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-043-THE-SUNKEN-MILE-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The road submerged naturally; glow is homebrew, not proof of buried treasure. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Evelio",
-      "text": "Uses shallow water and known footing to evade pursuers, warns allies off the slick stones and abandons gear to save lives.",
+      "text": "Evelio's net and hood reflect fishing, sounding line measures depth. “The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Lake fisherman",
             "resistance": "Challenging",
-            "background": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop. The road submerged naturally; glow is homebrew, not proof of buried treasure.",
-            "personalGoal": "Evelio warns stones appear closer than they are and seeks to prevent unsafe exploration.",
+            "background": "Evelio's net and hood reflect fishing, sounding line measures depth.",
+            "personalGoal": "“The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.",
             "manner": "Non-hostile",
-            "tactics": "Uses shallow water and known footing to evade pursuers, warns allies off the slick stones and abandons gear to save lives.",
+            "tactics": "“The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.",
             "age": "46",
             "appearance": "A thick dark beard, net and battered hood.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Wool Coat. Evelio's net and hood reflect fishing, sounding line measures depth.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the lake fisherman.",
+              "description": "Sounding Line. Evelio's net and hood reflect fishing, sounding line measures depth.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the lake fisherman.",
+              "description": "Fishing Net. Evelio's net and hood reflect fishing, sounding line measures depth.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -392,7 +363,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "acrobatics",
-              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.",
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
@@ -426,7 +397,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "beastlore",
-              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.",
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
@@ -457,14 +428,131 @@
         ]
       },
       "code": "EE-043-THE-SUNKEN-MILE-ACTORS-FEATURED"
+    },
+    {
+      "id": "salvager",
+      "code": "EE-043-THE-SUNKEN-MILE-ACTORS-SALVAGER",
+      "name": "Marilo",
+      "description": "Stranded salvage seeker — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Return to shore. Throws pack aside when asked, holds stone.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Marilo",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Marilo",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Stranded salvage seeker",
+            "age": "Adult",
+            "appearance": "Soaked trousers and heavy pack",
+            "background": "Return to shore",
+            "personalGoal": "Return to shore",
+            "tactics": "Throws pack aside when asked, holds stone",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Salvage pack",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary recovered goods; keep with owner.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-043-THE-SUNKEN-MILE-ACTORS-SALVAGER-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Coin of the Sunken Hour",
-      "text": "Artifact. Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Coin of Sunken Hour belongs to older salvage and gives uncertain local water-level visions at corruption cost; Evelio offers it after rescue, not for risking lives to seek treasure. Coin of the Sunken Hour: Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Coin of Sunken Hour belongs to older salvage and gives uncertain local water-level visions at corruption cost; Evelio offers it after rescue, not for risking lives to seek treasure.",
       "image": "assets/043-rewards.webp",
       "phases": [
         "aftermath"
@@ -474,7 +562,7 @@
         "type": "equipment",
         "img": "assets/043-rewards.webp",
         "system": {
-          "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Smooth old silver coin recovered from shallows. The silver coin reveals a glimpse of the lake's next change. Bind with 1 XP or 1 permanent Corruption before using any power. Coin of Sunken Hour belongs to older salvage and gives uncertain local water-level visions at corruption cost; Evelio offers it after rescue, not for risking lives to seek treasure.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -487,7 +575,7 @@
               "description": "Active; Resolute -3; see a plausible local water-level change in the next hour; uncertain vision, no control of water; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -497,39 +585,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Sunken Mile — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-043-THE-SUNKEN-MILE-TABLES-DETAIL",
+      "name": "The Sunken Mile — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Sound depth (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The glow spreads past the boat hook. Advance Depth by 1 only if the party delays or fails an attempt.",
-        "Alternative: Follow shore or explore only shallow stones from a secured boat; return before dark. Reveal a safe opportunity without forcing this decision."
+        "Stranded traveler finds a stone handhold.",
+        "A floating twig marks current away from drop.",
+        "Evelio has spare sounding line."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-043-THE-SUNKEN-MILE-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Sunken Mile — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop. The road submerged naturally; glow is homebrew, not proof of buried treasure.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Evelio fishes near an ancient submerged causeway in Wild Davokar. The road sank as the lake level changed; a remnant Symbarian luminous marker glows at dusk, suggesting a shallow road but ending abruptly at a deep shelf. Two salvage seekers followed the glow, and one is stranded on a shallow stone. A sealed silver coin was found near shore from prior salvage; not proof of buried riches. Recover traveler and mark safe limits.\n\nCAST AND ROLEPLAY\nEvelio: Evelio's net and hood reflect fishing, sounding line measures depth. “The road looks solid until it stops. My father warned me.” Bushcraft and Beast Lore reflect local waters, Acrobatics helps balance boat. He distrusts the glow, not all Mysticism.\n\nSUPPORTING CAST\nMarilo — Stranded salvage seeker. Return to shore. Throws pack aside when asked, holds stone.",
       "generated": true,
       "code": "EE-043-THE-SUNKEN-MILE-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Follow shore or explore only shallow stones from a secured boat; return before dark. Reward: Coin of the Sunken Hour (3 thaler), if earned.",
-    "Failure or retreat: Quick -1 or fall into deep water for 1d4 damage if not rescued; Resolute +0 or 1 temporary Corruption from glow. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Rescue and safe shore marker.",
+    "Partial success: Rescue but gear lost, return later if desired.",
+    "Failure or retreat: Retreat and seek downstream help; lake remains dangerous.",
+    "Reward: Coin of Sunken Hour belongs to older salvage and gives uncertain local water-level visions at corruption cost; Evelio offers it after rescue, not for risking lives to seek treasure.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-043-THE-SUNKEN-MILE"
 }

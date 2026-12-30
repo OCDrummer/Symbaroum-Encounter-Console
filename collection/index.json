@@ -8,7 +8,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Investigation / moral dilemma",
-    "synopsis": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them."
+    "synopsis": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-002-stillroot",
@@ -19,7 +21,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Ecological horror / combat",
-    "synopsis": "A wounded treasure hunter cannot die; ancient fungi preserve and consume the forest."
+    "synopsis": "A wounded treasure hunter cannot die; ancient fungi preserve and consume the forest.",
+    "duration": "3–4 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-003-caravan",
@@ -30,7 +34,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Social / survival",
-    "synopsis": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save."
+    "synopsis": "A stranded trade caravan faces dwindling supplies and a storm; rival factions disagree over what to save.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-004-the-verdict-at-first-light",
@@ -41,7 +47,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Investigation, Moral Dilemma",
-    "synopsis": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed."
+    "synopsis": "The village court intends to confiscate a widow's fields on the strength of a forged boundary deed.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-005-the-trees-that-count",
@@ -52,7 +60,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Exploration, Investigation, Stealth",
-    "synopsis": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands."
+    "synopsis": "White ribbons on trees mark a secret supply route; someone has changed the count to divert a courier into raiders' hands.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-006-the-rail-that-groans",
@@ -63,7 +73,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Hazards, Exploration, Combat",
-    "synopsis": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage."
+    "synopsis": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-007-salt-on-the-tongue",
@@ -74,7 +86,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Exploration, Hazards, Investigation",
-    "synopsis": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed."
+    "synopsis": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed.",
+    "duration": "45–60 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-008-a-ration-for-the-enemy",
@@ -85,7 +99,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Moral Dilemma, Stealth",
-    "synopsis": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household."
+    "synopsis": "A checkpoint controls grain going to a hungry hamlet; soldiers refuse to release it because the manifest lists a condemned household.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-009-the-bells-without-tongues",
@@ -96,7 +112,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Puzzles, Mystical, Exploration",
-    "synopsis": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch."
+    "synopsis": "Three hanging clay bells open a sealed shelter only when struck in the sequence of air pressure, not pitch.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-010-the-orchard-of-pale-fruit",
@@ -107,7 +125,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Investigation, Survival, Moral Dilemma",
-    "synopsis": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit."
+    "synopsis": "The only orchard near a settlement is turning white; the gardener has mixed two different remedies and wants the travelers to test the fruit.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-011-the-black-kiln",
@@ -118,7 +138,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Hazards, Negotiation, Survival",
-    "synopsis": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke."
+    "synopsis": "A charcoal kiln blocks the only snow-free path; its owner refuses to abandon the burn, unaware a cracked chimney is filling a shelter with smoke.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-012-the-lanterns-under-reedwater",
@@ -129,7 +151,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Investigation, Mystical, Exploration",
-    "synopsis": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them."
+    "synopsis": "Lights drift across black water following a pattern of buried funeral posts; a herbalist's boat is caught among them.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-013-the-lens-at-noon",
@@ -140,7 +164,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Puzzles, Investigation, Hazards",
-    "synopsis": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records."
+    "synopsis": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-014-the-watch-that-was-never-relieved",
@@ -151,7 +177,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Investigation, Moral Dilemma",
-    "synopsis": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order."
+    "synopsis": "An exhausted guard refuses to leave a ruined watchtower because he has never received an authenticated relief order.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-015-the-spring-of-black-petals",
@@ -162,7 +190,9 @@
     "resistance": "Mighty",
     "provenance": "AI-Assisted",
     "type": "Corruption, Mystical, Combat",
-    "synopsis": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool."
+    "synopsis": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool.",
+    "duration": "3–4 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-016-a-shrine-at-the-edge",
@@ -173,7 +203,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Exploration, Moral Dilemma, Hazards",
-    "synopsis": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit."
+    "synopsis": "A cliff shrine is about to slide; a pilgrim refuses to leave behind the votive plates of families who can no longer visit.",
+    "duration": "45–60 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-017-the-locked-catalogue",
@@ -184,7 +216,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Investigation, Stealth, Negotiation",
-    "synopsis": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit."
+    "synopsis": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-018-the-ferry-that-pulls-sideways",
@@ -195,7 +229,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Hazards, Exploration, Survival",
-    "synopsis": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar."
+    "synopsis": "A snapped submerged guide cable pulls a heavily loaded ferry sideways toward a gravel bar.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-019-the-sheep-that-face-north",
@@ -206,7 +242,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Exploration, Investigation, Survival",
-    "synopsis": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture."
+    "synopsis": "The flock refuses to graze near a stone ring, depriving a village of its last open pasture.",
+    "duration": "45–60 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-020-the-glass-roof",
@@ -217,7 +255,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Exploration, Hazards, Combat",
-    "synopsis": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark."
+    "synopsis": "A cavern roof of brittle quartz echoes footsteps; a territorial creature waits in the reverberating dark.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-021-the-hospice-with-no-beds",
@@ -228,7 +268,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Survival, Moral Dilemma",
-    "synopsis": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent."
+    "synopsis": "A roadside hospice is full and has one remaining dose of medicine for two people whose conditions are equally urgent.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-022-a-gate-of-borrowed-wood",
@@ -239,7 +281,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Investigation, Stealth",
-    "synopsis": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester."
+    "synopsis": "A small goblin settlement blocks the road with a palisade made from lumber disputed by a human forester.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-023-the-chapel-below-the-flood",
@@ -250,7 +294,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Mystical, Exploration, Corruption",
-    "synopsis": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut."
+    "synopsis": "A submerged chapel's bell rope is caught on a collapsed beam; a cleric hears prayers from an empty nave and wants the rope cut.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-024-the-nest-without-eggs",
@@ -261,7 +307,9 @@
     "resistance": "Mighty",
     "provenance": "AI-Assisted",
     "type": "Combat, Exploration, Corruption",
-    "synopsis": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache."
+    "synopsis": "A featherless bird hunts scavengers near empty nests; a fallen branch conceals a food cache.",
+    "duration": "2 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-025-the-well-that-knows-your-name",
@@ -272,7 +320,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Investigation, Moral Dilemma, Mystical",
-    "synopsis": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter."
+    "synopsis": "A burned farmhouse's well repeats names; a father thinks the voice belongs to his missing daughter.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-026-the-stone-that-does-not-reflect",
@@ -283,7 +333,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Puzzles, Mystical, Combat",
-    "synopsis": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it."
+    "synopsis": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-027-the-bridge-of-ice-teeth",
@@ -294,7 +346,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Hazards, Survival, Exploration",
-    "synopsis": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises."
+    "synopsis": "A narrow ice span crosses a gorge; neither available route will remain safe once the sun rises.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-028-the-market-of-quiet-knives",
@@ -305,7 +359,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Investigation, Negotiation, Stealth",
-    "synopsis": "A market closes after threats tied to a missing spice shipment."
+    "synopsis": "A market closes after threats tied to a missing spice shipment.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-029-a-harvest-of-spores",
@@ -316,7 +372,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Hazards, Investigation, Corruption",
-    "synopsis": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food."
+    "synopsis": "A spore-covered figure stumbles out of a rotten log while mushrooms in the grove are being collected for food.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-030-the-valve-beneath-the-steps",
@@ -327,7 +385,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Puzzles, Exploration, Hazards",
-    "synopsis": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber."
+    "synopsis": "A flooded stair can be cleared by three valves, but opening them out of order damages the pressure chamber.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-031-the-road-of-mourning-poles",
@@ -338,7 +398,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Moral Dilemma, Exploration",
-    "synopsis": "Two groups dispute where a fallen traveler belongs."
+    "synopsis": "Two groups dispute where a fallen traveler belongs.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-032-the-barge-of-reed-names",
@@ -349,7 +411,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Exploration, Investigation, Stealth",
-    "synopsis": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter."
+    "synopsis": "A drifting barge carries reed mats with ownership knots marking a hidden family shelter.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-033-the-granary-of-saintless-bread",
@@ -360,7 +424,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Negotiation, Moral Dilemma, Investigation",
-    "synopsis": "A temple official locks an emergency ration granary pending a disputed blessing."
+    "synopsis": "A temple official locks an emergency ration granary pending a disputed blessing.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-034-the-smith-who-will-not-strike",
@@ -371,7 +437,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Investigation, Negotiation, Hazards",
-    "synopsis": "A remote smith refuses his forge after blows seem to answer from the ground."
+    "synopsis": "A remote smith refuses his forge after blows seem to answer from the ground.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-035-the-statues-that-turn-away",
@@ -382,7 +450,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Puzzles, Mystical, Combat",
-    "synopsis": "Three statues turn when their plinths receive weight; the last turn reveals an exit."
+    "synopsis": "Three statues turn when their plinths receive weight; the last turn reveals an exit.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-036-the-road-above-the-thunder",
@@ -393,7 +463,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Hazards, Survival, Negotiation",
-    "synopsis": "A storm damages a suspension bridge; only enough iron remains for one repair."
+    "synopsis": "A storm damages a suspension bridge; only enough iron remains for one repair.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-037-the-unmarked-third-grave",
@@ -404,7 +476,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Investigation, Moral Dilemma, Negotiation",
-    "synopsis": "An extra coffin appears in a grave and a burial register contains an erased correction."
+    "synopsis": "An extra coffin appears in a grave and a burial register contains an erased correction.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-038-the-red-sap-bargain",
@@ -415,7 +489,9 @@
     "resistance": "Mighty",
     "provenance": "AI-Assisted",
     "type": "Corruption, Survival, Combat",
-    "synopsis": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies."
+    "synopsis": "A sap-bleeding tree shelters exhausted travelers while drawing warmth from sleeping bodies.",
+    "duration": "3–4 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-039-the-mill-that-turns-uphill",
@@ -426,7 +502,9 @@
     "resistance": "Ordinary",
     "provenance": "AI-Assisted",
     "type": "Investigation, Puzzles, Hazards",
-    "synopsis": "A millwheel turns backward after floodwater blocks a side channel."
+    "synopsis": "A millwheel turns backward after floodwater blocks a side channel.",
+    "duration": "60–90 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-040-the-niche-of-quiet-bones",
@@ -437,7 +515,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Exploration, Stealth, Combat",
-    "synopsis": "Stacked bones hide an old exit and a territorial creature protecting its young."
+    "synopsis": "Stacked bones hide an old exit and a territorial creature protecting its young.",
+    "duration": "2 hours",
+    "version": "2.0.0"
   },
   {
     "id": "ee-041-the-refuge-of-last-warmth",
@@ -448,7 +528,9 @@
     "resistance": "Strong",
     "provenance": "AI-Assisted",
     "type": "Survival, Hazards, Moral Dilemma",
-    "synopsis": "A snowbound shelter has fuel for one night but a second group arrives without supplies."
+    "synopsis": "A snowbound shelter has fuel for one night but a second group arrives without supplies.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-042-the-boundary-that-moves",
@@ -459,7 +541,9 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Exploration, Investigation, Moral Dilemma",
-    "synopsis": "Boundary stakes seem to move at night, prompting accusations of trespass."
+    "synopsis": "Boundary stakes seem to move at night, prompting accusations of trespass.",
+    "duration": "90–120 min",
+    "version": "2.0.0"
   },
   {
     "id": "ee-043-the-sunken-mile",
@@ -470,6 +554,8 @@
     "resistance": "Challenging",
     "provenance": "AI-Assisted",
     "type": "Exploration, Mystical, Hazards",
-    "synopsis": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop."
+    "synopsis": "An ancient submerged road glows at dusk, tempting travelers toward a deep drop.",
+    "duration": "2–3 hours",
+    "version": "2.0.0"
   }
 ]

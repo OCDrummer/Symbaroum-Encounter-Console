@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-041-the-refuge-of-last-warmth",
   "title": "The Refuge of Last Warmth",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
   "habitat": "Mountain",
   "type": "Survival, Hazards, Moral Dilemma",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A snowbound shelter has fuel for one night but a second group arrives without supplies.",
-  "background": "A snowbound shelter has fuel for one night but a second group arrives without supplies. Tiralia will share but fears wet fuel and smoke. GM-only truth: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Fuel Loss at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Tiralia: Veteran — use listed build. Experienced — reduce Marksman to Novice and omit Rapid Fire. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Tiralia built a hunters' refuge on a high trail. She has enough fuel for one small party but a second group lost their packs in a slide. One traveler is injured, and some fear sharing will put everyone at risk. Drying protected wood and building a windbreak can stretch supplies. Her bow provides food and defense, not punishment for hungry travelers. No blight causes ordinary cold.\n\nCAST AND ROLEPLAY\nTiralia: Tiralia's fur cloak, arrows and flint reflect mountain hunting. She lost a companion to winter exposure and refuses to leave an injured stranger. “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.\n\nSUPPORTING CAST\nLarion — Snowbound traveler. Shelter injured companion. Helps repair shutter and gather protected wood.",
+  "scaling": "Novices have dry logs close by; veterans manage two injured travelers and medicine supplies.",
   "image": "assets/041-covers.webp",
   "elements": [
     {
@@ -33,83 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A snowbound shelter has fuel for one night but a second group arrives without supplies.",
-      "narration": "A fire gutters in a stone hut. Fists beat against the door and someone calls for warmth.",
-      "guidance": "Tiralia will share but fears wet fuel and smoke. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Fuel Loss by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/041-covers.webp",
-      "elements": [
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        }
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-ARRIVAL"
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-ARRIVAL",
+      "name": "One Hearth, Two Parties",
+      "summary": "One Hearth, Two Parties",
+      "narration": "Snow lashes the shelter door. A huntress counts a small stack of split wood beside a low hearth. Three travelers appear in the doorway, one leaning on another, their empty straps hanging from their shoulders. “Our fuel went down the slope,” one says. “Can we come in?”",
+      "guidance": "Let PCs choose shelter, inventory dry fuel, get accounts. Injured person safe indoors initially. No forced zero-sum choice.",
+      "image": "assets/041-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Wet logs steam near the doorway.",
-      "guidance": "Inspect fuel (Vigilant +0); find dry kindling (Cunning -1); split tasks fairly (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
-      "elements": [],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-SEARCH"
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-SEARCH",
+      "name": "What the Storm Left",
+      "summary": "What the Storm Left",
+      "narration": "Beneath an outer overhang lie several logs protected from the worst snow. A broken shutter leaks cold air into the room. Tiralia points to a slope where fallen branches might be reached without entering the avalanche path.",
+      "guidance": "Vigilant +0 finds sheltered wood, Bushcraft/Cunning +0 improves windbreak. Failure Fuel Loss +1 and time; dry pieces still found. Avoid avalanche terrain."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The last flame sinks low.",
-      "guidance": "Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. If Fuel Loss reaches 3, resolve the pressure event once: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Tiralia: Veteran — use listed build. Experienced — reduce Marksman to Novice and omit Rapid Fire.",
-      "elements": [
-        {
-          "name": "Survival",
-          "description": "Manage supplies, exposure and retreat."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Fuel Loss tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        }
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-DECISION"
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-DECISION",
+      "name": "Before the Hearth Goes Out",
+      "summary": "Before the Hearth Goes Out",
+      "narration": "The last large log burns low. The injured traveler pulls a blanket tighter while Tiralia sets the damp wood near the hearth to dry. Wind rattles the shutter.",
+      "guidance": "Organize fuel shifts, windbreak, share blankets; Strong +0 fixes shutter, two helpers no roll. At Fuel Loss 3 exposed traveler Strong −1 or lose 1d4 Toughness once. Safe indoors and warmth magic avoid exposure; no additional cold penalty same interval."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Gray dawn reaches the shelter.",
-      "guidance": "If successful, grant Gloves of the Last Warmth (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The others lost fuel in a slide, not through deception; solidarity solves the problem. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day.",
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-AFTERMATH"
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-PHASES-AFTERMATH",
+      "name": "Dawn at the Shelter",
+      "summary": "Dawn at the Shelter",
+      "narration": "Gray light appears at the window. Tiralia checks the shutter and counts the people in the room, then looks toward the trail beyond the door.",
+      "guidance": "Record injuries, support delayed departure. If not survived as planned, narrate actual conditions. Reward and provenance: Gloves of Last Warmth can warm one willing person for an hour; no cure or resistance to supernatural cold. Tiralia gives her reserve pair after equitable rescue. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in What the Storm Left. Vigilant +0 finds sheltered wood, Bushcraft/Cunning +0 improves windbreak.",
       "phases": [
         "search"
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Before the Hearth Goes Out.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -125,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-EVENTS-PRESSURE-PEAKS",
       "title": "Fuel Loss Peaks",
-      "text": "Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. GM resolves once; no automatic sheet changes.",
+      "text": "At Fuel Loss 3 exposed traveler Strong −1 or lose 1d4 Toughness once. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The others lost fuel in a slide, not through deception; solidarity solves the problem. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -149,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Tiralia",
-      "text": "Fights from cover, shifts position between attacks and leads others away from exposed ground. Preserves the party’s shelter over a kill.",
+      "text": "Tiralia's fur cloak, arrows and flint reflect mountain hunting. She lost a companion to winter exposure and refuses to leave an injured stranger. “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
       "phases": [
         "arrival",
         "search",
@@ -246,10 +222,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Hunter",
             "resistance": "Strong",
-            "background": "A snowbound shelter has fuel for one night but a second group arrives without supplies. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
-            "personalGoal": "Tiralia will share but fears wet fuel and smoke.",
+            "background": "Tiralia's fur cloak, arrows and flint reflect mountain hunting. She lost a companion to winter exposure and refuses to leave an injured stranger.",
+            "personalGoal": "“We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
             "manner": "Non-hostile",
-            "tactics": "Fights from cover, shifts position between attacks and leads others away from exposed ground. Preserves the party’s shelter over a kill.",
+            "tactics": "“We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
             "age": "34",
             "appearance": "A fur-cloaked huntress with arrows on her shoulder.",
             "shadow": "Natural, earthy tones",
@@ -271,7 +247,7 @@
               "baseDamage": "1d8",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 4 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -287,7 +263,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -301,7 +277,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the hunter.",
+              "description": "Flint and Steel. Tiralia's fur cloak, arrows and flint reflect mountain hunting. She lost a companion to winter exposure and refuses to leave an injured stranger.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -317,7 +293,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the hunter.",
+              "description": "Winter Blanket. Tiralia's fur cloak, arrows and flint reflect mountain hunting. She lost a companion to winter exposure and refuses to leave an injured stranger.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -387,7 +363,7 @@
               "baseDamage": "1d8",
               "attribute": "accurate",
               "state": "other",
-              "description": "A spare ranged weapon for hunting and defending the shelter."
+              "description": "A spare ranged weapon for hunting and defending the shelter.\nEncounter use: “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -436,7 +412,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "marksman",
-              "description": "Published Symbaroum 1e rule: Marksman. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Marksman. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
               "novice": {
                 "isActive": true,
                 "description": "Marksman — Novice. See the published rule.",
@@ -470,7 +446,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "rapidfire",
-              "description": "Published Symbaroum 1e rule: Rapid Fire. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Rapid Fire. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
               "novice": {
                 "isActive": true,
                 "description": "Rapid Fire — Novice. See the published rule.",
@@ -504,7 +480,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "beastlore",
-              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Beast Lore. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.",
               "novice": {
                 "isActive": true,
                 "description": "Beast Lore — Novice. See the published rule.",
@@ -535,14 +511,131 @@
         ]
       },
       "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-FEATURED"
+    },
+    {
+      "id": "winter-traveler",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-WINTER-TRAVELER",
+      "name": "Larion",
+      "description": "Snowbound traveler — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Shelter injured companion. Helps repair shutter and gather protected wood.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Larion",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Larion",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Snowbound traveler",
+            "age": "Adult",
+            "appearance": "Iced cloak and empty pack straps",
+            "background": "Shelter injured companion",
+            "personalGoal": "Shelter injured companion",
+            "tactics": "Helps repair shutter and gather protected wood",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Dry inner wrapping",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Usable kindling only after removing wet outer layer.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-ACTORS-WINTER-TRAVELER-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Gloves of the Last Warmth",
-      "text": "Artifact. Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Gloves of Last Warmth can warm one willing person for an hour; no cure or resistance to supernatural cold. Tiralia gives her reserve pair after equitable rescue. Gloves of the Last Warmth: Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Gloves of Last Warmth can warm one willing person for an hour; no cure or resistance to supernatural cold. Tiralia gives her reserve pair after equitable rescue.",
       "image": "assets/041-rewards.webp",
       "phases": [
         "aftermath"
@@ -552,7 +645,7 @@
         "type": "equipment",
         "img": "assets/041-rewards.webp",
         "system": {
-          "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Fur-lined spare gloves. The fur-lined gloves hold warmth far beyond their appearance. Bind with 1 XP or 1 permanent Corruption before using any power. Gloves of Last Warmth can warm one willing person for an hour; no cure or resistance to supernatural cold. Tiralia gives her reserve pair after equitable rescue.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -565,7 +658,7 @@
               "description": "Active; Resolute; warm one willing creature touched for one hour, ignoring ordinary ambient cold during that hour; no healing or protection from magical cold; 1d4 temporary Corruption; once per day. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -575,39 +668,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Refuge of Last Warmth — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-TABLES-DETAIL",
+      "name": "The Refuge of Last Warmth — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Inspect fuel (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The last flame sinks low. Advance Fuel Loss by 1 only if the party delays or fails an attempt.",
-        "Alternative: Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. Reveal a safe opportunity without forcing this decision."
+        "A traveler has usable dry inner wrapping.",
+        "A shutter can be repaired using crate slats.",
+        "A protected log pile becomes visible."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Refuge of Last Warmth — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A snowbound shelter has fuel for one night but a second group arrives without supplies. The others lost fuel in a slide, not through deception; solidarity solves the problem.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Tiralia built a hunters' refuge on a high trail. She has enough fuel for one small party but a second group lost their packs in a slide. One traveler is injured, and some fear sharing will put everyone at risk. Drying protected wood and building a windbreak can stretch supplies. Her bow provides food and defense, not punishment for hungry travelers. No blight causes ordinary cold.\n\nCAST AND ROLEPLAY\nTiralia: Tiralia's fur cloak, arrows and flint reflect mountain hunting. She lost a companion to winter exposure and refuses to leave an injured stranger. “We can share warmth, not pretend there is more wood than there is.” Bushcraft and Beast Lore help gather fuel, Marksman/Rapid Fire only defend against predators.\n\nSUPPORTING CAST\nLarion — Snowbound traveler. Shelter injured companion. Helps repair shutter and gather protected wood.",
       "generated": true,
       "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Dry wood near entrance and ration heat, or build an outside windbreak and keep the weakest inside. Reward: Gloves of the Last Warmth (3 thaler), if earned.",
-    "Failure or retreat: Strong -1 or lose 1d4 Toughness for exposed people when fuel runs out; daybreak permits departure. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: All sheltered with supplies shared.",
+    "Partial success: Everyone survives but fuel and gear depleted.",
+    "Failure or retreat: Group seeks emergency descent; injured need treatment.",
+    "Reward: Gloves of Last Warmth can warm one willing person for an hour; no cure or resistance to supernatural cold. Tiralia gives her reserve pair after equitable rescue.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-041-THE-REFUGE-OF-LAST-WARMTH"
 }

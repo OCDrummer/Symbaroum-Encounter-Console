@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-007-salt-on-the-tongue",
   "title": "Salt on the Tongue",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Wetland",
   "type": "Exploration, Hazards, Investigation",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "45–60 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed.",
-  "background": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed. Belaro is hiding that he sank a toll marker to avoid paying a fee; a floating light is only a reflected lantern. GM-only truth: The secret is mundane; the apparent haunting is misleading but the flood is real.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Water Level at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "background": "Belaro guides traders across a salt-stained causeway near an old brine works. Floodwater has washed the marker posts sideways; his compass points correctly, but he trusted a false post and lost a pack goat yesterday. He fears a curse and will not take a passenger across until someone proves the route. A submerged side channel pulls water away from the hard causeway. The danger is ordinary flooding, not every unusual event being corruption.\n\nCAST AND ROLEPLAY\nBelaro: Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo. “It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
+  "scaling": "For inexperienced PCs Belaro sounds depth; veterans escort a second passenger punt with limited capacity.",
   "image": "assets/007-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed.",
-      "narration": "The white mud bites at your boots. Beyond a line of reed stems, a submerged lantern burns steadily beneath the water.",
-      "guidance": "Belaro is hiding that he sank a toll marker to avoid paying a fee; a floating light is only a reflected lantern. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Water Level by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/007-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-ARRIVAL"
+      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-ARRIVAL",
+      "name": "Road Beneath the Water",
+      "summary": "Road Beneath the Water",
+      "narration": "White crusts cling to a line of posts in the floodplain. A reed-hatted boatman sits on a flat punt, turning a brass compass in his palm. His pole taps something solid, then sinks unexpectedly. “Yesterday I knew this crossing. Today I don't trust it.”",
+      "guidance": "Belaro offers ferry passage if PCs locate safe footing. An alternate bank route takes half a day. Identify floating posts and current.",
+      "image": "assets/007-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Your pole touches something hard beneath the mud.",
-      "guidance": "Sound the water with a pole (Vigilant +0), inspect the current (Cunning +1), and retrieve the displaced marker (Quick -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The secret is mundane; the apparent haunting is misleading but the flood is real.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-SEARCH"
+      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-SEARCH",
+      "name": "The Missing Causeway",
+      "summary": "The Missing Causeway",
+      "narration": "The water here is pale brown with lines of foam. One post tilts downstream, its base floating above the surface, while another remains fixed in a mound of stones. The compass needle settles as you hold it still.",
+      "guidance": "Vigilant +0 observes consistent compass and foam direction; Cunning +0 compares fixed posts. Sound with pole freely to map stones; failure costs time and Water Level +1. Do not claim cursed navigation."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The current pulls at the guide rope.",
-      "guidance": "Rebuild the marker line and cross with guide ropes, or pay to use the fisher's punt. If Water Level reaches 3, resolve the pressure event once: Lose 1d6 hours; each person who wades the wrong channel tests Quick -1 or loses a small pack item to the water. For combat, use the native actor sheet and retreat conditions in its motivation.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Water Level tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-DECISION"
+      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-DECISION",
+      "name": "Across the White Stones",
+      "summary": "Across the White Stones",
+      "narration": "A strip of shallow water follows the old stones, but a dark ribbon of current crosses it farther ahead. Belaro coils a rope and waits for a signal, holding the punt against the bank.",
+      "guidance": "Mark path with rope, ferry from fixed post (Strong +0); or walk bank. At Water Level 3 the low crossing floods: abort to bank; anyone unsecured tests Quick +0 or loses one carried mundane item. Never force swimming."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A dry bank rises from the flood.",
-      "guidance": "If successful, grant Salt Compass (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The secret is mundane; the apparent haunting is misleading but the flood is real. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day.",
-      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-AFTERMATH"
+      "code": "EE-007-SALT-ON-THE-TONGUE-PHASES-AFTERMATH",
+      "name": "The Far Bank",
+      "summary": "The Far Bank",
+      "narration": "Reeds crackle against the far shore, and farther up the track a dry stone bears an old road mark. Belaro dries his compass on his coat and looks toward the receding water.",
+      "guidance": "Record the safest route and arrange new marker placement. A truthful explanation restores his confidence. Reward and provenance: A salt compass made by an earlier brine keeper reveals strong flow only, complementing sounding rather than replacing it; Belaro offers his spare. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The secret is mundane; the apparent haunting is misleading but the flood is real.",
+      "code": "EE-007-SALT-ON-THE-TONGUE-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Missing Causeway. Vigilant +0 observes consistent compass and foam direction.",
       "phases": [
         "search"
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-007-SALT-ON-THE-TONGUE-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Across the White Stones.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-007-SALT-ON-THE-TONGUE-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-007-SALT-ON-THE-TONGUE-EVENTS-PRESSURE-PEAKS",
       "title": "Water Level Peaks",
-      "text": "Lose 1d6 hours; each person who wades the wrong channel tests Quick -1 or loses a small pack item to the water. GM resolves once; no automatic sheet changes.",
+      "text": "At Water Level 3 the low crossing floods: abort to bank; anyone unsecured tests Quick +0 or loses one carried mundane item. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-007-SALT-ON-THE-TONGUE-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The secret is mundane; the apparent haunting is misleading but the flood is real. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Belaro",
-      "text": "Uses his pole to maintain distance; if pressed, ducks behind the boat and tries to negotiate an escape.",
+      "text": "Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo. “It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Marsh boatman",
             "resistance": "Ordinary",
-            "background": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed. The secret is mundane; the apparent haunting is misleading but the flood is real.",
-            "personalGoal": "Belaro is hiding that he sank a toll marker to avoid paying a fee; a floating light is only a reflected lantern.",
+            "background": "Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo.",
+            "personalGoal": "“It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
             "manner": "Non-hostile",
-            "tactics": "Uses his pole to maintain distance; if pressed, ducks behind the boat and tries to negotiate an escape.",
+            "tactics": "“It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
             "age": "48",
             "appearance": "A narrow, weathered face beneath a battered reed hat.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Travel Coat. Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the marsh boatman.",
+              "description": "Boat Pole. Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the marsh boatman.",
+              "description": "Sounding Line. Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -376,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -410,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "acrobatics",
-              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Acrobatics. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
               "novice": {
                 "isActive": true,
                 "description": "Acrobatics — Novice. See the published rule.",
@@ -467,8 +434,8 @@
     {
       "id": "reward",
       "name": "Salt Compass",
-      "text": "Mystical Treasure. Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. A salt compass made by an earlier brine keeper reveals strong flow only, complementing sounding rather than replacing it; Belaro offers his spare. Salt Compass: Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. A salt compass made by an earlier brine keeper reveals strong flow only, complementing sounding rather than replacing it; Belaro offers his spare.",
       "image": "assets/007-rewards.webp",
       "phases": [
         "aftermath"
@@ -478,7 +445,7 @@
         "type": "equipment",
         "img": "assets/007-rewards.webp",
         "system": {
-          "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Copper compass in a weathered case. The needle trembles in the presence of an unseen sudden current. No binding required. A salt compass made by an earlier brine keeper reveals strong flow only, complementing sounding rather than replacing it; Belaro offers his spare.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -491,7 +458,7 @@
               "description": "Free; Vigilant; on success identify strongest water flow within 10 m for one round; cannot identify submerged obstacles; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -501,39 +468,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "Salt on the Tongue — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-007-SALT-ON-THE-TONGUE-TABLES-DETAIL",
+      "name": "Salt on the Tongue — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Sound the water with a pole (Vigilant +0), inspect the current (Cunning +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The current pulls at the guide rope. Advance Water Level by 1 only if the party delays or fails an attempt.",
-        "Alternative: Rebuild the marker line and cross with guide ropes, or pay to use the fisher's punt. Reveal a safe opportunity without forcing this decision."
+        "A floating twig follows the hidden channel.",
+        "An old mooring ring becomes visible.",
+        "A local remembers a dry ridge beyond the posts."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-007-SALT-ON-THE-TONGUE-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "Salt on the Tongue — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A salt-stained causeway has vanished under floodwater; the guide's compass is behaving normally but he insists it is cursed. The secret is mundane; the apparent haunting is misleading but the flood is real.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Belaro guides traders across a salt-stained causeway near an old brine works. Floodwater has washed the marker posts sideways; his compass points correctly, but he trusted a false post and lost a pack goat yesterday. He fears a curse and will not take a passenger across until someone proves the route. A submerged side channel pulls water away from the hard causeway. The danger is ordinary flooding, not every unusual event being corruption.\n\nCAST AND ROLEPLAY\nBelaro: Belaro is a cautious marsh boatman; his battered hat shields him from rain, staff and sounding line reveal depth. He fears the blame of a merchant who lost cargo. “It points just as it always did. Yet the road was gone.” Bushcraft and pole use identify stable footing; Acrobatics allows quick rescue.",
       "generated": true,
       "code": "EE-007-SALT-ON-THE-TONGUE-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Rebuild the marker line and cross with guide ropes, or pay to use the fisher's punt. Reward: Salt Compass (2 thaler), if earned.",
-    "Failure or retreat: Lose 1d6 hours; each person who wades the wrong channel tests Quick -1 or loses a small pack item to the water. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Safe passage with new markers.",
+    "Partial success: Safe retreat and longer detour.",
+    "Failure or retreat: Cargo lost or delayed, but route can be re-marked later.",
+    "Reward: A salt compass made by an earlier brine keeper reveals strong flow only, complementing sounding rather than replacing it; Belaro offers his spare.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-007-SALT-ON-THE-TONGUE"
 }

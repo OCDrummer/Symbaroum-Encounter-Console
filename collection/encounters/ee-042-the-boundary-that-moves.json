@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-042-the-boundary-that-moves",
   "title": "The Boundary That Moves",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
   "habitat": "Forest",
   "type": "Exploration, Investigation, Moral Dilemma",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Boundary stakes seem to move at night, prompting accusations of trespass.",
-  "background": "Boundary stakes seem to move at night, prompting accusations of trespass. Ravelo wants a measure everyone accepts and remains neutral. GM-only truth: Burrowing animals loosened stakes in rain; sabotage is unproven.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Claims at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Ravelo: Veteran — use listed build. Experienced — reduce Loremaster to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Ravelo surveys a disputed forest-edge tract. Ambrian settlers accuse a neighboring barbarian household of moving stakes, while the household says settlers are encroaching. Rain softened ground and burrowing animals undermined stakes. Two fixed boulders and an old witness map define original line; a third stake was genuinely moved by a nervous worker trying to straighten it. Establish a fair line without attributing guilt by ancestry.\n\nCAST AND ROLEPLAY\nRavelo: Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk. “A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
+  "scaling": "Novices have clear boulders; veterans mediate shared water access and a second conflicting record.",
   "image": "assets/042-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Boundary stakes seem to move at night, prompting accusations of trespass.",
-      "narration": "Stakes form a crooked line across the glade; each base is surrounded by disturbed soil.",
-      "guidance": "Ravelo wants a measure everyone accepts and remains neutral. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Claims by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/042-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-ARRIVAL"
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-ARRIVAL",
+      "name": "Stakes in the Rain",
+      "summary": "Stakes in the Rain",
+      "narration": "Fresh stakes lean across a muddy clearing. Two groups argue from opposite sides of a measuring chain while a surveyor marks figures on a slate. “Everyone swears this line was straight yesterday,” he tells you. “Today none of the numbers agree.”",
+      "guidance": "Introduce claimants, offer professional neutral witness or bypass.",
+      "image": "assets/042-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The measuring chain touches a fixed rock.",
-      "guidance": "Measure against rock (Cunning +0); examine animal paths (Vigilant +1); mark temporary route (Persuasive +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: Burrowing animals loosened stakes in rain; sabotage is unproven.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-SEARCH"
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-SEARCH",
+      "name": "The Fixed Stones",
+      "summary": "The Fixed Stones",
+      "narration": "The earth around one stake has collapsed into a shallow animal burrow. At the far end, two broad boulders carry old chisel marks. One newer stake has fresh cuts and a different angle.",
+      "guidance": "Vigilant +0 sees burrows, Cunning +0 compares fixed marks and old map. Failure Claims +1, worker still admits moving one if privately asked. No evidence of deliberate faction sabotage."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Two voices call from opposite sides.",
-      "guidance": "Make a witnessed stone reference line, or suspend harvesting until a hearing. If Claims reaches 3, resolve the pressure event once: Parties halt work for 1d6 hours and refuse passage without neutral escort. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Ravelo: Veteran — use listed build. Experienced — reduce Loremaster to Novice.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        }
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-DECISION"
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-DECISION",
+      "name": "A Line Both Can Witness",
+      "summary": "A Line Both Can Witness",
+      "narration": "Ravelo stretches his chain between the boulders. The two households approach from opposite paths, each carrying its own copy of the earlier measurements. A worker hangs back near the newest stake.",
+      "guidance": "Measure with witnesses and record access to wood/water, Persuasive +0 with data. At Claims 3 work halts for 1d6 hours; resume through neutral hearing. Avoid punitive treatment of worker."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A new stake stands against the stone.",
-      "guidance": "If successful, grant Chain of the True Boundary (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Burrowing animals loosened stakes in rain; sabotage is unproven. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day.",
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-AFTERMATH"
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-PHASES-AFTERMATH",
+      "name": "The Witnessed Boundary",
+      "summary": "The Witnessed Boundary",
+      "narration": "A new stake rests beside an old fixed stone. Ravelo holds out the slate so both sides can inspect the measurements before anything is recorded permanently.",
+      "guidance": "Document accepted or disputed boundaries and protect both parties. Reward and provenance: Chain of True Boundary compares a measure to a recorded length; cannot determine lawful ownership. Ravelo offers spare after neutral work. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: Burrowing animals loosened stakes in rain; sabotage is unproven.",
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Fixed Stones. Vigilant +0 sees burrows, Cunning +0 compares fixed marks and old map.",
       "phases": [
         "search"
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at A Line Both Can Witness.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-EVENTS-PRESSURE-PEAKS",
       "title": "Claims Peaks",
-      "text": "Parties halt work for 1d6 hours and refuse passage without neutral escort. GM resolves once; no automatic sheet changes.",
+      "text": "At Claims 3 work halts for 1d6 hours; resume through neutral hearing. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: Burrowing animals loosened stakes in rain; sabotage is unproven. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Ravelo",
-      "text": "Maintains neutral ground, protects his survey notes and leaves the disputed boundary rather than joining a faction fight.",
+      "text": "Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk. “A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Surveyor",
             "resistance": "Challenging",
-            "background": "Boundary stakes seem to move at night, prompting accusations of trespass. Burrowing animals loosened stakes in rain; sabotage is unproven.",
-            "personalGoal": "Ravelo wants a measure everyone accepts and remains neutral.",
+            "background": "Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk.",
+            "personalGoal": "“A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
             "manner": "Non-hostile",
-            "tactics": "Maintains neutral ground, protects his survey notes and leaves the disputed boundary rather than joining a faction fight.",
+            "tactics": "“A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
             "age": "32",
             "appearance": "A measuring frame, field slate and curly dark hair.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Travel Coat. Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the surveyor.",
+              "description": "Measuring Chain. Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the surveyor.",
+              "description": "Field Slate. Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -413,7 +380,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -447,7 +414,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -484,8 +451,8 @@
     {
       "id": "reward",
       "name": "Chain of the True Boundary",
-      "text": "Mystical Treasure. Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Chain of True Boundary compares a measure to a recorded length; cannot determine lawful ownership. Ravelo offers spare after neutral work. Chain of the True Boundary: Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Chain of True Boundary compares a measure to a recorded length; cannot determine lawful ownership. Ravelo offers spare after neutral work.",
       "image": "assets/042-rewards.webp",
       "phases": [
         "aftermath"
@@ -495,7 +462,7 @@
         "type": "equipment",
         "img": "assets/042-rewards.webp",
         "system": {
-          "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Brass-link measuring chain with marked lengths. The brass links keep the length of a measurement already taken. No binding required. Chain of True Boundary compares a measure to a recorded length; cannot determine lawful ownership. Ravelo offers spare after neutral work.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -508,7 +475,7 @@
               "description": "Free; Cunning; compare one new measurement against a recorded length of up to 30 m; no knowledge of rightful ownership; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -518,39 +485,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Boundary That Moves — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-TABLES-DETAIL",
+      "name": "The Boundary That Moves — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Measure against rock (Cunning +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Two voices call from opposite sides. Advance Claims by 1 only if the party delays or fails an attempt.",
-        "Alternative: Make a witnessed stone reference line, or suspend harvesting until a hearing. Reveal a safe opportunity without forcing this decision."
+        "A burrow collapses beside another stake.",
+        "A worker offers old drawing.",
+        "A herder recalls the original fixed stone marks."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-042-THE-BOUNDARY-THAT-MOVES-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Boundary That Moves — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Boundary stakes seem to move at night, prompting accusations of trespass. Burrowing animals loosened stakes in rain; sabotage is unproven.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Ravelo surveys a disputed forest-edge tract. Ambrian settlers accuse a neighboring barbarian household of moving stakes, while the household says settlers are encroaching. Rain softened ground and burrowing animals undermined stakes. Two fixed boulders and an old witness map define original line; a third stake was genuinely moved by a nervous worker trying to straighten it. Establish a fair line without attributing guilt by ancestry.\n\nCAST AND ROLEPLAY\nRavelo: Ravelo carries brass chain and slate, trained to repeat measurements. He fears becoming a pawn in the land dispute; his dark curls are dusted with chalk. “A stake can move. A boulder rarely does.” Cartographer and Loremaster compare records; Steadfast resists pressure.",
       "generated": true,
       "code": "EE-042-THE-BOUNDARY-THAT-MOVES-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Make a witnessed stone reference line, or suspend harvesting until a hearing. Reward: Chain of the True Boundary (4 thaler), if earned.",
-    "Failure or retreat: Parties halt work for 1d6 hours and refuse passage without neutral escort. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Witnessed boundary and access agreed.",
+    "Partial success: Temporary no-cut zone, formal hearing later.",
+    "Failure or retreat: Work stops, dispute remains unresolved but documented.",
+    "Reward: Chain of True Boundary compares a measure to a recorded length; cannot determine lawful ownership. Ravelo offers spare after neutral work.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-042-THE-BOUNDARY-THAT-MOVES"
 }

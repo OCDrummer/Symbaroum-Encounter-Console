@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-040-the-niche-of-quiet-bones",
   "title": "The Niche of Quiet Bones",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
   "habitat": "Cavern",
   "type": "Exploration, Stealth, Combat",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Stacked bones hide an old exit and a territorial creature protecting its young.",
-  "background": "Stacked bones hide an old exit and a territorial creature protecting its young. The crawler protects its young but does not follow people down the side passage. GM-only truth: Bones are small animals; nesting behavior is natural rather than undead.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Disturbance at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Niche Crawler: Veteran — use listed build. Experienced — reduce Robust to Novice and omit Natural Weapon. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "A large pale troll-like cave scavenger, the Niche Crawler, has arranged animal bones around a nursery. The old carved button in a dry niche indicates a prior human route near a second exit. The creature is an original territorial parent; it is not proof all trolls behave alike or that bones are human. Travelers can avoid the nursery by following the older handholds on the outside wall.\n\nCAST AND ROLEPLAY\nNiche Crawler: Niche Crawler's pale skin and huge hands suit dark caves; Robust, Natural Weapon and Crushing Embrace model its defensive grabs. It protects young, not treasure. Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
+  "scaling": "Novices get obvious outer path; veterans assist a pack animal or unconscious companion through without disturbing young.",
   "image": "assets/040-covers.webp",
   "elements": [
     {
@@ -34,93 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Stacked bones hide an old exit and a territorial creature protecting its young.",
-      "narration": "Long arms withdraw from a row of bone niches. The floor is swept clean except for white dust.",
-      "guidance": "The crawler protects its young but does not follow people down the side passage. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Disturbance by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/040-covers.webp",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-ARRIVAL"
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-ARRIVAL",
+      "name": "Bones Along the Wall",
+      "summary": "Bones Along the Wall",
+      "narration": "Small bones are stacked in shallow wall niches. A low tunnel curves around the chamber, while faint sounds rise from a dark hollow near the middle. An old carved handhold is visible near the outer wall, several paces from the bone piles.",
+      "guidance": "Show alternative wall route; no automatic undead. Crawler is hidden but audible.",
+      "image": "assets/040-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Fresh dust lies before one niche.",
-      "guidance": "Spot fresh nests (Vigilant -1); find exit scratched in stone (Cunning +0); move quietly (Discreet -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: Bones are small animals; nesting behavior is natural rather than undead.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-SEARCH"
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-SEARCH",
+      "name": "A Nursery, Not a Tomb",
+      "summary": "A Nursery, Not a Tomb",
+      "narration": "The bones are mostly small jaws and ribs. Tiny footprints surround the innermost hollow, while larger prints lead across the center. The outer wall carries old handholds worn smooth by travelers.",
+      "guidance": "Vigilant +0 distinguishes tracks; Beast Lore or Cunning +0 infers nursery. Failure Disturbance +1. Leave bones untouched and avoid hollow."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Long fingers grip the hollow stone.",
-      "guidance": "Follow exit without disturbing bones or shield a retreat if attacked. If Disturbance reaches 3, resolve the pressure event once: Defense -2 or 5 damage before armor; crawler does not chase beyond chamber. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Niche Crawler: Veteran — use listed build. Experienced — reduce Robust to Novice and omit Natural Weapon.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-DECISION"
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-DECISION",
+      "name": "The Protective Parent",
+      "summary": "The Protective Parent",
+      "narration": "A huge pale shape unfolds at the hollow's edge. It places broad hands on the ground and growls, but does not leave the small sounds behind it. The outer-wall path remains clear.",
+      "guidance": "Withdraw slowly or skirt (Discreet +0 only if noisy); shield retreat if attacked. Disturbance 3 warning grab Defense −2, use listed damage if failed; creature stops at boundary. Do not attack young to manipulate parent."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The passage bends into quiet darkness.",
-      "guidance": "If successful, the party may search for Toggle of the Quiet Passage (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. Bones are small animals; nesting behavior is natural rather than undead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Once the party reaches the exit without disturbing the nesting animals, examine the loose stone by the passage. Use the Recoverable Relic table once; do not award the relic separately.",
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-AFTERMATH"
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-PHASES-AFTERMATH",
+      "name": "Past the Niche",
+      "summary": "Past the Niche",
+      "narration": "The outer passage bends toward fresh air. A small carved button lies in a dry crack near old handholds, well away from the bones. The sounds of the hollow fade behind you.",
+      "guidance": "Once safe use existing local-find table once, no guaranteed duplicate. Reward and provenance: Toggle Quiet Passage silences gear for a short time but not movement/voices; old traveler charm recovered near exit, not taken from nursery. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: Bones are small animals; nesting behavior is natural rather than undead.",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in A Nursery, Not a Tomb. Vigilant +0 distinguishes tracks.",
       "phases": [
         "search"
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Protective Parent.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -136,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-EVENTS-PRESSURE-PEAKS",
       "title": "Disturbance Peaks",
-      "text": "Defense -2 or 5 damage before armor; crawler does not chase beyond chamber. GM resolves once; no automatic sheet changes.",
+      "text": "Withdraw slowly or skirt (Discreet +0 only if noisy); shield retreat if attacked. Disturbance 3 warning grab Defense −2, use listed damage if failed; creature stops at boundary. Do not attack young to manipulate parent. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: Bones are small animals; nesting behavior is natural rather than undead. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -160,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Niche Crawler",
-      "text": "Stays between strangers and its young. Grabs or drives back anyone approaching the nests; abandons pursuit at the side passage.",
+      "text": "Niche Crawler's pale skin and huge hands suit dark caves; Robust, Natural Weapon and Crushing Embrace model its defensive grabs. It protects young, not treasure. Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
       "phases": [
         "arrival",
         "search",
@@ -256,10 +222,10 @@
             "race": "Troll",
             "occupation": "Cave-dwelling parent",
             "resistance": "Strong",
-            "background": "Stacked bones hide an old exit and a territorial creature protecting its young. Bones are small animals; nesting behavior is natural rather than undead.",
-            "personalGoal": "The crawler protects its young but does not follow people down the side passage.",
+            "background": "Niche Crawler's pale skin and huge hands suit dark caves; Robust, Natural Weapon and Crushing Embrace model its defensive grabs. It protects young, not treasure.",
+            "personalGoal": "Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
             "manner": "Conditional Hostility",
-            "tactics": "Stays between strangers and its young. Grabs or drives back anyone approaching the nests; abandons pursuit at the side passage.",
+            "tactics": "Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
             "age": "Unknown",
             "appearance": "A pale, long-limbed troll with huge hands and a watchful gaze.",
             "shadow": "Natural, earthy tones",
@@ -281,7 +247,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -297,7 +263,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -312,7 +278,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "robust",
-              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
@@ -346,7 +312,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -380,7 +346,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "crushingembrace",
-              "description": "Published Symbaroum 1e rule: Crushing Embrace. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Crushing Embrace. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
               "novice": {
                 "isActive": true,
                 "description": "Crushing Embrace — Novice. See the published rule.",
@@ -417,8 +383,8 @@
     {
       "id": "reward",
       "name": "Toggle of the Quiet Passage",
-      "text": "Artifact. Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Toggle Quiet Passage silences gear for a short time but not movement/voices; old traveler charm recovered near exit, not taken from nursery. Toggle of the Quiet Passage: Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Toggle Quiet Passage silences gear for a short time but not movement/voices; old traveler charm recovered near exit, not taken from nursery.",
       "image": "assets/040-rewards.webp",
       "phases": [
         "aftermath"
@@ -428,7 +394,7 @@
         "type": "equipment",
         "img": "assets/040-rewards.webp",
         "system": {
-          "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Old carved button found near exit. The carved bone muffles the rattle of nearby loose objects. Bind with 1 XP or 1 permanent Corruption before using any power. Toggle Quiet Passage silences gear for a short time but not movement/voices; old traveler charm recovered near exit, not taken from nursery.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -441,7 +407,7 @@
               "description": "Active; Resolute; for one minute mundane gear worn by bearer makes no sound; speech, movement and attacks remain audible; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -451,19 +417,19 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Niche of Quiet Bones — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-TABLES-DETAIL",
+      "name": "The Niche of Quiet Bones — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Spot fresh nests (Vigilant -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Long fingers grip the hollow stone. Advance Disturbance by 1 only if the party delays or fails an attempt.",
-        "Alternative: Follow exit without disturbing bones or shield a retreat if attacked. Reveal a safe opportunity without forcing this decision."
+        "A dry ledge muffles steps.",
+        "Crawler shifts to cover its young, exposing wall route.",
+        "A worn handhold confirms prior travelers' exit."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-040-THE-NICHE-OF-QUIET-BONES-TABLES-DETAIL"
+      ]
     },
     {
       "id": "local-find",
@@ -487,20 +453,22 @@
     {
       "id": "guide",
       "name": "The Niche of Quiet Bones — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Stacked bones hide an old exit and a territorial creature protecting its young. Bones are small animals; nesting behavior is natural rather than undead.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "A large pale troll-like cave scavenger, the Niche Crawler, has arranged animal bones around a nursery. The old carved button in a dry niche indicates a prior human route near a second exit. The creature is an original territorial parent; it is not proof all trolls behave alike or that bones are human. Travelers can avoid the nursery by following the older handholds on the outside wall.\n\nCAST AND ROLEPLAY\nNiche Crawler: Niche Crawler's pale skin and huge hands suit dark caves; Robust, Natural Weapon and Crushing Embrace model its defensive grabs. It protects young, not treasure. Warn with thumping hands and hissing; attacks only within nursery, retreats to young if party backs off.",
       "generated": true,
       "code": "EE-040-THE-NICHE-OF-QUIET-BONES-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Follow exit without disturbing bones or shield a retreat if attacked. Potential Find: Toggle of the Quiet Passage (3 thaler), if earned.",
-    "Failure or retreat: Defense -2 or 5 damage before armor; crawler does not chase beyond chamber. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Safe passage without disturbing nursery.",
+    "Partial success: Retreat and map alternate route.",
+    "Failure or retreat: Injury and retreat; avoid returning until creature relocates.",
+    "Reward: Toggle Quiet Passage silences gear for a short time but not movement/voices; old traveler charm recovered near exit, not taken from nursery.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-040-THE-NICHE-OF-QUIET-BONES"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-015-the-spring-of-black-petals",
   "title": "The Spring of Black Petals",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Dark Davokar",
   "habitat": "Forest",
   "type": "Corruption, Mystical, Combat",
   "resistance": "Mighty",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "3–4 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool.",
-  "background": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool. The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. GM-only truth: The wraith is a spring-bound wraith, not a spirit that can be safely bargained with for treasure.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Petals at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Petal Wraith: Veteran — use listed build. Experienced — reduce Spirit Form to Novice and omit Terrify. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Deep in Dark Davokar, a small spring flows beside a buried Symbarian votive basin. Treasure seeker Ralia pried its cover loose and dropped her steel cup into the opening. Dark petals arose from the disturbed seal, and her companion Jorven remains trapped against a root bank. The Petal Wraith is a blight manifestation feeding on disturbance; neither Prios nor witches created it. Restoring the cover and cleansing the flow ends its anchor; the cup is a mundane clue, not the cause.\n\nCAST AND ROLEPLAY\nPetal Wraith: The Petal Wraith resembles a person shaped by black leaves, constantly reforming around the spring. It is driven by the exposed basin, not reason. Spirit Form, Terrify and Corrupting Attack are its supernatural defenses; it cannot pursue beyond the spring's runoff. Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
+  "scaling": "Novices face wraith only after disturbing basin and can restore from bank; veterans use a second runoff channel and a wraith guarding two access points.",
   "image": "assets/015-covers.webp",
   "elements": [
     {
@@ -34,84 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool.",
-      "narration": "The spring lies still, its surface covered in black blossoms. One blossom rises as though a hand beneath it is reaching upward.",
-      "guidance": "The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Petals by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/015-covers.webp",
-      "elements": [
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        }
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-ARRIVAL"
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-ARRIVAL",
+      "name": "The Spring's Black Flowers",
+      "summary": "The Spring's Black Flowers",
+      "narration": "Water trickles from beneath a root shelf into a small pool covered in black petals. A frightened traveler waves from a half-hidden trail. “My companion is down there! Don't go near the water.” A metal cup shines between the drifting flowers.",
+      "guidance": "Ralia is shaken and admits lifting the cover if asked. Jorven is visible from a safe ledge, not dead. Let PCs rescue from shore first.",
+      "image": "assets/015-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "Petals gather against the rim of the cup.",
-      "guidance": "Locate uncontaminated inlet (Vigilant -2), examine the cup from shore (Cunning -1), withdraw all carried petals (Resolute +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: The wraith is a spring-bound wraith, not a spirit that can be safely bargained with for treasure.",
-      "elements": [],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-SEARCH"
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-SEARCH",
+      "name": "The Disturbed Basin",
+      "summary": "The Disturbed Basin",
+      "narration": "Petals spiral against the current. Under a thick root lies the edge of a carved stone lid, turned at an angle. A narrow channel carries dark water toward an empty hollow, and the petals nearest the stone rise and fall together.",
+      "guidance": "Vigilant +0 spots cover; Cunning with Loremaster interprets containment grooves. Witchsight detects tainted shadow if used. Failure Petals +1; reveal the anchor anyway. Map dry route."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The flowers rise against the flow.",
-      "guidance": "Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. If Petals reaches 3, resolve the pressure event once: At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Petal Wraith: Veteran — use listed build. Experienced — reduce Spirit Form to Novice and omit Terrify.",
-      "elements": [
-        {
-          "name": "Corruption",
-          "description": "Apply the explicitly stated temporary Corruption, once per triggered consequence."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-DECISION"
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-DECISION",
+      "name": "The Root Bank",
+      "summary": "The Root Bank",
+      "narration": "A shape gathers above the water, petals sliding across pale limbs. The stranded traveler clutches a root. The displaced lid shudders every time the shape moves toward it.",
+      "guidance": "Extract Jorven with rope (Strong +0); restore lid from dry bank with two helpers, or divert flow. Fight only to buy time. At Petals 3 exposed PC Resolute −2 or 1d4 temporary Corruption once. Attack corruption is distinct, never double-trigger on same failed check."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Water slips into the stones.",
-      "guidance": "If successful, grant Glass of the Black Bloom (fair value 6 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The wraith is a spring-bound wraith, not a spirit that can be safely bargained with for treasure. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition.",
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-AFTERMATH"
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-PHASES-AFTERMATH",
+      "name": "The Water Beyond",
+      "summary": "The Water Beyond",
+      "narration": "At the edge of the clearing the air feels different from the stagnant pool. The recovered traveler checks his hands and looks toward the trail, while the other watches the stone basin in silence.",
+      "guidance": "Confirm anchor neutralized or mark hazard and retreat. Do not describe entire forest cleansed. Optional quest to inform a witch or trained mystic. Reward and provenance: Glass of the Black Bloom is a separately sealed relic from the dry niche, designed to restore small tainted ground at severe personal cost, not erase character Corruption. Give only if safe after containment. Use secondary powers contextually as sensing prior use and recognizing a marked contaminated site. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Disturbed Basin. Vigilant +0 spots cover.",
       "phases": [
         "search"
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Root Bank.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -127,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-EVENTS-PRESSURE-PEAKS",
       "title": "Petals Peaks",
-      "text": "At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. GM resolves once; no automatic sheet changes.",
+      "text": "At Petals 3 exposed PC Resolute −2 or 1d4 temporary Corruption once. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -151,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Petal Wraith",
-      "text": "Circles the contaminated spring and isolates anyone who carries its water. Stops attacking when the stolen material is returned.",
+      "text": "The Petal Wraith resembles a person shaped by black leaves, constantly reforming around the spring. It is driven by the exposed basin, not reason. Spirit Form, Terrify and Corrupting Attack are its supernatural defenses; it cannot pursue beyond the spring's runoff. Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
       "phases": [
         "arrival",
         "search",
@@ -247,10 +222,10 @@
             "race": "Wraith",
             "occupation": "Spring-bound spirit",
             "resistance": "Mighty",
-            "background": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
-            "personalGoal": "The Petal Wraith guards the contaminated pool and strikes only at anyone carrying away water or flowers.",
+            "background": "The Petal Wraith resembles a person shaped by black leaves, constantly reforming around the spring. It is driven by the exposed basin, not reason. Spirit Form, Terrify and Corrupting Attack are its supernatural defenses; it cannot pursue beyond the spring's runoff.",
+            "personalGoal": "Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
             "manner": "Conditional Hostility",
-            "tactics": "Circles the contaminated spring and isolates anyone who carries its water. Stops attacking when the stolen material is returned.",
+            "tactics": "Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
             "age": "Unknown",
             "appearance": "A translucent figure with blackened petals moving across its pale limbs.",
             "shadow": "Pale gray",
@@ -272,7 +247,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -288,7 +263,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -303,7 +278,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "spiritform",
-              "description": "Published Symbaroum 1e rule: Spirit Form. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Spirit Form. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
               "novice": {
                 "isActive": true,
                 "description": "Spirit Form — Novice. See the published rule.",
@@ -337,7 +312,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "terrify",
-              "description": "Published Symbaroum 1e rule: Terrify. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Terrify. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
               "novice": {
                 "isActive": true,
                 "description": "Terrify — Novice. See the published rule.",
@@ -371,7 +346,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "corruptingattack",
-              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Corrupting Attack. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
               "novice": {
                 "isActive": true,
                 "description": "Corrupting Attack — Novice. See the published rule.",
@@ -408,8 +383,8 @@
     {
       "id": "reward",
       "name": "Glass of the Black Bloom",
-      "text": "Greater Artifact. A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Glass of the Black Bloom is a separately sealed relic from the dry niche, designed to restore small tainted ground at severe personal cost, not erase character Corruption. Give only if safe after containment. Use secondary powers contextually as sensing prior use and recognizing a marked contaminated site. Glass of the Black Bloom: Full Turn; Resolute -5; undo one environmental corruption consequence that occurred within the current scene, restoring the affected patch of ground only; GM defines limits; no revival or erased memories; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power. Trace of the Hour: Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required. Seal the Moment: Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required. Estimated value (thaler): 1d1000+1000.",
+      "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Glass of the Black Bloom is a separately sealed relic from the dry niche, designed to restore small tainted ground at severe personal cost, not erase character Corruption. Give only if safe after containment. Use secondary powers contextually as sensing prior use and recognizing a marked contaminated site.",
       "image": "assets/015-rewards.webp",
       "phases": [
         "aftermath"
@@ -419,7 +394,7 @@
         "type": "equipment",
         "img": "assets/015-rewards.webp",
         "system": {
-          "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "A sealed dry specimen. A sealed vessel contains a black flower that blooms backwards. Bind with 1 XP or 1 permanent Corruption before using any power. Glass of the Black Bloom is a separately sealed relic from the dry niche, designed to restore small tainted ground at severe personal cost, not erase character Corruption. Give only if safe after containment. Use secondary powers contextually as sensing prior use and recognizing a marked contaminated site.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -444,7 +419,7 @@
               "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Greater Artifact",
@@ -454,39 +429,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Spring of Black Petals — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-TABLES-DETAIL",
+      "name": "The Spring of Black Petals — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Locate uncontaminated inlet (Vigilant -2), examine the cup from shore (Cunning -1), withdraw all carried petals (Resolute +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The flowers rise against the flow. Advance Petals by 1 only if the party delays or fails an attempt.",
-        "Alternative: Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. Reveal a safe opportunity without forcing this decision."
+        "A dry branch provides a rope anchor.",
+        "Ralia recalls a drawing on the lid.",
+        "A brief clear patch reveals the containment groove."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Spring of Black Petals — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Black petals form a hungry spirit at a defiled spring; a traveler has dropped a metal drinking cup into the pool. The wraith is an original homebrew guardian, not a spirit that can be safely bargained with for treasure.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Deep in Dark Davokar, a small spring flows beside a buried Symbarian votive basin. Treasure seeker Ralia pried its cover loose and dropped her steel cup into the opening. Dark petals arose from the disturbed seal, and her companion Jorven remains trapped against a root bank. The Petal Wraith is a blight manifestation feeding on disturbance; neither Prios nor witches created it. Restoring the cover and cleansing the flow ends its anchor; the cup is a mundane clue, not the cause.\n\nCAST AND ROLEPLAY\nPetal Wraith: The Petal Wraith resembles a person shaped by black leaves, constantly reforming around the spring. It is driven by the exposed basin, not reason. Spirit Form, Terrify and Corrupting Attack are its supernatural defenses; it cannot pursue beyond the spring's runoff. Threatens whoever touches the cover; use listed attacks, disengage if flow is diverted. Describe its motions rather than giving it human dialogue.",
       "generated": true,
       "code": "EE-015-THE-SPRING-OF-BLACK-PETALS-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Return the cup with a pole and abandon the spring, or confront the protector while clearing the source of pollution. Reward: Glass of the Black Bloom (6 thaler), if earned.",
-    "Failure or retreat: At three petals on the tracker, each nearby PC tests Resolute -2 or takes 1d4 temporary Corruption. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Travelers rescued, lid reseated, spring marked.",
+    "Partial success: Travelers rescued but spring remains dangerous.",
+    "Failure or retreat: Party retreats; Jorven's rescue remains urgent.",
+    "Reward: Glass of the Black Bloom is a separately sealed relic from the dry niche, designed to restore small tainted ground at severe personal cost, not erase character Corruption. Give only if safe after containment. Use secondary powers contextually as sensing prior use and recognizing a marked contaminated site.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-015-THE-SPRING-OF-BLACK-PETALS"
 }

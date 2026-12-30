@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-017-the-locked-catalogue",
   "title": "The Locked Catalogue",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Settlement",
   "type": "Investigation, Stealth, Negotiation",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit.",
-  "background": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit. Avelina values truthful records and fears becoming the scapegoat for a forged entry. GM-only truth: A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Audit at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Avelina: Veteran — use listed build. Experienced — reduce Loremaster to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Avelina catalogs property seized after a local land dispute. Her superior's deputy has substituted a list to divert goods from refugees to merchants. A ledger in a locked archive and receipt fragments prove discrepancies; the audit will take place tonight. Avelina fears being dismissed and wants independent witnesses. The story is about accountability, not magical omniscience.\n\nCAST AND ROLEPLAY\nAvelina: Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections. “If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.\n\nSUPPORTING CAST\nEstario — Archive clerk. Protect employment while preserving truth. Offers key and witness statement when protected.",
+  "scaling": "Novices need two records; veterans trace goods to a storehouse and negotiate a witnessed inventory.",
   "image": "assets/017-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit.",
-      "narration": "Rain taps the shutter of a narrow archive. A wet footprint crosses dust that has not been touched for weeks.",
-      "guidance": "Avelina values truthful records and fears becoming the scapegoat for a forged entry. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Audit by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/017-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-ARRIVAL"
+      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-ARRIVAL",
+      "name": "Receipts at the Door",
+      "summary": "Receipts at the Door",
+      "narration": "In a cramped records office, a woman with spectacles sorts papers while two petitioners wait at the counter. She closes the ledger and invites you beside a locked cabinet. “I have two lists for the same goods. One must be false.”",
+      "guidance": "Show claimants and auditor's notice. Deputy is away until audit; she has no cabinet key but a second clerk does.",
+      "image": "assets/017-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A page has been cut almost to the binding.",
-      "guidance": "Compare page numbering (Cunning +1), identify the footprint (Vigilant +0), locate the spare archive key (Discreet -1 with permission). Grant a concrete essential clue if the party investigates plausibly. GM truth: A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        }
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-SEARCH"
+      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-SEARCH",
+      "name": "The Copy and the Original",
+      "summary": "The Copy and the Original",
+      "narration": "Rows of drawers bear numbered labels. Several receipts have fresh ink over older figures. On the shelf above sits a bound catalogue, and an empty slot beside it is marked with the same date.",
+      "guidance": "Cunning +0 reconciles receipt numbers; Vigilant +0 identifies recent erased lines. Clerk can open with witness; otherwise get permission. Failure Audit +1, clerk grows anxious. Never require theft."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "A lantern passes the shutters.",
-      "guidance": "Present both versions to a neutral officer, or conceal a copy outside the archive until the hearing. If Audit reaches 3, resolve the pressure event once: The false catalogue is stamped official; the party has a week to find another witness and recover records legally. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Avelina: Veteran — use listed build. Experienced — reduce Loremaster to Novice.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Stealth",
-          "description": "Avoid notice or disruption by using the indicated routes."
-        },
-        {
-          "name": "Negotiation",
-          "description": "Avelina values truthful records and fears becoming the scapegoat for a forged entry."
-        }
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-DECISION"
+      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-DECISION",
+      "name": "The Auditor Arrives",
+      "summary": "The Auditor Arrives",
+      "narration": "A lantern moves past the frosted window. Avelina holds the contradictory lists apart as footsteps approach the office. “When they open that cabinet, I want someone else to see what is inside.”",
+      "guidance": "Present receipts and original together, Persuasive −1 to secure custody; if only one proof request delay. At Audit 3 deputy demands removal of catalogue; witnessed copies preserve evidence, no automatic combat."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "The folio closes with a soft rasp.",
-      "guidance": "If successful, grant Folio of the Second Impression (fair value 2 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene.",
-      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-AFTERMATH"
+      "code": "EE-017-THE-LOCKED-CATALOGUE-PHASES-AFTERMATH",
+      "name": "The Corrected List",
+      "summary": "The Corrected List",
+      "narration": "The office has fallen quiet. The petitioners wait beside the counter while an open ledger rests beneath the lamp. Avelina sets down her pen.",
+      "guidance": "Record restitution or appeal and protect claimants. Reward and provenance: Folio of Second Impression is a page-recovery aid inherited by the archive, not a truth detector; awarded for preserving fair records. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy.",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Copy and the Original. Cunning +0 reconciles receipt numbers.",
       "phases": [
         "search"
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Auditor Arrives.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-EVENTS-PRESSURE-PEAKS",
       "title": "Audit Peaks",
-      "text": "The false catalogue is stamped official; the party has a week to find another witness and recover records legally. GM resolves once; no automatic sheet changes.",
+      "text": "At Audit 3 deputy demands removal of catalogue; witnessed copies preserve evidence, no automatic combat. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Avelina",
-      "text": "Guards the duplicate register and tries to bring witnesses into the discussion; hides documents and withdraws if violence erupts.",
+      "text": "Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections. “If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Archivist",
             "resistance": "Challenging",
-            "background": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit. A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy.",
-            "personalGoal": "Avelina values truthful records and fears becoming the scapegoat for a forged entry.",
+            "background": "Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections.",
+            "personalGoal": "“If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.",
             "manner": "Non-hostile",
-            "tactics": "Guards the duplicate register and tries to bring witnesses into the discussion; hides documents and withdraws if violence erupts.",
+            "tactics": "“If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.",
             "age": "31",
             "appearance": "Short dark curls, spectacles and an armful of papers.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Robes. Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the archivist.",
+              "description": "Duplicate Register. Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the archivist.",
+              "description": "Ink Bottle. Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -393,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -447,7 +414,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -478,14 +445,131 @@
         ]
       },
       "code": "EE-017-THE-LOCKED-CATALOGUE-ACTORS-FEATURED"
+    },
+    {
+      "id": "estario",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-ACTORS-ESTARIO",
+      "name": "Estario",
+      "description": "Archive clerk — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Protect employment while preserving truth. Offers key and witness statement when protected.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Estario",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Estario",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Archive clerk",
+            "age": "Adult",
+            "appearance": "Ink-stained cuffs and plain vest",
+            "background": "Protect employment while preserving truth",
+            "personalGoal": "Protect employment while preserving truth",
+            "tactics": "Offers key and witness statement when protected",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Cabinet key",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Opens the catalogue cabinet with permission.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-017-THE-LOCKED-CATALOGUE-ACTORS-ESTARIO-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Folio of the Second Impression",
-      "text": "Mystical Treasure. A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Folio of Second Impression is a page-recovery aid inherited by the archive, not a truth detector; awarded for preserving fair records. Folio of the Second Impression: Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Folio of Second Impression is a page-recovery aid inherited by the archive, not a truth detector; awarded for preserving fair records.",
       "image": "assets/017-rewards.webp",
       "phases": [
         "aftermath"
@@ -495,7 +579,7 @@
         "type": "equipment",
         "img": "assets/017-rewards.webp",
         "system": {
-          "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "A sturdy vellum folder with a duplicate record. The vellum retains the outline of recently erased writing. No binding required. Folio of Second Impression is a page-recovery aid inherited by the archive, not a truth detector; awarded for preserving fair records.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -508,7 +592,7 @@
               "description": "Active; Cunning; reveal writing erased from one mundane page in the previous day; cannot read destroyed pages or decipher language; 1 temporary Corruption; once per scene. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -518,39 +602,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Locked Catalogue — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-017-THE-LOCKED-CATALOGUE-TABLES-DETAIL",
+      "name": "The Locked Catalogue — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Compare page numbering (Cunning +1), identify the footprint (Vigilant +0), locate the spare archive key (Discreet -1 with permission). Give the first clue without rolling, then let a PC act.",
-        "Pressure: A lantern passes the shutters. Advance Audit by 1 only if the party delays or fails an attempt.",
-        "Alternative: Present both versions to a neutral officer, or conceal a copy outside the archive until the hearing. Reveal a safe opportunity without forcing this decision."
+        "A claimant kept an original receipt.",
+        "A clerk knows the cabinet's second key.",
+        "A messenger carries a matching warehouse tally."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-017-THE-LOCKED-CATALOGUE-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Locked Catalogue — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "An archivist discovers two contradictory lists of seized property and asks the party to retrieve the unaltered catalogue before an audit. A minor clerk changed a list to hide a relative's inherited tools; it is not an Ordo Magica conspiracy.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Avelina catalogs property seized after a local land dispute. Her superior's deputy has substituted a list to divert goods from refugees to merchants. A ledger in a locked archive and receipt fragments prove discrepancies; the audit will take place tonight. Avelina fears being dismissed and wants independent witnesses. The story is about accountability, not magical omniscience.\n\nCAST AND ROLEPLAY\nAvelina: Avelina's spectacles and ink-stained hands reveal her vocation. She keeps index cards because her predecessor disappeared after raising objections. “If the record changes, the families disappear from it.” Loremaster and Archivist compare records; she is not a combatant.\n\nSUPPORTING CAST\nEstario — Archive clerk. Protect employment while preserving truth. Offers key and witness statement when protected.",
       "generated": true,
       "code": "EE-017-THE-LOCKED-CATALOGUE-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Present both versions to a neutral officer, or conceal a copy outside the archive until the hearing. Reward: Folio of the Second Impression (2 thaler), if earned.",
-    "Failure or retreat: The false catalogue is stamped official; the party has a week to find another witness and recover records legally. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Fraud halted, goods restored.",
+    "Partial success: Audit delayed with evidence retained.",
+    "Failure or retreat: Goods sold; pursue restitution with copies.",
+    "Reward: Folio of Second Impression is a page-recovery aid inherited by the archive, not a truth detector; awarded for preserving fair records.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-017-THE-LOCKED-CATALOGUE"
 }

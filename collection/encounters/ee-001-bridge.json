@@ -2,108 +2,51 @@
   "schemaVersion": "1.2",
   "id": "ee-001-bridge",
   "title": "The Weight of a Promise",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer / AI-assisted draft",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Road",
   "type": "Investigation / moral dilemma",
   "resistance": "Challenging",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review homebrew mechanics and native documents before play.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
-  "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
+  "background": "Edrena escaped Alberetor during the war by promising to guide refugees across a river; she fled when the rear guard fell. Years later she found an old Symbarian oath-stone in this bridge and used it to remember the names. Her confession awakened the Creditor, which now traps people who speak sincere promises at the crossing. Three missing travelers are alive in a submerged maintenance chamber, held by spectral cords. The revenant is not a judge of morality: it feeds on remorse. Edrena wants restitution but fears that revealing her desertion will cost her livelihood.\n\nCAST AND ROLEPLAY\nEdrena Vass: Former refugee, literate tollkeeper. Her ledger preserves the names she remembers; her staff supports an old leg injury. She will face the stone if somebody promises to help the captives, but refuses to collect another oath once its danger is demonstrated. Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.\nThe Creditor: A homebrew revenant assembled from the abandoned refugees' memories, dragging knots of drowned cloth. It imitates familiar voices, seeks new vows and cannot pursue anyone beyond the bridge banks. It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
   "phases": [
     {
       "id": "approach",
-      "name": "Approach",
-      "summary": "Meet the tollkeeper.",
-      "narration": "Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.",
-      "guidance": "Present the toll; no money is required. Ask players to invent their own promise if they wish.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Investigate clues and uncover the cause.",
-          "potential": false
-        },
-        {
-          "name": "Negotiation",
-          "description": "Use dialogue and persuasion to find an alternative.",
-          "potential": false
-        }
-      ],
-      "code": "EE-001-BRIDGE-PHASES-APPROACH"
+      "code": "EE-001-BRIDGE-PHASES-APPROACH",
+      "name": "The Toll of Words",
+      "summary": "The Toll of Words",
+      "narration": "Mist clings to the river beneath a weathered bridge. Three empty bedrolls lie beside the tollhouse. An elderly woman watches a pair of iron scales, then raises her head. “No coin, travelers. The bridge asks for something you owe.” Three soft knocks rise from beneath the arch.",
+      "guidance": "The opposite bank is accessible by a long detour. Edrena asks for a promise, not a confession. Never force a PC to disclose private history. Anyone refusing can inspect the bridge. Show packs without a roll.",
+      "image": "assets/bridge.webp"
     },
     {
       "id": "investigate",
-      "name": "Investigation",
-      "summary": "Examine the bridge and missing travelers.",
-      "narration": "Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.",
-      "guidance": "Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Investigate clues and uncover the cause.",
-          "potential": false
-        },
-        {
-          "name": "Mystical",
-          "description": "Supernatural manifestations shape the encounter.",
-          "potential": false
-        }
-      ],
-      "code": "EE-001-BRIDGE-PHASES-INVESTIGATE"
+      "code": "EE-001-BRIDGE-PHASES-INVESTIGATE",
+      "name": "Names in the Ledger",
+      "summary": "Names in the Ledger",
+      "narration": "Inside the tollhouse, a fire has burned down to gray ash. The open ledger contains names, crossed-out lines and a drawing of a bridge arch. Wet footprints end at the door to the stone stair.",
+      "guidance": "Cunning with Loremaster deciphers the stone's matching inscriptions; failure still identifies the stair but a voice echoes a PC's words. Persuasive −5 earns Edrena's admission; otherwise show her refugee list and she admits the truth if confronted. Reach the maintenance chamber by rope."
     },
     {
       "id": "cross",
-      "name": "Crossing",
-      "summary": "Face echoes and the Creditor.",
-      "narration": "Familiar voices call from the river, repeating words you once swore to uphold.",
-      "guidance": "Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.",
-      "elements": [
-        {
-          "name": "Mystical",
-          "description": "Supernatural manifestations shape the encounter.",
-          "potential": false
-        },
-        {
-          "name": "Corruption",
-          "description": "Resolve corruption using the stated homebrew tests.",
-          "potential": false
-        },
-        {
-          "name": "Combat",
-          "description": "Hostile confrontation may require native Foundry combat.",
-          "potential": true
-        }
-      ],
-      "code": "EE-001-BRIDGE-PHASES-CROSS"
+      "code": "EE-001-BRIDGE-PHASES-CROSS",
+      "name": "Under the Arch",
+      "summary": "Under the Arch",
+      "narration": "Water laps against a narrow stone ledge. Beyond a half-submerged doorway someone calls for help. Long, dark strands stretch across the arch like wet ropes, moving in time with the current.",
+      "guidance": "Rescue takes one helper anchoring rope and one reaching captives (Strong +0; failure costs a round). Creditor contests the attempt. Resolute +0 against echo; failure 1d4 temporary Corruption and lose movement until helped. Fighting alone cannot end reformation."
     },
     {
       "id": "resolve",
-      "name": "Resolution",
-      "summary": "Free the crossing.",
-      "narration": "The voices fall silent as the cords turn toward the submerged stone.",
-      "guidance": "Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Use dialogue and persuasion to find an alternative.",
-          "potential": false
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Choices have enduring consequences.",
-          "potential": false
-        },
-        {
-          "name": "Mystical",
-          "description": "Supernatural manifestations shape the encounter.",
-          "potential": false
-        }
-      ],
-      "code": "EE-001-BRIDGE-PHASES-RESOLVE"
+      "code": "EE-001-BRIDGE-PHASES-RESOLVE",
+      "name": "Unbinding the Debt",
+      "summary": "Unbinding the Debt",
+      "narration": "The stone beneath the arch bears dozens of names. Some are so worn you can barely make them out. Behind you, Edrena takes a breath and opens her ledger.",
+      "guidance": "Let Edrena read the names and pledge concrete aid, not another magical oath; rescued travelers weaken the revenant. Alternatively three Resolute −3 successes to suppress (1 temporary Corruption per attempt), or break stone (15 Toughness, Armor 3; nearby Resolute or 1d4 temporary Corruption). Retreat via bank; prisoners remain a rescue hook. Reward and provenance: Scales were Edrena's family heirloom, previously used to weigh toll coins and then to remind her of debts. She relinquishes them after restitution; the power is dangerous because it affects belief, not whether a debt has truly been paid. Do not permit involuntary targets. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
@@ -136,7 +79,7 @@
     {
       "id": "reveal",
       "title": "The Creditor Manifests",
-      "text": "Introduce the Creditor if the party threatens the stone or refuses resolution.",
+      "text": "Creditor appears if stone threatened or captives approached; use Cross phase. The revenant cannot pursue beyond the banks.",
       "trigger": {
         "kind": "manual"
       },
@@ -150,12 +93,12 @@
     {
       "id": "edrena",
       "name": "Edrena Vass",
-      "text": "Protects her ledger, avoids the creditor’s reach and confesses rather than attacking when the bridge becomes dangerous.",
+      "text": "Former refugee, literate tollkeeper. Her ledger preserves the names she remembers; her staff supports an old leg injury. She will face the stone if somebody promises to help the captives, but refuses to collect another oath once its danger is demonstrated. Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.",
       "phases": [
         "approach",
         "investigate"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/edrena.webp",
+      "image": "assets/edrena.webp",
       "disposition": "Non-hostile",
       "description": "Tollkeeper · Non-hostile",
       "abilities": [
@@ -169,11 +112,11 @@
       "data": {
         "name": "Edrena Vass",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/edrena.webp",
+        "img": "assets/edrena.webp",
         "prototypeToken": {
           "name": "Edrena Vass",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/edrena-token.webp"
+            "src": "assets/edrena-token.webp"
           },
           "actorLink": false
         },
@@ -234,12 +177,12 @@
             }
           },
           "bio": {
-            "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
-            "tactics": "Protects her ledger, avoids the creditor’s reach and confesses rather than attacking when the bridge becomes dangerous.",
+            "background": "Former refugee, literate tollkeeper. Her ledger preserves the names she remembers; her staff supports an old leg injury. She will face the stone if somebody promises to help the captives, but refuses to collect another oath once its danger is demonstrated.",
+            "tactics": "Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.",
             "manner": "Non-hostile",
             "resistance": "Challenging",
             "occupation": "Tollkeeper",
-            "personalGoal": "Protects her ledger, avoids the creditor’s reach and confesses rather than attacking when the bridge becomes dangerous.",
+            "personalGoal": "Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.",
             "race": "Human (Ambrian)",
             "age": "49",
             "appearance": "A weary tollkeeper carrying the weight of old promises.",
@@ -265,7 +208,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -378,7 +321,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -412,7 +355,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -446,7 +389,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -481,12 +424,12 @@
     {
       "id": "creditor",
       "name": "The Creditor",
-      "text": "Blocks the crossing, ensnares those who deny their debts, and uses its pressure effect only as described by the encounter. It cannot be permanently defeated while the ritual remains intact.",
+      "text": "A homebrew revenant assembled from the abandoned refugees' memories, dragging knots of drowned cloth. It imitates familiar voices, seeks new vows and cannot pursue anyone beyond the bridge banks. It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
       "phases": [
         "cross",
         "resolve"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/creditor.webp",
+      "image": "assets/creditor.webp",
       "disposition": "Conditional Hostility",
       "description": "Bridge-bound revenant · Conditional Hostility",
       "abilities": [
@@ -501,11 +444,11 @@
       "data": {
         "name": "The Creditor",
         "type": "monster",
-        "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+        "img": "assets/creditor.webp",
         "prototypeToken": {
           "name": "The Creditor",
           "texture": {
-            "src": "modules/symbaroum-encounter-console/assets/creditor-token.webp"
+            "src": "assets/creditor-token.webp"
           },
           "actorLink": false
         },
@@ -566,12 +509,12 @@
             }
           },
           "bio": {
-            "background": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.",
-            "tactics": "Blocks the crossing, ensnares those who deny their debts, and uses its pressure effect only as described by the encounter. It cannot be permanently defeated while the ritual remains intact.",
+            "background": "A homebrew revenant assembled from the abandoned refugees' memories, dragging knots of drowned cloth. It imitates familiar voices, seeks new vows and cannot pursue anyone beyond the bridge banks.",
+            "tactics": "It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
             "manner": "Conditional Hostility",
             "resistance": "Challenging",
             "occupation": "Bridge-bound revenant",
-            "personalGoal": "Blocks the crossing, ensnares those who deny their debts, and uses its pressure effect only as described by the encounter.",
+            "personalGoal": "It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
             "race": "Wraith",
             "age": "Unknown",
             "appearance": "A spectral figure trailing cords and echoes of unpaid promises.",
@@ -597,7 +540,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs."
+              "description": "Homebrew encounter attack; use the GM Guide fixed NPC attack damage if system automation differs.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -612,7 +555,7 @@
             "system": {
               "baseProtection": "1d6",
               "state": "active",
-              "description": "Homebrew fixed protection 3; check the GM Guide."
+              "description": "Homebrew fixed protection 3; check the GM Guide.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly."
             },
             "flags": {
               "symbaroum-encounter-console": {
@@ -626,7 +569,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "spiritform",
-              "description": "Published Symbaroum 1e rule: Spirit Form. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Spirit Form. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
               "novice": {
                 "isActive": true,
                 "description": "Spirit Form — Novice. See the published rule.",
@@ -660,7 +603,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "ensnare",
-              "description": "Published Symbaroum 1e rule: Ensnare. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Ensnare. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
               "novice": {
                 "isActive": true,
                 "description": "Ensnare — Novice. See the published rule.",
@@ -694,7 +637,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "terrify",
-              "description": "Published Symbaroum 1e rule: Terrify. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Terrify. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
               "novice": {
                 "isActive": true,
                 "description": "Terrify — Novice. See the published rule.",
@@ -725,9 +668,9 @@
           {
             "name": "Binding (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+            "img": "assets/creditor.webp",
             "system": {
-              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.",
+              "description": "Homebrew, Active, one creature within melee reach. After a successful cords attack, target tests Strong −5; failure binds until a later successful Strong −5 test in place of its movement or an ally cuts the cords. No additional damage.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
               "reference": "",
               "novice": {
                 "isActive": true,
@@ -749,9 +692,9 @@
           {
             "name": "Echo of Debt (EC)",
             "type": "mysticalPower",
-            "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+            "img": "assets/creditor.webp",
             "system": {
-              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.",
+              "description": "Original homebrew, Active, once per combat round, one visible creature within 10 meters. Target tests Resolute −5. Success: no effect. Failure: [[/roll 1d4]] temporary Corruption. Instantaneous; GM applies corruption manually.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
               "reference": "",
               "novice": {
                 "isActive": true,
@@ -773,9 +716,9 @@
           {
             "name": "Reformation (EC)",
             "type": "trait",
-            "img": "modules/symbaroum-encounter-console/assets/creditor.webp",
+            "img": "assets/creditor.webp",
             "system": {
-              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.",
+              "description": "Homebrew passive trait. If destroyed while ritual stone remains active, reforms at sunset at full Toughness. No reformation after stone is destroyed or deactivated.\n\nSwap with your automated Item if required.\n\nAI-generated homebrew — not an official published rule.\nEncounter use: It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
               "reference": "",
               "novice": {
                 "isActive": true,
@@ -803,18 +746,18 @@
     {
       "id": "scales",
       "name": "Scales of Unspoken Debt",
-      "text": "Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Scales were Edrena's family heirloom, previously used to weigh toll coins and then to remind her of debts. She relinquishes them after restitution; the power is dangerous because it affects belief, not whether a debt has truly been paid. Do not permit involuntary targets. Unspoken Debt: Homebrew: bind for 1 XP or 1 permanent corruption. Once per scene, active; Resolute opposed by subject's Resolute determines whether willing subject believes a promise fulfilled; 1D4 temporary corruption. Estimated value (thaler): 1d1000+1000.",
       "phases": [
         "resolve"
       ],
-      "image": "modules/symbaroum-encounter-console/assets/scales.webp",
-      "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "image": "assets/scales.webp",
+      "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Scales were Edrena's family heirloom, previously used to weigh toll coins and then to remind her of debts. She relinquishes them after restitution; the power is dangerous because it affects belief, not whether a debt has truly been paid. Do not permit involuntary targets.",
       "data": {
         "name": "Scales of Unspoken Debt",
         "type": "equipment",
-        "img": "modules/symbaroum-encounter-console/assets/scales.webp",
+        "img": "assets/scales.webp",
         "system": {
-          "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Bind with 1 XP or 1 permanent Corruption.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "A pair of tarnished bronze scales, suspended from a delicate upright stem. The pans move even in still air. Scales were Edrena's family heirloom, previously used to weigh toll coins and then to remind her of debts. She relinquishes them after restitution; the power is dangerous because it affects belief, not whether a debt has truly been paid. Do not permit involuntary targets.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew",
           "isArtifact": true,
           "power": {
@@ -827,7 +770,7 @@
           },
           "number": 1,
           "state": "other",
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "code": "EE-001-BRIDGE-ITEMS-SCALES",
@@ -837,44 +780,42 @@
   "tables": [
     {
       "id": "echo",
-      "name": "Echoes of the Bridge",
+      "code": "EE-001-BRIDGE-TABLES-ECHO",
+      "name": "The Weight of a Promise — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "A former companion calls.",
-        "A childhood promise returns.",
-        "An oath repeats.",
-        "Coins fall into water.",
-        "Someone asks why you never returned.",
-        "A future betrayal echoes."
+        "A captive remembers the exact oath that called the spirit.",
+        "The river drops briefly, exposing a second handhold below the arch.",
+        "Edrena recognizes a dead refugee's name and is ready to speak publicly."
       ],
       "phases": [
-        "cross"
-      ],
-      "description": "Supernatural manifestations at the bridge.",
-      "rollWhen": "When the party attempts a crossing or the GM escalates tension.",
-      "frequency": "Once per relevant attempt, at GM discretion.",
-      "code": "EE-001-BRIDGE-TABLES-ECHO"
+        "investigate"
+      ]
     }
   ],
   "counters": [],
   "resolutions": [
-    "Restitution and deactivation",
-    "Destroy the stone",
-    "Suppress the ritual",
-    "Retreat; bridge remains dangerous."
+    "Success: The captives reach safety and the bridge becomes an ordinary crossing.",
+    "Partial success: The PCs rescue some or suppress the spirit temporarily; Edrena asks them to find a safer way to break the stone.",
+    "Failure or retreat: The party retreats; nearby villages warn travelers and organize a rescue.",
+    "Reward: Scales were Edrena's family heirloom, previously used to weigh toll coins and then to remind her of debts. She relinquishes them after restitution; the power is dangerous because it affects belief, not whether a debt has truly been paid. Do not permit involuntary targets.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "journals": [
     {
       "id": "gm",
       "name": "The Weight of a Promise — GM Guide",
-      "text": "Edrena abandoned refugees in Alberetor. Her guilt awakened a ritual stone in the bridge, creating the Creditor. Confessions strengthen it. Three travelers are missing.\n\nApproach: Present the toll; no money is required. Ask players to invent their own promise if they wish.\nRead aloud: Mist conceals the bridge pillars. An elderly woman rises beside empty iron scales. 'The bridge insists that everyone pay what they owe.' Three knocks echo from beneath the arch.\n\nInvestigation: Cunning with Loremaster reveals ritual focus; persuasion opposed by Resolute 15 (-5) reveals Edrena's guilt. Essential clues remain available without a successful test.\nRead aloud: Three abandoned packs line the tollhouse wall. The ledger lists promises instead of payments.\n\nCrossing: Resolute test; failure: 1D4 temporary Corruption and stop moving until a later successful test or help. Creditor manifests if the stone is threatened.\nRead aloud: Familiar voices call from the river, repeating words you once swore to uphold.\n\nResolution: Restitution weakens guardian; suppress with three Resolute -3 successes (1 temporary corruption per attempt) or destroy stone (Toughness 15, Armor 3; Resolute or 1D4 temporary corruption within 5m). Retreat adds 1D6 hours.\nRead aloud: The voices fall silent as the cords turn toward the submerged stone.\n\nOutcomes:\nRestitution and deactivation\nDestroy the stone\nSuppress the ritual\nRetreat; bridge remains dangerous.",
-      "description": "A tollkeeper collects unfulfilled promises; a corrupted manifestation feeds on them.",
+      "text": "Edrena escaped Alberetor during the war by promising to guide refugees across a river; she fled when the rear guard fell. Years later she found an old Symbarian oath-stone in this bridge and used it to remember the names. Her confession awakened the Creditor, which now traps people who speak sincere promises at the crossing. Three missing travelers are alive in a submerged maintenance chamber, held by spectral cords. The revenant is not a judge of morality: it feeds on remorse. Edrena wants restitution but fears that revealing her desertion will cost her livelihood.\n\nCAST AND ROLEPLAY\nEdrena Vass: Former refugee, literate tollkeeper. Her ledger preserves the names she remembers; her staff supports an old leg injury. She will face the stone if somebody promises to help the captives, but refuses to collect another oath once its danger is demonstrated. Ask about the packs: “They went below the arch. I heard them calling last night.” Loremaster interprets the stone; Staff Fighting is defensive only.\nThe Creditor: A homebrew revenant assembled from the abandoned refugees' memories, dragging knots of drowned cloth. It imitates familiar voices, seeks new vows and cannot pursue anyone beyond the bridge banks. It uses its cord attacks to restrain rather than kill; prioritize anyone touching the oath-stone. If restitution is made it weakens; it cannot bargain honestly.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
       "generated": true,
       "code": "EE-001-BRIDGE-JOURNALS-GM"
     }
   ],
   "scenes": [],
   "sources": [
-    "Original homebrew. Official setting names and normal Symbaroum 1e player-facing tests used as framework; no official statistics or page references asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "elements": [
     {
@@ -908,7 +849,7 @@
       "potential": true
     }
   ],
-  "image": "modules/symbaroum-encounter-console/assets/bridge.webp",
-  "scaling": "For 2–3 PCs, give one clue freely and reduce the strongest hostile NPC Toughness by 3. For 5–6 PCs, add one obstacle or one extra lesser foe only if plausible. Keep noncombat solutions open; do not scale corruption automatically.\nActor scaling — Edrena Vass: Veteran — use listed build. Experienced — reduce Steadfast to Novice. The Creditor: Veteran — use listed build. Experienced — reduce Spirit Form to Novice and omit Ensnare. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "image": "assets/bridge.webp",
+  "scaling": "For novices Edrena holds the rescue rope; reduce Creditor Toughness by 3 and give the ritual clue immediately. For veterans separate two captives and have the Creditor alternate between protecting the stone and intercepting rescuers.",
   "code": "EE-001-BRIDGE"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-013-the-lens-at-noon",
   "title": "The Lens at Noon",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "Ruin",
   "type": "Puzzles, Investigation, Hazards",
   "resistance": "Challenging",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records.",
-  "background": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. Ilaria wants the records saved, not the optical device destroyed. GM-only truth: The lens was intentionally used to dry records; its lock failed during repair.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Heat at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Ilaria: Veteran — use listed build. Experienced — reduce Loremaster to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Ilaria studies an ancient astronomical chamber with permission from a local owner; she is an independent scholar hoping to earn recognition from Ordo Magica, not a confirmed member. The lens was meant to mark a seasonal date. A slipped bearing now concentrates sun onto a wooden archive cabinet. Records include tenant obligations and an old burial map; burning them would harm living claimants. A clockwork dial regulates the instrument and is independent of the beam.\n\nCAST AND ROLEPLAY\nIlaria: Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions. “The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
+  "scaling": "Novices need one adjustment, veterans manage a second reflected beam and prioritize competing document bundles.",
   "image": "assets/013-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records.",
-      "narration": "Dust swims in a thin beam of gold. The wood at the far end of the room begins to curl and blacken.",
-      "guidance": "Ilaria wants the records saved, not the optical device destroyed. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Heat by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/013-covers.webp",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-PHASES-ARRIVAL"
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-ARRIVAL",
+      "name": "The Light in the Ruin",
+      "summary": "The Light in the Ruin",
+      "narration": "Sunlight enters a cracked dome through a brass lens, drawing a bright line across a stone floor. A dark-haired scholar watches the line approach a wooden cabinet. She holds a measuring instrument in one hand and a damp cloth in the other. “Can you help me turn this before noon?”",
+      "guidance": "Show lens lever, archive and exit. Fire risk only if beam reaches wood; do not punish reasonable examination.",
+      "image": "assets/013-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A thin beam crosses rows of parchment.",
-      "guidance": "Locate the counterweight (Vigilant +0), calculate the arc (Cunning -1), and identify a heat-resistant shield (Cunning +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The lens was intentionally used to dry records; its lock failed during repair.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-PHASES-SEARCH"
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-SEARCH",
+      "name": "The Displaced Bearing",
+      "summary": "The Displaced Bearing",
+      "narration": "The lens rests in a ring engraved with seasonal symbols. One bronze pin lies loose on the floor. An old diagram on the wall shows a beam falling on a stone disk instead of a cabinet.",
+      "guidance": "Cunning +0 reads diagram, Vigilant +0 identifies missing bearing pin; failures reveal clue, Heat +1. Cover beam with nonflammable slab or shift cabinet without touching lens. Do not stare into bright beam."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The cabinet begins to smoke.",
-      "guidance": "Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. If Heat reaches 3, resolve the pressure event once: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Ilaria: Veteran — use listed build. Experienced — reduce Loremaster to Novice.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Heat tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-PHASES-DECISION"
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-DECISION",
+      "name": "The Moving Beam",
+      "summary": "The Moving Beam",
+      "narration": "A thread of smoke rises at the cabinet's upper corner. Ilaria presses a cloth over her mouth and points to a stone lever beside the lens. Outside, the sun climbs above the broken dome.",
+      "guidance": "Strong +0 rotates secured ring (two helpers +2); alternative remove records or block beam with stone. Heat 3 burns one shelf unless already saved. Quick +0 to retrieve exposed records or take 1d4 Toughness from heat."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Dust settles in the cooling light.",
-      "guidance": "If successful, grant Dial of the Unspent Moment (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The lens was intentionally used to dry records; its lock failed during repair. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death.",
-      "code": "EE-013-THE-LENS-AT-NOON-PHASES-AFTERMATH"
+      "code": "EE-013-THE-LENS-AT-NOON-PHASES-AFTERMATH",
+      "name": "The Archive in Shadow",
+      "summary": "The Archive in Shadow",
+      "narration": "The cabinet doors stand open, revealing bundles of papers tied with faded cord. Ilaria looks from the record shelves to her measuring instrument, then begins to sort the pages.",
+      "guidance": "On success preserve claims, copy records. A destroyed shelf leads to witness hunt, not miraculous reconstruction. Reward and provenance: Dial of the Unspent Moment is a separately removable ancient calibration aid; Ilaria awards it if records and instrument are saved and records its provenance. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The lens was intentionally used to dry records; its lock failed during repair.",
+      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Displaced Bearing. Cunning +0 reads diagram, Vigilant +0 identifies missing bearing pin.",
       "phases": [
         "search"
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Moving Beam.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-013-THE-LENS-AT-NOON-EVENTS-PRESSURE-PEAKS",
       "title": "Heat Peaks",
-      "text": "Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. GM resolves once; no automatic sheet changes.",
+      "text": "Strong +0 rotates secured ring (two helpers +2); alternative remove records or block beam with stone. Heat 3 burns one shelf unless already saved. Quick +0 to retrieve exposed records or take 1d4 Toughness from heat. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-013-THE-LENS-AT-NOON-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The lens was intentionally used to dry records; its lock failed during repair. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Ilaria",
-      "text": "Tries to move the records to safety before fighting. If trapped, uses cover and seeks a parley rather than pressing an attack.",
+      "text": "Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions. “The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Astronomer",
             "resistance": "Challenging",
-            "background": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. The lens was intentionally used to dry records; its lock failed during repair.",
-            "personalGoal": "Ilaria wants the records saved, not the optical device destroyed.",
+            "background": "Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions.",
+            "personalGoal": "“The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
             "manner": "Non-hostile",
-            "tactics": "Tries to move the records to safety before fighting. If trapped, uses cover and seeks a parley rather than pressing an attack.",
+            "tactics": "“The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
             "age": "29",
             "appearance": "Dark curls, a star-embroidered collar and a brass measuring instrument.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d4",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 2 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Study Robes. Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the astronomer.",
+              "description": "Lens Cloth. Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the astronomer.",
+              "description": "Brass Dividers. Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -376,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -410,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -467,8 +434,8 @@
     {
       "id": "reward",
       "name": "Dial of the Unspent Moment",
-      "text": "Artifact. Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Dial of the Unspent Moment is a separately removable ancient calibration aid; Ilaria awards it if records and instrument are saved and records its provenance. Dial of the Unspent Moment: Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Dial of the Unspent Moment is a separately removable ancient calibration aid; Ilaria awards it if records and instrument are saved and records its provenance.",
       "image": "assets/013-rewards.webp",
       "phases": [
         "aftermath"
@@ -478,7 +445,7 @@
         "type": "equipment",
         "img": "assets/013-rewards.webp",
         "system": {
-          "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Brass marked dial used to align mirrors. The brass dial retains a flicker of sunlight from an instant already passed. Bind with 1 XP or 1 permanent Corruption before using any power. Dial of the Unspent Moment is a separately removable ancient calibration aid; Ilaria awards it if records and instrument are saved and records its provenance.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -491,7 +458,7 @@
               "description": "Reaction; Resolute -3; immediately after the bearer fails a non-combat attribute test, repeat that test once before consequences are applied; keep the second result; 1d4 temporary Corruption; once per day, no reversal of injury or death. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -501,39 +468,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Lens at Noon — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-013-THE-LENS-AT-NOON-TABLES-DETAIL",
+      "name": "The Lens at Noon — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Locate the counterweight (Vigilant +0), calculate the arc (Cunning -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The cabinet begins to smoke. Advance Heat by 1 only if the party delays or fails an attempt.",
-        "Alternative: Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. Reveal a safe opportunity without forcing this decision."
+        "A stone shield is stored under a workbench.",
+        "A record chest has carrying handles.",
+        "The noon marker provides a safe alignment reference."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-013-THE-LENS-AT-NOON-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Lens at Noon — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A brass lens concentrates sunlight into an ancient storehouse, threatening to ignite a cabinet of fragile records. The lens was intentionally used to dry records; its lock failed during repair.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Ilaria studies an ancient astronomical chamber with permission from a local owner; she is an independent scholar hoping to earn recognition from Ordo Magica, not a confirmed member. The lens was meant to mark a seasonal date. A slipped bearing now concentrates sun onto a wooden archive cabinet. Records include tenant obligations and an old burial map; burning them would harm living claimants. A clockwork dial regulates the instrument and is independent of the beam.\n\nCAST AND ROLEPLAY\nIlaria: Ilaria's star-embroidered collar denotes her enthusiasm, not a mystical rank. Her brass instrument measures angles, and her notes record previous sun positions. “The instrument is magnificent. The cabinet is starting to smoke.” Loremaster and Archivist interpret records; no undocumented wizard spells.",
       "generated": true,
       "code": "EE-013-THE-LENS-AT-NOON-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Rotate the lens away from the cabinet, then lower the counterweight; or cover the lens and remove the records. Reward: Dial of the Unspent Moment (5 thaler), if earned.",
-    "Failure or retreat: Fire spreads; Quick -1 or 1d6 damage, then the first cabinet is destroyed. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Archive and lens preserved.",
+    "Partial success: Records saved, lens disabled or broken.",
+    "Failure or retreat: Archive partly burns; reconstruct claims from witnesses.",
+    "Reward: Dial of the Unspent Moment is a separately removable ancient calibration aid; Ilaria awards it if records and instrument are saved and records its provenance.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-013-THE-LENS-AT-NOON"
 }

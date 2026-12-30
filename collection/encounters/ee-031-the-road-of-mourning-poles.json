@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-031-the-road-of-mourning-poles",
   "title": "The Road of Mourning Poles",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Titans",
   "habitat": "Mountain",
   "type": "Negotiation, Moral Dilemma, Exploration",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "90–120 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "Two groups dispute where a fallen traveler belongs.",
-  "background": "Two groups dispute where a fallen traveler belongs. Thara seeks a burial site that honors both groups. GM-only truth: The traveler used two names by custom and affection; neither group owns the remains.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Disagreement at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Thara: Veteran — use listed build. Experienced — reduce Steadfast to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Two families claim a fallen traveler, Ambrian-born Elano, who married into a mountain settlement. His widow wants burial near their home, his sibling wants him returned to an ancestral grave. He left a carved bead and a letter asking to be remembered in both places. Thara, a mourner entrusted with his effects, fears both groups will treat her testimony as betrayal. The body should be treated respectfully, no hidden undead twist.\n\nCAST AND ROLEPLAY\nThara: Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion. “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.\n\nSUPPORTING CAST\nRalia — Widow. Honor Elano near their home. Accepts a memorial in both places.\nEdaro — Sibling of Elano. Honor family burial tradition. Accepts documented wishes and a separate memorial.",
+  "scaling": "Novices have clear letter; veterans negotiate travel and differing religious customs without treating one as inferior.",
   "image": "assets/031-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "Two groups dispute where a fallen traveler belongs.",
-      "narration": "Cloth strips flutter from gray poles. A figure holds two stones, each engraved with a different name.",
-      "guidance": "Thara seeks a burial site that honors both groups. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Disagreement by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/031-covers.webp",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Thara seeks a burial site that honors both groups."
-        }
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-ARRIVAL"
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-ARRIVAL",
+      "name": "The Two Mourning Poles",
+      "summary": "The Two Mourning Poles",
+      "narration": "Black cloth hangs from two poles where mountain trails meet. Two small groups stand on either side of a covered bier, arguing in low voices. A woman in a mourning hood steps between them and looks toward you.",
+      "guidance": "Introduce widow Ralia and sibling Edaro; both grief-stricken. Offer neutral hearing, no pressure for public details.",
+      "image": "assets/031-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The two stones rest in the snow.",
-      "guidance": "Identify belongings (Vigilant +0); listen to both accounts (Persuasive +0); locate a common cairn (Cunning +1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The traveler used two names by custom and affection; neither group owns the remains.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-SEARCH"
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-SEARCH",
+      "name": "The Traveler's Words",
+      "summary": "The Traveler's Words",
+      "narration": "Thara opens a small cloth pouch. Inside rests a polished bead beside a folded letter. One road climbs toward the settlement, the other leads down toward a distant graveyard.",
+      "guidance": "Read Elano's wish with consent. Cunning +0 verifies writing match with old token; failure Disagreement +1, another witness knows handwriting. Both traditions can coexist."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "Voices rise beneath the mourning poles.",
-      "guidance": "Arrange a joint memorial or transport the remains with a neutral escort. If Disagreement reaches 3, resolve the pressure event once: Neither group opens the sheltered route until mediation; wait or take the exposed pass. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Thara: Veteran — use listed build. Experienced — reduce Steadfast to Novice.",
-      "elements": [
-        {
-          "name": "Negotiation",
-          "description": "Thara seeks a burial site that honors both groups."
-        },
-        {
-          "name": "Moral Dilemma",
-          "description": "Compare the human cost of the available resolutions."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-DECISION"
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-DECISION",
+      "name": "One Body, Two Memories",
+      "summary": "One Body, Two Memories",
+      "narration": "A gust moves the black cloth on the poles. The widow looks toward the settlement and the sibling toward the valley. Thara sets the letter on a flat stone between them.",
+      "guidance": "Suggest local burial with memorial cairn elsewhere, or escorted return with ceremony accepted by widow. Persuasive +0 with letter, no roll if agreement. At Disagreement 3 parties separate; give time and neutral witnesses, not violence."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A cloth strip flutters over the sheltered cairn.",
-      "guidance": "If successful, grant Bead of the Last Remembrance (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The traveler used two names by custom and affection; neither group owns the remains. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead.",
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-AFTERMATH"
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-PHASES-AFTERMATH",
+      "name": "Words Kept",
+      "summary": "Words Kept",
+      "narration": "The mourners stand beside the covered bier. Thara holds the bead in her hand and waits while the families speak, each in their own words.",
+      "guidance": "Record agreed rite and safeguard privacy. If no agreement arrange temporary shelter. Reward and provenance: Bead records a willing speaker's phrase, suited to remembrance but cannot interrogate dead. Thara offers spare memorial bead, never takes deceased's possession without consent. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The traveler used two names by custom and affection; neither group owns the remains.",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Traveler's Words. Read Elano's wish with consent.",
       "phases": [
         "search"
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at One Body, Two Memories.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-EVENTS-PRESSURE-PEAKS",
       "title": "Disagreement Peaks",
-      "text": "Neither group opens the sheltered route until mediation; wait or take the exposed pass. GM resolves once; no automatic sheet changes.",
+      "text": "At Disagreement 3 parties separate; give time and neutral witnesses, not violence. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The traveler used two names by custom and affection; neither group owns the remains. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Thara",
-      "text": "Speaks for both groups under pressure; holds her staff defensively, withdraws with the vulnerable if talks collapse.",
+      "text": "Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion. “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Mourner",
             "resistance": "Ordinary",
-            "background": "Two groups dispute where a fallen traveler belongs. The traveler used two names by custom and affection; neither group owns the remains.",
-            "personalGoal": "Thara seeks a burial site that honors both groups.",
+            "background": "Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion.",
+            "personalGoal": "“Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
             "manner": "Non-hostile",
-            "tactics": "Speaks for both groups under pressure; holds her staff defensively, withdraws with the vulnerable if talks collapse.",
+            "tactics": "“Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
             "age": "57",
             "appearance": "A black hood held by a modest memorial brooch.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -289,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Wool Cloak. Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the mourner.",
+              "description": "Memorial Cloth. Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the mourner.",
+              "description": "Travel Rations. Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -372,7 +343,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -406,7 +377,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "loremaster",
-              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Loremaster. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
               "novice": {
                 "isActive": true,
                 "description": "Loremaster — Novice. See the published rule.",
@@ -440,7 +411,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -471,14 +442,248 @@
         ]
       },
       "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-FEATURED"
+    },
+    {
+      "id": "ralia",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-RALIA",
+      "name": "Ralia",
+      "description": "Widow — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Honor Elano near their home. Accepts a memorial in both places.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Ralia",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Ralia",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Widow",
+            "age": "Adult",
+            "appearance": "Black travel shawl",
+            "background": "Honor Elano near their home",
+            "personalGoal": "Honor Elano near their home",
+            "tactics": "Accepts a memorial in both places",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Marriage token",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Personal memory, not a reward.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-RALIA-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "edaro",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-EDARO",
+      "name": "Edaro",
+      "description": "Sibling of Elano — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Honor family burial tradition. Accepts documented wishes and a separate memorial.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Edaro",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Edaro",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Human (Ambrian)",
+            "occupation": "Sibling of Elano",
+            "age": "Adult",
+            "appearance": "Dark cloak with worn clasp",
+            "background": "Honor family burial tradition",
+            "personalGoal": "Honor family burial tradition",
+            "tactics": "Accepts documented wishes and a separate memorial",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Family letter",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Ordinary letter describing earlier burial traditions.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-ACTORS-EDARO-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Bead of the Last Remembrance",
-      "text": "Mystical Treasure. Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Bead records a willing speaker's phrase, suited to remembrance but cannot interrogate dead. Thara offers spare memorial bead, never takes deceased's possession without consent. Bead of the Last Remembrance: Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Bead records a willing speaker's phrase, suited to remembrance but cannot interrogate dead. Thara offers spare memorial bead, never takes deceased's possession without consent.",
       "image": "assets/031-rewards.webp",
       "phases": [
         "aftermath"
@@ -488,7 +693,7 @@
         "type": "equipment",
         "img": "assets/031-rewards.webp",
         "system": {
-          "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Polished engraved bead given as thanks. The polished bead retains a voluntary spoken remembrance. No binding required. Bead records a willing speaker's phrase, suited to remembrance but cannot interrogate dead. Thara offers spare memorial bead, never takes deceased's possession without consent.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -501,7 +706,7 @@
               "description": "Free; no test; preserve one phrase from a willing speaker for seven days; replay once; 1 temporary Corruption; cannot interrogate the dead. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -511,39 +716,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Road of Mourning Poles — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-TABLES-DETAIL",
+      "name": "The Road of Mourning Poles — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Identify belongings (Vigilant +0). Give the first clue without rolling, then let a PC act.",
-        "Pressure: Voices rise beneath the mourning poles. Advance Disagreement by 1 only if the party delays or fails an attempt.",
-        "Alternative: Arrange a joint memorial or transport the remains with a neutral escort. Reveal a safe opportunity without forcing this decision."
+        "A witness recalls Elano's wish.",
+        "A family offers a memorial in both places.",
+        "Weather allows a quiet private conversation."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Road of Mourning Poles — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "Two groups dispute where a fallen traveler belongs. The traveler used two names by custom and affection; neither group owns the remains.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Two families claim a fallen traveler, Ambrian-born Elano, who married into a mountain settlement. His widow wants burial near their home, his sibling wants him returned to an ancestral grave. He left a carved bead and a letter asking to be remembered in both places. Thara, a mourner entrusted with his effects, fears both groups will treat her testimony as betrayal. The body should be treated respectfully, no hidden undead twist.\n\nCAST AND ROLEPLAY\nThara: Thara wears a black hood and memorial brooch reflecting mourning; her staff supports travel. She knew Elano as a companion. “Neither family owns his memory. I promised to carry his words.” Loremaster reads letter, Steadfast supports mediation.\n\nSUPPORTING CAST\nRalia — Widow. Honor Elano near their home. Accepts a memorial in both places.\nEdaro — Sibling of Elano. Honor family burial tradition. Accepts documented wishes and a separate memorial.",
       "generated": true,
       "code": "EE-031-THE-ROAD-OF-MOURNING-POLES-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Arrange a joint memorial or transport the remains with a neutral escort. Reward: Bead of the Last Remembrance (1 thaler), if earned.",
-    "Failure or retreat: Neither group opens the sheltered route until mediation; wait or take the exposed pass. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Both families honor wish.",
+    "Partial success: Temporary agreement until distant relative consulted.",
+    "Failure or retreat: Dispute delays funeral; Thara cares for remains.",
+    "Reward: Bead records a willing speaker's phrase, suited to remembrance but cannot interrogate dead. Thara offers spare memorial bead, never takes deceased's possession without consent.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-031-THE-ROAD-OF-MOURNING-POLES"
 }

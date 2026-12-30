@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-026-the-stone-that-does-not-reflect",
   "title": "The Stone That Does Not Reflect",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
   "habitat": "Ruin",
   "type": "Puzzles, Mystical, Combat",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it.",
-  "background": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it. The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence. GM-only truth: The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Sequence Errors at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Blind Mirror Guardian: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Robust. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "An ancient Symbarian hall built for memorial reflection conceals a guardian behind an unpolished slab. A former expedition disturbed the entrance and left fresh scratches. The guardian was designed to punish movement of ritual stones, not all explorers. Three plinth patterns show the path behind a dull slab: gesture from entrance toward marked exit, then move only the unlocked latch. Polished reflected markings are misleading due to mirror reversal. The reward is a removable memory mirror, not part of the lock.\n\nCAST AND ROLEPLAY\nBlind Mirror Guardian: Blind Mirror Guardian is a stone construct with no eyes: it reacts to shifted pressure plates and door movement, not facial expressions. Armored and Robust explain stone body; Natural Weapon models fists. It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
+  "scaling": "Novices see diagram; veterans distinguish an additional false reflective plate without adding arbitrary damage.",
   "image": "assets/026-covers.webp",
   "elements": [
     {
@@ -34,89 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it.",
-      "narration": "Your lantern appears in four dark mirrors, each a heartbeat later. One slab reflects nothing at all.",
-      "guidance": "The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Sequence Errors by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/026-covers.webp",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-ARRIVAL"
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-ARRIVAL",
+      "name": "The Hall of Mirrors",
+      "summary": "The Hall of Mirrors",
+      "narration": "Your lantern multiplies across polished stone panels. One slab at the far end absorbs light rather than returning it. A discarded rope and chalk arrow point toward three low plinths, and a faint scraping sounds behind the dull surface.",
+      "guidance": "Show entry and exit. Give obvious chalk marks as prior expedition clues; no combat on arrival.",
+      "image": "assets/026-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The lantern splits in the dark stone.",
-      "guidance": "Find the delayed reflection sequence (Vigilant -1); trace floor marks (Cunning +0); shutter lanterns in that order. Grant a concrete essential clue if the party investigates plausibly. GM truth: The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-SEARCH"
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-SEARCH",
+      "name": "The Unreflected Mark",
+      "summary": "The Unreflected Mark",
+      "narration": "Each plinth bears a carving repeated in its mirror image. One has a worn groove on the side facing the dull slab, another has fresh scratches, and the third stands just beyond a line of floor tiles.",
+      "guidance": "Cunning +0 compares actual carving rather than reflection; Vigilant +0 notes wear. Failure Sequence Errors +1; reveal correct physical pattern. Follow entrance-to-exit arrows and release latch without touching false panels."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "A slab grinds against its frame.",
-      "guidance": "Extinguish the final light to open the rear door, or hold the guardian back while retreating. If Sequence Errors reaches 3, resolve the pressure event once: The construct wakes and attacks once, returning to its slab if all visitors step back. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Blind Mirror Guardian: Veteran — use listed build. Experienced — reduce Armored to Novice and omit Robust.",
-      "elements": [
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Mystical",
-          "description": "The strange effect is original homebrew; use the stated resolution."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-DECISION"
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-DECISION",
+      "name": "The Stone Turns",
+      "summary": "The Stone Turns",
+      "narration": "The dull slab shifts a finger's width. A tall, sightless figure can be seen in the space behind it. Fine grit falls around its feet, and the plinths remain within reach.",
+      "guidance": "Restore plinths and open latch correctly, no test if reasoning sound. At Sequence Errors 3 guardian takes one warning strike, Defense −2 against listed attack; retreat/reset. Alternative slip through exposed side gap with Quick +0 while companion holds latch."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Air moves from the opened passage.",
-      "guidance": "If successful, grant Mirror of Yesterday (fair value 4 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The dull slab is a lock, not a valuable mirror; forcing it offers no treasure. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Greater Artifact: Full Turn; Resolute -5; view one minute of an event that took place at this exact position within the last 24 hours; fixed viewpoint, no sound or interaction; 1d6 temporary and 1 permanent Corruption; once per expedition.",
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-AFTERMATH"
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-PHASES-AFTERMATH",
+      "name": "The Chamber Behind",
+      "summary": "The Chamber Behind",
+      "narration": "Beyond the slab lies a quiet side chamber. A small mirror rests on a shelf away from the moving stone, wrapped in tarnished metal. The exit beyond it is wide enough to walk through.",
+      "guidance": "Only offer mirror if safe, document location and avoid disturbing other memorials. Reward and provenance: Mirror of Yesterday reveals recent fixed-view events at great cost; it cannot rewrite history or solve ancient mysteries. Secondary powers locate a personally marked passage and tell whether major power was used. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Unreflected Mark. Cunning +0 compares actual carving rather than reflection.",
       "phases": [
         "search"
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Stone Turns.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -132,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-EVENTS-PRESSURE-PEAKS",
       "title": "Sequence Errors Peaks",
-      "text": "The construct wakes and attacks once, returning to its slab if all visitors step back. GM resolves once; no automatic sheet changes.",
+      "text": "At Sequence Errors 3 guardian takes one warning strike, Defense −2 against listed attack; retreat/reset. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The dull slab is a lock, not a valuable mirror; forcing it offers no treasure. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -156,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Blind Mirror Guardian",
-      "text": "Blocks the dull slab and drives intruders back. Does not chase anyone who completes the reflection sequence and leaves the lock intact.",
+      "text": "Blind Mirror Guardian is a stone construct with no eyes: it reacts to shifted pressure plates and door movement, not facial expressions. Armored and Robust explain stone body; Natural Weapon models fists. It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
       "phases": [
         "arrival",
         "search",
@@ -252,10 +222,10 @@
             "race": "Rune Guardian",
             "occupation": "Stone sentinel",
             "resistance": "Strong",
-            "background": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it. The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
-            "personalGoal": "The guardian attacks anyone prying the slab free; peaceful passage follows the reflection sequence.",
+            "background": "Blind Mirror Guardian is a stone construct with no eyes: it reacts to shifted pressure plates and door movement, not facial expressions. Armored and Robust explain stone body; Natural Weapon models fists.",
+            "personalGoal": "It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
             "manner": "Conditional Hostility",
-            "tactics": "Blocks the dull slab and drives intruders back. Does not chase anyone who completes the reflection sequence and leaves the lock intact.",
+            "tactics": "It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
             "age": "Unknown",
             "appearance": "A carved, sightless stone figure marked with ancient runes.",
             "shadow": "Pale gray",
@@ -277,7 +247,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 5 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +263,7 @@
             "system": {
               "baseProtection": "1d8",
               "state": "active",
-              "description": "NPC fixed protection 4. Homebrew encounter value.",
+              "description": "NPC fixed protection 4. Homebrew encounter value.\nEncounter use: It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -308,7 +278,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "armored",
-              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Armored. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
               "novice": {
                 "isActive": true,
                 "description": "Armored — Novice. See the published rule.",
@@ -342,7 +312,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "robust",
-              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Robust. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
               "novice": {
                 "isActive": true,
                 "description": "Robust — Novice. See the published rule.",
@@ -376,7 +346,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "naturalweapon",
-              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Natural Weapon. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
               "novice": {
                 "isActive": true,
                 "description": "Natural Weapon — Novice. See the published rule.",
@@ -413,8 +383,8 @@
     {
       "id": "reward",
       "name": "Mirror of Yesterday",
-      "text": "Greater Artifact. Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power. Full Turn; Resolute -5; view one minute of an event that took place at this exact position within the last 24 hours; fixed viewpoint, no sound or interaction; 1d6 temporary and 1 permanent Corruption; once per expedition. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power. Mirror of Yesterday reveals recent fixed-view events at great cost; it cannot rewrite history or solve ancient mysteries. Secondary powers locate a personally marked passage and tell whether major power was used. Mirror of Yesterday: Full Turn; Resolute -5; view one minute of an event that took place at this exact position within the last 24 hours; fixed viewpoint, no sound or interaction; 1d6 temporary and 1 permanent Corruption; once per expedition. Bind with 1 XP or 1 permanent Corruption before using any power. Trace of the Hour: Free; once per day, touch the relic to learn whether its greater power has been used since the previous dawn. No test. 1 temporary Corruption. Binding required. Seal the Moment: Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required. Estimated value (thaler): 1d1000+1000.",
+      "description": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power. Mirror of Yesterday reveals recent fixed-view events at great cost; it cannot rewrite history or solve ancient mysteries. Secondary powers locate a personally marked passage and tell whether major power was used.",
       "image": "assets/026-rewards.webp",
       "phases": [
         "aftermath"
@@ -424,7 +394,7 @@
         "type": "equipment",
         "img": "assets/026-rewards.webp",
         "system": {
-          "description": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Polished stone fragment from a discarded frame. The polished stone preserves reflections from the prior day. Bind with 1 XP or 1 permanent Corruption before using any power. Mirror of Yesterday reveals recent fixed-view events at great cost; it cannot rewrite history or solve ancient mysteries. Secondary powers locate a personally marked passage and tell whether major power was used.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -449,7 +419,7 @@
               "description": "Active; Resolute -3; mark a location within reach for one day so the bearer recognizes it even in darkness or illusion. No teleportation or protection. 1d4 temporary Corruption; once per day. Binding required."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Greater Artifact",
@@ -459,39 +429,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Stone That Does Not Reflect — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-TABLES-DETAIL",
+      "name": "The Stone That Does Not Reflect — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Find the delayed reflection sequence (Vigilant -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: A slab grinds against its frame. Advance Sequence Errors by 1 only if the party delays or fails an attempt.",
-        "Alternative: Extinguish the final light to open the rear door, or hold the guardian back while retreating. Reveal a safe opportunity without forcing this decision."
+        "Dust shows which plinth moved last.",
+        "Chalk arrow reveals true orientation.",
+        "A side gap offers a second safe exit with latch held."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Stone That Does Not Reflect — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A hall of polished stone mirrors contains one dull slab holding a dormant sentinel behind it. The dull slab is a lock, not a valuable mirror; forcing it offers no treasure.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "An ancient Symbarian hall built for memorial reflection conceals a guardian behind an unpolished slab. A former expedition disturbed the entrance and left fresh scratches. The guardian was designed to punish movement of ritual stones, not all explorers. Three plinth patterns show the path behind a dull slab: gesture from entrance toward marked exit, then move only the unlocked latch. Polished reflected markings are misleading due to mirror reversal. The reward is a removable memory mirror, not part of the lock.\n\nCAST AND ROLEPLAY\nBlind Mirror Guardian: Blind Mirror Guardian is a stone construct with no eyes: it reacts to shifted pressure plates and door movement, not facial expressions. Armored and Robust explain stone body; Natural Weapon models fists. It blocks access, attacks when wrong plinth is moved, resets when restored. Do not have it chase beyond chamber.",
       "generated": true,
       "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Extinguish the final light to open the rear door, or hold the guardian back while retreating. Reward: Mirror of Yesterday (4 thaler), if earned.",
-    "Failure or retreat: The construct wakes and attacks once, returning to its slab if all visitors step back. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Safe passage and guardian dormant.",
+    "Partial success: Escape while leaving mirror safely.",
+    "Failure or retreat: Guardian remains active, retreat to marked entrance.",
+    "Reward: Mirror of Yesterday reveals recent fixed-view events at great cost; it cannot rewrite history or solve ancient mysteries. Secondary powers locate a personally marked passage and tell whether major power was used.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-026-THE-STONE-THAT-DOES-NOT-REFLECT"
 }

@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-039-the-mill-that-turns-uphill",
   "title": "The Mill That Turns Uphill",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Ambria",
   "habitat": "River",
   "type": "Investigation, Puzzles, Hazards",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A millwheel turns backward after floodwater blocks a side channel.",
-  "background": "A millwheel turns backward after floodwater blocks a side channel. Deramo needs his mill reopened before grain spoils. GM-only truth: An uprooted tree diverted water upstream, not a curse.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Jam at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.",
+  "background": "Deramo's millwheel turns backward because a flood-diverted branch channel pushes water onto the reverse side. Grinding stops and nearby families risk losing grain. A rumor blames a traveling mystic who passed yesterday; there is no evidence of witchcraft. Lock wheel before clearing channel, reopen main sluice gradually, and use the wooden teaching model to explain flow.\n\nCAST AND ROLEPLAY\nDeramo: Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat. “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
+  "scaling": "Novices can operate from bank; veterans protect damp grain while organizing two work teams.",
   "image": "assets/039-covers.webp",
   "elements": [
     {
@@ -33,92 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A millwheel turns backward after floodwater blocks a side channel.",
-      "narration": "The wheel turns against the stream. Wet grain swells in a sack beside grinding stones.",
-      "guidance": "Deramo needs his mill reopened before grain spoils. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Jam by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/039-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-ARRIVAL"
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-ARRIVAL",
+      "name": "The Reversed Wheel",
+      "summary": "The Reversed Wheel",
+      "narration": "A millwheel turns against the normal current, groaning with every revolution. Grain sacks crowd the doorway. A gray-bearded miller points at the water and says, “That wheel was never meant to run this way.” Two customers wait beside an empty cart.",
+      "guidance": "Offer inspect stream or help secure mill. No touching moving machinery.",
+      "image": "assets/039-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A sluice board trembles in its groove.",
-      "guidance": "Inspect sluice (Vigilant +1); trace side channel (Cunning +0); wedge millstone stop (Strong +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: An uprooted tree diverted water upstream, not a curse.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        }
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-SEARCH"
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-SEARCH",
+      "name": "The Diverted Channel",
+      "summary": "The Diverted Channel",
+      "narration": "Upstream an uprooted tree blocks the old side channel. Water pours around it into a narrow return path, striking the back of the wheel. On a shelf in the mill stands a small wooden model showing two channels.",
+      "guidance": "Vigilant +0 spot tree, Cunning +0 reads model. Failure Jam +1; reveal root cause. Lock wheel with existing brake before work."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The millstone scrapes against its stop.",
-      "guidance": "Clear side channel after locking wheel, open main sluice, or relocate grain. If Jam reaches 3, resolve the pressure event once: Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. For combat, use the native actor sheet and retreat conditions in its motivation.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Puzzles",
-          "description": "Use the physical clues; a failed attempt advances pressure."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Jam tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-DECISION"
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-DECISION",
+      "name": "The Sluice Boards",
+      "summary": "The Sluice Boards",
+      "narration": "Deramo sets a long wedge beside the brake. The sluice boards tremble as water presses against them. A clear stretch of bank gives access to the obstruction without climbing onto the wheel.",
+      "guidance": "Lock brake (Strong +0 with help), clear channel from shore, open main sluice gradually. At Jam 3 mechanism locks; Quick +0 or 1d6 damage to exposed hand/body once, no extra loss after brake applied. Alternative relocate grain."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Clear water runs down the channel.",
-      "guidance": "If successful, grant Millwheel of the Borrowed Turn (fair value 1 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. An uprooted tree diverted water upstream, not a curse. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day.",
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-AFTERMATH"
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-PHASES-AFTERMATH",
+      "name": "The Grain Waiting",
+      "summary": "The Grain Waiting",
+      "narration": "The mill yard smells of wet flour. Deramo checks the brake and looks at the grain carts, while the water moves through the channels below.",
+      "guidance": "Record repair state; if not ready, distribute grain to another mill. Reward and provenance: Millwheel of Borrowed Turn is a small magical teaching model indicating flow direction, not control; offered after repair. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: An uprooted tree diverted water upstream, not a curse.",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Diverted Channel. Vigilant +0 spot tree, Cunning +0 reads model.",
       "phases": [
         "search"
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Sluice Boards.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -134,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-EVENTS-PRESSURE-PEAKS",
       "title": "Jam Peaks",
-      "text": "Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. GM resolves once; no automatic sheet changes.",
+      "text": "At Jam 3 mechanism locks; Quick +0 or 1d6 damage to exposed hand/body once, no extra loss after brake applied. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: An uprooted tree diverted water upstream, not a curse. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -158,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Deramo",
-      "text": "Keeps clear of moving machinery, calls out instructions and tries to escape a fight through the mill yard.",
+      "text": "Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat. “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
       "phases": [
         "arrival",
         "search",
@@ -254,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Miller",
             "resistance": "Ordinary",
-            "background": "A millwheel turns backward after floodwater blocks a side channel. An uprooted tree diverted water upstream, not a curse.",
-            "personalGoal": "Deramo needs his mill reopened before grain spoils.",
+            "background": "Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat.",
+            "personalGoal": "“The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
             "manner": "Non-hostile",
-            "tactics": "Keeps clear of moving machinery, calls out instructions and tries to escape a fight through the mill yard.",
+            "tactics": "“The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
             "age": "64",
             "appearance": "A gray beard, hollow cheeks and a flour-stained coat.",
             "shadow": "Natural, earthy tones",
@@ -279,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -293,7 +260,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Ordinary clothing; no armor protection.",
+              "description": "Work Clothes. Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -309,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the miller.",
+              "description": "Sluice Key. Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -325,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the miller.",
+              "description": "Wooden Wedge. Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -393,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -427,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "stafffighting",
-              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Staff Fighting. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
               "novice": {
                 "isActive": true,
                 "description": "Staff Fighting — Novice. See the published rule.",
@@ -461,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "ironfist",
-              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
@@ -498,8 +465,8 @@
     {
       "id": "reward",
       "name": "Millwheel of the Borrowed Turn",
-      "text": "Mystical Treasure. Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Millwheel of Borrowed Turn is a small magical teaching model indicating flow direction, not control; offered after repair. Millwheel of the Borrowed Turn: Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Millwheel of Borrowed Turn is a small magical teaching model indicating flow direction, not control; offered after repair.",
       "image": "assets/039-rewards.webp",
       "phases": [
         "aftermath"
@@ -509,7 +476,7 @@
         "type": "equipment",
         "img": "assets/039-rewards.webp",
         "system": {
-          "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Wooden explanation model of mill workings. The small wooden model turns when nearby water changes direction. No binding required. Millwheel of Borrowed Turn is a small magical teaching model indicating flow direction, not control; offered after repair.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -522,7 +489,7 @@
               "description": "Free; Vigilant; identify the direction of running water within 10 m for one minute; no control over flow; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -532,39 +499,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Mill That Turns Uphill — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-TABLES-DETAIL",
+      "name": "The Mill That Turns Uphill — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Inspect sluice (Vigilant +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The millstone scrapes against its stop. Advance Jam by 1 only if the party delays or fails an attempt.",
-        "Alternative: Clear side channel after locking wheel, open main sluice, or relocate grain. Reveal a safe opportunity without forcing this decision."
+        "A spare wedge rests in a tool locker.",
+        "The flood exposes a removable branch from dry bank.",
+        "A customer offers cart transport."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Mill That Turns Uphill — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A millwheel turns backward after floodwater blocks a side channel. An uprooted tree diverted water upstream, not a curse.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Deramo's millwheel turns backward because a flood-diverted branch channel pushes water onto the reverse side. Grinding stops and nearby families risk losing grain. A rumor blames a traveling mystic who passed yesterday; there is no evidence of witchcraft. Lock wheel before clearing channel, reopen main sluice gradually, and use the wooden teaching model to explain flow.\n\nCAST AND ROLEPLAY\nDeramo: Deramo's flour-coated clothing hides fatigue; staff and wedges support maintenance, not combat. “The river ran this way for thirty years.” Steadfast reflects refusal to accuse neighbors without proof; Iron Fist helps move a heavy board.",
       "generated": true,
       "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Clear side channel after locking wheel, open main sluice, or relocate grain. Reward: Millwheel of the Borrowed Turn (1 thaler), if earned.",
-    "Failure or retreat: Mill jams; Quick +0 or 1d6 damage to anyone reaching between moving parts. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Mill restored and grain saved.",
+    "Partial success: Grain relocated, repair pending.",
+    "Failure or retreat: Jam remains, families need alternative mill.",
+    "Reward: Millwheel of Borrowed Turn is a small magical teaching model indicating flow direction, not control; offered after repair.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-039-THE-MILL-THAT-TURNS-UPHILL"
 }

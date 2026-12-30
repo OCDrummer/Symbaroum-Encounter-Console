@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-006-the-rail-that-groans",
   "title": "The Rail That Groans",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Underworld",
   "habitat": "Mine",
   "type": "Hazards, Exploration, Combat",
   "resistance": "Strong",
-  "duration": "45–90 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "2–3 hours",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage.",
-  "background": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage. Drimak wants to rescue the miner without releasing the counterweight that holds the tunnel roof. GM-only truth: The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Load at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Drimak: Veteran — use listed build. Experienced — reduce Iron Fist to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Drimak led a salvage crew into a dwarven-built tunnel later appropriated by Symbarian miners. Rising water damaged the ore hoist and trapped his colleague Borrek in a side gallery above the flood. Drimak's cracked pick handle reminds him that he ignored a warning from the crew; he has repaired it, but the hoist's main support is failing. A locked brake, a counterweight and an upper ventilation gallery offer different rescue paths. The artifact is an ancient emergency brace, kept in a tool niche distinct from the damaged lift.\n\nCAST AND ROLEPLAY\nDrimak: Drimak is a dwarf miner, proud of his craft and ashamed of risking Borrek. His heavy two-handed mining pick can clear rock or defend the rescue team, leather apron protects from sparks but not heavy blows, lamp and pit rope are essential. “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.\n\nSUPPORTING CAST\nBorrek — Dwarf miner. Reach safety before shaft floods. Signals three knocks; accepts rope and instruction.",
+  "scaling": "Novices have an accessible upper gallery and Drimak handles brake; veterans must also extract a second trapped crew member from an adjacent shelf.",
   "image": "assets/006-covers.webp",
   "elements": [
     {
@@ -34,89 +34,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage.",
-      "narration": "Iron wheels creak in darkness. A brown hand rises above the flood, then vanishes beneath a drifting timber.",
-      "guidance": "Drimak wants to rescue the miner without releasing the counterweight that holds the tunnel roof. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Load by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/006-covers.webp",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Load tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-ARRIVAL"
+      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-ARRIVAL",
+      "name": "The Ore Lift",
+      "summary": "The Ore Lift",
+      "narration": "An iron rail disappears into a flooded shaft. An empty ore cage hangs crooked on a chain, groaning every time the water moves below. A broad dwarf with a scarred pick calls into a nearby opening. A faint answer comes back. “Borrek! Stay where you are!”",
+      "guidance": "Show upper access, hoist, brake. Drimak seeks a rescue before water reaches Borrek. He can brace one rope while PCs work; identify flood line.",
+      "image": "assets/006-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "The lift shudders against the shaft.",
-      "guidance": "Inspect the pivot (Cunning +0), rig an anchor (Strong -1), and locate air pockets (Vigilant -1). Grant a concrete essential clue if the party investigates plausibly. GM truth: The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
-      "elements": [
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        }
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-SEARCH"
+      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-SEARCH",
+      "name": "The Broken Brake",
+      "summary": "The Broken Brake",
+      "narration": "The hoist mechanism sits in a niche above the shaft. One brake shoe has split; old chalk arrows mark a counterweight channel. From the dark beyond, Borrek strikes stone three times, pauses, and strikes again.",
+      "guidance": "Cunning +0 identifies brake and unloaded counterweight relationship; failure gives clue but Load +1. Vigilant +0 locates upper gallery. Drimak can provide a replacement block. No character needs to enter water to learn paths."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The counterweight starts to creep.",
-      "guidance": "Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. If Load reaches 3, resolve the pressure event once: The support gives way; Strong -2 or 1d6 damage ignoring armor, then the route closes and a longer exit is needed. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Drimak: Veteran — use listed build. Experienced — reduce Iron Fist to Novice.",
-      "elements": [
-        {
-          "name": "Hazards",
-          "description": "Use the Load tracker; apply the stated consequence at 3."
-        },
-        {
-          "name": "Exploration",
-          "description": "Identify terrain and choose the safer route."
-        },
-        {
-          "name": "Combat",
-          "description": "Triggered only by provocation; use native combat and the listed NPC statistics.",
-          "potential": true
-        }
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-DECISION"
+      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-DECISION",
+      "name": "Below the Hanging Cage",
+      "summary": "Below the Hanging Cage",
+      "narration": "The cage sways above black water. On the far side a narrow shelf disappears behind broken timbers. Borrek's voice echoes across the shaft: “The water's up to my knees. Can you hear me?”",
+      "guidance": "Unload hoist, fix brake (Strong +0 with Drimak's help), lower rope and haul Borrek; alternate gallery needs one Quick +0 crossing and a Strong +0 debris check. At Load 3 cage slips; test Quick +0 or 1d4 Toughness damage to those exposed, close hoist and use gallery. Deduct only once."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "Cold air rises from the freed passage.",
-      "guidance": "If successful, grant Wedge of the Held Vault (fair value 5 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. The miner deliberately buried a rich ore seam to stop an unsafe excavation. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Artifact: Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene.",
-      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-AFTERMATH"
+      "code": "EE-006-THE-RAIL-THAT-GROANS-PHASES-AFTERMATH",
+      "name": "Solid Ground",
+      "summary": "Solid Ground",
+      "narration": "The passage above the mine is colder and wider. Drimak lays his pick across a stone and looks back toward the shafts. Water still laps against the lowest rails.",
+      "guidance": "If rescued treat Borrek and mark unsafe mine. He describes a tool niche; do not require reentering failing shaft. Reward and provenance: Drimak offers the emergency Wedge found in the safe tool niche, designed to hold a failing support long enough for escape; not a permanent repair. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Broken Brake. Cunning +0 identifies brake and unloaded counterweight relationship.",
       "phases": [
         "search"
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at Below the Hanging Cage.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -132,22 +105,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-EVENTS-PRESSURE-PEAKS",
       "title": "Load Peaks",
-      "text": "The support gives way; Strong -2 or 1d6 damage ignoring armor, then the route closes and a longer exit is needed. GM resolves once; no automatic sheet changes.",
+      "text": "At Load 3 cage slips; test Quick +0 or 1d4 Toughness damage to those exposed, close hoist and use gallery. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: The miner deliberately buried a rich ore seam to stop an unsafe excavation. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -156,15 +127,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Drimak",
-      "text": "Keeps his back to a stable wall, uses the pick defensively and directs others away from unsupported stone.",
+      "text": "Drimak is a dwarf miner, proud of his craft and ashamed of risking Borrek. His heavy two-handed mining pick can clear rock or defend the rescue team, leather apron protects from sparks but not heavy blows, lamp and pit rope are essential. “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
       "phases": [
         "arrival",
         "search",
@@ -253,10 +223,10 @@
             "race": "Dwarf",
             "occupation": "Mine worker",
             "resistance": "Strong",
-            "background": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage. The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
-            "personalGoal": "Drimak wants to rescue the miner without releasing the counterweight that holds the tunnel roof.",
+            "background": "Drimak is a dwarf miner, proud of his craft and ashamed of risking Borrek. His heavy two-handed mining pick can clear rock or defend the rescue team, leather apron protects from sparks but not heavy blows, lamp and pit rope are essential.",
+            "personalGoal": "“Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
             "manner": "Non-hostile",
-            "tactics": "Keeps his back to a stable wall, uses the pick defensively and directs others away from unsupported stone.",
+            "tactics": "“Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
             "age": "58",
             "appearance": "Broad shoulders, braided rust-colored beard, a scarred mining pick.",
             "shadow": "Not applicable — Earth Bound",
@@ -278,7 +248,7 @@
               "baseDamage": "1d10",
               "state": "active",
               "attribute": "accurate",
-              "description": "Heavy two-handed mining pick; NPC base fixed damage 5 before armor. Compatible with Two-handed Force.",
+              "description": "Heavy two-handed mining pick; NPC base fixed damage 5 before armor. Compatible with Two-handed Force.\nEncounter use: “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
               "reference": "heavy"
             },
             "flags": {
@@ -294,7 +264,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -308,7 +278,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the dwarven mine worker.",
+              "description": "Pit Rope. Drimak is a dwarf miner, proud of his craft and ashamed of risking Borrek. His heavy two-handed mining pick can clear rock or defend the rescue team, leather apron protects from sparks but not heavy blows, lamp and pit rope are essential.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -324,7 +294,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the dwarven mine worker.",
+              "description": "Oil Lamp. Drimak is a dwarf miner, proud of his craft and ashamed of risking Borrek. His heavy two-handed mining pick can clear rock or defend the rescue team, leather apron protects from sparks but not heavy blows, lamp and pit rope are essential.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -392,7 +362,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "earthbound",
-              "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Earth Bound. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
               "novice": {
                 "isActive": true,
                 "description": "Earth Bound — Novice. See the published rule.",
@@ -426,7 +396,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "ironfist",
-              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
@@ -460,7 +430,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "twohandedforce",
-              "description": "Published Symbaroum 1e rule: Two-handed Force. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Two-handed Force. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
               "novice": {
                 "isActive": true,
                 "description": "Two-handed Force — Novice. See the published rule.",
@@ -494,7 +464,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "steadfast",
-              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Steadfast. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.",
               "novice": {
                 "isActive": true,
                 "description": "Steadfast — Novice. See the published rule.",
@@ -525,14 +495,131 @@
         ]
       },
       "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-FEATURED"
+    },
+    {
+      "id": "borrek",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-BORREK",
+      "name": "Borrek",
+      "description": "Dwarf miner — non-hostile",
+      "disposition": "Non-hostile",
+      "text": "Reach safety before shaft floods. Signals three knocks; accepts rope and instruction.",
+      "phases": [
+        "arrival",
+        "search",
+        "decision"
+      ],
+      "abilities": [],
+      "data": {
+        "name": "Borrek",
+        "type": "monster",
+        "img": "icons/svg/mystery-man.svg",
+        "prototypeToken": {
+          "name": "Borrek",
+          "texture": {
+            "src": "icons/svg/mystery-man.svg"
+          },
+          "actorLink": false
+        },
+        "system": {
+          "attributes": {
+            "accurate": {
+              "value": 9,
+              "total": 9,
+              "temporaryMod": 0
+            },
+            "cunning": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "discreet": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "persuasive": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "quick": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "resolute": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            },
+            "strong": {
+              "value": 10,
+              "total": 10,
+              "temporaryMod": 0
+            },
+            "vigilant": {
+              "value": 11,
+              "total": 11,
+              "temporaryMod": 0
+            }
+          },
+          "health": {
+            "toughness": {
+              "max": 10,
+              "value": 10,
+              "threshold": 5
+            },
+            "corruption": {
+              "max": 11,
+              "temporary": 0,
+              "permanent": 0,
+              "threshold": 6
+            }
+          },
+          "defense": {
+            "attribute": "quick"
+          },
+          "bio": {
+            "race": "Dwarf",
+            "occupation": "Dwarf miner",
+            "age": "Adult",
+            "appearance": "Wet work clothes, bruised hands",
+            "background": "Reach safety before shaft floods",
+            "personalGoal": "Reach safety before shaft floods",
+            "tactics": "Signals three knocks; accepts rope and instruction",
+            "manner": "Non-hostile",
+            "resistance": "Ordinary",
+            "shadow": "Natural, earthy tones"
+          }
+        },
+        "items": [
+          {
+            "name": "Signal hammer",
+            "type": "equipment",
+            "img": "icons/svg/item-bag.svg",
+            "system": {
+              "description": "Used to signal Drimak across the shaft.",
+              "number": 1,
+              "state": "other",
+              "isArtifact": false,
+              "reference": "Original homebrew encounter equipment."
+            },
+            "flags": {
+              "symbaroum-encounter-console": {
+                "code": "EE-006-THE-RAIL-THAT-GROANS-ACTORS-BORREK-ITEM-01"
+              }
+            }
+          }
+        ]
+      }
     }
   ],
   "items": [
     {
       "id": "reward",
       "name": "Wedge of the Held Vault",
-      "text": "Artifact. Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d1000+1000.",
-      "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler, original appraisal): 1d1000+1000.",
+      "text": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Drimak offers the emergency Wedge found in the safe tool niche, designed to hold a failing support long enough for escape; not a permanent repair. Wedge of the Held Vault: Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power. Estimated value (thaler): 1d1000+1000.",
+      "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Drimak offers the emergency Wedge found in the safe tool niche, designed to hold a failing support long enough for escape; not a permanent repair.",
       "image": "assets/006-rewards.webp",
       "phases": [
         "aftermath"
@@ -542,7 +629,7 @@
         "type": "equipment",
         "img": "assets/006-rewards.webp",
         "system": {
-          "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
+          "description": "Precisely forged tool for bracing masonry. The forged wedge holds a damaged stone support unnaturally still. Bind with 1 XP or 1 permanent Corruption before using any power. Drimak offers the emergency Wedge found in the safe tool niche, designed to hold a failing support long enough for escape; not a permanent repair.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d1000+1000]] [[1d1000+1000]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -555,7 +642,7 @@
               "description": "Active; Strong; hold a single failing support for up to three rounds, permitting evacuation; does not restore structure; 1d4 temporary Corruption; once per scene. Bind with 1 XP or 1 permanent Corruption before using any power."
             }
           },
-          "cost": "1d1000+1000"
+          "cost": ""
         }
       },
       "rewardClass": "Artifact",
@@ -565,39 +652,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Rail That Groans — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-006-THE-RAIL-THAT-GROANS-TABLES-DETAIL",
+      "name": "The Rail That Groans — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Inspect the pivot (Cunning +0), rig an anchor (Strong -1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The counterweight starts to creep. Advance Load by 1 only if the party delays or fails an attempt.",
-        "Alternative: Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. Reveal a safe opportunity without forcing this decision."
+        "A chalk line reveals a dry alternate handhold.",
+        "Borrek ties himself to an old rail before the water rises.",
+        "A counterweight stops moving when a wedge is positioned correctly."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-006-THE-RAIL-THAT-GROANS-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Rail That Groans — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "An old ore-lift rocks above a flooded shaft; one trapped miner has been calling from a blocked side passage. The miner deliberately buried a rich ore seam to stop an unsafe excavation.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Drimak led a salvage crew into a dwarven-built tunnel later appropriated by Symbarian miners. Rising water damaged the ore hoist and trapped his colleague Borrek in a side gallery above the flood. Drimak's cracked pick handle reminds him that he ignored a warning from the crew; he has repaired it, but the hoist's main support is failing. A locked brake, a counterweight and an upper ventilation gallery offer different rescue paths. The artifact is an ancient emergency brace, kept in a tool niche distinct from the damaged lift.\n\nCAST AND ROLEPLAY\nDrimak: Drimak is a dwarf miner, proud of his craft and ashamed of risking Borrek. His heavy two-handed mining pick can clear rock or defend the rescue team, leather apron protects from sparks but not heavy blows, lamp and pit rope are essential. “Stone tells you before it falls. I should have listened.” Iron Fist and Two-handed Force apply only with compatible heavy pick; Earth Bound reflects his heritage. He refuses to fight on a loaded platform.\n\nSUPPORTING CAST\nBorrek — Dwarf miner. Reach safety before shaft floods. Signals three knocks; accepts rope and instruction.",
       "generated": true,
       "code": "EE-006-THE-RAIL-THAT-GROANS-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Lower the empty lift as a counterweight and evacuate, or cut it free and brace the roof before pulling the miner out. Reward: Wedge of the Held Vault (5 thaler), if earned.",
-    "Failure or retreat: The support gives way; Strong -2 or 1d6 damage ignoring armor, then the route closes and a longer exit is needed. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Borrek rescued; hoist secured or abandoned safely.",
+    "Partial success: Borrek rescued but tools and route lost, future salvage possible.",
+    "Failure or retreat: Rescue delayed; mark upper route and return with help, Borrek's state worsens if ignored.",
+    "Reward: Drimak offers the emergency Wedge found in the safe tool niche, designed to hold a failing support long enough for escape; not a permanent repair.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-006-THE-RAIL-THAT-GROANS"
 }

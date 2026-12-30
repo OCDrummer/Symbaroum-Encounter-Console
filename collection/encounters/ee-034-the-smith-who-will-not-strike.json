@@ -2,19 +2,19 @@
   "schemaVersion": "1.2",
   "id": "ee-034-the-smith-who-will-not-strike",
   "title": "The Smith Who Will Not Strike",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "OCDrummer — AI-assisted original content",
   "provenance": "AI-Assisted",
   "region": "Bright Davokar",
   "habitat": "Forest Edge",
   "type": "Investigation, Negotiation, Hazards",
   "resistance": "Ordinary",
-  "duration": "30–60 min",
-  "party": "3–5 PCs",
-  "preparation": "Review the homebrew stat block and confirm native embedded items in Symbaroum. No scene map needed; theater of the mind. All artwork included in the ZIP.",
+  "duration": "60–90 min",
+  "party": "3–5 PCs (see Scaling)",
+  "preparation": "Review GM Background, read the phase guidance and mark named supporting characters. Use theater of the mind or your own compatible map. Keep private clues and actor motivations GM-only. Read narration only when the described situation is true; adapt to player actions. All new adventure-specific mechanics are original homebrew for Symbaroum 1e.",
   "synopsis": "A remote smith refuses his forge after blows seem to answer from the ground.",
-  "background": "A remote smith refuses his forge after blows seem to answer from the ground. Vedrano remembers a roof collapse and needs proof the floor is stable. GM-only truth: A hollow under the foundation causes the sound, not a buried prisoner.",
-  "scaling": "For 2–3 inexperienced PCs, give one clue free, start Cracking at 0, and reduce hostile Toughness by 3 (minimum 10). For 5–6 veteran PCs, start pressure at 1 only if appropriate or add a second obstacle; do not add mandatory rolls. Keep retreat/noncombat options.\nActor scaling — Vedrano: Veteran — use listed build. Experienced — reduce Blacksmith to Novice. Preserve the noncombat resolution; do not stack an encounter pressure event with the same actor effect.",
+  "background": "Vedrano's forge near Bright Davokar supplies tools to settlers. A hollow collapsed beneath the anvil platform after rain; hammer blows resonate from the cavity like an answering prisoner. He fears awakening a buried Symbarian power and stopped work. His customers need repairs before winter. The hollow is a mundane undermined foundation with old stones, not a magical creature. A temporary outside forge can maintain work while the foundation is rebuilt.\n\nCAST AND ROLEPLAY\nVedrano: Vedrano wears a leather apron against sparks and bears old forge burns. His hammer and tongs are tools; he refuses to strike until safe. “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
+  "scaling": "Novices have spare anvil; veterans relocate heavy bellows and urgent equipment without entering hollow.",
   "image": "assets/034-covers.webp",
   "elements": [
     {
@@ -33,88 +33,62 @@
   "phases": [
     {
       "id": "arrival",
-      "name": "Approach",
-      "summary": "A remote smith refuses his forge after blows seem to answer from the ground.",
-      "narration": "A hammer lies beside glowing coals. Under the anvil comes a second knock, though nobody moves.",
-      "guidance": "Vedrano remembers a roof collapse and needs proof the floor is stable. Present the situation without revealing the explanation. Tests are d20 roll ≤ adjusted attribute. A failed relevant attempt advances Cracking by 1 (GM control); essential information is still available, but not without the cost. Do not force duplicate rolls for the same action.",
-      "image": "assets/034-covers.webp",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-ARRIVAL"
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-ARRIVAL",
+      "name": "The Silent Forge",
+      "summary": "The Silent Forge",
+      "narration": "A smithy stands open beside a forest road, its hearth cold despite a line of broken tools by the doorway. The smith holds a hammer but does not strike. “Listen,” he says, tapping the bench lightly. A dull answer travels up through the floor.",
+      "guidance": "Show customers and old platform. Let PCs inspect outside, shrine nearby not evidence of a curse.",
+      "image": "assets/034-covers.webp"
     },
     {
       "id": "search",
-      "name": "Search",
-      "summary": "Locate the evidence and test the situation.",
-      "narration": "A chip of stone moves beneath the anvil.",
-      "guidance": "Find loose foundation (Vigilant +1); test floor from outside (Cunning +0); wedge platform (Strong +0). Grant a concrete essential clue if the party investigates plausibly. GM truth: A hollow under the foundation causes the sound, not a buried prisoner.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        }
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-SEARCH"
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-SEARCH",
+      "name": "The Hollow Foundation",
+      "summary": "The Hollow Foundation",
+      "narration": "A new crack runs between the anvil and threshold. Rainwater has washed soil from a corner, exposing an old stone arch beneath the foundation. A rod pushed into the gap meets empty air.",
+      "guidance": "Vigilant +0 finds runoff; Cunning +0 interprets resonance. Failure Cracking +1. Give clue from rod even without roll. Do not enter unstable hollow."
     },
     {
       "id": "decision",
-      "name": "Decision",
-      "summary": "Choose an approach before pressure peaks.",
-      "narration": "The forge answers with a hollow knock.",
-      "guidance": "Brace the platform and test with a light hammer, or move the work to an outside anvil. If Cracking reaches 3, resolve the pressure event once: Anvil shifts; Quick +0 or 1d4 damage. The forge must be rebuilt. For combat, use the native actor sheet and retreat conditions in its motivation.\nActor scaling — Vedrano: Veteran — use listed build. Experienced — reduce Blacksmith to Novice.",
-      "elements": [
-        {
-          "name": "Investigation",
-          "description": "Obtain the essential clue freely after a plausible approach; tests avoid cost or reveal detail."
-        },
-        {
-          "name": "Negotiation",
-          "description": "Vedrano remembers a roof collapse and needs proof the floor is stable."
-        },
-        {
-          "name": "Hazards",
-          "description": "Use the Cracking tracker; apply the stated consequence at 3."
-        }
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-DECISION"
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-DECISION",
+      "name": "The Last Test Strike",
+      "summary": "The Last Test Strike",
+      "narration": "The anvil shifts slightly on its block. Vedrano sets down his hammer and moves toward a spare stand outside. The floor has begun to slope toward the crack.",
+      "guidance": "Brace platform and remove tools, or move work outside (Strong +0 with helpers). At Cracking 3 platform drops; Quick +0 or 1d4 damage once for exposed person. Mark off hollow; avoid testing under unsupported weight."
     },
     {
       "id": "aftermath",
-      "name": "Aftermath",
-      "summary": "Resolve the outcome and record lasting consequences.",
-      "narration": "A hammer rings cleanly on the platform.",
-      "guidance": "If successful, grant Hammer of the Patient Smith (fair value 3 thaler) when plausible; do not award it for theft or needless harm. If unsuccessful, apply the listed consequence and allow retreat or a later return. A hollow under the foundation causes the sound, not a buried prisoner. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Mystical Treasure: Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day.",
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-AFTERMATH"
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-PHASES-AFTERMATH",
+      "name": "The Outdoor Anvil",
+      "summary": "The Outdoor Anvil",
+      "narration": "A spare stand rests beneath an awning outside the smithy. Vedrano checks its legs, then looks at the closed workshop and the tools waiting to be repaired.",
+      "guidance": "Plan rebuilding, settle urgent orders; no instant structural cure. Reward and provenance: Hammer of Patient Smith detects major flaws in worked metal, shaped by old workshop tradition; offered for preserving forge or enabling safe work. Use only the listed reward(s) once per earned outcome; see item powers and value. If the scene differs, describe the actual outcome instead of reading success text."
     }
   ],
   "objectives": [
     {
       "id": "clue",
-      "label": "Establish the key evidence: A hollow under the foundation causes the sound, not a buried prisoner.",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-CLUE",
+      "label": "Establish the concrete evidence described in The Hollow Foundation. Vigilant +0 finds runoff.",
       "phases": [
         "search"
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-CLUE"
+      ]
     },
     {
       "id": "safe",
-      "label": "Agree on or execute the chosen approach.",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-SAFE",
+      "label": "Carry out a chosen resolution or safe retreat at The Last Test Strike.",
       "phases": [
         "decision"
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-SAFE"
+      ]
     },
     {
       "id": "record",
-      "label": "Record outcome, reward and any lasting consequence.",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-RECORD",
+      "label": "Record actual outcome, earned reward and remaining consequences.",
       "phases": [
         "aftermath"
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-OBJECTIVES-RECORD"
+      ]
     }
   ],
   "counters": [
@@ -130,22 +104,20 @@
   "events": [
     {
       "id": "pressure-peaks",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-EVENTS-PRESSURE-PEAKS",
       "title": "Cracking Peaks",
-      "text": "Anvil shifts; Quick +0 or 1d4 damage. The forge must be rebuilt. GM resolves once; no automatic sheet changes.",
+      "text": "At Cracking 3 platform drops; Quick +0 or 1d4 damage once for exposed person. GM adjudicates once; do not apply it twice if resolved in phase guidance.",
       "trigger": {
         "kind": "counter",
         "id": "pressure",
         "value": 3
-      },
-      "phases": [
-        "decision"
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-EVENTS-PRESSURE-PEAKS"
+      }
     },
     {
       "id": "evidence",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-EVENTS-EVIDENCE",
       "title": "Evidence Secured",
-      "text": "GM truth: A hollow under the foundation causes the sound, not a buried prisoner. Let the players act on the evidence, without automatically advancing the phase.",
+      "text": "Use the established clue, explain the available options without revealing unearned secrets; let players decide.",
       "trigger": {
         "kind": "objectives",
         "ids": [
@@ -154,15 +126,14 @@
       },
       "phases": [
         "search"
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-EVENTS-EVIDENCE"
+      ]
     }
   ],
   "actors": [
     {
       "id": "featured",
       "name": "Vedrano",
-      "text": "Uses a solid wall and the forge as cover, protects apprentices, and wields the hammer against anyone who forces close combat.",
+      "text": "Vedrano wears a leather apron against sparks and bears old forge burns. His hammer and tongs are tools; he refuses to strike until safe. “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
       "phases": [
         "arrival",
         "search",
@@ -250,10 +221,10 @@
             "race": "Human (Ambrian)",
             "occupation": "Smith",
             "resistance": "Ordinary",
-            "background": "A remote smith refuses his forge after blows seem to answer from the ground. A hollow under the foundation causes the sound, not a buried prisoner.",
-            "personalGoal": "Vedrano remembers a roof collapse and needs proof the floor is stable.",
+            "background": "Vedrano wears a leather apron against sparks and bears old forge burns. His hammer and tongs are tools; he refuses to strike until safe.",
+            "personalGoal": "“It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
             "manner": "Non-hostile",
-            "tactics": "Uses a solid wall and the forge as cover, protects apprentices, and wields the hammer against anyone who forces close combat.",
+            "tactics": "“It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
             "age": "56",
             "appearance": "A broad-shouldered smith with pale hair and a stained leather apron.",
             "shadow": "Natural, earthy tones",
@@ -275,7 +246,7 @@
               "baseDamage": "1d6",
               "state": "active",
               "attribute": "accurate",
-              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.",
+              "description": "Homebrew stat block. NPC fixed damage 3 before PC armor; player Defense uses opponent Accurate modifier.\nEncounter use: “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -291,7 +262,7 @@
             "system": {
               "baseProtection": "1d4",
               "state": "active",
-              "description": "NPC fixed protection 2. Homebrew encounter value.",
+              "description": "NPC fixed protection 2. Homebrew encounter value.\nEncounter use: “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation."
             },
             "flags": {
@@ -305,7 +276,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the smith.",
+              "description": "Forge Wedge. Vedrano wears a leather apron against sparks and bears old forge burns. His hammer and tongs are tools; he refuses to strike until safe.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -321,7 +292,7 @@
             "type": "equipment",
             "img": "icons/svg/item-bag.svg",
             "system": {
-              "description": "Mundane working equipment belonging to the smith.",
+              "description": "Tongs. Vedrano wears a leather apron against sparks and bears old forge burns. His hammer and tongs are tools; he refuses to strike until safe.",
               "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
               "state": "other",
               "number": 1
@@ -389,7 +360,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "blacksmith",
-              "description": "Published Symbaroum 1e rule: Blacksmith. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Blacksmith. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
               "novice": {
                 "isActive": true,
                 "description": "Blacksmith — Novice. See the published rule.",
@@ -423,7 +394,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "hammerrhythm",
-              "description": "Published Symbaroum 1e rule: Hammer Rhythm. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Hammer Rhythm. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
               "novice": {
                 "isActive": true,
                 "description": "Hammer Rhythm — Novice. See the published rule.",
@@ -457,7 +428,7 @@
             "img": "icons/svg/book.svg",
             "system": {
               "reference": "ironfist",
-              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.",
+              "description": "Published Symbaroum 1e rule: Iron Fist. Refer to the official rule or your installed Item for mechanics.\n\nSwap with your automated Item if required.\nEncounter use: “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
               "novice": {
                 "isActive": true,
                 "description": "Iron Fist — Novice. See the published rule.",
@@ -494,8 +465,8 @@
     {
       "id": "reward",
       "name": "Hammer of the Patient Smith",
-      "text": "Mystical Treasure. Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. Award only if the party earns the existing reward through the stated resolution; the object is an old heirloom or recovered tool, not the cause of the encounter. Estimated value (thaler, original appraisal): 1d100+100.",
-      "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Estimated value (thaler, original appraisal): 1d100+100.",
+      "text": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Hammer of Patient Smith detects major flaws in worked metal, shaped by old workshop tradition; offered for preserving forge or enabling safe work. Hammer of the Patient Smith: Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. No binding required. Estimated value (thaler): 1d100+100.",
+      "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Hammer of Patient Smith detects major flaws in worked metal, shaped by old workshop tradition; offered for preserving forge or enabling safe work.",
       "image": "assets/034-rewards.webp",
       "phases": [
         "aftermath"
@@ -505,7 +476,7 @@
         "type": "equipment",
         "img": "assets/034-rewards.webp",
         "system": {
-          "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
+          "description": "Well-balanced small forge hammer. The well-balanced hammer rings differently over unseen cracks. No binding required. Hammer of Patient Smith detects major flaws in worked metal, shaped by old workshop tradition; offered for preserving forge or enabling safe work.<p><strong>Estimated Value (thaler):</strong> [[/roll 1d100+100]] [[1d100+100]]</p>",
           "reference": "Original Homebrew — SEEF collection; use GM adjudication, not an official rule citation.",
           "state": "other",
           "number": 1,
@@ -518,7 +489,7 @@
               "description": "Active; Cunning; detect a major flaw in one worked metal object; no magical identification or repair; 1 temporary Corruption; once per day. No binding required."
             }
           },
-          "cost": "1d100+100"
+          "cost": ""
         }
       },
       "rewardClass": "Mystical Treasure",
@@ -528,39 +499,41 @@
   "tables": [
     {
       "id": "detail",
-      "name": "The Smith Who Will Not Strike — Situation Details",
-      "description": "Optional scene detail; never removes a required clue.",
-      "rollWhen": "When the PCs stall or ask what changes during Search.",
-      "frequency": "Once per encounter, or choose a fitting result.",
+      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-TABLES-DETAIL",
+      "name": "The Smith Who Will Not Strike — Developments",
+      "description": "Optional developments that change the situation without gating required clues.",
+      "rollWhen": "When PCs investigate or need a new opening; choose any result consistent with the current situation.",
+      "frequency": "Once per encounter, or choose a suitable unused result.",
       "entries": [
-        "An opening: Find loose foundation (Vigilant +1). Give the first clue without rolling, then let a PC act.",
-        "Pressure: The forge answers with a hollow knock. Advance Cracking by 1 only if the party delays or fails an attempt.",
-        "Alternative: Brace the platform and test with a light hammer, or move the work to an outside anvil. Reveal a safe opportunity without forcing this decision."
+        "A customer brings spare timber for braces.",
+        "A drain channel reveals extent of cavity.",
+        "A stable outdoor block can support small repairs."
       ],
       "phases": [
         "search"
-      ],
-      "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-TABLES-DETAIL"
+      ]
     }
   ],
   "journals": [
     {
       "id": "guide",
       "name": "The Smith Who Will Not Strike — GM Guide",
-      "description": "Illustrated GM guide with phases, mechanics and outcomes.",
-      "text": "A remote smith refuses his forge after blows seem to answer from the ground. A hollow under the foundation causes the sound, not a buried prisoner.",
+      "description": "Complete GM background, cast, phase narration, choices, outcomes, rewards and scaling.",
+      "text": "Vedrano's forge near Bright Davokar supplies tools to settlers. A hollow collapsed beneath the anvil platform after rain; hammer blows resonate from the cavity like an answering prisoner. He fears awakening a buried Symbarian power and stopped work. His customers need repairs before winter. The hollow is a mundane undermined foundation with old stones, not a magical creature. A temporary outside forge can maintain work while the foundation is rebuilt.\n\nCAST AND ROLEPLAY\nVedrano: Vedrano wears a leather apron against sparks and bears old forge burns. His hammer and tongs are tools; he refuses to strike until safe. “It answers me twice, always from below.” Blacksmith, Hammer Rhythm and Iron Fist suit workshop labor and defense.",
       "generated": true,
       "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE-JOURNALS-GUIDE"
     }
   ],
   "scenes": [],
   "resolutions": [
-    "Success: Brace the platform and test with a light hammer, or move the work to an outside anvil. Reward: Hammer of the Patient Smith (3 thaler), if earned.",
-    "Failure or retreat: Anvil shifts; Quick +0 or 1d4 damage. The forge must be rebuilt. Record the consequence; allow later return if appropriate.",
-    "Corruption: only as specifically described above; otherwise none."
+    "Success: Safe workspace restored.",
+    "Partial success: Work continues outside while rebuild pending.",
+    "Failure or retreat: Smithy closes, tools broken, seek other workshop.",
+    "Reward: Hammer of Patient Smith detects major flaws in worked metal, shaped by old workshop tradition; offered for preserving forge or enabling safe work.",
+    "Corruption: Apply only the explicitly listed original encounter effects and normal Symbaroum 1e rules; do not duplicate events or assume ordinary hazards are corrupting."
   ],
   "sources": [
-    "Original homebrew encounter and statistics. No official stat block or book/page citation asserted. Setting: Symbaroum 1e; no new named canon locations or clan affiliations asserted."
+    "Original AI-assisted homebrew for Symbaroum 1e; no official adventure, stat block or exact page citation claimed. Setting and core rules reference: Free League Publishing, Symbaroum Quick Guide (2019), https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum-Quick-Guide_2019.pdf. New sites, characters, items, monster variants and scene mechanics are original additions."
   ],
   "code": "EE-034-THE-SMITH-WHO-WILL-NOT-STRIKE"
 }
