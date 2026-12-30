@@ -46,3 +46,5 @@ When enabled, the Encounter Console follows the saved Adventure Console region, 
 ---
 
 [← Previous: Content Maintenance](Content-Maintenance.md) · [Next: Item Recovery and Distribution →](Item-Recovery-and-Distribution.md)
+
+Standalone Encounter membership and name exclusions are restored after unlinking. Use [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md) for the current roster example.

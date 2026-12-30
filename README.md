@@ -1,6 +1,6 @@
 # Symbaroum Adventure & Encounter Consoles
 
-**Current public release: [1.1.11](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.12](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -19,7 +19,15 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 **Wait until Foundry displays the installation completion messages before using the console.**
 
 
-**Testing note:** Automated regression checks and package verification pass. Live Foundry VTT v13 migration, currency recovery after interrupted transactions, the single-encounter editor duplicate path, and full maintenance coverage require further testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-CANDIDATE-2026-12-29.md).
+**Testing note:** Automated regression checks pass. Live Foundry VTT v13 migration, GM/player popup and audio behavior, interrupted transactions, the single-encounter editor duplicate path, and full maintenance coverage require further testing. Use a backed-up test world. See the [release verification report](docs/RELEASE-ROSTER-AND-DEATH-TESTS.md).
+
+### Current build highlights
+
+- Manual world Actor/NPC and token-backed roster membership in both standalone consoles; configurable automatic-party name exclusions with a named preview; linked roster synchronization.
+- Independent discovery and receipt sounds; concealed rare rewards are indistinguishable from mundane receipts.
+- New owner receipts, identification retry after transfer, tracked transformation-card reversal.
+
+**Walkthroughs:** [Party, discoveries and item ownership](docs/wiki/Party-Discovery-and-Ownership.md)
 
 ### Integrated GM tools for Symbaroum 1e and Foundry VTT v13
 
@@ -227,7 +235,7 @@ Both are unofficial, complementary tools designed specifically for Symbaroum 1e 
 
 Standalone GM-only Foundry VTT v13 extended encounter manager for Symbaroum 1e. Optional Adventure Console integration; no live AI dependency, accounts or API keys.
 
-**1.1.11 — Package import policies and currency management** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
+**1.1.12 — Package import policies and currency management** — compact library and phase cards, linked rewards and identification, history archive, shared chat preferences, portable SEEF 1.2 ZIPs, and an illustrated GM handbook. Includes three bundled encounters and 40 additional original encounters in the separate collection.
 
 ## Download statistics
 
@@ -285,7 +293,7 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 
 
-### 1.1.11 — Package updates and currency
+### 1.1.12 — Package updates and currency
 
 - Start each package batch with Ask, Overwrite All, Skip All or Import as Copies; review duplicate revisions and conflict results.
 - Preserve active or suspended encounters and report unverified or customized documents.

@@ -1,3 +1,4 @@
+import {worldActors,automaticActors} from "./roster.mjs";
 // Read-only compatibility adapter for Adventure Console 1.1.27's persisted GM state.
 export const ADVENTURE_ID="symbaroum-adventure-console";
 export const EXPEDITION_KEY="symbaroumAdventureExpeditionV1", PREFERENCES_KEY="symbaroumAdventurePreferencesV1";
@@ -9,11 +10,11 @@ export function adventureContext(user,actors=[],assigned=[],controlled=[]){
  const e=parse(user.getFlag(ADVENTURE_ID,EXPEDITION_KEY))||{},p=parse(user.getFlag(ADVENTURE_ID,PREFERENCES_KEY))||{};
  const day=Number.isSafeInteger(e.day)&&e.day>=0?e.day:0;
  const elapsed=Number.isSafeInteger(e.elapsedDays)&&e.elapsedDays>=0?e.elapsedDays:day;
- const all=actors.filter(a=>/^Actor\.[A-Za-z0-9]+$/.test(a.uuid??"")&&!/^party$/i.test(a.name?.trim()??""));const lookup=new Map(all.map(a=>[a.uuid,a]));
- const party=Array.isArray(e.roster)?e.roster.filter(u=>lookup.has(u)):all.filter(a=>a.hasPlayerOwner||assigned.includes(a.id)).map(a=>a.uuid);
+ const all=worldActors(actors);const lookup=new Map(all.map(a=>[a.uuid,a]));
+ const party=Array.isArray(e.roster)?e.roster.filter(u=>lookup.has(u)):automaticActors(all,assigned,e.autoExclusions??[]).map(a=>a.uuid);
  const ids=[...new Set(party.map(u=>u.startsWith("Actor.")?u.slice(6):u))];
  const partyStatus=Object.fromEntries(ids.map(i=>[i,e.health?.["Actor."+i]?.transformed?"Abomination":e.deathTests?.["Actor."+i]?.dead?"Dead":e.partyStatus?.["Actor."+i]??"Active"]));
- return {partyStatus,day:day+1,elapsed,source:user.id,region:regions[p.reg??"Bright"]||p.reg,habitat:habitats[p.hab??"forest"]||p.hab,party:[...new Set(party.map(u=>u.startsWith("Actor.")?u.slice(6):u))]};
+ return {autoExclusions:e.autoExclusions??[],partyStatus,day:day+1,elapsed,source:user.id,region:regions[p.reg??"Bright"]||p.reg,habitat:habitats[p.hab??"forest"]||p.hab,party:[...new Set(party.map(u=>u.startsWith("Actor.")?u.slice(6):u))]};
  }catch{return null;}
 }
 export function applyAdventureContext(s,ctx,tick){
@@ -24,6 +25,6 @@ export function applyAdventureContext(s,ctx,tick){
  const delta=ctx.elapsed-prev.elapsed;
  fired=tick(s,delta);
  }
- s.context={...s.context,region:ctx.region,habitat:ctx.habitat,day:ctx.day,party:ctx.party,partyStatus:ctx.partyStatus??{}};
+ s.context={...s.context,region:ctx.region,habitat:ctx.habitat,day:ctx.day,party:ctx.party,partyStatus:ctx.partyStatus??{},autoExclusions:ctx.autoExclusions??[]};
  s.adventureClock={source:ctx.source,elapsed:ctx.elapsed};return fired;
 }

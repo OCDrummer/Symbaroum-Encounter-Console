@@ -19,7 +19,7 @@ Expand only the section you need. Hover over the small question mark at the righ
 
 ![Synchronized roster, browser-rendered sample](images/v113-gm-connected.png)
 
-Click **Manage Party in Adventure Console** to open the source Party Roster. Remove a character there; Encounter Console reflects the updated saved list without re-adding a pseudo-actor called Party. Existing encounter participants are not retroactively changed. If synchronization fails, the roster shows **Out of Sync**; check the integration and reopen the console.
+Click **Manage Party in Adventure Console** to open the source Party Roster. Remove a character there; Encounter Console reflects the updated saved list without overriding saved explicit membership or exclusions. Existing encounter participants are not retroactively changed. If synchronization fails, the roster shows **Out of Sync**; check the integration and reopen the console.
 
 ## Items and duplication
 
@@ -44,9 +44,9 @@ Use the arrows directly on each chat card. The console remembers individual card
 
 Each console has a compact Sound Settings section in GM Tools. Select an audio file with the folder icon, clear it with ×, choose the audience, adjust the volume, and use the play icon to preview locally. No file means no sound; **None** or 0% volume also silences the event. **Player** means the active owner of the affected character (requesting owner for identification), **GM** means active GMs, and **All Players** excludes GMs. For party-wide events choose All Players or GM; Player has no target if there is no affected character. All Players may announce otherwise private event timing; select Player or GM for private discoveries.
 
-Events: Identity Reveal, Item Received, Encounter Discovered (Adventure), Encounter Started (Encounter), Corruption Threshold Reached (Adventure), Abomination Warning (Adventure), Death Test — First Failure, Second Failure, Character Death and Recovery (Adventure), Encounter Completed (Encounter), and Rare Treasure Discovered. A death test that leaves the character still dying without an additional failure does not play a success/failure cue. Concealed curiosities never signal a rare identity. The console does not replay cues for previously saved cards or resumed encounters. Sounds play in order with a 350 ms gap after each ends, including GM-only previews. When Adventure Console is active, both consoles read the same sound preferences.
+Events and routing: see [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md). Encounter also supports Encounter Started and Encounter Completed.
 
-Death Test sound settings now have independent First Failure, Second Failure, Character Death and Recovery events. Character Death defaults to Everyone (both players and GMs); the GM still confirms death on the original card, without replaying the sound.
+Death-test controls and cues are provided by Adventure Console, not Encounter Console.
 
 
 ![Sound Settings: select a file, target an audience, set volume and test locally.](images/v117-sound-settings.png)
@@ -62,3 +62,7 @@ Death Test sound settings now have independent First Failure, Second Failure, Ch
 
 - [Currency](Currency.md)
 - [Content Maintenance](Content-Maintenance.md)
+
+## Current roster and sound workflow
+
+See [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md) for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.

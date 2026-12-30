@@ -1,7 +1,7 @@
 export const ID="symbaroum-encounter-console";
 export const clone=x=>JSON.parse(JSON.stringify(x));
 export const statuses=["Pending","Current","Completed","Incomplete","Skipped","Abandoned"];
-export const defaults=()=>({definitions:{},runs:{},active:null,available:{},resolvedStatus:{},history:[],context:{region:"",habitat:"",day:1,party:[]},seenDays:[],preferences:{integration:false,duplicateNaming:"original"}});
+export const defaults=()=>({definitions:{},runs:{},active:null,available:{},resolvedStatus:{},history:[],context:{region:"",habitat:"",day:1,party:[],partyMode:"automatic"},seenDays:[],preferences:{integration:false,duplicateNaming:"original"}});
 export function newRun(d,ctx,id=globalThis.crypto.randomUUID()){
  return {id,updatedAt:Date.now(),encounterId:d.id,definition:clone(d),status:"Active",phase:d.phases[0].id,phaseStates:Object.fromEntries(d.phases.map((p,i)=>[p.id,i?"Pending":"Current"])),objectives:Object.fromEntries((d.objectives||[]).map(o=>[o.id,false])),counters:Object.fromEntries((d.counters||[]).map(c=>[c.id,c.initial])),events:Object.fromEntries((d.events||[]).map(e=>[e.id,"Pending"])),eventFires:{},findDraws:{},combatId:null,round:0,minutes:0,days:0,suspendedDays:0,context:clone(ctx),notes:"",phaseNotes:{},log:[],outcome:null};
 }

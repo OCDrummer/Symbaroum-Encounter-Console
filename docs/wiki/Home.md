@@ -60,3 +60,5 @@ The [43-entry collection](Encounter-Collection.md) contains these three improved
 
 - [Currency](Currency.md)
 - [Content Maintenance](Content-Maintenance.md)
+
+- [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md)

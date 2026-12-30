@@ -7,3 +7,11 @@ test("render library, compact history, integration and valid editor preview",()=
 test("history exposes compact controls and protects suspended runs",()=>{const d=JSON.parse(fs.readFileSync(new URL("../encounters/bridge.json",import.meta.url)));const s=defaults();s.definitions[d.id]=d;start(s,d.id,"done");closeRun(s,"Completed");Object.assign(viewState,{tab:"History",historyArchived:false,historyQuery:"",sections:{}});let h=renderConsoleHTML(s);assert.match(h,/1 current · 0 archived/);assert.match(h,/data-action="archiveRun" data-value="done"/);assert.match(h,/data-action="clearRunLog"/);assert.match(h,/Include Archived/);});
 
 test("active banner appears only on other tabs and is absent when inactive",()=>{const d=JSON.parse(fs.readFileSync(new URL("../encounters/bridge.json",import.meta.url)));const s=defaults();s.definitions[d.id]=d;start(s,d.id,"active");viewState.tab="Active Encounter";assert.doesNotMatch(renderConsoleHTML(s),/class="banner"/);viewState.tab="Library";assert.match(renderConsoleHTML(s),/class="banner"/);closeRun(s,"Suspended");assert.doesNotMatch(renderConsoleHTML(s),/class="banner"/);});
+
+test("standalone roster has search, drop, status and removal; connected roster is read only",()=>{
+ const s=defaults();const party={id:"p",uuid:"Actor.p",name:"Party",hasPlayerOwner:false};game.actors.contents=[party];viewState.tab="GM Tools";viewState.rosterSearch="Party";let h=renderConsoleHTML(s);
+ assert.match(h,/data-roster-search/);assert.match(h,/data-roster-drop/);assert.match(h,/data-action="rosterAdd" data-value="p"/);
+ s.context.party=["p"];h=renderConsoleHTML(s);assert.match(h,/data-action="rosterRemove" data-value="p"/);assert.match(h,/data-roster-status="p"/);
+ s.preferences.integration=true;h=renderConsoleHTML(s);assert.match(h,/Party/);assert.doesNotMatch(h,/data-roster-search|data-roster-drop|data-roster-status|data-action="rosterRemove"/);
+ viewState.rosterSearch="";game.actors.contents=[];
+});
