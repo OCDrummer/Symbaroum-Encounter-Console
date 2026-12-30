@@ -16,6 +16,7 @@ jobs:
       - name: Verify collection and workbook
         run: |
           python -m pip install jsonschema
+          if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
           bash tools/extract-art.sh
           cat collection/revision/workbook.part* > collection/Symbaroum-Encounter-Collection.xlsx
           echo "0a5b7972f8aaf27baeb76085702a98b307ecd9c696e9046b1374d15a50515ce5  collection/Symbaroum-Encounter-Collection.xlsx" | sha256sum -c -
