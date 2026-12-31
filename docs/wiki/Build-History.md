@@ -4,6 +4,13 @@
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
 
+## 1.1.18 — Pending Actions
+
+- Shared compact action tracker, private reminders, outstanding test controls and day-advance protection.
+- Narrative event review, deferral and dismissal.
+
+[Release assets and notes](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/v1.1.18)
+
 ## 1.1.17 — Clean imports and complete GM Guides
 
 - Overwrite All stages replacement data and retains compatible native IDs without keeping a whole archived revision; archive mode remains available.

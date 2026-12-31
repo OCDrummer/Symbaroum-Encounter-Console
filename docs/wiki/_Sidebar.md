@@ -1,5 +1,6 @@
 ## Start Here
 - [Home](Home.md)
+- [Pending Actions](Pending-Actions.md)
 - [Installation and Upgrade](Installation.md)
 - [Session Walkthrough](User-Guide.md)
 - [Three Bundled Encounters](Bundled-Encounters.md)

@@ -73,3 +73,6 @@ See [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md) fo
 In Reset and Maintenance, **Reset Encounter Console** clears all active, suspended, completed and abandoned runs, phase progress, objectives, events, counters, active/archived history and eligibility restrictions. All installed encounters become Available. Export history before confirming if you want an archive. There is no Undo for this operation.
 
 Installed and custom definitions and documents, party roster, exact-name exclusions, settings, audio, integration, chat and awards are preserved. The standalone expedition day returns to 1; linked time remains under Adventure Console authority and is never reset by this action. Use Reset Eligibility instead to change the availability of an individual resolved encounter.
+
+
+See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual controls, private reminders and day-advance protection.

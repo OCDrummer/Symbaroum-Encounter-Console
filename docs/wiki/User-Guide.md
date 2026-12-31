@@ -27,3 +27,6 @@ Find the bridge encounter under Available. Open its GM Guide and start. Read App
 ---
 
 [← Previous: Installation](Installation.md) · [Next: Library →](Library.md)
+
+
+See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual controls, private reminders and day-advance protection.

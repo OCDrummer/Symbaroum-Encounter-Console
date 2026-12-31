@@ -57,3 +57,6 @@ Simple elapsed thresholds are implemented. With integration enabled, persisted e
 ---
 
 [← Previous: Active Encounter](Active-Encounter.md) · [Next: Encounter Editor →](Encounter-Editor.md)
+
+
+See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual controls, private reminders and day-advance protection.

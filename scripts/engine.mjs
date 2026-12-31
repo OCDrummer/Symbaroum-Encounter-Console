@@ -37,7 +37,7 @@ export function eligible(e,r){
 export function fire(r,id,force=false){
  const e=r.definition.events.find(x=>x.id===id);
  if(!e||(!force&&!eligible(e,r))||r.events[id]==="Triggered")return null;
- r.events[id]="Triggered";r.eventFires[id]=(r.eventFires[id]||0)+1;r.log.push("Event: "+e.title);r.updatedAt=Date.now();
+ r.events[id]="Triggered";if(!(e.actions??[]).length){(r.eventReview??={})[id]={status:"Pending",phase:e.phase??e.phases?.[0]??r.phase};}r.eventFires[id]=(r.eventFires[id]||0)+1;r.log.push("Event: "+e.title);r.updatedAt=Date.now();
  for(const a of e.actions||[]){
  if(a.kind==="counter")r.counters[a.id]=clampCounter(r,a.id,r.counters[a.id]+a.delta);
  if(a.kind==="objective")r.objectives[a.id]=a.value;
@@ -111,4 +111,10 @@ export function resetConsole(s,linked=false){
  s.runs={};s.active=null;s.available={};s.resolvedStatus={};s.history=[];s.seenDays=[];
  if(!linked){s.context.day=1;delete s.adventureClock;}
  return s;
+}
+
+// Narrative consequences are adjudicated by the GM; trigger actions have already run.
+export function resolveEventReview(run,id,decision){
+ const review=run?.eventReview?.[id];if(run?.status!=="Active"||review?.status!=="Pending"||!["Resolved","Dismissed"].includes(decision))throw Error("Event is no longer awaiting review.");
+ review.status=decision;review.at=Date.now();const e=run.definition.events.find(x=>x.id===id);run.log.push("Event "+decision+": "+(e?.title??id));run.updatedAt=Date.now();return review;
 }

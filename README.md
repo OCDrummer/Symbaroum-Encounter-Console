@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.17](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.18](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -161,6 +161,12 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.18 — Pending Actions
+
+- Shared GM-only action queue, compact collapsible groups, integrated/standalone counts, private reminders and day-advance protection.
+- Persistent item claims, identification approvals and optional deferred rolls; narrative event review and resolution.
+- [Pending Actions walkthrough](docs/wiki/Pending-Actions.md).
+
 ### 1.1.17 — Clean imports and complete GM Guides
 
 - Recommended clean overwrite with matched UUID retention, optional archival, contextual warnings and compact dialog.
@@ -173,13 +179,6 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 - Recognize repeat ZIPs; skip active/suspended runs; retain conservative in-place updates and independent copies.
 - Roll back staged documents and ownership flags if installation or state commit fails.
 
-### 1.1.15 — Compact GM workflows and corrections
-
-- Shared compact inline Award / Remove Currency with editable whole-coin allocations, current balances and live remainder notices.
-- Item Claim cards use the visible item identity; received-item currency formatting is consistent.
-- Consistent Actor name or drag & drop token fields, exclusion counts and right-aligned integration controls.
-- Reset Encounter Console safely clears run state, history and eligibility; integrated expedition time and installed content are preserved.
-- Import summaries distinguish protected Active/Suspended and review-required skips from genuine conflicts. Recognize verified original sample baselines; fix first-open window focus.
 
 ## Bug Reports & Suggestions
 

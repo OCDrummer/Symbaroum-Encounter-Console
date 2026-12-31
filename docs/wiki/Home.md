@@ -1,10 +1,12 @@
 # Symbaroum Encounter Console — GM Handbook
 
-**Foundry VTT v13 • Symbaroum 1e • Version 1.1.11**
+**Foundry VTT v13 • Symbaroum 1e • Version 1.1.18**
 
 Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.
 
 > **Start here:** Already running Adventure Console? This is a separate module. It does not require Adventure Console or an AI account.
+
+[Pending Actions](Pending-Actions.md) — outstanding GM and player tasks, reminders and day advancement.
 
 ## Where Should I Start?
 
