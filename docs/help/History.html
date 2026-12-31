@@ -1,0 +1,103 @@
+<h1>History — Suspend, Resume, Complete and Replay</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / History</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a></p>
+<h2>What Gets Recorded?</h2>
+<p>The console stores a separate run for each play-through. It retains the encounter definition snapshot, phase, objectives, event statuses, elapsed days, notes and final outcome. Completed and abandoned runs do not continue processing time.</p>
+<p><img alt="Compact history with active and completed runs" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-history.png" /></p>
+<p><em>History: expand a run to review phase progress, elapsed days, outcomes, notes and the optional Activity Log.</em></p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Effect</th>
+<th>Next Step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suspend</td>
+<td>Leaves the run unfinished and preserves progress</td>
+<td>Select the suspended run in History or Library and Resume Encounter</td>
+</tr>
+<tr>
+<td>Complete</td>
+<td>Records a final GM outcome and retains the resolved run</td>
+<td>View in History; Replay creates a new run</td>
+</tr>
+<tr>
+<td>Abandon</td>
+<td>Records that the GM ended the run prematurely</td>
+<td>Review History; reset eligibility if desired</td>
+</tr>
+<tr>
+<td>Replay</td>
+<td>Creates a fresh run while keeping prior records</td>
+<td>Start with initial phase and defaults</td>
+</tr>
+<tr>
+<td>Reset eligibility</td>
+<td>Makes a resolved encounter available again without deleting documents or history</td>
+<td>Use GM Tools → Reset and Maintenance</td>
+</tr>
+</tbody>
+</table>
+<h2>Example — Paused Between Sessions</h2>
+<p>The group discovers the ledger, but the session ends just before crossing. Click Suspend Encounter. At the next session, open History, expand The Weight of a Promise and click Resume Encounter. The ledger objective is still checked.</p>
+<p>If you run a different encounter during the pause, its state is independent. Advancing expedition day can increment elapsed suspended days according to day-trigger rules.</p>
+<h2>Example — Replay a Completed Encounter</h2>
+<p>Complete The Last Caravan of Winter with the outcome <strong>All rescued; rivals reconcile</strong>. Later select Completed in Library and use Replay Encounter. The new run begins fresh, while History still shows the original conclusion.</p>
+<blockquote>
+<p>Resetting eligibility is not a delete or a rewind. Native actor/item edits and previous run history remain.</p>
+</blockquote>
+<h2>Compact History</h2>
+<p>Active and Suspended runs appear first, followed by Completed and Abandoned; newest activity first within each status. Expand Activity Log only when needed. Journals open directly from encounter titles. Resuming a suspended run will ask to suspend any different active encounter.</p>
+<h2>History Management and Archives</h2>
+<p>The History toolbar shows current and archived counts. Current history includes active, suspended, completed and abandoned runs. Only completed and abandoned records can be archived or deleted.</p>
+<table>
+<thead>
+<tr>
+<th>Control (hover for its full name)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Archive box</td>
+<td>Archive all resolved records, or just the selected row</td>
+</tr>
+<tr>
+<td>Export</td>
+<td>Download all current and archived records as JSON</td>
+</tr>
+<tr>
+<td>Trash</td>
+<td>Delete a resolved current history record (or all resolved current history from the toolbar)</td>
+</tr>
+<tr>
+<td>Archive trash</td>
+<td>Permanently delete archived history only</td>
+</tr>
+<tr>
+<td>Search / Include archived</td>
+<td>Find an earlier run by encounter, status, outcome, notes or activity</td>
+</tr>
+</tbody>
+</table>
+<p>When resolved current history exceeds 100 records, the next successful state update automatically moves the oldest 50 at a time to separate GM-only Encounter History Archive journals. Archived records are searchable when <strong>Include archived</strong> is selected. Each archive page contains a verified full encounter snapshot, and the journal itself is readable by the GM. Archive failures retain current records and display a warning.</p>
+<h3>Example — Clear a test run</h3>
+<ol>
+<li>Open History and find your abandoned test run.</li>
+<li>Expand <strong>Activity Log</strong> and use its trash icon to clear the log only, retaining the outcome and notes.</li>
+<li>Alternatively use the archive icon beside the collapsed run title to move the entire record into the archive.</li>
+<li>Select <strong>Include archived</strong> to review the archived run. Export first if you intend to delete it permanently.</li>
+</ol>
+<p>Archive, clear and delete actions ask for confirmation. Active and suspended runs, installed documents, granted rewards, character sheets and item recovery records are never deleted by these controls. Removing history does not make an encounter available again; use <strong>GM Tools → Reset and Maintenance → Reset Eligibility</strong> for that separate action.</p>
+<h2>Find and review an archived run</h2>
+<p><img alt="Current and archived encounters in History" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-history.png" /></p>
+<p>The status and archive controls remain visible with a collapsed record. Expand only the run you need. For example, archive a completed run of The Weight of a Promise, then select Include archived and search by its title. Reset eligibility separately if you plan to replay it.</p>
+<h2>Worked example — archive a completed encounter</h2>
+<p>After completing an encounter, open History. Expand the record to review its outcome and Activity Log. Use its archive icon to move the completed record out of current history while keeping it retrievable. Enable Include archived to review it later. Clear the activity log only when you intend to discard the phase and event entries; this does not change the recorded encounter outcome. Export the history before permanent deletion if you need a copy.</p>
+<p>The compact toolbar combines record counts, archive/export/delete icon buttons, search and Include Archived. Hover over an icon for its action. Each row shows status and its action beside the title, and the expanded line shows start day, elapsed days, phase and progress. Archive policy is displayed at the bottom of History.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">← Previous: Encounter Editor</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">Next: GM Tools →</a></p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Unified-Interface-and-Time">Unified Console Interface and Time</a> for synchronized controls, current counters and interface conventions; <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Session-Notes">Session Notes</a> for timestamped GM notes.</p>

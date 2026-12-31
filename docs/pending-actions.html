@@ -53,7 +53,7 @@
 <h2>Remind a player</h2>
 <p>The bell sends a private reminder to the eligible online player(s), referencing the existing test rather than issuing another test. The button is disabled for <strong>60 seconds per action</strong> after a successful reminder, with the tooltip Reminder Recently Sent. Offline owners show Player Offline. Reminders are always initiated by the GM; they do not repeat automatically. Configure <strong>Pending Action Reminder</strong> in Sound Settings; the default is silent. Use GM Roll when the player is unavailable and Cancel Test when the request is no longer appropriate. Cancellation of a death-roll request does not erase prior failures or restore Toughness.</p>
 <h2>Day advancement</h2>
-<p>Before starting a Travel, Search, Downtime or standalone Expedition Day, the console checks its pending actions (both consoles when integrated). Advancing time remains the Adventure Console's responsibility when linked.</p>
+<p>Before starting a Travel, Search, Downtime or standalone Expedition Day, the console checks its pending actions (both consoles when integrated). Either header delegates linked day advancement to Adventure Console, which retains authoritative timekeeping. Both buttons are disabled during resolution.</p>
 <table>
 <thead>
 <tr>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td>Outstanding nonblocking claims, identification or narrative events</td>
-<td>View Pending Actions or Advance Day. Records remain pending.</td>
+<td>View Pending Actions or advance the day. Records remain pending.</td>
 </tr>
 <tr>
 <td>Requested death/recovery test or death confirmation outstanding</td>
@@ -84,3 +84,4 @@
 <h2>Encounter events</h2>
 <p>New narrative events that fire without automatic state actions are added to Awaiting GM. Review displays their originating encounter, phase, trigger and narrative guidance. After adjudicating the consequence, select <strong>Resolve</strong>; <strong>Defer</strong> leaves it pending; <strong>Dismiss</strong> records that it was intentionally skipped. Open Pending Action navigates to the originating encounter. Triggered events with automatic counter/objective actions are already applied and are not queued; review never executes those effects twice. Previously fired events are not retroactively assumed unresolved. Temporarily suspended encounter events disappear until resumed; claims and identification requests remain available.</p>
 <p><a href="GM-Tools.md">← GM Tools</a> · <a href="Events-and-Mechanics.md">Next: Events and Mechanics →</a></p>
+<p>See <a href="Unified-Interface-and-Time.md">Unified Console Interface and Time</a> for synchronized controls, current counters and interface conventions; <a href="Session-Notes.md">Session Notes</a> for timestamped GM notes.</p>

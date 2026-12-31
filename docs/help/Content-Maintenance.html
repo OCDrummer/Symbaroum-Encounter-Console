@@ -1,0 +1,134 @@
+<h1>Content Maintenance</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">Library</a> / Content Maintenance</p>
+<p>Open <strong>GM Tools → Reset and Maintenance</strong> for Repair Content (missing documents), Validate Library (definitions and links), Content Updates (supported legacy actor rebuilds) and <strong>Refresh GM Guides</strong> (journal ordering, layout and targeted edition-2 errata). These actions are distinct from importing a collection.</p>
+<h2>Update or install adventures</h2>
+<ol>
+<li>Back up your world and update Encounter Console through the normal manifest.</li>
+<li>Download <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.0.0">Collection 2.0.0</a>. Extract the outer ZIP and select the individual packages under <strong>Library → Import → Import Packages</strong>.</li>
+<li>Choose an import option in the compact dialog. Hover over an option for details; the text below changes with your selection.</li>
+<li>Start Import and wait for the GM-only Import Summary.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Import mode</th>
+<th>Existing encounters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Overwrite All (Recommended)</strong></td>
+<td>Replace managed content; no complete permanent revision archives. Compatible native document and embedded page/item IDs are retained. Customizations to managed content may be lost.</td>
+</tr>
+<tr>
+<td><strong>Overwrite All and Archive</strong></td>
+<td>Install fresh native documents and retain the previous definition and documents in archived folders.</td>
+</tr>
+<tr>
+<td><strong>Update in Place</strong></td>
+<td>Apply compatible changes only when the prior fields can be verified. Preserves GM edits and UUIDs; reports genuine incompatibilities.</td>
+</tr>
+<tr>
+<td>Ask for Each Encounter</td>
+<td>Compare installed and incoming revisions; choose per encounter or apply the choice to remaining packages.</td>
+</tr>
+<tr>
+<td>Skip Existing</td>
+<td>Import only new encounter IDs.</td>
+</tr>
+<tr>
+<td>Import as Copies</td>
+<td>Create independent encounter IDs and documents.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Archive Warning:</strong> Previous adventure documents are retained. Repeated imports may clutter Foundry directories, increase world storage and affect performance.</p>
+<p><strong>Overwrite Warning:</strong> Existing customizations to managed adventure content may be lost. Back up the world first. Matching native documents and pages retain their IDs; new or incompatible documents require new IDs. Unrelated or player-owned documents and historical encounter records are preserved. Individual obsolete documents with known campaign references are retained rather than breaking links. Archived versions from previous imports are not automatically purged.</p>
+<p>The importer stages complete revisions and validates native creation before applying the change. Failed installs roll back the staged data and prior managed fields. Only after the library state is saved are staging documents and unreferenced obsolete sources removed. Unused uploaded artwork may remain after a failure; prior artwork is not overwritten. A cleanup warning means the import was saved but a staged or obsolete document may remain.</p>
+<h2>Example: fresh install, then import all 43</h2>
+<p>The three bundled samples already exist; the other 40 are new.</p>
+<table>
+<thead>
+<tr>
+<th>Import Summary</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Packages Selected</td>
+<td style="text-align: right;">43</td>
+</tr>
+<tr>
+<td>Imported</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td>Updated</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Skipped</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Conflict</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Failed</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Unprocessed</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Updated (3)</strong> — Replaced without archive: The Weight of a Promise, The Forest That Holds Its Breath, The Last Caravan of Winter.</p>
+<p>In an existing world with 43 older encounters and The Barge of Reed Names active, expect 42 updates and one skipped, assuming no other errors. Finish or abandon the active encounter normally before retrying. Importing the identical 43 files again skips them rather than producing duplicates.</p>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Imported</td>
+<td>New encounter ID installed.</td>
+</tr>
+<tr>
+<td>Updated</td>
+<td>Selected overwrite, archival revision or verified in-place update succeeded.</td>
+</tr>
+<tr>
+<td>Skipped — Already current</td>
+<td>Identical package already imported.</td>
+</tr>
+<tr>
+<td>Skipped — Active / Suspended</td>
+<td>Existing run is protected.</td>
+</tr>
+<tr>
+<td>Skipped — Review Required</td>
+<td>In-place legacy definition has no verified baseline.</td>
+</tr>
+<tr>
+<td>Conflict</td>
+<td>In-place mode found genuine incompatible or edited content.</td>
+</tr>
+<tr>
+<td>Failed</td>
+<td>Validation or installation failed; read reason and retry package.</td>
+</tr>
+<tr>
+<td>Unprocessed</td>
+<td>Import stopped before processing the package.</td>
+</tr>
+</tbody>
+</table>
+<h2>Refresh installed journals without reimporting</h2>
+<p>Open <strong>GM Tools → Reset and Maintenance → Refresh GM Guides</strong>. Confirm the action. Managed GM-only journals are sorted and refreshed; appended notes remain, rewritten or ambiguous pages stay intact, and custom pages remain after the generated sequence. Active/suspended encounters are skipped. The action also applies narrow recognized edition-2 text corrections to unchanged managed fields, including Ulmo's obsolete Sixth Sense reference and the contradictory Unfallen Leaf sale price. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Guides">GM Guides</a>.</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">← Previous: Currency</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Guides">Next: GM Guides →</a></p>

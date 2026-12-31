@@ -1,0 +1,55 @@
+<h1>Adventure Console Integration</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Integration</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">GM Tools</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Events and Mechanics</a></p>
+<p>The Encounter Console runs independently. If Symbaroum Adventure Console is enabled, the primary GM can optionally use its saved expedition context as the source of truth. Neither window needs to be open. Update both consoles together for the current roster and shared-card behavior.</p>
+<h2>Connect</h2>
+<ol>
+<li>Enable both modules in Foundry's Manage Modules screen.</li>
+<li>Open Encounter Console → <strong>GM Tools → Adventure Console Integration</strong>.</li>
+<li>Check <strong>Enable Integration</strong>. The compact integration line shows Connected; the expedition header and context show day, region and habitat, while Party Roster shows the character count and Synchronized status.</li>
+<li>In Adventure Console change the party or location; the next persisted update refreshes the Encounter Console. Click <strong>Use Current Context</strong> in Library to apply current expedition filters.</li>
+<li>Advance a travel, exploration or downtime day in Adventure Console. The Encounter Console receives the completed day and advances eligible encounter deadlines. Either console’s Advance to Downtime Day button invokes the same Adventure Console operation. Travel and site search still use the Adventure Console.</li>
+</ol>
+<p><img alt="Connected mode, single switch and synchronized context" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-connected.png" /></p>
+<p><em>Illustrative compact interface example using sample GM data.</em></p>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Connected</td>
+<td>Day, region, habitat and party are read-only; Adventure Console owns them</td>
+</tr>
+<tr>
+<td>Standalone</td>
+<td>Local context and Advance to Downtime Day are independent.</td>
+</tr>
+<tr>
+<td>Disconnected</td>
+<td>Last synchronized context is retained when Adventure Console is disabled</td>
+</tr>
+<tr>
+<td>Not Installed</td>
+<td>No connection possible; standalone remains available</td>
+</tr>
+</tbody>
+</table>
+<h2>Example: Change the Party and Terrain</h2>
+<p>At Day 9, the party has five members in Bright Davokar / Forest. In Adventure Console, remove one member and choose Wild Davokar / Water. The Encounter Console shows four party members and the new travel context. Use Current Context to search aquatic habitats; River, Lake and Wetland can match Water. The active encounter remains in its original context, and no prior actor, reward, note or historical record is deleted.</p>
+<h2>Example: Time and Suspended Encounters</h2>
+<p>Suspend an encounter on Day 9, then complete a downtime day in Adventure Console. Its elapsed suspended days advance by one. Resume the encounter from History and retain the earlier phase and objectives. An Adventure Console display-counter correction does not advance elapsed time. The initial connection adopts the current displayed day, without retrospectively advancing older encounters.</p>
+<p><strong>Expedition time</strong> counts completed travel, exploration and downtime days. <strong>Encounter time</strong> counts local minutes and linked combat rounds; those changes never advance Adventure Console. All deadline effects remain GM-adjudicated.</p>
+<h2>Technical Notes</h2>
+<p>When enabled, the Encounter Console follows the saved Adventure Console region, habitat, party and expedition day even when the other window is closed.</p>
+<p><strong>Connected</strong> describes the module connection; <strong>Synchronized</strong> describes the roster. Hover on either status for an explanation. The standalone roster has editable membership, status and removal controls.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">← Previous: Content Maintenance</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Next: Item Recovery and Distribution →</a></p>
+<p>Standalone Encounter membership and name exclusions are restored after unlinking. Use <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for the current roster example.</p>
+<h2>Header and connection example</h2>
+<p>The link icon on the right of the expedition header shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. Both headers show Advance to Downtime Day N. While linked, either button invokes the Adventure Console procedure; the Encounter Console does not maintain a second clock. Both controls are unavailable during resolution. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, <strong>Open Encounter Console</strong> is an independent launcher even when integration is unchecked.</p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Pending-Actions">Pending Actions</a> for outstanding requests, contextual controls, private reminders and day-advance protection.</p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Unified-Interface-and-Time">Unified Console Interface and Time</a> for synchronized controls, current counters and interface conventions; <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Session-Notes">Session Notes</a> for timestamped GM notes.</p>

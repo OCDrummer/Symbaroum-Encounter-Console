@@ -1,0 +1,66 @@
+<h1>Encounter Editor — Import, Edit, Duplicate and Export</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Encounter Editor</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Creator-Guide">Creator Guide</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Standard-Encounter-Format">SEEF Specification</a></p>
+<h2>Overview</h2>
+<p>The editor works with SEEF, the <strong>Standard Extended Encounter Format</strong>. It is a structured JSON definition containing the encounter's identity, narrative phases, mechanics and associated document data. SEEF separates content from the console software.</p>
+<p><img alt="Illustrative editor showing validation and compact review sections" src="modules/symbaroum-encounter-console/docs/wiki/images/15-editor-review.webp" /></p>
+<p><em>Editor: selected encounter, editable definition, file import, validation and export. Use New Encounter to start a separate draft.</em></p>
+<h2>Existing Encounter</h2>
+<ol>
+<li>Select an encounter in Library or open an active encounter.</li>
+<li>Click <strong>Encounter Editor</strong>. Its definition loads automatically. Alternatively, choose the named encounter from the Editing menu.</li>
+<li>Make changes in the JSON text area.</li>
+<li>Click <strong>Validate &amp; Preview</strong>. Resolve errors; review warnings and preview. Expand Actors and Creatures, Items and Rewards, Narrative Phases and Roll Tables to verify content. Copy Validation Report appears only when there are warnings or errors.</li>
+<li>Select <strong>Save Changes</strong> to update the library definition. Running encounters preserve their original structural snapshot and tracked progress.</li>
+</ol>
+<p>For native actor/item changes, open the actual Foundry sheet and edit it normally. Export Package captures current native document data, whereas Export JSON captures the draft with current linked native documents. Do not maintain the same sheet data in two places.</p>
+<h2>Worked Example — Duplicate and Modify</h2>
+<ol>
+<li>Load The Weight of a Promise.</li>
+<li>Click <strong>Duplicate</strong>, enter <strong>The Weight of a Promise — Modified</strong>, then confirm.</li>
+<li>Open the copied actor folder, click the copied Creditor and change its Toughness or traits.</li>
+<li>Return to the editor and modify the phase guidance as desired. Validate and save.</li>
+<li>Open the original encounter to confirm its actor and item were not changed.</li>
+</ol>
+<p>Each copy has a new encounter ID and independent native documents. Names remain unchanged by default; set suffix policy in GM Tools. Review custom embedded reference links and scene tokens before sharing an adapted pack.</p>
+<h2>Import a New Encounter</h2>
+<ul>
+<li><strong>JSON:</strong> choose a .json file or paste the definition. The schema accepts SEEF 1.0, 1.1 and 1.2.</li>
+<li><strong>ZIP:</strong> select a portable encounter pack with encounter.json and flat assets/ image files. The importer checks file limits and validates the definition. Assets are uploaded only when the GM accepts the pack.</li>
+<li>Select <strong>Validate &amp; Preview</strong>, check errors/warnings, then <strong>Accept &amp; Add to Library</strong>.</li>
+</ul>
+<p>Do not run untrusted native data without reviewing it. The validator rejects executable content and unsafe keys.</p>
+<h2>Export and Share</h2>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Export JSON</td>
+<td>Encounter definition, including current linked native document data</td>
+</tr>
+<tr>
+<td>Export Package</td>
+<td>ZIP including current native document data and referenced local artwork</td>
+</tr>
+<tr>
+<td>Copy Creation Template</td>
+<td>Authoring brief for a GM or external AI</td>
+</tr>
+<tr>
+<td>Open Creation Kit</td>
+<td>Links to specification, schema and sample definitions</td>
+</tr>
+</tbody>
+</table>
+<p>Use a new, empty test world to verify a portable pack before sharing. The editor is currently a JSON-based tool; it is not yet a full form-based authoring environment.</p>
+<h3>Artwork and Collection Imports</h3>
+<p>The individual ZIP contains <code>encounter.json</code> plus flat <code>assets/</code> images. An accept uploads the packed images to <code>worlds/&lt;world-id&gt;/encounter-console/&lt;encounter-id&gt;/</code> and rewrites references. Images remain after restart. Bare JSON with relative <code>assets/</code> references requires the matching ZIP; the application reports missing art instead of silently installing broken references. Existing <code>modules/</code>, <code>worlds/</code>, <code>systems/</code> and <code>icons/</code> paths are local to the target installation. Export Package collects local artwork; inspect custom journal HTML, scene thumbnails and manually linked references before sharing. Bulk import validates each ZIP, displays progress and reports imported, skipped and failed entries individually in GM chat. A bad ZIP does not block the other selections.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">← Previous: Events and Mechanics</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">Next: History →</a></p>
+<h2>Editor toolbar</h2>
+<p>Encounter Creation Guide opens the creator reference; Copy Creation Template copies the creation brief; New Encounter begins a blank definition. The eraser (Clear Editor) explicitly confirms before clearing the working draft and leaves all saved encounters unchanged.</p>

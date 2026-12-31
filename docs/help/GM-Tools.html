@@ -1,0 +1,65 @@
+<h1>GM Tools — Configure the encounter console</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / GM Tools</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Integration</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a></p>
+<p>Expand only the section you need. Hover over the small question mark at the right of a section title for a short explanation. Individual actions and status labels also have concise tooltips.</p>
+<p><img alt="Standalone GM Tools, browser-rendered sample" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
+<h2>Expedition and roster</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Use it to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expedition Context</td>
+<td>Read or change Region and Habitat on one line.</td>
+</tr>
+<tr>
+<td>Adventure Console Integration</td>
+<td>Enable the connection; the right-hand status shows Connected, Standalone, Disconnected or Not Installed.</td>
+</tr>
+<tr>
+<td>Party Roster</td>
+<td>Select world characters in standalone mode. When synchronized, the source is Adventure Console and the list is read-only, with portraits and participation status.</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Synchronized roster, browser-rendered sample" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-connected.png" /></p>
+<p>Click <strong>Manage Party in Adventure Console</strong> to open the source Party Roster. Remove a character there; Encounter Console reflects the updated saved list without overriding saved explicit membership or exclusions. Existing encounter participants are not retroactively changed. If synchronization fails, the roster shows <strong>Out of Sync</strong>; check the integration and reopen the console.</p>
+<h2>Items and duplication</h2>
+<p><strong>Item Recovery &amp; Distribution</strong> puts Distribution Mode and Identification Rolls on the same line when space permits. Choose GM Assigns, GM Approval or Players Claim; then choose Player Rolls or Automatic Rolls. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Item Recovery and Distribution</a>.</p>
+<p><strong>Encounter Duplication</strong> controls names of copied native documents: Original retains the source names, Encounter adds the new encounter name, Copy marks the copied documents. Stable document IDs and links remain distinct. The duplication dialog also allows a per-copy choice.</p>
+<h2>Maintenance and documentation</h2>
+<ul>
+<li><strong>Repair Content</strong> installs missing managed documents and repairs supported legacy data in place. Back up first.</li>
+<li><strong>Validate Library</strong> checks definitions and referenced documents; review warnings before running an encounter.</li>
+<li><strong>Reset Eligibility</strong>: choose an encounter, then confirm to make it eligible again. A long encounter title fits the available dropdown space; hover for its full name. This does not erase history or edit awarded items.</li>
+<li><strong>User Manual</strong> installs or updates the GM handbook in the console's Journal folder.</li>
+<li><strong>Creation Kit</strong> opens the creation instructions and schemas.</li>
+<li>Archive, export and delete encounter history from the <strong>History</strong> tab, not GM Tools.</li>
+</ul>
+<h2>Chat card presentation</h2>
+<p>Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.</p>
+<h2>Sound Settings</h2>
+<p>Each console has a compact Sound Settings section in GM Tools. Select an audio file with the folder icon, clear it with ×, choose the audience, adjust the volume, and use the play icon to preview locally. No file means no sound; <strong>None</strong> or 0% volume also silences the event. <strong>Player</strong> means the active owner of the affected character (requesting owner for identification), <strong>GM</strong> means active GMs, and <strong>All Players</strong> excludes GMs. For party-wide events choose All Players or GM; Player has no target if there is no affected character. All Players may announce otherwise private event timing; select Player or GM for private discoveries.</p>
+<p>Events and routing: see <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a>. Encounter also supports Encounter Started and Encounter Completed.</p>
+<p>Death-test controls and cues are provided by Adventure Console, not Encounter Console.</p>
+<p><img alt="Sound Settings: select a file, target an audience, set volume and test locally." src="modules/symbaroum-encounter-console/docs/wiki/images/v117-sound-settings.png" /></p>
+<p><strong>Example:</strong> choose a short chime for Identity Reveal, set Player and 45%, then use the play button to preview. Choose a different cue for Item Received. Leave all other rows blank until you want them.</p>
+<p><strong>If a sound does not play:</strong> verify Foundry’s Interface audio slider and global mute, and click the row’s play button to test the selected file locally. An unavailable or unsupported file produces a warning identifying that file. This preview does not need an identification or other gameplay event, and does not affect other clients. The V13 sound playback hotfix preserves previously selected files, volume and audience settings.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">← Previous: History</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">Next: Currency →</a></p>
+<ul>
+<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">Currency</a></li>
+<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a></li>
+</ul>
+<h2>Current roster and sound workflow</h2>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.</p>
+<h2>Reset Encounter Console</h2>
+<p>In Reset and Maintenance, <strong>Reset Encounter Console</strong> clears all active, suspended, completed and abandoned runs, phase progress, objectives, events, counters, active/archived history and eligibility restrictions. All installed encounters become Available. Export history before confirming if you want an archive. There is no Undo for this operation.</p>
+<p>Installed and custom definitions and documents, party roster, exact-name exclusions, settings, audio, integration, chat and awards are preserved. The standalone expedition day returns to 1; linked time remains under Adventure Console authority and is never reset by this action. Use Reset Eligibility instead to change the availability of an individual resolved encounter.</p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Pending-Actions">Pending Actions</a> for outstanding requests, contextual controls, private reminders and day-advance protection.</p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Unified-Interface-and-Time">Unified Console Interface and Time</a> for synchronized controls, current counters and interface conventions; <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Session-Notes">Session Notes</a> for timestamped GM notes.</p>
+<p><strong>Help and Documentation</strong> displays the installed module version on the right, even when collapsed. Each question mark opens its relevant manual chapter.</p>

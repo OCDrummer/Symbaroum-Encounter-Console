@@ -1,0 +1,26 @@
+<h1>Installation and Upgrade</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Installation</p>
+<p><strong>Important — Allow Installation to Complete</strong></p>
+<p>Content installation may take a little time. Keep Foundry VTT open and allow the process to finish without interruption.</p>
+<p><strong>Wait until Foundry displays the installation completion messages before using the console.</strong></p>
+<ol>
+<li>Back up your Foundry world. Test in a disposable Symbaroum 1e world first.</li>
+<li>Setup → Add-on Modules → Install Module: paste https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json . Existing installations can use Update All. The latest-release manifest tracks published regular releases, not unreleased branch changes. The former main-branch URL remains an upgrade bridge; earlier version-pinned manifest URLs are redirected by replacing only their manifest assets. Historical ZIPs are unchanged. If Foundry caches the old manifest, paste the stable manifest URL again in Install Module; do not remove world data.</li>
+<li>Enable the module; reload as GM. Drag <strong>Symbaroum Encounter Console</strong> from Macros → Symbaroum Encounter Console to the hotbar.</li>
+<li>Open Library and select a sample. Native actors, items, journals and tables are installed at GM startup, rather than waiting for play.</li>
+<li>If content is missing, open GM Tools → Reset and Maintenance → Repair Content. Check the library audit and notifications. This uses stable encounter/document IDs, not just names. Missing documents are recreated if the definition provides data. Existing documents are retained; 1.1.0 retains the earlier migration that adds missing embedded items to owned core actors and upgrades the original unchanged Echo of Debt placeholder. The Private State journal is moved, not recreated.</li>
+</ol>
+<h2>Folder Structure</h2>
+<p>Under each applicable Foundry document directory (Actors, Items, Journals, Roll Tables, Scenes), look for <strong>Symbaroum Encounter Console / Encounter Title</strong>. Folders are created only when a document of that type is made. The private state, item recovery, identification requests and history archive journals live under Symbaroum Encounter Console → Private Records, not an encounter subfolder. It must retain GM-only permissions. Existing earlier-version documents linked by their recorded UUID can be reused; a previous unstructured sample GM journal receives new phase pages without deleting the old page.</p>
+<h2>Test migration</h2>
+<p>An in-progress run retains its phase, objectives, event statuses and notes. Missing sample document associations are filled where possible. Existing 1.0 and 1.1 JSON remain readable. New collection content uses SEEF 1.2. Check the actor sheets and journal in-world; older edits may need manual inspection. Before upgrading any production world, test a copy.</p>
+<h2>Installer Warning in 0.2.2</h2>
+<p>If Foundry displayed amber warnings saying <strong>game.system.documentTypes…includes is not a function</strong>, update to 1.0.0 or later (the fix was introduced in 0.2.3). The installer now accepts the V13 object-based registry. Load the world as GM, then use Repair Content. Existing sample definitions and progress remain. Blue Token Variant Art caching messages belong to another module and are unrelated.</p>
+<p><img alt="Maintenance controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-gm-tools.png" /></p>
+<h2>Import the Separate Collection</h2>
+<p>Download the cumulative collection ZIP, extract it locally, and use <strong>Library → Import → Import Packages</strong> to select one or more files from <code>packages/</code>. Do not select the outer collection ZIP in the single-pack importer. Choose <strong>Overwrite All</strong> to install complete revised encounters, including bundled samples; identical packages and active/suspended runs are skipped. Choose Overwrite All and Archive only to retain previous versions; ordinary overwrite may discard customizations. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Collection">Encounter Collection</a>.</p>
+<h3>Updating from an earlier release candidate</h3>
+<p>If Foundry lists 1.1.4-rc.1 as current, update to the latest published version from Setup → Add-on Modules → Update. If the old result remains cached, restart Foundry, then open Install Module and paste the current manifest URL shown above. The same module ID is retained, so you do not need to remove your world documents or reset your console data. Back up your world before updating.</p>
+<p>The original custom launcher artwork is restored; existing managed launchers are moved to their console folder without changing the macro ID. The private state and recovery journals remain GM-only.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/User-Guide">Next: User Guide →</a></p>

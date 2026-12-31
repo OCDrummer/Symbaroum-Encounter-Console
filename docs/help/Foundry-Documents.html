@@ -1,0 +1,92 @@
+<h1>Foundry Documents — Actors, Items, Journals and Tables</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Foundry Documents</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Encounter-Editor">Encounter Editor</a></p>
+<h2>Why Use Native Documents?</h2>
+<p>Actors and items belong to the Foundry world, not just a text stat block. The console provides quick access to them and the journal contains the full GM reference. This avoids copying a character sheet into every phase.</p>
+<h2>Document Links</h2>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Click Its Name</th>
+<th>Other Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actor</td>
+<td>Open character sheet</td>
+<td>Drag the row to the scene</td>
+</tr>
+<tr>
+<td>Item or power</td>
+<td>Open private source sheet</td>
+<td>Reveal Item, then use the recovery chat card</td>
+</tr>
+<tr>
+<td>Roll table</td>
+<td>Inspect the native table</td>
+<td>Roll draws directly</td>
+</tr>
+<tr>
+<td>Journal</td>
+<td>Open the GM guide</td>
+<td>Use native Foundry journal navigation</td>
+</tr>
+<tr>
+<td>Scene</td>
+<td>Open the associated native document where supported</td>
+<td>Use Foundry scene controls</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Linked actors and roll table in the crossing phase" src="modules/symbaroum-encounter-console/docs/wiki/images/03-crossing.webp" /></p>
+<p><em>The actor and table references are linked by UUID rather than matched by display name. The Creditor's compact row does not repeat all eight attributes.</em></p>
+<h2>Illustrated GM Journal</h2>
+<p>Open the journal directly from the encounter preview or the Overall Encounter document list. The GM Guide contains an overview, a page per phase, and outcomes. Each phase includes prominent headings, read-aloud text separated from GM guidance, relevant images and linked documents. Old sample journal pages are preserved during a repair or upgrade.</p>
+<p><img alt="Rendered Approach page with Edrena portrait and linked reference" src="modules/symbaroum-encounter-console/docs/wiki/images/06-journal.webp" /></p>
+<p><em>Example of the generated journal markup with a controlled reference and original NPC artwork. The actual Foundry journal theme may differ.</em></p>
+<h2>Folder Structure</h2>
+<p>Each applicable Foundry directory has the same hierarchy. For example:</p>
+<p><code>text
+Actors
+└── Symbaroum Encounter Console
+    ├── The Weight of a Promise
+    │   ├── Edrena Vass
+    │   └── The Creditor
+    └── The Weight of a Promise — Modified
+        ├── Edrena Vass
+        └── The Creditor</code></p>
+<p>Items, Journals, Roll Tables and Scenes use the same encounter-specific structure when those document types exist. The private state journal stores tracking information; never grant players ownership of it.</p>
+<h2>Worked Example — Give the Party an Item</h2>
+<ol>
+<li>Open the relevant phase or Overall Encounter → Items and Powers.</li>
+<li>Inspect the GM-only source Item when needed.</li>
+<li>Click <strong>Reveal Item</strong>, confirm quantity, then use <strong>Add to Character</strong>, Claim or drag the revealed recovery card to the PC sheet.</li>
+<li>The existing card and private recovery ledger record the recipient; the source remains hidden.</li>
+</ol>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Item Recovery and Distribution</a> for player claims, approval and undo examples.</p>
+<h2>If an Actor or Item Is Missing</h2>
+<p>Open <strong>GM Tools → Reset and Maintenance → Repair Content</strong>. The tool uses recorded UUIDs and stable encounter/document IDs to avoid duplicates. Review any warning, run <strong>Validate Library</strong> and inspect the folder and sheet. Repair does not overwrite GM-customized documents. If using a reference-only imported definition, supply native data or an appropriate UUID.</p>
+<h2>Complete Native Character Sheets (0.2.4)</h2>
+<p>Inspect the actor’s inventory, weapons, armor, powers and abilities on the native sheet. Edrena has a Staff, Tollhouse Keys, Refugee Ledger, Hooded Lantern and original homebrew Tollkeeper’s Records. She has no mystical powers or armor. The Creditor has Binding Cords, armor, Binding, Echo of Debt and Reformation. Echo of Debt is an active original homebrew power, range 10 m, one visible target, once per combat round; Resolute −5 or 1d4 temporary Corruption. The GM applies results manually. Other sample NPCs have appropriate equipment and original or reviewed abilities. Creatures need not wear clothing or carry possessions. The new 40 packs use native equipment and custom abilities/traits, named homebrew rather than pretending to automate official mechanics.</p>
+<p>A PC-facing mechanical effect is not automatically applied merely because it appears on an item card. Verify dice and active weapon/armor states in the native sheet.</p>
+<h2>Drag a reference from the encounter</h2>
+<p>Drag a linked Actor title to the Scene or token layer as appropriate, and a linked Item/reward title or artwork to the intended character sheet. For a phase reward, confirm recovery and distribution before the character receives it. Stigma and condition reference Items from Adventure Console open that console’s corresponding assignment editor for the selected PC when installed; review duration and reveal options before applying. Ordinary Items use native Foundry drag-and-drop.</p>
+<h2>Item folder organization</h2>
+<p>Managed Item folders are grouped beneath <strong>Symbaroum Encounter Console</strong>: Ordinary Encounter Curiosities, Unidentified Encounter Artifacts/Treasures when present, and individual encounter Item folders. The installer and maintenance routines reparent existing managed folders in place, preserving folder IDs, Item UUIDs and permissions. Personal folders and actor inventory are not moved. Back up the world before upgrading; verify the hierarchy in the Items directory after primary GM startup or content repair.</p>
+<p>The console’s private state, recovery records and resolved history archives are organized under the module’s Private Records subfolder; existing managed journals are relocated in place with permissions retained.</p>
+<h2>Actor abilities and powers</h2>
+<p>When installing a new encounter, the console checks the world Items first, then installed Item compendia, for a compatible rule name, native type and reference. It clones the first matching Item into the actor with the intended tier; it does not modify the source Item. A generated fallback (for example, <strong>Robust (EC)</strong>) uses the native reference if available, with original reference text and a swap reminder. If no matching automated Item exists, find the GM-only masters under <strong>Items → Symbaroum Encounter Console → Encounter Console Abilities &amp; Traits</strong>. Original homebrew masters go into <strong>Homebrew</strong> and explicitly identify their status. A matching reference is not a guarantee that an external automation works; verify it in your own system and modules.</p>
+<h3>Preparing an encounter</h3>
+<p>Open the actor sheet for weapons, armor, inventory, personal goals and tactics. Check the encounter’s Scaling Guidance for the specific Veteran or Experienced build; reduce the stated power tiers on a copy as needed. The original character is not a published NPC stat block. Encounter-derived pressure effects are not additional uses of a matching ability.</p>
+<h3>Upgrade an existing collection</h3>
+<ol>
+<li>Back up the Foundry world before updating the module. Do not delete your imported encounters.</li>
+<li>In <strong>GM Tools → Reset and Maintenance</strong>, select <strong>Content Updates</strong>. Review the eligible and skipped encounters. Only the 43 known collection definitions are considered.</li>
+<li>Confirm only when ready. The upgrade preserves actor UUIDs, current health, ownership and existing unrelated inventory. It replaces unmodified managed abilities and updates unmodified biographies and generated journal pages.</li>
+<li>Active and suspended encounters, changed definitions or linked external actors need manual review; finish the current encounter and review again, or use the revised collection to compare manually. For major revisions, choose Overwrite All to replace managed content, or Overwrite All and Archive to keep previous versions. Use Refresh GM Guides for layout improvements without importing again.</li>
+<li>Open Hollowwing or another upgraded actor, verify its abilities, gear and tactics, and read the revised encounter guidance. Test your native automation on copies in a backed-up world. If a suffixed fallback has no compatible mechanic, swap it for your own automated Item.</li>
+</ol>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">← Previous: Item Recovery and Distribution</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Bundled-Encounters">Next: Bundled Encounters →</a></p>

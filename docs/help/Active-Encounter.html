@@ -1,0 +1,138 @@
+<h1>Active Encounter — Run the Story</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Active Encounter</p>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">Library</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Events and Mechanics</a></p>
+<h2>Overview</h2>
+<p>This tab presents the current narrative phase. Phase changes refresh the content without erasing tracked objectives, events or notes. The overall encounter reference remains available separately. Only configured content is presented.</p>
+<p><img alt="Investigation phase with read aloud, GM guidance and checked objective" src="modules/symbaroum-encounter-console/docs/wiki/images/02-investigation.webp" /></p>
+<p><em>Investigation: the green row is the current phase. The discovered ledger objective is recorded. Edrena's actor name opens her native Foundry sheet.</em></p>
+<h2>1. Read the Phase List</h2>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pending</td>
+<td>Not yet entered</td>
+</tr>
+<tr>
+<td>Current</td>
+<td>Actively being played — highlighted in green</td>
+</tr>
+<tr>
+<td>Completed</td>
+<td>GM considers the phase resolved</td>
+</tr>
+<tr>
+<td>Incomplete</td>
+<td>Previously entered but not finished</td>
+</tr>
+<tr>
+<td>Skipped</td>
+<td>Bypassed when moving forward</td>
+</tr>
+<tr>
+<td>Abandoned</td>
+<td>GM intentionally discarded this phase</td>
+</tr>
+</tbody>
+</table>
+<p>Click another phase row or choose <strong>Current</strong> from its status selector. <strong>Next Phase</strong> completes the leaving phase; a manual jump marks an unfinished leaving phase Incomplete and untouched intermediate phases Skipped. The GM can revise non-current statuses. Returning to a phase does not reset its objectives or event state.</p>
+<blockquote>
+<p>Do not advance a phase simply because combat ended. Advance when the story reaches a new situation.</p>
+</blockquote>
+<h2>2. Run the Current Phase</h2>
+<table>
+<thead>
+<tr>
+<th>Subsection</th>
+<th>GM Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read Aloud</td>
+<td>Read the text or select Send to Chat to publish the narration</td>
+</tr>
+<tr>
+<td>GM Guidance</td>
+<td>Read the private explanation, tests, modifiers and potential outcomes</td>
+</tr>
+<tr>
+<td>Phase Objectives</td>
+<td>Check the objectives as the characters achieve them</td>
+</tr>
+<tr>
+<td>Phase Events</td>
+<td>Trigger or review configured events</td>
+</tr>
+<tr>
+<td>Phase Trackers</td>
+<td>Use plus/minus counters where the encounter defines them</td>
+</tr>
+<tr>
+<td>Actors and Creatures</td>
+<td>Click a native actor link or drag the actor row to the scene</td>
+</tr>
+<tr>
+<td>Items and Powers</td>
+<td>Open linked native item sheets</td>
+</tr>
+<tr>
+<td>Roll Tables</td>
+<td>Read context, click the name to inspect, or press Roll</td>
+</tr>
+<tr>
+<td>Journal Entries and Handouts</td>
+<td>Open the relevant document</td>
+</tr>
+<tr>
+<td>Phase Notes</td>
+<td>Enter private notes for this phase</td>
+</tr>
+</tbody>
+</table>
+<p>The console hides unconfigured subsections. Collapse the master Current Phase section when you do not need it; changing phase expands it again.</p>
+<h2>Worked Example — Crossing the Bridge</h2>
+<ol>
+<li>Approach: meet Edrena. Ask players to explain their promises if they want.</li>
+<li>When the party examines the missing travelers, select <strong>Investigation</strong>. Check <strong>Find Ledger</strong> only when the PCs actually discover it.</li>
+<li>The players choose to cross: select <strong>Crossing</strong>.</li>
+<li>Read the crossing guidance and apply the Resolute test and failure consequence as written. The console does not automatically apply these player-stat changes.</li>
+<li>If the party threatens the stone, set <strong>The Creditor Manifests</strong> to Triggered in Phase Events. This sends a private event message.</li>
+<li>Click <strong>The Creditor</strong> to inspect the sheet or drag the actor to the canvas. If the scene can be resolved without combat, leave Foundry combat unused.</li>
+<li>Roll <strong>Echoes of the Bridge</strong> when its guidance applies. Record the consequences.</li>
+</ol>
+<p><img alt="Crossing phase showing the manual event, actor and roll table" src="modules/symbaroum-encounter-console/docs/wiki/images/03-crossing.webp" /></p>
+<p><em>Crossing: the Creditor event, linked actor, special abilities and contextual roll table replace Investigation-specific content.</em></p>
+<h2>3. Overall Encounter</h2>
+<p>Collapse the phase content and expand <strong>Overall Encounter</strong> to find the encounter-wide events and objectives, configured time controls, encounter-wide document references, authored outcomes and general GM notes. This does not change the current phase.</p>
+<p>Phase-specific items, actors and tables are not repeated under Overall Encounter. The encounter title opens the complete illustrated GM Guide.</p>
+<h3>Contextual Finds — The Glass Roof</h3>
+<p>After resolving the cavern danger and reaching Aftermath, check the guidance on recovering the relic. Click <strong>Find Artifact</strong> to roll the local recoverable-relic table once for this run. The result is sent privately to the GM; a successful result links the actual native item. The button is unavailable outside its defined phase and cannot be used again on the same run, even after suspension. The GM confirms whether the party obtains the item; it is not automatically added to a character sheet. Other encounters may award a specific item without a random roll.</p>
+<h2>4. End or Pause</h2>
+<ul>
+<li><strong>Suspend Encounter:</strong> Stop active play without losing progress.</li>
+<li><strong>Complete Encounter:</strong> Record an outcome and close the run.</li>
+<li><strong>Abandon Encounter:</strong> End the run without completing it.</li>
+</ul>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a> for the effect of each action.</p>
+<h2>Compact GM Background and Guidance</h2>
+<p>The Library and Editor combine background and guidance in GM Overview. The active encounter presents GM background and current phase guidance in context. Actor names are links within sentences, not separate rows. Classifications use consistent Title Case such as Potential Combat.</p>
+<p><img alt="Compact GM Background and GM Guidance" src="modules/symbaroum-encounter-console/docs/wiki/images/12-compact-background.webp" /></p>
+<h2>Chat cards and recovery</h2>
+<p>Start/resume, suspend, complete and abandon create concise GM lifecycle cards. Each visited phase has a private expandable card that updates with objectives, triggered events and table results; returning to a phase updates that card. Send to Chat under Read Aloud generates a separate player-facing narration card. Mechanics remain GM-adjudicated. Reveal actual recovered items from Items and Powers rather than granting rewards on phase entry. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Item-Recovery-and-Distribution">Item Recovery and Distribution</a>.</p>
+<h2>During the encounter</h2>
+<p><img alt="Active encounter and compact phase controls" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-active.png" /></p>
+<p>Expand the phase to read the scene, check objectives and track events. The phase card in GM chat updates as the phase progresses. Expand or collapse artwork, objectives, events, read aloud and GM guidance independently. Drag linked Actors to the scene. A world reward Item link is protected: dropping it onto a party sheet asks the GM to reveal and assign the item, or uses its existing recovery record.</p>
+<h2>Worked example — drag a referenced actor or reward</h2>
+<p>In an active encounter, open GM Background or Rewards and Final Consequences. A linked NPC name can be dragged directly into the scene to use the world Actor. A linked reward can be dragged to a character sheet; the console checks whether it is available in the current phase. Confirm the recovery and assignment. The recovery card updates to reflect the award. Other eligible characters cannot claim the same physical item again.</p>
+<h2>First phase and narration</h2>
+<p>Activating an encounter creates a single GM-only phase card with the encounter title, current phase, day, artwork, Opening — Read Aloud, and GM Guidance. Later phase changes update the current phase card as appropriate; use the narration action to publish only the <strong>Scene Description</strong> to players. The GM-only guidance and roll details are not shared. Read Aloud is the action, Scene Description is the player-facing card title.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Library">← Previous: Library</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Events-and-Mechanics">Next: Events and Mechanics →</a></p>
+<h2>Access the encounter journal</h2>
+<p>The GM-only phase card header includes a book icon next to the title when the generated encounter journal is linked. Hover for Open Encounter Journal and click to open it even when the card is collapsed. Phase element icons have tooltips describing their mechanics. Players are not sent GM-only journal links.</p>

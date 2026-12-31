@@ -1,0 +1,205 @@
+<h1>Recover, distribute and identify Items</h1>
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Item Recovery and Distribution</p>
+<p>A concealed magical find enters play as an ordinary object. Its real powers, value and identity are not part of the player's Item until the GM confirms identification.</p>
+<h2>Discover and distribute</h2>
+<ol>
+<li>Open the attached reward in the active encounter. Recover it through the encounter reward controls, or distribute it to an owned character.</li>
+<li>Read the GM's discovery card. An unidentified artifact shows its mundane name and illustration, with the true identity visible only to the GM.</li>
+<li>Use the share control to make a safe recovery card available to the players. Click the title or artwork to view the Item. Drag the title or artwork onto a character sheet when distribution is enabled. Players see only the safe object details; the original source Item and its journal remain GM-only.</li>
+<li>In <strong>GM Tools → Item Recovery &amp; Distribution</strong>, choose the distribution setting.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Distribution Mode</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GM assigns</td>
+<td>The GM distributes the available Items.</td>
+</tr>
+<tr>
+<td>GM approval</td>
+<td>The player drags a recovery card onto an owned character sheet and requests the Item.</td>
+</tr>
+<tr>
+<td>Players claim</td>
+<td>An eligible player can claim an unassigned Item without waiting for approval.</td>
+</tr>
+</tbody>
+</table>
+<p>The remaining quantity is updated when the Item is assigned. If another player claims the last available copy, competing claims cannot award it again. Each concealed object is tracked individually.</p>
+<h2>Identify an Item from a character sheet</h2>
+<p>Open the Item on the character sheet. Click the eye icon, <strong>Attempt Identification</strong>, near the close button. Only the highest possessed level of each relevant ability is offered. Choose the attribute and adjust the signed modifier with <strong>−</strong> and <strong>+</strong>, or enter it directly. Select <strong>Ask GM</strong> if the GM should resolve it without a test.</p>
+<p><strong>Controls:</strong> method and corruption cost on the top line; attribute and signed modifier below.</p>
+<p><img alt="Attempt Identification" src="modules/symbaroum-encounter-console/docs/wiki/images/attempt.png" /></p>
+<h3>Identification methods</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Highest level</th>
+<th>Default attribute</th>
+<th>Temporary corruption per attempt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Witchsight</td>
+<td>Novice</td>
+<td>Vigilant</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Witchsight</td>
+<td>Adept</td>
+<td>Vigilant</td>
+<td>1d4</td>
+</tr>
+<tr>
+<td>Witchsight</td>
+<td>Master</td>
+<td>Vigilant</td>
+<td>1d6</td>
+</tr>
+<tr>
+<td>Loremaster</td>
+<td>Novice</td>
+<td>Cunning</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Loremaster</td>
+<td>Adept</td>
+<td>Cunning</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Loremaster</td>
+<td>Master</td>
+<td>Cunning</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Ask GM</td>
+<td>Any</td>
+<td>No automatic test</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<p>Witchsight cost follows the corrected Symbaroum Core Rulebook errata (Free League, 2018 Offset Print Edition, Errata v1.1.1, Witchsight correction). The identification workflow uses an attribute test at every level, with GM discretion over suitability, modifiers and outcome. Corruption is incurred on the attempt, including a failed roll or declined request. Loremaster does not itself incur corruption. A GM can authorize another attribute if appropriate to the character's abilities or the object. See the Core Rulebook's <em>To Analyze Artifacts</em> and the publisher's <a href="https://freeleaguepublishing.com/wp-content/uploads/2023/08/Symbaroum_Errata_v1.14-1.pdf">errata</a>.</p>
+<p><strong>Identification rolls</strong> in GM Tools chooses whether the player initiates the roll or the console rolls when the request is submitted. The result is shared privately between the attempting player and the GM. The GM may still decline a successful attempt.</p>
+<h2>GM approval</h2>
+<p>The private request identifies the real object if it has a concealed counterpart, otherwise it reports that the Item is mundane. Approve or decline. Closing the prompt leaves a private pending request that can be reopened. Approval replaces only this physical Item; declining leaves it unchanged. The player receives a neutral result when no extraordinary properties are confirmed.</p>
+<p>The confirmation displays the mundane object on the left and its revealed counterpart on the right. Click an Item title to view its native sheet, or the journal icon for the private reference.</p>
+<p><img alt="GM approval" src="modules/symbaroum-encounter-console/docs/wiki/images/transform.png" /></p>
+<p>For direct GM identification, open the Item on the PC sheet and click the eye icon. Confirm the preview to replace the Item; Cancel leaves the current Item intact. An already identified associated Item offers Conceal Identity in the same layout.</p>
+<p><img alt="Conceal Identity" src="modules/symbaroum-encounter-console/docs/wiki/images/conceal.png" /></p>
+<h2>Walkthrough: Boru and Squire’s Ring</h2>
+<ol>
+<li>The GM locates <strong>Worn Steel Ring</strong> in <strong>Items → Unidentified Mystical Treasures (when Adventure Console is installed)</strong> and drops it onto Boru's character sheet. A second ordinary Worn Steel Ring in <strong>Ordinary Curiosities</strong> looks the same.</li>
+<li>Boru opens the ring, which is ordinary equipment with an apparent value and no artifact Power tab. He clicks Attempt Identification.</li>
+<li>With Witchsight (Novice), Vigilant 12 and a −2 modifier, he needs 10 or less on 1d20. For example, a roll of 8 succeeds. One temporary corruption is incurred.</li>
+<li>The GM approves the transformation. Squire’s Ring replaces his Worn Steel Ring, including the revealed identity, native Item type and power; the independently realized acquisition cost is retained.</li>
+<li>Idogai's separate ring, if any, is unaffected. The GM may conceal Boru's ring again from its Item sheet, but cannot erase information the player already saw.</li>
+</ol>
+<p><img alt="Player-visible Item before and after identification" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-states.png" /></p>
+<h2>Corruption and failed attempts</h2>
+<p>Witchsight applies its temporary corruption even when the attribute test fails or the GM declines. If the combined corruption reaches or exceeds the character’s corruption threshold, the normal additional permanent corruption consequence is applied. An abomination threshold warning requires immediate GM adjudication. With the Adventure Console open and the character sheet-linked, the existing stigma and transformation workflow reviews the change. If closed, the GM receives a private <strong>Review Corruption</strong> card. A console-only character retains their own tracking mode; link the sheet before synchronizing.</p>
+<h2>Direct distribution, transfers and older Items</h2>
+<p>Use <strong>Items → Ordinary Encounter Curiosities</strong> for a genuinely mundane copy, <strong>Unidentified Encounter Artifacts</strong> or <strong>Unidentified Encounter Treasures</strong> for a concealed copy, and the revealed source in the appropriate treasure folder for an identified copy. Do not change the source folders' Item ownership to make player access possible.</p>
+<p>Transfer an existing tracked Item between character sheets with the GM or an owner of both characters. Transfers preserve the physical identity rather than generating a new copy. A world actor named Party has the same roster and reward behavior as other actors when manually included.</p>
+<p>For older campaign Items, inspect the Item on the character sheet. If its previous identity record cannot be resolved uniquely, review it manually rather than guessing a hidden identity. Artifact binding is separate and remains unchanged.</p>
+<h2>Updating the collection</h2>
+<p>The association worksheet records the stable source card ID, mundane name, apparent value, description, artwork and revealed identity. Keep each Item's stable key when updating the association source. Editing an association changes the mundane presentation of an existing treasure, not its chance of discovery. For new source Items, first update the source collection and its category pool, then update the association worksheet and reimport. Recompute the category’s result ranges when membership or weights change; the regional find-type probabilities remain unchanged. The concealed replica is not an extra entry in a curiosity roll table. Existing find types and their regional probabilities are retained. The Encounter Console uses the encounter’s local reward availability; it does not change the Adventure Console’s regional find tables.</p>
+<h2>Walkthrough — one recovery card from discovery to distribution</h2>
+<p>The GM’s recovery card uses the same compact category header as the player’s card. The upper right shows Available, Requested, Assigned or Claimed, or a remaining/total count for multiple copies. A single item never needs “1 of 1.” The title and artwork both open the Item and are draggable while the recovery is available. The separate journal icon opens the GM reference. Estimated Value is concise and describes only the presented identity.</p>
+<p>For example, a worn steel ring is found during a ruin search. The GM may see its hidden identity and the search result, while the player has no indication that a different identity exists. Click <strong>Reveal Item</strong> to share the ordinary appearance without disclosing any secret powers. When the true identity has been determined, <strong>Reveal True Identity</strong> is a separate GM action. The inventory identification workflow allows an individual physical item to be identified without revealing another copy.</p>
+<p>In free-claim mode, the first valid request to reach the GM receives the available copy. In GM-approval mode the request awaits approval; in GM-assignment mode the GM selects the recipient. Once assigned, the card updates and no further distribution drag is allowed. Its title remains clickable. The gear opens Manage Distribution, where the GM can view the recipient, reassign or undo an eligible grant. Undo removes the original unmodified inventory copy and restores availability. If an item was modified, consumed or moved, automatic reversal is refused so the GM can reconcile the inventory deliberately.</p>
+<h2>Compare the GM and player cards</h2>
+<p>All find categories use the same layout. The GM has the private journal and distribution controls; players have only the safe appearance, current estimated value and permitted claim controls. Expand the artwork or powers when needed. For a hidden identity, the player sees an ordinary curiosity until identification is approved. The status at the top right changes for everyone when a copy is claimed, reassigned or returned.</p>
+<p><img alt="GM and player recovery card examples for all find categories" src="modules/symbaroum-encounter-console/docs/wiki/images/recovery-cards.png" /></p>
+<h2>Variable value — source versus acquired copy</h2>
+<p>A variable-value source Item in the Items directory has an empty Cost field. Its description contains a clickable roll followed by an automatic inline roll, for example <code>[[/roll 1d20]] [[1d20]]</code>. The first roll is a reference/manual roll; the second is evaluated once on acquisition. The exact same result is copied to the owned Item's Cost field with the suffix “each.” It is not rolled a second time to calculate the cost.</p>
+<p><img alt="Source and acquired item, illustrative browser-rendered example" src="modules/symbaroum-encounter-console/docs/wiki/images/v113-variable-value.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Items directory source</th>
+<th>Brackish's acquired Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost</td>
+<td>Empty</td>
+<td>17 each</td>
+</tr>
+<tr>
+<td>Number</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Estimated Value (thaler)</td>
+<td><code>[[/roll 1d20]] [[1d20]]</code></td>
+<td><code>[[/roll 1d20]] 17</code></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Open the protected source Item. Verify its description contains both inline expressions.</li>
+<li>As GM, drag the source title onto Brackish's character sheet; confirm recovery and assignment if prompted. When the item is assigned through a recovery card, the same rule applies.</li>
+<li>If the roll returns 17, open the owned item and verify its Cost is 17 each and the description shows the same 17. The source remains unchanged.</li>
+<li>Assign a second copy to another character. It receives a separate roll (for example 9 each); moving, retrying or identifying an existing acquired copy does not reroll its realized cost.</li>
+</ol>
+<p>The <code>1d20</code> example demonstrates the format. The Adventure Console's actual Ancient Cook's Skillet uses its catalog formula <code>1d10+10</code>; upgrade repair targets the affected installed source, not unrelated fixed-price world items. Fixed-price items retain their stated cost. Quantity does not multiply the unit cost written into the Cost field.</p>
+<h2>Currency and managing assigned finds</h2>
+<p>The GM can award a quantity of Currency – Orteg, Currency – Shilling or Currency – Thaler. Each denomination is tracked separately in the native Equipment entries named <code>Currency - Orteg</code>, <code>Currency - Shilling</code> and <code>Currency - Thaler</code>. Existing balances are preserved; an absent entry starts at zero. An item’s appraised price is never a currency award. In GM Approval mode the player requests a quantity, and the shared claim card updates when the GM approves or denies. Use the GM <strong>Manage Distribution</strong> gear after assignment to review, retrieve or reassign an intact item. No gameplay effects are reversed automatically; inspect warnings and the actual inventory before confirming.</p>
+<h2>Automatically Reveal Finds and Reveal All Items</h2>
+<p>In <strong>GM Tools → Item Recovery &amp; Distribution</strong>, enable <strong>Automatically Reveal Finds</strong> to share future discoveries as soon as they are recovered. It is off by default and does not retroactively reveal previous discoveries.</p>
+<p>Otherwise, reveal each individual card using its share icon or use <strong>Reveal All Items</strong> on the GM-only end-of-day (travel, search or downtime; Day Complete if using manual completion) or resolved encounter (Completed or Abandoned) summary. The button only appears while unrevealed recovery records remain from that specific day or encounter run. Confirm the action to share those discoveries; already-shared items are skipped. On older Adventure cards without a recorded day reference, use the individual share icon instead.</p>
+<p>Both methods preserve concealed identities, GM-only roll/guidance, inventory, and distribution/identification rules. The shared setting is used by both consoles when Adventure Console is active.</p>
+<p><img alt="The GM-only summary shows Reveal All Items only while discoveries remain." src="modules/symbaroum-encounter-console/docs/wiki/images/v117-bulk-reveal.png" /></p>
+<p><strong>Example:</strong> three finds are recovered, and one has already been shared. At the end of the encounter, click Reveal All Items and confirm to share the other two. It does not identify or distribute them.</p>
+<hr />
+<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">← Previous: Integration</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Foundry-Documents">Next: Foundry Documents →</a></p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for current receipt sounds, reassignment, identification, and reversal.</p>
+<h2>Appraisal example: Reed Mat of the Home Mooring</h2>
+<p>The ordinary sleeping mat and its revealed mystical form have independent values. The revealed item's original appraisal is 1d100+100 thaler, in its description as a clickable formula and a roll expression. The world template retains blank Cost. On assignment or successful identification, the owned Item receives its independently rolled monetary value in Cost (for example, 137 each); it is not copied from the mundane mat. Existing uniquely priced or GM-edited items must not be overwritten. The mat's navigation power is limited to its bearer’s marked mooring; it does not guarantee a safe route.</p>
+<h3>Valuation conventions</h3>
+<p>Variable-price source Items show paired inline rolls in the description and retain blank Cost; the awarded copy writes the result to Cost, with each where applicable. A unique unappraised artifact is explicitly labeled rather than assigned a misleading mundane price. Conditional trophy prices remain separate (good/poor). Original appraisals are GM estimates, not official prices.</p>
+<h2>Claim and receipt examples</h2>
+<p><strong>Reveal Item</strong> shares the discovery, without identifying it. <strong>Reveal True Identity</strong> makes the identified name, artwork, powers and appraisal visible before claiming. For example:</p>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Pending / approved claim</th>
+<th>Physical item received</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concealed</td>
+<td>Weathered Decorative Object</td>
+<td>Weathered Decorative Object</td>
+</tr>
+<tr>
+<td>Revealed before claim</td>
+<td>Minor Hymnal to Prios</td>
+<td>Minor Hymnal to Prios</td>
+</tr>
+<tr>
+<td>Concealed after a pending claim</td>
+<td>Weathered Decorative Object</td>
+<td>Weathered Decorative Object if approved now</td>
+</tr>
+</tbody>
+</table>
+<p>The GM and requesting player see the same claim. Approval/denial removes the decision controls. One item valued at 181 is shown as <strong>× 1 · 181 Thaler</strong>; multiple copies with the same unit value use <strong>181 Thaler each</strong>. Variable-price source templates stay unchanged, and each independent acquisition receives its own valuation. Assignment and receipt sounds never disclose hidden rarity.</p>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Pending-Actions">Pending Actions</a> for outstanding requests, contextual controls, private reminders and day-advance protection.</p>
