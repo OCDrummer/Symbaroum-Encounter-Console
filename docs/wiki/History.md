@@ -84,3 +84,5 @@ See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for sync
 Expand Activity Log for the newest actions first. New entries include expedition day and real-world local time; hover the time for the full date and timestamp. The log records starts, resumed/suspended runs, phase transitions, tracker and objective changes, triggered events, rolls, and linked recovery and identification actions. Historic entries without timestamps show a dash, not a fabricated time. Session Notes remain separate multiline expedition notes.
 
 Example: `Day 5 · 20:15   Visibility: 1 → 2`. Opening or collapsing a section is not a story action.
+
+Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize on Tab Change is enabled by default; section expansion does not automatically resize the window. See [GM Tools](GM-Tools.md#display-settings).

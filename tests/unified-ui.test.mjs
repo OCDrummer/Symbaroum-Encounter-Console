@@ -42,3 +42,14 @@ test("linked display correction copies counts without replaying elapsed encounte
  assert.equal(ticks,1);assert.equal(dayText(s.context),"Travel Days: 5 · Search Days: 5 · Downtime Days: 2");
  e.day=10;e.dayCounts={travel:4,exploration:4,downtime:2};applyAdventureContext(s,adventureContext(user),(_s,delta)=>{ticks+=delta;return [];});assert.equal(ticks,1);assert.equal(s.context.day,11);
 });
+
+import {fitWindowGeometry,displayPreferences,displaySettingsHTML} from "../scripts/unified-ui.mjs";
+test("fit preserves position and width, is idempotent, and auto-resize defaults on",()=>{
+ const view={width:1100,height:800},original={width:680,left:123,top:90,height:650};
+ const short=fitWindowGeometry(original,280,view);
+ assert.deepEqual(short,{width:680,left:123,top:90,height:280});
+ assert.deepEqual(fitWindowGeometry(short,280,view),short);
+ assert.deepEqual(fitWindowGeometry(short,1200,view),{width:680,left:123,top:90,height:686});
+ assert.equal(displayPreferences(UI_AC).autoResize,true);
+ assert.match(displaySettingsHTML(UI_AC),/data-display-auto checked/);
+});

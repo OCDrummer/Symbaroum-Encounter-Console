@@ -4,7 +4,7 @@ globalThis.Hooks={once(){},on(){}};
 const user={id:"GM",isGM:true,active:true,getFlag(){return null;}};
 const users=[user];
 globalThis.game={user,users,world:{id:"guide"},journal:[],settings:{get:(_ns,key)=>key==="soundEvents"?{}:"gm"},modules:new Map([["symbaroum-adventure-console",{active:false}]]),actors:{contents:["Arastor","Boru","Brackish","Fenya","Hugly"].map((name,i)=>({id:"P"+i,uuid:"Actor.P"+i,name,hasPlayerOwner:true,img:"modules/symbaroum-encounter-console/assets/"+["hadrik-actor.webp","rhen.webp","varda.webp","edrena-token.webp","creditor-token.webp"][i]}))},combats:{contents:[]}};
-game.modules.set("symbaroum-encounter-console",{active:true,version:"1.1.20"});
+game.modules.set("symbaroum-encounter-console",{active:true,version:JSON.parse(fs.readFileSync(new URL("../module.json",import.meta.url))).version});
 game.modules.get("symbaroum-adventure-console").api={expeditionTimeStatus:()=>({day:5,elapsed:4,dayCounts:{travel:2,exploration:1,downtime:1},busy:false,blocked:false}),advanceIntegratedDay:async()=>true};
 globalThis.fromUuidSync=()=>null;
 const {renderConsoleHTML,viewState}=await import("../scripts/main.mjs");
@@ -20,3 +20,5 @@ game.modules.get("symbaroum-adventure-console").active=true;s.preferences.integr
 fs.writeFileSync(process.argv[2]+"/import.html",'<dialog open class="sec-import-progress"><h3>Importing Encounter Packages</h3><progress max="40" value="10"></progress><p class="import-count">10 of 40 Processed · 10 Imported · 0 Skipped · 0 Failed</p><p class="import-current">ee-014-the-watch-that-was-never-relieved.zip</p></dialog>');
 
 game.modules.get("symbaroum-adventure-console").active=false;closeRun(s,"Suspended");Object.assign(viewState,{tab:"Active Encounter",sections:{}});fs.writeFileSync(process.argv[2]+"/inactive.html",renderConsoleHTML(s));
+
+Object.assign(viewState,{tab:"Encounter Editor",sections:{},editId:ids[0],draft:JSON.stringify(s.definitions[ids[0]],null,2),report:null});fs.writeFileSync(process.argv[2]+"/editor.html",renderConsoleHTML(s));

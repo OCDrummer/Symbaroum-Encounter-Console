@@ -8,7 +8,7 @@ with TemporaryDirectory() as tmp:
  subprocess.run(['node',str(root/'tools/capture-v113.mjs'),tmp],check=True,cwd=root)
  with sync_playwright() as p:
   b=p.chromium.launch(args=['--no-sandbox'],executable_path=os.environ.get('CHROMIUM_PATH'))
-  for name in ['library','active','history','gm-tools','gm-connected','inactive','import']:
+  for name in ['library','active','history','gm-tools','gm-connected','inactive','import','editor']:
    page=b.new_page(viewport={'width':640,'height':1000})
    page.route('**/modules/symbaroum-encounter-console/**',lambda route:route.fulfill(path=str(root/route.request.url.split('/modules/symbaroum-encounter-console/',1)[1])) if (root/route.request.url.split('/modules/symbaroum-encounter-console/',1)[1]).is_file() else route.abort())
    page.route('https://example.invalid/',lambda route:route.fulfill(status=200,content_type='text/html',body=''))
@@ -26,6 +26,11 @@ with TemporaryDirectory() as tmp:
     master.evaluate("(e)=>{e.open=false}")
     assert not master.locator('.sec-body').first.is_visible()
     master.evaluate("(e)=>{e.open=true}")
+   if name=='editor':
+    field=page.locator('textarea[data-field="draft"]')
+    assert field.count()==1 and field.evaluate("(e)=>e.scrollHeight>e.clientHeight")
+    assert field.evaluate("(e)=>getComputedStyle(e).overflowY")=="auto"
+    assert field.evaluate("(e)=>getComputedStyle(e).resize")=="vertical"
    page.locator('.sec-import-progress' if name=='import' else '.symbaroum-encounter-console').screenshot(path=str(out/('v113-'+name+'.png')))
    if name=='gm-connected':page.locator('.symbaroum-encounter-console').screenshot(path=str(out/'unified-header.png'))
    page.close()

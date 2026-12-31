@@ -9,6 +9,10 @@
 
 The editor works with SEEF, the **Standard Extended Encounter Format**. It is a structured JSON definition containing the encounter's identity, narrative phases, mechanics and associated document data. SEEF separates content from the console software.
 
+![SEEF JSON editor with scrollable text area](images/v113-editor.png)
+
+*Rendered from the module interface with sample encounter data.*
+
 ![Illustrative editor showing validation and compact review sections](images/15-editor-review.webp)
 
 *Editor: selected encounter, editable definition, file import, validation and export. Use New Encounter to start a separate draft.*
@@ -63,3 +67,5 @@ The individual ZIP contains `encounter.json` plus flat `assets/` images. An acce
 ## Editor toolbar
 
 Encounter Creation Guide opens the creator reference; Copy Creation Template copies the creation brief; New Encounter begins a blank definition. The eraser (Clear Editor) explicitly confirms before clearing the working draft and leaves all saved encounters unchanged.
+
+The SEEF JSON textbox scrolls vertically only when needed, wraps long lines without altering saved JSON, and retains its bottom-right manual resize handle. The import, validation and export controls remain outside the text area.

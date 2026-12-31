@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.21](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.22](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -162,6 +162,13 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 **New:** [Item Recovery and Distribution](docs/wiki/Item-Recovery-and-Distribution.md) — reveal items explicitly, assign or claim without source permissions, review remaining quantities, and keep your independent encounter reward ledger. Phase and lifecycle cards remain GM-only; read-aloud and revealed items are separate player-facing cards.
 
 ## Recent changes
+
+### 1.1.22 — Stable window sizing and expanded sound events
+
+- Click-to-fit preserves width and top-left position; tab changes fit automatically by default (per-GM preference). Manual resizing stays available; expanding a section does not auto-resize.
+- Compact aligned Display Settings and 14px sound checkboxes, with dark enabled category names and muted disabled names.
+- 24 sound categories in gameplay order: three mutually exclusive day advances, Currency Removed, Item Claim Denied; SEEF JSON editor has independent vertical scrolling and wraps long lines.
+- Updated GM handbook, Wiki, walkthroughs, screenshots and regression checklist. Foundry v13 remains the supported core; Symbaroum 6.1.7 source reviewed.
 
 ### 1.1.21 — Sound, artwork sharing and display controls
 

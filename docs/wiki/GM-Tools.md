@@ -42,7 +42,7 @@ Use the arrows directly on each chat card. The console remembers individual card
 
 ## Display Settings
 
-Three separate controls: **Show Encounter Theme Text** (on by default), **Expand Artwork by Default** (on), and **Reset Display Preferences**. Hover over any control or the section help button to learn its purpose. Theme text can be hidden once you recognize the icons; tooltips remain. The artwork default applies to the console and new chat cards; individual remembered states take precedence. Reset is specific to the GM and console and changes presentation only: theme names and artwork on, GM Tools and Pending Actions collapsed, active encounter/current phase and Read Aloud/GM Guidance expanded, chat body and artwork open, Roll Details closed. The default width is 620px, with automatic content height within the screen. Adventure opens on Adventure; Encounter opens Active Encounter if active, otherwise Library. Clicking the lower-right resize handle without dragging fits the window to its visible content; dragging still resizes normally.
+Three aligned checkbox rows: **Show Encounter Theme Text** (on), **Expand Artwork by Default** (on), and **Auto-resize on Tab Change** (on); then **Reset Display Preferences**. Hover over any control or the section help button to learn its purpose. Theme text can be hidden once you recognize the icons; tooltips remain. The artwork default applies to the console and new chat cards; individual remembered states take precedence. Reset is specific to the GM and console and changes presentation only: theme names and artwork on, GM Tools and Pending Actions collapsed, active encounter/current phase and Read Aloud/GM Guidance expanded, chat body and artwork open, Roll Details closed. The default width is 620px, with automatic content height within the screen. Adventure opens on Adventure; Encounter opens Active Encounter if active, otherwise Library. Clicking the lower-right resize handle without dragging fits the visible content, preserving width and top-left position; repeated clicks do not move the window. The height is capped by the available screen space. Auto-resize on Tab Change does this once when switching tabs; opening or closing sections does not change the window size. Disable it to retain your manually sized window on tab changes. Drag the handle for manual resizing. Reset turns automatic tab resizing back on.
 
 **Show Artwork to Players** (image icon) is distinct from Reveal Item to Players (share nodes), Reveal True Identity (eye), Conceal True Identity (crossed eye), Open Journal Entry (book), and Open Item Sheet (external arrow). Click the artwork icon, select one, several or all connected players in the compact recipient selector, then choose Share Artwork (N). It opens an image popout, not a revealed item or journal; selection does not change ownership, identities, or chat visibility.
 
@@ -52,27 +52,36 @@ Three separate controls: **Show Encounter Theme Text** (on by default), **Expand
 
 ## Sound Settings
 
-**Enable Sounds** controls automatic playback globally. Each of the 19 rows also has an enable checkbox. A disabled category name is gray; the file, audience and volume are retained. Scroll within the event list (approximately ten rows visible); the master switch stays above it. Select a sound using the folder, clear it with ×, choose the audience and set volume. The play button previews locally for the GM even if automatic playback is disabled. Unconfigured sound paths, 0% and None are silent. The five audience options are **Player** (active owner of the affected character; requesting player where applicable), **GM**, **All Players** (excludes GMs), **Everyone**, and **None**. When integrated, the Adventure Console settings are authoritative; standalone consoles use their own settings. Previous selections remain enabled unless explicitly disabled; new categories have no audio file assigned.
+**Enable Sounds** controls automatic playback globally. Each of the 24 rows also has an enable checkbox. Dark semibold names indicate enabled events; disabled names are gray. All checkboxes are 14 × 14 pixels; the file, audience and volume are retained. Scroll within the event list (approximately ten rows visible); the master switch stays above it. Select a sound using the folder, clear it with ×, choose the audience and set volume. The play button previews locally for the GM even if automatic playback is disabled. Unconfigured sound paths, 0% and None are silent. The five audience options are **Player** (active owner of the affected character; requesting player where applicable), **GM**, **All Players** (excludes GMs), **Everyone**, and **None**. When integrated, the Adventure Console settings are authoritative; standalone consoles use their own settings. Previous selections remain enabled unless explicitly disabled; new categories have no audio file assigned.
 
 Sound cues are serialized on each recipient's client: the next cue starts after the prior sound finishes and a 350 ms gap. Independent actual results may therefore play sequentially. The gap does not substitute for waiting for playback completion.
 
 ![Sound Settings](images/v117-sound-settings.png)
 
-### Shared sound events
+### Shared sound events (both consoles)
+
+The first three rows in each console are day advancement cues. The remaining shared events follow console-specific gameplay events, in the order shown.
 
 | Event | Default Audience | Trigger |
 |---|---|---|
-| Pending Action Reminder | Player | Actual private reminder |
-| Identity Reveal | Player | True identity actually revealed |
-| Item Received | Player | Ordinary item receipt |
-| Rare Treasure Received | Player | Visible rare treasure receipt instead of ordinary receipt |
+| Travel Day Advanced | GM | Travel day successfully committed |
+| Search Day Advanced | GM | Search day successfully committed |
+| Downtime Day Advanced | GM | Downtime day successfully committed |
 | Find Discovered | GM | Ordinary find result |
 | Rare Treasure Discovered | GM | Rare find instead of ordinary discovery; hidden details remain private |
-| Item Claim Requested | GM | New approval-required claim |
 | Identification Requested | GM | New approval-required identification request |
 | Identification — Success | Player | New successful actual test, including another attempt on the same item |
 | Identification — Failure | Player | New failed actual test |
-| Currency Received | Player | Successful currency award, once per eligible recipient per batch, not per denomination or on removal |
+| Identity Reveal | Player | True identity actually revealed |
+| Item Claim Requested | GM | New approval-required claim |
+| Item Claim Denied | Player | Explicit GM denial of a pending claim, only the requesting owner by default; not withdrawal, approval, cancellation or automatic closure |
+| Item Received | Player | Ordinary item receipt |
+| Rare Treasure Received | Player | Visible rare treasure receipt instead of ordinary receipt |
+| Currency Received | Player | Successful currency award, once per affected owner per distribution batch |
+| Currency Removed | Player | Successfully deducted or retrieved currency, once per affected owner per removal batch |
+| Pending Action Reminder | Player | Actual private reminder |
+
+Only the committed day's type plays, never all three. A cancelled or blocked advancement, counter correction, standalone roll, pending day, or rerender is silent. When integrated, Adventure Console is the day authority; Encounter Console only delegates and does not produce a duplicate sound. Standalone Encounter Console advances downtime only; the other day settings synchronize when integrated. Related result sounds use the existing serialized queue. A new event has no default file; existing settings are preserved.
 
 ### Encounter Console sound events
 
