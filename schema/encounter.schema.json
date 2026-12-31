@@ -123,7 +123,9 @@
                     "Corruption",
                     "Mystical",
                     "Stealth",
-                    "Pursuit"
+                    "Pursuit",
+                    "Social",
+                    "Ecological Horror"
                   ]
                 },
                 "description": {
@@ -948,7 +950,9 @@
               "Corruption",
               "Mystical",
               "Stealth",
-              "Pursuit"
+              "Pursuit",
+                    "Social",
+                    "Ecological Horror"
             ]
           },
           "description": {

@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.20](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.21](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -133,6 +133,7 @@ New actor builds use original encounter-specific biographies and tactics with pu
 
 The core module retains three samples. Download [Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0), extract the ZIP, and select its individual packages in **Library → Import → Import Packages**. Choose **Overwrite All** for complete revisions without permanent archived copies, or **Overwrite All and Archive** to retain previous versions. Customizations to overwritten managed documents may be lost; back up first. Active/suspended and identical packages are skipped. Edition 2.1.0 adds 175 distinct phase illustrations while retaining all 43 covers. To receive the artwork, import all 43 packages, including the three samples. Refresh GM Guides updates the journal layout and supported errata but does not import new artwork. See [Content Maintenance](docs/wiki/Content-Maintenance.md) and [GM Guides](docs/wiki/GM-Guides.md).
 
+
 ## Documentation
 
 The [illustrated GM Handbook](docs/wiki/Home.md) now includes tab-by-tab instructions, interface examples, a session walkthrough, and worked examples for importing, running encounters, and resolving installer warnings.
@@ -162,6 +163,13 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.21 — Sound, artwork sharing and display controls
+
+- Compact Sound Settings: master and individual enable switches, all five audiences, scrollable list, and local preview even when automatic sounds are disabled.
+- 19 sound categories, with committed gameplay triggers and serialized playback followed by a 350 ms gap.
+- Targeted native artwork sharing, distinct action/theme icons with tooltips, compact display settings and click-to-fit resizing.
+- Updated handbook, native guides, wiki, and workflow examples.
+
 ### 1.1.20 — Compact encounter management and activity history
 
 - Consistent compact Expedition Context, currency table alignment, and Session Notes with creation date and time.
@@ -169,15 +177,7 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 - Encounter-Specific Trackers display their current meaning, adjustment guidance and configured threshold; custom authors can define level labels. Encounters may have multiple trackers or none.
 - Compact activity history includes expedition day and real-world time for new entries, and records phases, trackers, objectives, events and reward/identification activity. Existing collection remains unchanged. Updated manuals, wiki and walkthroughs.
 
-### 1.1.19 — Unified Interface and Time
 
-- Shared interface, integrated downtime resolution, cumulative Search Days, persistent windows, timestamped Session Notes, active encounter link and updated guides.
-
-### 1.1.18 — Pending Actions
-
-- Shared GM-only action queue, compact collapsible groups, integrated/standalone counts, private reminders and day-advance protection.
-- Persistent item claims, identification approvals and optional deferred rolls; narrative event review and resolution.
-- [Pending Actions walkthrough](docs/wiki/Pending-Actions.md).
 
 ## Bug Reports & Suggestions
 

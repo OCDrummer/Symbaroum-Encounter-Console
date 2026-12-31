@@ -9,7 +9,7 @@ export function validate(d){
  for(const k of ["title","version","author","provenance","synopsis","background","region","habitat","resistance","type","duration","party","preparation"])if(!str(d[k]))err(k,"Required nonempty text");
  if(!["GM Created","Community Created","AI-Assisted","Published Reference","Mixed"].includes(d.provenance))err("provenance","Unsupported origin");
  if(!arr(d.phases)||!d.phases.length)err("phases","At least one phase required");
- const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit"];
+ const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit","Social","Ecological Horror"];
  const elements=(o,path)=>{if(o.elements===undefined)return;if(!arr(o.elements))return err(path,"Expected element array");const seen=new Set();for(const x of o.elements){if(!plain(x)||!elementNames.includes(x.name)||!str(x.description)||(x.potential!==undefined&&typeof x.potential!=="boolean"))err(path,"Invalid element");else if(seen.has(x.name))err(path,"Duplicate element");else seen.add(x.name);}};elements(d,"elements");for(const p of arr(d.phases)?d.phases:[])if(plain(p))elements(p,"phase."+p.id+".elements");
  const groups={};
  for(const k of ["phases","objectives","counters","events","actors","items","journals","tables","scenes"]){

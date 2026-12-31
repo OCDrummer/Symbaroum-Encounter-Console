@@ -23,10 +23,12 @@ export const docType=k=>({actors:"Actor",items:"Item",journals:"JournalEntry",ta
 export const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 export const safePath=p=>typeof p==="string"&&/^(modules|worlds|systems|icons)\/[a-zA-Z0-9_./ -]+$/.test(p)&&!p.includes("..");
 export const phaseRows=(d,k,p)=>(d[k]||[]).filter(x=>p==null?!x.phases?.length:x.phases?.includes(p));
-export const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit"];
-const glyphs=["fa-swords","fa-comments","fa-magnifying-glass","fa-compass","fa-triangle-exclamation","fa-campground","fa-scale-balanced","fa-puzzle-piece","fa-skull","fa-wand-sparkles","fa-eye-slash","fa-shoe-prints"];
-export const elementLabel=e=>e.potential?"Potential "+e.name:e.name;
-export function elementIcons(elements=[]){return elements.map(e=>{const i=elementNames.indexOf(e.name);return i<0?"":`<i class="fa-solid ${glyphs[i]}" title="${esc(elementLabel(e))}" data-tooltip="${esc(elementLabel(e))}" aria-label="${esc(e.name)}"></i>`;}).join(" ");}
+export const elementNames=["Combat","Negotiation","Investigation","Exploration","Hazards","Survival","Moral Dilemma","Puzzles","Corruption","Mystical","Stealth","Pursuit","Social","Ecological Horror"];
+const glyphs=["fa-swords","fa-handshake","fa-magnifying-glass","fa-compass","fa-triangle-exclamation","fa-campground","fa-scale-balanced","fa-puzzle-piece","fa-skull","fa-wand-sparkles","fa-shoe-prints","fa-person-running","fa-comments","fa-tree"];
+const themeName=name=>elementNames.find(n=>n.toLowerCase()===String(name??"").trim().toLowerCase())??String(name??"");
+export const elementLabel=e=>e.potential?"Potential "+themeName(e.name):themeName(e.name);
+export function displayElements(d){const listed=d?.elements??[],out=listed.slice();for(const part of String(d?.type??"").split(/[,/·]/)){const name=themeName(part);if(elementNames.includes(name)&&!out.some(e=>themeName(e.name)===name))out.push({name});}return out;}
+export function elementIcons(elements=[]){return elements.map(e=>{const i=elementNames.indexOf(themeName(e.name));return i<0?"":`<i class="fa-solid ${glyphs[i]}" title="${esc(elementLabel(e))}" data-tooltip="${esc(elementLabel(e))}" aria-label="${esc(elementLabel(e))}"></i>`;}).join(" ");}
 export function elementLabels(elements=[]){return elements.map(e=>elementLabel(e)).join(" · ");}
 export function triggerLabel(t,d){return ({manual:"Manual Trigger",phase:"On Phase Entry",objectives:"Objectives Completed",counter:((d?.counters??[]).find(c=>c.id===t.id)?.label??"Tracker")+" ≥ "+t.value,round:"Combat Round "+t.value,minutes:t.value+" Minutes Elapsed",day:t.value+" Day(s) · "+({active:"Active Only",suspended:"Suspended Only",always:"Active and Suspended"}[t.when]||"")})[t.kind]||"Custom Trigger";}
 export const refs=d=>groups.flatMap(k=>(d[k]||[]).map(x=>({...x,k})));

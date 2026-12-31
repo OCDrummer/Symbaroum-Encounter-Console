@@ -114,3 +114,8 @@ The GM-only phase card header includes a book icon next to the title when the ge
 The active encounter title remains a link to its guide. The disclosure arrow on its surrounding section collapses or expands all encounter content. The two double-chevron controls at the right of that header expand or collapse the encounter's nested sections only; they do not change Expedition Context, Pending Actions or other console panels.
 
 The encounter-wide overview groups events, objectives, encounter-specific trackers and time controls separately from the narrative phases and current phase. Phase-specific material remains inside Current Phase. The artwork section has no reserved image height while closed. When the same artwork is supplied for the encounter and its phase, the active view avoids displaying it twice. Collection Edition 2.1.0 supplies distinct artwork for all 175 phases across 43 encounters. Import the collection packages to update the artwork; a console software update is not required.
+
+## Compact scrolling and artwork
+
+The active encounter has one scrolling body between the encounter heading and lifecycle controls. Expand or collapse the encounter as a whole or individual sections. Encounter and phase artwork remain separate, scene-specific illustrations; use the image icon to show a selected illustration to connected players. Theme text can be hidden in [Display Settings](GM-Tools.md#display-settings).
+

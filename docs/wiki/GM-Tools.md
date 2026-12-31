@@ -40,28 +40,57 @@ Click **Manage Party in Adventure Console** to open the source Party Roster. Rem
 
 Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.
 
+## Display Settings
+
+Three separate controls: **Show Encounter Theme Text** (on by default), **Expand Artwork by Default** (on), and **Reset Display Preferences**. Hover over any control or the section help button to learn its purpose. Theme text can be hidden once you recognize the icons; tooltips remain. The artwork default applies to the console and new chat cards; individual remembered states take precedence. Reset is specific to the GM and console and changes presentation only: theme names and artwork on, GM Tools and Pending Actions collapsed, active encounter/current phase and Read Aloud/GM Guidance expanded, chat body and artwork open, Roll Details closed. The default width is 620px, with automatic content height within the screen. Adventure opens on Adventure; Encounter opens Active Encounter if active, otherwise Library. Clicking the lower-right resize handle without dragging fits the window to its visible content; dragging still resizes normally.
+
+**Show Artwork to Players** (image icon) is distinct from Reveal Item to Players (share nodes), Reveal True Identity (eye), Conceal True Identity (crossed eye), Open Journal Entry (book), and Open Item Sheet (external arrow). Click the artwork icon, select one, several or all connected players in the compact recipient selector, then choose Share Artwork (N). It opens an image popout, not a revealed item or journal; selection does not change ownership, identities, or chat visibility.
+
+![Display Settings](images/Display_Settings.png)
+
+![Artwork Recipient Selection](images/Artwork_Recipients.png)
+
 ## Sound Settings
 
-Each console has a compact Sound Settings section in GM Tools. Select an audio file with the folder icon, clear it with ×, choose the audience, adjust the volume, and use the play icon to preview locally. No file means no sound; **None** or 0% volume also silences the event. **Player** means the active owner of the affected character (requesting owner for identification), **GM** means active GMs, and **All Players** excludes GMs. For party-wide events choose All Players or GM; Player has no target if there is no affected character. All Players may announce otherwise private event timing; select Player or GM for private discoveries.
+**Enable Sounds** controls automatic playback globally. Each of the 19 rows also has an enable checkbox. A disabled category name is gray; the file, audience and volume are retained. Scroll within the event list (approximately ten rows visible); the master switch stays above it. Select a sound using the folder, clear it with ×, choose the audience and set volume. The play button previews locally for the GM even if automatic playback is disabled. Unconfigured sound paths, 0% and None are silent. The five audience options are **Player** (active owner of the affected character; requesting player where applicable), **GM**, **All Players** (excludes GMs), **Everyone**, and **None**. When integrated, the Adventure Console settings are authoritative; standalone consoles use their own settings. Previous selections remain enabled unless explicitly disabled; new categories have no audio file assigned.
 
-Events and routing: see [Party, discoveries and item ownership](Party-Discovery-and-Ownership.md). Encounter also supports Encounter Started and Encounter Completed.
+Sound cues are serialized on each recipient's client: the next cue starts after the prior sound finishes and a 350 ms gap. Independent actual results may therefore play sequentially. The gap does not substitute for waiting for playback completion.
 
-Death-test controls and cues are provided by Adventure Console, not Encounter Console.
+![Sound Settings](images/v117-sound-settings.png)
 
+### Shared sound events
 
-![Sound Settings: select a file, target an audience, set volume and test locally.](images/v117-sound-settings.png)
+| Event | Default Audience | Trigger |
+|---|---|---|
+| Pending Action Reminder | Player | Actual private reminder |
+| Identity Reveal | Player | True identity actually revealed |
+| Item Received | Player | Ordinary item receipt |
+| Rare Treasure Received | Player | Visible rare treasure receipt instead of ordinary receipt |
+| Find Discovered | GM | Ordinary find result |
+| Rare Treasure Discovered | GM | Rare find instead of ordinary discovery; hidden details remain private |
+| Item Claim Requested | GM | New approval-required claim |
+| Identification Requested | GM | New approval-required identification request |
+| Identification — Success | Player | New successful actual test, including another attempt on the same item |
+| Identification — Failure | Player | New failed actual test |
+| Currency Received | Player | Successful currency award, once per eligible recipient per batch, not per denomination or on removal |
 
-**Example:** choose a short chime for Identity Reveal, set Player and 45%, then use the play button to preview. Choose a different cue for Item Received. Leave all other rows blank until you want them.
+### Encounter Console sound events
 
+| Event | Default Audience | Trigger |
+|---|---|---|
+| Encounter Started | GM | Initial activation only |
+| Encounter Phase Changed | GM | Actual subsequent forward, backward or non-linear phase change |
+| Encounter Event Triggered | GM | Actual newly triggered event |
+| Encounter Objective Completed | GM | Objective newly completed; not unchecking |
+| Encounter Suspended | GM | Actual suspension |
+| Encounter Resumed | GM | Actual resume, no start/phase cue |
+| Encounter Completed | GM | Actual completion |
+| Encounter Abandoned | GM | Actual abandonment instead of completion |
 
-**If a sound does not play:** verify Foundry’s Interface audio slider and global mute, and click the row’s play button to test the selected file locally. An unavailable or unsupported file produces a warning identifying that file. This preview does not need an identification or other gameplay event, and does not affect other clients. The V13 sound playback hotfix preserves previously selected files, volume and audience settings.
+**Walkthrough:** activate an encounter, enter the next phase, complete an objective, trigger an event, suspend and resume. Each committed change produces its configured cue. Initial activation does not produce Phase Changed, resuming does not repeat Started or Phase Changed, and previewing the phase is silent. Return to an earlier phase to hear Phase Changed again. A tracker that triggers an event uses only Event Triggered.
 
----
+If no sound plays, preview the configured file and check Foundry's Interface volume and mute settings. An unavailable file produces a warning. No bundled audio files were added in this release. The GM should test actual recipient audio and artwork popouts in a live multi-client Foundry world.
 
-[← Previous: History](History.md) · [Next: Currency →](Currency.md)
-
-- [Currency](Currency.md)
-- [Content Maintenance](Content-Maintenance.md)
 
 ## Current roster and sound workflow
 
@@ -81,3 +110,7 @@ See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual c
 See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.
 
 **Help and Documentation** displays the installed module version on the right, even when collapsed. Each question mark opens its relevant manual chapter.
+
+## Encounter Theme Icons
+
+Combat — swords; Exploration — compass; Investigation — magnifying glass; Puzzles — puzzle piece; Mystical — sparkling wand; Stealth — footprints; Hazards — warning triangle; Corruption — skull; Negotiation — handshake; Social — speech bubbles; Moral Dilemma — scales; Survival — campground; Ecological Horror — tree. Legacy Pursuit uses a running figure. Hover over each icon for its full theme name.

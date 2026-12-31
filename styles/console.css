@@ -116,3 +116,11 @@
 .sec-import-choice:has(input[value=skip]:checked) [data-import-hint=skip],
 .sec-import-choice:has(input[value=copy]:checked) [data-import-hint=copy]{display:block;}
 .sec-import-note{opacity:.8;}
+.sec-root.sym-icons-only .sym-theme-text{display:none}
+.symbaroum-encounter-console .window-content:has(.sec-active-tab){overflow:hidden;min-height:0}
+.sec-active-tab{display:flex;flex-direction:column;min-height:0;max-height:100%;overflow:hidden}
+.sec-active-tab>.sec-encounter-master{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.sec-active-tab>.sec-encounter-master:not([open])>.sec-active-content{display:none}
+.sec-active-content{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.sec-active-scroll{min-height:0;overflow-y:auto;overflow-x:hidden}
+.sec-active-footer{flex:none;margin-top:4px}
