@@ -5,12 +5,12 @@
 
 [Home](Home.md) · [Library](Library.md) · [Encounter Editor](Encounter-Editor.md)
 
-The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Each package contains the complete definition, three or more original art assets (location, portrait/token, reward), native actor/item sources and generated GM journal definitions. No AI account is necessary.
+The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Edition 2.1.0 retains 43 distinct encounter covers and provides 175 new, scene-specific phase illustrations. Each package contains the complete definition, unique phase art, portrait/token and reward art where applicable, native actor/item sources and generated GM journal definitions. No AI account is necessary.
 
 ## Install
-1. Download [Collection 2.0.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.0.0/Symbaroum-Encounter-Collection.zip).
+1. Download [Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.1.0/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
-3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose **Overwrite All** for the complete edition-2 revision, including the three bundled samples. See [Content Maintenance](Content-Maintenance.md) for the existing-world walkthrough.
+3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose **Overwrite All** for the complete Edition 2.1.0 artwork update, including the three bundled samples. See [Content Maintenance](Content-Maintenance.md) for the existing-world walkthrough.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
 
 ## Workbook
@@ -78,7 +78,7 @@ Download the collection ZIP, extract it, open its packages directory, select EE-
 
 ![Example import progress](images/v113-import.png)
 
-For a new installation, the 3 core encounters are already bundled. Import the 40 additional packages, or select all 43 and let the importer skip the 3 existing IDs. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.
+For the complete artwork update, import all 43 packages with Overwrite All (including the three bundled encounters); active or suspended encounters are protected. Do not import the outer collection archive directly. The progress dialog uses a high-contrast heading and reports the current filename, processed count, Imported, Skipped and Failed. The workbook is an offline index; it is not imported as a Foundry package.
 
 For previously installed encounters, use the reviewed upgrade described in [Foundry Documents](Foundry-Documents.md#upgrade-an-existing-collection). Choose a duplicate policy when starting a package import; review existing IDs before overwriting. The revised workbook and packages reflect the same 43 encounter definitions.
 
@@ -95,7 +95,7 @@ For previously installed encounters, use the reviewed upgrade described in [Foun
 | Skipped — GM Selected | The GM chose Skip or declined a legacy review. |
 | Conflict | Actual GM edits or incompatible managed documents need review. |
 
-Overwrite All skips active/suspended runs and identical packages. Matched document UUIDs and history remain; optional archival mode retains previous documents. The collection is independently versioned at 2.0.0; do not reimport merely because the module version advances.
+Overwrite All skips active/suspended runs and identical packages. Matched document UUIDs and history remain; optional archival mode retains previous documents. The collection is independently versioned at 2.1.0; reimport all 43 packages for the artwork update, including the three samples. Do not reimport merely because the module version advances.
 
 ## Improved GM Guides
 

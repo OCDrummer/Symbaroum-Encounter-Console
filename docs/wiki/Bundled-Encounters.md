@@ -54,7 +54,7 @@ A winter caravan is stranded; GM decisions concern rescue, dwindling supplies an
 
 Each encounter has a separate folder in the Actors, Items, Journals and Roll Tables directories, where that document type exists. Tokens use original supplied portraits. The journal has structured phase pages and linked documents. The GM retains control over awarding rewards and applying consequences.
 
-Want more? Download and extract the optional [43-encounter collection](Encounter-Collection.md). Select the 40 additional individual ZIPs in the Library's Import Packages control; you do not need to reimport the three core encounters.
+Want more? Download and extract the optional [43-encounter collection](Encounter-Collection.md). To install the complete Edition 2.1.0 artwork update, select all 43 individual ZIPs in Library → Import → Import Packages, including the three bundled samples.
 
 ---
 

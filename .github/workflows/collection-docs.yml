@@ -1,0 +1,30 @@
+name: Sync collection artwork documentation
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  wiki:
+    if: contains(github.event.head_commit.message, '[collection-docs]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh affected wiki pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          wiki_dir="$RUNNER_TEMP/console-wiki"
+          git -c "http.https://github.com/.extraheader=$auth" clone "https://github.com/$GITHUB_REPOSITORY.wiki.git" "$wiki_dir"
+          for name in Encounter-Collection Bundled-Encounters Active-Encounter Content-Maintenance; do
+            cp "docs/wiki/$name.md" "$wiki_dir/$name.md"
+            sed -i -E 's@\]\(([A-Za-z0-9-]+)\.md\)@](\1)@g' "$wiki_dir/$name.md"
+            sed -i "s@](images/@](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/v1.1.20/docs/wiki/images/@g" "$wiki_dir/$name.md"
+          done
+          git -C "$wiki_dir" config user.name "github-actions[bot]"
+          git -C "$wiki_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$wiki_dir" add .
+          git -C "$wiki_dir" diff --cached --quiet || git -C "$wiki_dir" commit -m "Document Encounter Collection 2.1.0 artwork"
+          git -C "$wiki_dir" -c "http.https://github.com/.extraheader=$auth" push origin HEAD
