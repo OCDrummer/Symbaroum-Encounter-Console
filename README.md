@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.19](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.20](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -22,11 +22,11 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 ### Current build highlights
 
-- Unified compact visual styling, right-aligned section counts and installed version, contextual help, persistent tabs, sections and window geometry.
-- Both consoles display synchronized cumulative Travel, Search and Downtime Days when linked; either downtime button delegates to the existing Adventure Console day-resolution procedure.
-- Timestamped, multiline GM-only Session Notes in History, shared when integrated and archived on expedition reset.
-- Click the active encounter title in Adventure Console to open its current phase. Pending Actions and existing safeguards remain in place.
-- [Unified interface and time walkthrough](docs/wiki/Unified-Interface-and-Time.md) · [Session Notes](docs/wiki/Session-Notes.md)
+- Consistent compact Expedition Context, currency table alignment, and Session Notes with creation date and time.
+- Collapsible encounter master section with encounter-only expand/collapse controls; encounter-wide mechanics grouped above the current phase. Duplicate phase artwork is not shown in the active view.
+- Encounter-Specific Trackers display their current meaning, adjustment guidance and configured threshold; custom authors can define level labels. Encounters may have multiple trackers or none.
+- Compact activity history includes expedition day and real-world time for new entries, and records phases, trackers, objectives, events and reward/identification activity. Existing collection remains unchanged. Updated manuals, wiki and walkthroughs.
+
 
 ## Symbaroum Encounter Console
 
@@ -162,6 +162,13 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.20 — Compact encounter management and activity history
+
+- Consistent compact Expedition Context, currency table alignment, and Session Notes with creation date and time.
+- Collapsible encounter master section with encounter-only expand/collapse controls; encounter-wide mechanics grouped above the current phase. Duplicate phase artwork is not shown in the active view.
+- Encounter-Specific Trackers display their current meaning, adjustment guidance and configured threshold; custom authors can define level labels. Encounters may have multiple trackers or none.
+- Compact activity history includes expedition day and real-world time for new entries, and records phases, trackers, objectives, events and reward/identification activity. Existing collection remains unchanged. Updated manuals, wiki and walkthroughs.
+
 ### 1.1.19 — Unified Interface and Time
 
 - Shared interface, integrated downtime resolution, cumulative Search Days, persistent windows, timestamped Session Notes, active encounter link and updated guides.
@@ -171,12 +178,6 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 - Shared GM-only action queue, compact collapsible groups, integrated/standalone counts, private reminders and day-advance protection.
 - Persistent item claims, identification approvals and optional deferred rolls; narrative event review and resolution.
 - [Pending Actions walkthrough](docs/wiki/Pending-Actions.md).
-
-### 1.1.17 — Clean imports and complete GM Guides
-
-- Recommended clean overwrite with matched UUID retention, optional archival, contextual warnings and compact dialog.
-- Explicit journal page sort and headings, phase-specific guidance, links to native equipment, abilities, rewards and both item identities.
-- Safe guide refresh with GM-note protection and targeted collection errata.
 
 ## Bug Reports & Suggestions
 

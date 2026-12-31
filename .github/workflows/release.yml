@@ -75,7 +75,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Unified console design, shared expedition time, timestamped Session Notes and active-encounter navigation."
+          notes="Compact encounter management and activity history. Compact activity history includes expedition day and real-world time for new entries, and records phases, trackers, objectives, events and reward/identification activity. Existing collection remains unchanged. Updated manuals, wiki and walkthroughs."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then

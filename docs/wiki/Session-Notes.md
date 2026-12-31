@@ -13,7 +13,7 @@ Open **History → Session Notes**. The section sits above the mechanical histor
 
 | Example | Meaning |
 |---|---|
-| Expedition Day 13 · Dec 30, 2026 | In-game day when the note was created; real-world calendar date |
+| Expedition Day 13 · Dec 30, 2026 · 8:15 PM | In-game day when the note was created; real-world calendar date |
 | The party suspects a hidden chamber. | First line of a note |
 | Ask the keeper about it next session. | The same note's second line |
 

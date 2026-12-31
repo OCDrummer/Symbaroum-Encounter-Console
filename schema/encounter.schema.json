@@ -221,6 +221,17 @@
           "code": {
             "type": "string",
             "minLength": 1
+          },
+          "levels": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "adjustment": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [

@@ -1,3 +1,5 @@
+import {logAction} from "./activity-log.mjs";
+import {trackerLevel} from "./tracker-levels.mjs";
 export const ID="symbaroum-encounter-console";
 export const clone=x=>JSON.parse(JSON.stringify(x));
 export const statuses=["Pending","Current","Completed","Incomplete","Skipped","Abandoned"];
@@ -11,13 +13,13 @@ export function enter(run,id,{complete=false}={}){
  if(from===to)return;
  if(from>=0 && run.phaseStates[run.phase]==="Current")run.phaseStates[run.phase]=complete?"Completed":"Incomplete";
  if(to>from)for(let i=from+1;i<to;i++)if(run.phaseStates[phases[i].id]==="Pending")run.phaseStates[phases[i].id]="Skipped";
- run.phase=id;run.phaseStates[id]="Current";run.log.push("Entered "+phases[to].name);run.updatedAt=Date.now();
+ const revisited=run.phaseStates[id]!=="Pending"&&run.phaseStates[id]!=="Skipped";if(complete&&from>=0)logAction(run,"Completed Phase — "+phases[from].name);run.phase=id;run.phaseStates[id]="Current";logAction(run,(revisited?"Revisited Phase ":"Entered Phase ")+(to+1)+" — "+phases[to].name);
 }
 export function setPhaseStatus(run,id,status){
  if(!statuses.includes(status)||!(id in run.phaseStates))throw Error("Invalid phase status");
  if(status==="Current")return enter(run,id);
  if(id===run.phase)throw Error("Enter another phase before changing the current phase status.");
- run.phaseStates[id]=status;
+ if(run.phaseStates[id]!==status)logAction(run,"Phase "+(run.definition.phases.find(p=>p.id===id)?.name??id)+" — "+status);run.phaseStates[id]=status;
 }
 export function eligible(e,r){
  if(r.status!=="Active"&&!(r.status==="Suspended"&&e.trigger.kind==="day"&&["always","suspended"].includes(e.trigger.when)))return false;
@@ -37,10 +39,10 @@ export function eligible(e,r){
 export function fire(r,id,force=false){
  const e=r.definition.events.find(x=>x.id===id);
  if(!e||(!force&&!eligible(e,r))||r.events[id]==="Triggered")return null;
- r.events[id]="Triggered";if(!(e.actions??[]).length){(r.eventReview??={})[id]={status:"Pending",phase:e.phase??e.phases?.[0]??r.phase};}r.eventFires[id]=(r.eventFires[id]||0)+1;r.log.push("Event: "+e.title);r.updatedAt=Date.now();
+ r.events[id]="Triggered";if(!(e.actions??[]).length){(r.eventReview??={})[id]={status:"Pending",phase:e.phase??e.phases?.[0]??r.phase};}r.eventFires[id]=(r.eventFires[id]||0)+1;logAction(r,"Event Triggered — "+e.title);
  for(const a of e.actions||[]){
- if(a.kind==="counter")r.counters[a.id]=clampCounter(r,a.id,r.counters[a.id]+a.delta);
- if(a.kind==="objective")r.objectives[a.id]=a.value;
+ if(a.kind==="counter")setTracker(r,a.id,r.counters[a.id]+a.delta);
+ if(a.kind==="objective")setObjective(r,a.id,a.value);
  }
  return e;
 }
@@ -60,17 +62,17 @@ export function dayEvent(state,event){
 export function tickDays(state,delta){
  if(!Number.isSafeInteger(delta)||delta<=0)return [];
  const fired=[];
- for(const r of Object.values(state.runs))if(["Active","Suspended"].includes(r.status)){r.days+=delta;if(r.status==="Suspended")r.suspendedDays+=delta;fired.push(...evaluate(r).map(e=>({run:r,event:e})));}return fired;
+ for(const r of Object.values(state.runs))if(["Active","Suspended"].includes(r.status)){r.activityDay=state.context.day;r.days+=delta;if(r.status==="Suspended")r.suspendedDays+=delta;fired.push(...evaluate(r).map(e=>({run:r,event:e})));}return fired;
 }
 export function getStatus(s,id){const runs=Object.values(s.runs).filter(r=>r.encounterId===id);return runs.find(r=>r.status==="Active")?.status||runs.find(r=>r.status==="Suspended")?.status||(s.available[id]?"Available":s.resolvedStatus?.[id]||runs.at(-1)?.status||"Available");}
 export function start(s,id,runId,context){
  if(s.active)throw Error("Suspend or resolve the active encounter first.");
  const old=Object.values(s.runs).find(r=>r.encounterId===id&&r.status==="Suspended");
- if(old){old.status="Active";s.active=old.id;old.log.push("Resumed");old.updatedAt=Date.now();return old;}
+ if(old){old.status="Active";s.active=old.id;old.activityDay=s.context.day;logAction(old,"Encounter Resumed");return old;}
  if(!s.definitions[id]||getStatus(s,id)!=="Available")throw Error("Encounter is not available.");
- const r=newRun(s.definitions[id],context||s.context,runId);s.runs[r.id]=r;s.active=r.id;delete s.available[id];return r;
+ const r=newRun(s.definitions[id],context||s.context,runId);r.activityDay=(context||s.context).day;logAction(r,"Encounter Started");s.runs[r.id]=r;s.active=r.id;delete s.available[id];return r;
 }
-export function closeRun(s,status,outcome=""){const r=s.runs[s.active];if(!r)throw Error("No active encounter");if(!["Suspended","Completed","Abandoned"].includes(status))throw Error("Invalid status");r.status=status;r.updatedAt=Date.now();r.outcome=outcome;r.log.push(status+(outcome?": "+outcome:""));s.active=null;if(status==="Completed"||status==="Abandoned")(s.resolvedStatus??={})[r.encounterId]=status;return r;}
+export function closeRun(s,status,outcome=""){const r=s.runs[s.active];if(!r)throw Error("No active encounter");if(!["Suspended","Completed","Abandoned"].includes(status))throw Error("Invalid status");r.status=status;r.updatedAt=Date.now();r.outcome=outcome;r.activityDay=s.context.day;logAction(r,"Encounter "+status+(outcome?" — "+outcome:""));s.active=null;if(status==="Completed"||status==="Abandoned")(s.resolvedStatus??={})[r.encounterId]=status;return r;}
 export function reset(s,id){if(Object.values(s.runs).some(r=>r.encounterId===id&&["Active","Suspended"].includes(r.status)))throw Error("Resolve or abandon active/suspended runs first.");s.available[id]=true;}
 
 // One pass through history; no repeated run-array scans per library row.
@@ -85,7 +87,7 @@ export const sortLibrary=(all,index)=>[...all].sort((a,b)=>stateOrder.indexOf(in
 export const sortHistory=all=>[...all].reverse().sort((a,b)=>stateOrder.indexOf(a.status)-stateOrder.indexOf(b.status)||(b.updatedAt||0)-(a.updatedAt||0));
 
 export function canFind(r,t){return !!(r&&r.status==="Active"&&t.findCategory&&t.phases?.includes(r.phase)&&!r.findDraws?.[t.id]);}
-export function markFind(r,t){if(!canFind(r,t))throw Error("Find already used or not available in this phase.");(r.findDraws??={})[t.id]=true;r.log.push("Find Rolled: "+t.name);r.updatedAt=Date.now();}
+export function markFind(r,t){if(!canFind(r,t))throw Error("Find already used or not available in this phase.");(r.findDraws??={})[t.id]=true;logAction(r,"Find Rolled — "+t.name);}
 
 
 // Preserve the latest resolved eligibility independently of retained history.
@@ -116,5 +118,8 @@ export function resetConsole(s,linked=false){
 // Narrative consequences are adjudicated by the GM; trigger actions have already run.
 export function resolveEventReview(run,id,decision){
  const review=run?.eventReview?.[id];if(run?.status!=="Active"||review?.status!=="Pending"||!["Resolved","Dismissed"].includes(decision))throw Error("Event is no longer awaiting review.");
- review.status=decision;review.at=Date.now();const e=run.definition.events.find(x=>x.id===id);run.log.push("Event "+decision+": "+(e?.title??id));run.updatedAt=Date.now();return review;
+ review.status=decision;review.at=Date.now();const e=run.definition.events.find(x=>x.id===id);logAction(run,"Event "+decision+" — "+(e?.title??id));return review;
 }
+
+export function setTracker(r,id,value){const c=r.definition.counters.find(x=>x.id===id),old=r.counters[id],n=clampCounter(r,id,value);if(n!==old){r.counters[id]=n;logAction(r,c.label+": "+old+" → "+n+" · "+trackerLevel(r.definition,c,n));}return n;}
+export function setObjective(r,id,value){const o=r.definition.objectives.find(x=>x.id===id);if(!o)throw Error("Unknown objective");if(r.objectives[id]!==value){r.objectives[id]=value;logAction(r,"Objective "+(value?"Completed":"Reopened")+" — "+o.label);}}

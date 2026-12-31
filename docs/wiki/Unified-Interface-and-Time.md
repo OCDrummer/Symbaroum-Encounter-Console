@@ -26,3 +26,5 @@ When linked and an encounter is Active, the Adventure Console displays a single 
 ![Active encounter title in Adventure Console — sample data](https://raw.githubusercontent.com/OCDrummer/Symbaroum-Adventure-Console/v1.1.46/assets/guide/Compact_Active_Encounter.png)
 
 See [Pending Actions](Pending-Actions.md), [Session Notes](Session-Notes.md) and [GM Tools](GM-Tools.md).
+
+Both consoles use the compact **Expedition Context** section: Region and Habitat selectors are editable in Adventure Console and locked to the synchronized values in linked Encounter Console. The collapsed header shows the context and party count; the expanded section contains the selectors. Session Notes show expedition day, real-world date and local creation time.

@@ -4,7 +4,7 @@ const flag="encounterHistoryArchive",recordFlag="encounterHistoryRun";
 const privateDoc=(doc,users)=>!Object.entries(doc.ownership||{}).some(([k,v])=>v>0&&(k==="default"||!users.get(k)?.isGM));
 const checkPrivate=(doc,users)=>{if(!privateDoc(doc,users))throw Error("History archive permissions must be GM-only.");};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const summary=r=>'<h2>'+esc(r.definition.title)+'</h2><p>'+esc(r.status)+' · Expedition Day '+esc(r.context.day)+' · '+esc(r.days)+' elapsed days</p><p>Outcome: '+esc(r.outcome)+'</p><p>GM Notes: '+esc(r.notes)+'</p><h3>Activity Log</h3>'+r.log.map(x=>'<p>'+esc(x)+'</p>').join("");
+const summary=r=>'<h2>'+esc(r.definition.title)+'</h2><p>'+esc(r.status)+' · Expedition Day '+esc(r.context.day)+' · '+esc(r.days)+' elapsed days</p><p>Outcome: '+esc(r.outcome)+'</p><p>GM Notes: '+esc(r.notes)+'</p><h3>Activity Log</h3>'+(r.log??[]).map((x,i)=>'<p>'+(r.logMeta?.[i]?esc("Day "+r.logMeta[i].day+" · "+new Date(r.logMeta[i].at).toLocaleString()+" — "):"")+esc(x)+'</p>').join("");
 
 export function archiveStore({journals,users,createJournal}){
  const all=()=>Array.from(journals).filter(j=>j.getFlag(ID,flag)===true);

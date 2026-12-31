@@ -21,3 +21,5 @@ For Awards, unallocated money can remain in the recovery ledger. For Removals, a
 ![Inline currency distribution example](images/inline-currency.png)
 
 [← Previous: GM Tools](GM-Tools.md) · [Next: Content Maintenance →](Content-Maintenance.md)
+
+**Allocation alignment:** the Character / Balance heading and check box share a vertically centered row. Thaler, Shilling, Orteg and % align centrally with their allocation controls. Review Distribution is centered below the totals.

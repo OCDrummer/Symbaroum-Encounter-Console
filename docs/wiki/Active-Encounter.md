@@ -36,7 +36,7 @@ Click another phase row or choose **Current** from its status selector. **Next P
 | GM Guidance | Read the private explanation, tests, modifiers and potential outcomes |
 | Phase Objectives | Check the objectives as the characters achieve them |
 | Phase Events | Trigger or review configured events |
-| Phase Trackers | Use plus/minus counters where the encounter defines them |
+| Phase-Specific Trackers | Use plus/minus counters where the encounter defines them |
 | Actors and Creatures | Click a native actor link or drag the actor row to the scene |
 | Items and Powers | Open linked native item sheets |
 | Roll Tables | Read context, click the name to inspect, or press Roll |
@@ -108,3 +108,9 @@ Activating an encounter creates a single GM-only phase card with the encounter t
 ## Access the encounter journal
 
 The GM-only phase card header includes a book icon next to the title when the generated encounter journal is linked. Hover for Open Encounter Journal and click to open it even when the card is collapsed. Phase element icons have tooltips describing their mechanics. Players are not sent GM-only journal links.
+
+## Compact encounter navigation
+
+The active encounter title remains a link to its guide. The disclosure arrow on its surrounding section collapses or expands all encounter content. The two double-chevron controls at the right of that header expand or collapse the encounter's nested sections only; they do not change Expedition Context, Pending Actions or other console panels.
+
+The encounter-wide overview groups events, objectives, encounter-specific trackers and time controls separately from the narrative phases and current phase. Phase-specific material remains inside Current Phase. The artwork section has no reserved image height while closed. When the same artwork is supplied for the encounter and its phase, the active view avoids displaying it twice. Existing collection artwork is not replaced by the software release.

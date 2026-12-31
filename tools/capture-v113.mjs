@@ -4,7 +4,7 @@ globalThis.Hooks={once(){},on(){}};
 const user={id:"GM",isGM:true,active:true,getFlag(){return null;}};
 const users=[user];
 globalThis.game={user,users,world:{id:"guide"},journal:[],settings:{get:(_ns,key)=>key==="soundEvents"?{}:"gm"},modules:new Map([["symbaroum-adventure-console",{active:false}]]),actors:{contents:["Arastor","Boru","Brackish","Fenya","Hugly"].map((name,i)=>({id:"P"+i,uuid:"Actor.P"+i,name,hasPlayerOwner:true,img:"modules/symbaroum-encounter-console/assets/"+["hadrik-actor.webp","rhen.webp","varda.webp","edrena-token.webp","creditor-token.webp"][i]}))},combats:{contents:[]}};
-game.modules.set("symbaroum-encounter-console",{active:true,version:"1.1.19"});
+game.modules.set("symbaroum-encounter-console",{active:true,version:"1.1.20"});
 game.modules.get("symbaroum-adventure-console").api={expeditionTimeStatus:()=>({day:5,elapsed:4,dayCounts:{travel:2,exploration:1,downtime:1},busy:false,blocked:false}),advanceIntegratedDay:async()=>true};
 globalThis.fromUuidSync=()=>null;
 const {renderConsoleHTML,viewState}=await import("../scripts/main.mjs");

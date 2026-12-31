@@ -63,3 +63,6 @@ For a finite contextual discovery, add a phase-scoped roll table with `findCateg
 ---
 
 [← Previous: Creator Guide](Creator-Guide.md) · [Next: Testing and Limitations →](Testing-and-Limitations.md)
+
+## Optional counter presentation
+A counter may contain `levels` (an object mapping integer values to concise GM-facing meanings) and `adjustment` (a string explaining when to increase/decrease). The min/max and trigger rules remain authoritative; these optional fields are presentation guidance. Older SEEF packages remain compatible.

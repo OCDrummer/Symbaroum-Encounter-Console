@@ -78,3 +78,9 @@ The compact toolbar combines record counts, archive/export/delete icon buttons, 
 
 
 See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.
+
+## Compact Activity Log
+
+Expand Activity Log for the newest actions first. New entries include expedition day and real-world local time; hover the time for the full date and timestamp. The log records starts, resumed/suspended runs, phase transitions, tracker and objective changes, triggered events, rolls, and linked recovery and identification actions. Historic entries without timestamps show a dash, not a fabricated time. Session Notes remain separate multiline expedition notes.
+
+Example: `Day 5 · 20:15   Visibility: 1 → 2`. Opening or collapsing a section is not a story action.

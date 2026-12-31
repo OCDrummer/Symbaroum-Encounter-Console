@@ -33,3 +33,5 @@ See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual c
 
 
 See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.
+
+For the compact encounter master, see [Active Encounter](Active-Encounter.md); for counter levels and adjustment hints, see [Events and Mechanics](Events-and-Mechanics.md). [History](History.md) explains the timestamped Activity Log. These software changes retain compatibility with the existing Edition 2 encounter collection.

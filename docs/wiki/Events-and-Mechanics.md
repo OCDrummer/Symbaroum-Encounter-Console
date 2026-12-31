@@ -60,3 +60,9 @@ Simple elapsed thresholds are implemented. With integration enabled, persisted e
 
 
 See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual controls, private reminders and day-advance protection.
+
+## Encounter-Specific Trackers
+
+A tracker represents a mechanic particular to a scene or encounter, not a universal ability. Some adventures have no trackers; others have several. For example, The Barge of Reed Names tracks **Visibility**: 0/3 Undetected, 1/3 Risk of Discovery, 2/3 Discovery Imminent, and 3/3 Trader Spots Cargo. Click + or − when the fictional circumstances justify a change. The adjacent level meaning updates, and the hover explanation describes adjustment guidance and configured thresholds. Controls are disabled at their bounds. Reducing a tracker does not undo an event already triggered. Phase-specific trackers are displayed within their phase.
+
+Authors may provide optional `levels` keyed by numeric counter value and an `adjustment` guidance string. For existing definitions without these fields, the console uses known collection meanings, configured threshold titles, or a generic progress label where no authored meaning exists.

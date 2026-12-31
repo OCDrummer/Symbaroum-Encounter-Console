@@ -62,3 +62,5 @@ Player-facing narration and item claim cards do not expose hidden identities. Th
 Use **GM Tools → Reset and Maintenance → Refresh GM Guides**. No reimport is required. A page that matches the previous generated layout is updated and reordered. An appended GM note is preserved. A rewritten or ambiguous page is kept and reported; manually incorporate new content if desired. Existing journal/page UUIDs remain wherever matched, and active or suspended encounters are skipped.
 
 [← Previous: Content Maintenance](Content-Maintenance.md) · [Next: Integration →](Integration.md)
+
+The compact encounter master encloses the entire active encounter. Its scoped chevrons do not affect the expedition header. Encounter-wide mechanics and phase content remain distinct. Tracker level descriptions are provided when available; repeated encounter/phase artwork is suppressed in the active console. See [Active Encounter](Active-Encounter.md) and [Events and Mechanics](Events-and-Mechanics.md).

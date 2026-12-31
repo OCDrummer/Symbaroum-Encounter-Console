@@ -4,6 +4,13 @@
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
 
+## 1.1.20 — Compact encounter management and activity history
+
+- Consistent compact Expedition Context, currency table alignment, and Session Notes with creation date and time.
+- Collapsible encounter master section with encounter-only expand/collapse controls; encounter-wide mechanics grouped above the current phase. Duplicate phase artwork is not shown in the active view.
+- Encounter-Specific Trackers display their current meaning, adjustment guidance and configured threshold; custom authors can define level labels. Encounters may have multiple trackers or none.
+- Compact activity history includes expedition day and real-world time for new entries, and records phases, trackers, objectives, events and reward/identification activity. Existing collection remains unchanged. Updated manuals, wiki and walkthroughs.
+
 ## 1.1.19 — Unified interface and shared timekeeping
 
 - Shared compact visual standard, right-aligned counts, installed-version indicator, contextual help and per-user window persistence.
