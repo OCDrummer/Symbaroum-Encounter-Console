@@ -43,7 +43,7 @@ For Stillroot, increase Activity when the PCs disturb a node or otherwise escala
 
 | Clock | Authority |
 |---|---|
-| Expedition day | Standalone Advance Day or compatible Adventure Console event |
+| Expedition day | Standalone Advance to Downtime Day or completed Adventure Console day |
 | Combat rounds | Foundry's linked combat, if the encounter includes a round trigger |
 | Local elapsed minutes | GM uses +5, +15, +30 or +60 controls, when configured |
 | Suspended days | Recorded separately when expedition days advance |

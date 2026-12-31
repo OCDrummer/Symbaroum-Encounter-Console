@@ -109,7 +109,7 @@ export function autoArchiveIds(s){
 // Reset run state only; installed content and integration authority survive.
 export function resetConsole(s,linked=false){
  s.runs={};s.active=null;s.available={};s.resolvedStatus={};s.history=[];s.seenDays=[];
- if(!linked){s.context.day=1;delete s.adventureClock;}
+ if(!linked){s.context.day=1;s.context.dayCounts={travel:0,exploration:0,downtime:0};delete s.adventureClock;}
  return s;
 }
 

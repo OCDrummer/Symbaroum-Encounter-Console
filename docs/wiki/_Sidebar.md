@@ -33,3 +33,6 @@
 - [Request a feature](https://github.com/OCDrummer/Symbaroum-Encounter-Console/issues/new?template=feature_request.md)
 
 - [Build History — all releases](Build-History.md)
+
+- [Unified Console Interface and Time](Unified-Interface-and-Time.md)
+- [Session Notes](Session-Notes.md)

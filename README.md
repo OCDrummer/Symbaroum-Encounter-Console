@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.18](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.19](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -22,10 +22,11 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 ### Current build highlights
 
-- Compact import dialog with contextual warnings; **Overwrite All** replaces managed content without keeping whole archived revisions. Optional **Overwrite All and Archive** retains previous versions.
-- Matching native documents and guide pages retain UUIDs; active/suspended encounters and unchanged packages are skipped. Stage, validate and roll back failed replacements.
-- Ordered, readable GM Guides with cast, phase-specific tactics, clues, relevant equipment, powers, rewards, roll tables and GM-only apparent/true item identities.
-- **Refresh GM Guides** updates installed generated guides and retains appended notes or edited pages; no collection reimport required.
+- Unified compact visual styling, right-aligned section counts and installed version, contextual help, persistent tabs, sections and window geometry.
+- Both consoles display synchronized cumulative Travel, Search and Downtime Days when linked; either downtime button delegates to the existing Adventure Console day-resolution procedure.
+- Timestamped, multiline GM-only Session Notes in History, shared when integrated and archived on expedition reset.
+- Click the active encounter title in Adventure Console to open its current phase. Pending Actions and existing safeguards remain in place.
+- [Unified interface and time walkthrough](docs/wiki/Unified-Interface-and-Time.md) · [Session Notes](docs/wiki/Session-Notes.md)
 
 ## Symbaroum Encounter Console
 
@@ -161,6 +162,10 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.19 — Unified Interface and Time
+
+- Shared interface, integrated downtime resolution, cumulative Search Days, persistent windows, timestamped Session Notes, active encounter link and updated guides.
+
 ### 1.1.18 — Pending Actions
 
 - Shared GM-only action queue, compact collapsible groups, integrated/standalone counts, private reminders and day-advance protection.
@@ -172,13 +177,6 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 - Recommended clean overwrite with matched UUID retention, optional archival, contextual warnings and compact dialog.
 - Explicit journal page sort and headings, phase-specific guidance, links to native equipment, abilities, rewards and both item identities.
 - Safe guide refresh with GM-note protection and targeted collection errata.
-
-### 1.1.16 — Reliable collection revisions
-
-- Stage and link complete replacements before switching the Library entry; preserve old native documents, notes, permissions and history.
-- Recognize repeat ZIPs; skip active/suspended runs; retain conservative in-place updates and independent copies.
-- Roll back staged documents and ownership flags if installation or state commit fails.
-
 
 ## Bug Reports & Suggestions
 

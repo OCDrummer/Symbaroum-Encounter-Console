@@ -30,3 +30,6 @@ Find the bridge encounter under Available. Open its GM Guide and start. Read App
 
 
 See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual controls, private reminders and day-advance protection.
+
+
+See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.

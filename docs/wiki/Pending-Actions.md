@@ -32,12 +32,12 @@ The bell sends a private reminder to the eligible online player(s), referencing 
 
 ## Day advancement
 
-Before starting a Travel, Search, Downtime or standalone Expedition Day, the console checks its pending actions (both consoles when integrated). Advancing time remains the Adventure Console's responsibility when linked.
+Before starting a Travel, Search, Downtime or standalone Expedition Day, the console checks its pending actions (both consoles when integrated). Either header delegates linked day advancement to Adventure Console, which retains authoritative timekeeping. Both buttons are disabled during resolution.
 
 | State | Result |
 |---|---|
 | No pending actions | Proceed normally. |
-| Outstanding nonblocking claims, identification or narrative events | View Pending Actions or Advance Day. Records remain pending. |
+| Outstanding nonblocking claims, identification or narrative events | View Pending Actions or advance the day. Records remain pending. |
 | Requested death/recovery test or death confirmation outstanding | Resolve it first; no new day begins. |
 | Generated day waiting for manual completion | Complete that day using the existing control; it cannot start another day. |
 
@@ -48,3 +48,6 @@ For example, a claim and an identification request produce a warning but do not 
 New narrative events that fire without automatic state actions are added to Awaiting GM. Review displays their originating encounter, phase, trigger and narrative guidance. After adjudicating the consequence, select **Resolve**; **Defer** leaves it pending; **Dismiss** records that it was intentionally skipped. Open Pending Action navigates to the originating encounter. Triggered events with automatic counter/objective actions are already applied and are not queued; review never executes those effects twice. Previously fired events are not retroactively assumed unresolved. Temporarily suspended encounter events disappear until resumed; claims and identification requests remain available.
 
 [← GM Tools](GM-Tools.md) · [Next: Events and Mechanics →](Events-and-Mechanics.md)
+
+
+See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.

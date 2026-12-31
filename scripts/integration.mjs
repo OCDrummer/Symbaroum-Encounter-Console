@@ -14,7 +14,7 @@ export function adventureContext(user,actors=[],assigned=[],controlled=[]){
  const party=Array.isArray(e.roster)?e.roster.filter(u=>lookup.has(u)):automaticActors(all,assigned,e.autoExclusions??[]).map(a=>a.uuid);
  const ids=[...new Set(party.map(u=>u.startsWith("Actor.")?u.slice(6):u))];
  const partyStatus=Object.fromEntries(ids.map(i=>[i,e.health?.["Actor."+i]?.transformed?"Abomination":e.deathTests?.["Actor."+i]?.dead?"Dead":e.partyStatus?.["Actor."+i]==="Absent"?"Absent":(e.health?.["Actor."+i]?.mode==="console"?e.health?.["Actor."+i]?.tough:all.find(a=>a.id===i)?.system?.health?.toughness?.value)===0?"Incapacitated":e.partyStatus?.["Actor."+i]??"Active"]));
- return {autoExclusions:e.autoExclusions??[],partyStatus,day:day+1,elapsed,source:user.id,region:regions[p.reg??"Bright"]||p.reg,habitat:habitats[p.hab??"forest"]||p.hab,party:[...new Set(party.map(u=>u.startsWith("Actor.")?u.slice(6):u))]};
+ return {dayCounts:e.dayCounts??{travel:day,exploration:0,downtime:0},autoExclusions:e.autoExclusions??[],partyStatus,day:day+1,elapsed,source:user.id,region:regions[p.reg??"Bright"]||p.reg,habitat:habitats[p.hab??"forest"]||p.hab,party:[...new Set(party.map(u=>u.startsWith("Actor.")?u.slice(6):u))]};
  }catch{return null;}
 }
 export function applyAdventureContext(s,ctx,tick){
@@ -25,7 +25,7 @@ export function applyAdventureContext(s,ctx,tick){
  const delta=ctx.elapsed-prev.elapsed;
  fired=tick(s,delta);
  }
- s.context={...s.context,region:ctx.region,habitat:ctx.habitat,day:ctx.day,party:ctx.party,partyStatus:ctx.partyStatus??{},autoExclusions:ctx.autoExclusions??[]};
+ s.context={...s.context,region:ctx.region,habitat:ctx.habitat,day:ctx.day,dayCounts:ctx.dayCounts??{travel:Math.max(0,ctx.day-1),exploration:0,downtime:0},party:ctx.party,partyStatus:ctx.partyStatus??{},autoExclusions:ctx.autoExclusions??[]};
  s.adventureClock={source:ctx.source,elapsed:ctx.elapsed};return fired;
 }
 

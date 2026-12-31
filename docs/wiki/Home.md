@@ -78,3 +78,6 @@ For bug reports, include your module, Foundry VTT and Symbaroum system versions,
 - [Build History — all releases](Build-History.md)
 
 For complete adventure journals and safe refresh, see [GM Guides](GM-Guides.md).
+
+
+See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.

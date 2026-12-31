@@ -75,3 +75,6 @@ The compact toolbar combines record counts, archive/export/delete icon buttons, 
 ---
 
 [← Previous: Encounter Editor](Encounter-Editor.md) · [Next: GM Tools →](GM-Tools.md)
+
+
+See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.

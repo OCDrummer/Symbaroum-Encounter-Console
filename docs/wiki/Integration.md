@@ -13,7 +13,7 @@ The Encounter Console runs independently. If Symbaroum Adventure Console is enab
 2. Open Encounter Console → **GM Tools → Adventure Console Integration**.
 3. Check **Enable Integration**. The compact integration line shows Connected; the expedition header and context show day, region and habitat, while Party Roster shows the character count and Synchronized status.
 4. In Adventure Console change the party or location; the next persisted update refreshes the Encounter Console. Click **Use Current Context** in Library to apply current expedition filters.
-5. Advance a travel, exploration or downtime day in Adventure Console. The Encounter Console receives the completed day and advances eligible encounter deadlines. The independent Advance Day button is hidden.
+5. Advance a travel, exploration or downtime day in Adventure Console. The Encounter Console receives the completed day and advances eligible encounter deadlines. Either console’s Advance to Downtime Day button invokes the same Adventure Console operation. Travel and site search still use the Adventure Console.
 
 ![Connected mode, single switch and synchronized context](images/v113-gm-connected.png)
 
@@ -22,7 +22,7 @@ The Encounter Console runs independently. If Symbaroum Adventure Console is enab
 | State | Behavior |
 |---|---|
 | Connected | Day, region, habitat and party are read-only; Adventure Console owns them |
-| Standalone | Local fields and Advance Day are editable |
+| Standalone | Local context and Advance to Downtime Day are independent. |
 | Disconnected | Last synchronized context is retained when Adventure Console is disabled |
 | Not Installed | No connection possible; standalone remains available |
 
@@ -51,7 +51,10 @@ Standalone Encounter membership and name exclusions are restored after unlinking
 
 ## Header and connection example
 
-The link icon on the right of the expedition header shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. The Encounter Console Advance Day button is present only in standalone mode. Adventure Console's Advance to Downtime Day remains available regardless of integration. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, **Open Encounter Console** is an independent launcher even when integration is unchecked.
+The link icon on the right of the expedition header shows Integrated or Standalone (hover for the explanation); click it to reach Integration controls. Both headers show Advance to Downtime Day N. While linked, either button invokes the Adventure Console procedure; the Encounter Console does not maintain a second clock. Both controls are unavailable during resolution. Connection status and party roster status are separate. Roster comparison uses membership and statuses rather than row ordering. A missing/inactive companion has no integration controls. If the companion is available, **Open Encounter Console** is an independent launcher even when integration is unchecked.
 
 
 See [Pending Actions](Pending-Actions.md) for outstanding requests, contextual controls, private reminders and day-advance protection.
+
+
+See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.

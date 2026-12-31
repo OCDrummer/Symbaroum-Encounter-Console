@@ -19,6 +19,8 @@ test("separate editable exclusions in linked mode; header and context remain com
  const s=defaults();s.preferences.integration=true;s.context.autoExclusions=["Party","Camp Guard"];viewState.tab="GM Tools";
  const h=renderConsoleHTML(s);
  assert.match(h,/data-section="automatic-exclusions"/);assert.match(h,/data-exclusion-name/);assert.match(h,/Camp Guard/);assert.match(h,/data-action="exclusionRemove"/);
- assert.match(h,/data-action="integrationSettings"/);assert.match(h,/Expedition Context/);assert.doesNotMatch(h,/data-action="day"/);
+ assert.match(h,/data-action="integrationSettings"/);assert.match(h,/Expedition Context/);assert.match(h,/data-action="day"/);assert.match(h,/Advance to Downtime Day 1/);assert.match(h,/Travel Days: 0 · Search Days: 0 · Downtime Days: 0/);assert.match(h,/Update Adventure Console to enable shared advancement/);
  assert.equal((h.match(/data-section="maintenance"/g)||[]).length,1);
 });
+
+test("linked downtime button uses authoritative counts and displays busy state",()=>{const s=defaults();s.preferences.integration=true;s.context.day=12;const a=game.modules.get("symbaroum-adventure-console"),old=a.api;a.api={expeditionTimeStatus:()=>({day:13,dayCounts:{travel:5,exploration:5,downtime:2},busy:true}),advanceIntegratedDay:async()=>true};viewState.tab="GM Tools";const h=renderConsoleHTML(s);assert.match(h,/Expedition Day 13/);assert.match(h,/data-action="day" data-value="13" title="Day resolution in progress." disabled/);assert.match(h,/Advance to Downtime Day 3/);assert.match(h,/Travel Days: 5 · Search Days: 5 · Downtime Days: 2/);a.api=old;});

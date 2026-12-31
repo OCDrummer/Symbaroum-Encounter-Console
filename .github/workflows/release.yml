@@ -38,6 +38,7 @@ jobs:
           python tools/capture-new-release.py
           python tools/capture-inline-currency.py
           python tools/capture-pending.py
+          python tools/capture-session-notes.py
           python tools/prepare-v113.py
       - name: Verify module
         env:
@@ -60,7 +61,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add encounters/bridge.json encounters/stillroot.json encounters/caravan.json collection/encounters collection/index.json "collection/Symbaroum Encounter Item Identity Associations.xlsx" docs/wiki/images docs/user-manual.html docs/pending-actions.html assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
+          git add encounters/bridge.json encounters/stillroot.json encounters/caravan.json collection/encounters collection/index.json "collection/Symbaroum Encounter Item Identity Associations.xlsx" docs/wiki/images docs/user-manual.html docs/pending-actions.html docs/help assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
           git diff --cached --quiet || git commit -m "Refresh illustrated stable GM handbook and catalog"
           git fetch origin main
           git merge --no-edit origin/main
@@ -74,7 +75,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="Shared Pending Actions, private reminders, persistent roll authorization and day-advance protection."
+          notes="Unified console design, shared expedition time, timestamped Session Notes and active-encounter navigation."
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
