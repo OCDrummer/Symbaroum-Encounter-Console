@@ -1,0 +1,50 @@
+name: Publish collection artwork edition
+on:
+  push:
+    branches: [collection-artwork-2.1]
+permissions:
+  contents: write
+jobs:
+  collection:
+    if: contains(github.event.head_commit.message, '[publish-collection-art]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct and validate collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install pillow jsonschema
+          mkdir -p artwork-release/collection artwork-release/source
+          gh release download collection-v2.0.0 --pattern Symbaroum-Encounter-Collection.zip --dir artwork-release/source
+          unzip -q artwork-release/source/Symbaroum-Encounter-Collection.zip -d artwork-release/collection
+          for batch in 1 2; do cat collection/artwork-update/art${batch}-* | tar -xf - -C artwork-release; done
+          python collection/artwork-update/build-edition.py artwork-release artwork-release/artwork
+          cat collection/artwork-update/workbook-* > artwork-release/collection/Symbaroum-Encounter-Collection.xlsx
+          python collection/artwork-update/check-workbook.py artwork-release/collection/Symbaroum-Encounter-Collection.xlsx artwork-release/collection/encounters
+          python -c 'import json,jsonschema,pathlib; v=jsonschema.Draft202012Validator(json.load(open("schema/encounter.schema.json"))); [v.validate(json.load(open(p))) for p in pathlib.Path("artwork-release/collection/encounters").glob("*.json")]'
+          node --input-type=module - <<'JS'
+          import fs from 'node:fs/promises';import {validate} from './scripts/validate.mjs';import {unpackPackage} from './scripts/package.mjs';
+          for(const f of await fs.readdir('artwork-release/collection/packages')) {const {d}=await unpackPackage(new Uint8Array(await fs.readFile('artwork-release/collection/packages/'+f)));const v=validate(d);if(v.errors.length)throw Error(d.id+': '+v.errors.join('; '));}
+          JS
+          python collection/artwork-update/package-edition.py artwork-release
+      - name: Publish separate collection release (not latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          tag=collection-v2.1.0
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" artwork-release/collection-dist/* --target "$GITHUB_SHA" --title 'Encounter Collection Edition 2.1.0 — 175 Phase Illustrations' --notes-file artwork-release/collection/README.md --draft --latest=false
+          fi
+          gh release view "$tag" --json assets --jq '.assets[].name' | sort > /tmp/assets
+          find artwork-release/collection-dist -maxdepth 1 -type f -printf '%f\n' | sort > /tmp/expected
+          diff /tmp/assets /tmp/expected
+          gh release edit "$tag" --draft=false --prerelease=false --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$latest"
+          test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = false
