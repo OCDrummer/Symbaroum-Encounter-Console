@@ -416,7 +416,9 @@
 <p>The GM-only phase card header includes a book icon next to the title when the generated encounter journal is linked. Hover for Open Encounter Journal and click to open it even when the card is collapsed. Phase element icons have tooltips describing their mechanics. Players are not sent GM-only journal links.</p>
 <h2>Compact encounter navigation</h2>
 <p>The active encounter title remains a link to its guide. The disclosure arrow on its surrounding section collapses or expands all encounter content. The two double-chevron controls at the right of that header expand or collapse the encounter's nested sections only; they do not change Expedition Context, Pending Actions or other console panels.</p>
-<p>The encounter-wide overview groups events, objectives, encounter-specific trackers and time controls separately from the narrative phases and current phase. Phase-specific material remains inside Current Phase. The artwork section has no reserved image height while closed. When the same artwork is supplied for the encounter and its phase, the active view avoids displaying it twice. Collection Edition 2.1.0 supplies distinct artwork for all 175 phases across 43 encounters. Import the collection packages to update the artwork; a console software update is not required.</p><hr><h1>Events, Trackers and Time</h1>
+<p>The encounter-wide overview groups events, objectives, encounter-specific trackers and time controls separately from the narrative phases and current phase. Phase-specific material remains inside Current Phase. The artwork section has no reserved image height while closed. When the same artwork is supplied for the encounter and its phase, the active view avoids displaying it twice. Collection Edition 2.1.0 supplies distinct artwork for all 175 phases across 43 encounters. Import the collection packages to update the artwork; a console software update is not required.</p>
+<h2>Compact scrolling and artwork</h2>
+<p>The active encounter has one scrolling body between the encounter heading and lifecycle controls. Expand or collapse the encounter as a whole or individual sections. Encounter and phase artwork remain separate, scene-specific illustrations; use the image icon to show a selected illustration to connected players. Theme text can be hidden in <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools#display-settings">Display Settings</a>.</p><hr><h1>Events, Trackers and Time</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Events and Mechanics</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Active-Encounter">Active Encounter</a></p>
 <h2>Events</h2>
@@ -745,7 +747,9 @@
 <p>When linked and an encounter is Active, the Adventure Console displays a single clickable title directly below Pending Actions. The right side shows Phase N of M; hover to read the current phase name. Select the title to open the Encounter Console's Active Encounter tab. It disappears when suspended, completed, abandoned or disconnected.</p>
 <p><img alt="Active encounter title in Adventure Console — sample data" src="https://raw.githubusercontent.com/OCDrummer/Symbaroum-Adventure-Console/v1.1.46/assets/guide/Compact_Active_Encounter.png" /></p>
 <p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Pending-Actions">Pending Actions</a>, <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Session-Notes">Session Notes</a> and <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools">GM Tools</a>.</p>
-<p>Both consoles use the compact <strong>Expedition Context</strong> section: Region and Habitat selectors are editable in Adventure Console and locked to the synchronized values in linked Encounter Console. The collapsed header shows the context and party count; the expanded section contains the selectors. Session Notes show expedition day, real-world date and local creation time.</p><hr><h1>GM Tools — Configure the encounter console</h1>
+<p>Both consoles use the compact <strong>Expedition Context</strong> section: Region and Habitat selectors are editable in Adventure Console and locked to the synchronized values in linked Encounter Console. The collapsed header shows the context and party count; the expanded section contains the selectors. Session Notes show expedition day, real-world date and local creation time.</p>
+<h2>Display preferences and artwork</h2>
+<p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools#display-settings">Display Settings</a> for theme labels, artwork defaults, targeted sharing, per-console reset and click-to-fit window resizing. These controls do not alter expedition or encounter progress.</p><hr><h1>GM Tools — Configure the encounter console</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / GM Tools</p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Integration">Integration</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">History</a></p>
 <p>Expand only the section you need. Hover over the small question mark at the right of a section title for a short explanation. Individual actions and status labels also have concise tooltips.</p>
@@ -789,19 +793,136 @@
 </ul>
 <h2>Chat card presentation</h2>
 <p>Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.</p>
+<h2>Display Settings</h2>
+<p>Three separate controls: <strong>Show Encounter Theme Text</strong> (on by default), <strong>Expand Artwork by Default</strong> (on), and <strong>Reset Display Preferences</strong>. Hover over any control or the section help button to learn its purpose. Theme text can be hidden once you recognize the icons; tooltips remain. The artwork default applies to the console and new chat cards; individual remembered states take precedence. Reset is specific to the GM and console and changes presentation only: theme names and artwork on, GM Tools and Pending Actions collapsed, active encounter/current phase and Read Aloud/GM Guidance expanded, chat body and artwork open, Roll Details closed. The default width is 620px, with automatic content height within the screen. Adventure opens on Adventure; Encounter opens Active Encounter if active, otherwise Library. Clicking the lower-right resize handle without dragging fits the window to its visible content; dragging still resizes normally.</p>
+<p><strong>Show Artwork to Players</strong> (image icon) is distinct from Reveal Item to Players (share nodes), Reveal True Identity (eye), Conceal True Identity (crossed eye), Open Journal Entry (book), and Open Item Sheet (external arrow). Click the artwork icon, select one, several or all connected players in the compact recipient selector, then choose Share Artwork (N). It opens an image popout, not a revealed item or journal; selection does not change ownership, identities, or chat visibility.</p>
+<p><img alt="Display Settings" src="modules/symbaroum-encounter-console/docs/wiki/images/Display_Settings.png" /></p>
+<p><img alt="Artwork Recipient Selection" src="modules/symbaroum-encounter-console/docs/wiki/images/Artwork_Recipients.png" /></p>
 <h2>Sound Settings</h2>
-<p>Each console has a compact Sound Settings section in GM Tools. Select an audio file with the folder icon, clear it with ×, choose the audience, adjust the volume, and use the play icon to preview locally. No file means no sound; <strong>None</strong> or 0% volume also silences the event. <strong>Player</strong> means the active owner of the affected character (requesting owner for identification), <strong>GM</strong> means active GMs, and <strong>All Players</strong> excludes GMs. For party-wide events choose All Players or GM; Player has no target if there is no affected character. All Players may announce otherwise private event timing; select Player or GM for private discoveries.</p>
-<p>Events and routing: see <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a>. Encounter also supports Encounter Started and Encounter Completed.</p>
-<p>Death-test controls and cues are provided by Adventure Console, not Encounter Console.</p>
-<p><img alt="Sound Settings: select a file, target an audience, set volume and test locally." src="modules/symbaroum-encounter-console/docs/wiki/images/v117-sound-settings.png" /></p>
-<p><strong>Example:</strong> choose a short chime for Identity Reveal, set Player and 45%, then use the play button to preview. Choose a different cue for Item Received. Leave all other rows blank until you want them.</p>
-<p><strong>If a sound does not play:</strong> verify Foundry’s Interface audio slider and global mute, and click the row’s play button to test the selected file locally. An unavailable or unsupported file produces a warning identifying that file. This preview does not need an identification or other gameplay event, and does not affect other clients. The V13 sound playback hotfix preserves previously selected files, volume and audience settings.</p>
-<hr />
-<p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/History">← Previous: History</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">Next: Currency →</a></p>
-<ul>
-<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Currency">Currency</a></li>
-<li><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Content-Maintenance">Content Maintenance</a></li>
-</ul>
+<p><strong>Enable Sounds</strong> controls automatic playback globally. Each of the 19 rows also has an enable checkbox. A disabled category name is gray; the file, audience and volume are retained. Scroll within the event list (approximately ten rows visible); the master switch stays above it. Select a sound using the folder, clear it with ×, choose the audience and set volume. The play button previews locally for the GM even if automatic playback is disabled. Unconfigured sound paths, 0% and None are silent. The five audience options are <strong>Player</strong> (active owner of the affected character; requesting player where applicable), <strong>GM</strong>, <strong>All Players</strong> (excludes GMs), <strong>Everyone</strong>, and <strong>None</strong>. When integrated, the Adventure Console settings are authoritative; standalone consoles use their own settings. Previous selections remain enabled unless explicitly disabled; new categories have no audio file assigned.</p>
+<p>Sound cues are serialized on each recipient's client: the next cue starts after the prior sound finishes and a 350 ms gap. Independent actual results may therefore play sequentially. The gap does not substitute for waiting for playback completion.</p>
+<p><img alt="Sound Settings" src="modules/symbaroum-encounter-console/docs/wiki/images/v117-sound-settings.png" /></p>
+<h3>Shared sound events</h3>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Default Audience</th>
+<th>Trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pending Action Reminder</td>
+<td>Player</td>
+<td>Actual private reminder</td>
+</tr>
+<tr>
+<td>Identity Reveal</td>
+<td>Player</td>
+<td>True identity actually revealed</td>
+</tr>
+<tr>
+<td>Item Received</td>
+<td>Player</td>
+<td>Ordinary item receipt</td>
+</tr>
+<tr>
+<td>Rare Treasure Received</td>
+<td>Player</td>
+<td>Visible rare treasure receipt instead of ordinary receipt</td>
+</tr>
+<tr>
+<td>Find Discovered</td>
+<td>GM</td>
+<td>Ordinary find result</td>
+</tr>
+<tr>
+<td>Rare Treasure Discovered</td>
+<td>GM</td>
+<td>Rare find instead of ordinary discovery; hidden details remain private</td>
+</tr>
+<tr>
+<td>Item Claim Requested</td>
+<td>GM</td>
+<td>New approval-required claim</td>
+</tr>
+<tr>
+<td>Identification Requested</td>
+<td>GM</td>
+<td>New approval-required identification request</td>
+</tr>
+<tr>
+<td>Identification — Success</td>
+<td>Player</td>
+<td>New successful actual test, including another attempt on the same item</td>
+</tr>
+<tr>
+<td>Identification — Failure</td>
+<td>Player</td>
+<td>New failed actual test</td>
+</tr>
+<tr>
+<td>Currency Received</td>
+<td>Player</td>
+<td>Successful currency award, once per eligible recipient per batch, not per denomination or on removal</td>
+</tr>
+</tbody>
+</table>
+<h3>Encounter Console sound events</h3>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Default Audience</th>
+<th>Trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Encounter Started</td>
+<td>GM</td>
+<td>Initial activation only</td>
+</tr>
+<tr>
+<td>Encounter Phase Changed</td>
+<td>GM</td>
+<td>Actual subsequent forward, backward or non-linear phase change</td>
+</tr>
+<tr>
+<td>Encounter Event Triggered</td>
+<td>GM</td>
+<td>Actual newly triggered event</td>
+</tr>
+<tr>
+<td>Encounter Objective Completed</td>
+<td>GM</td>
+<td>Objective newly completed; not unchecking</td>
+</tr>
+<tr>
+<td>Encounter Suspended</td>
+<td>GM</td>
+<td>Actual suspension</td>
+</tr>
+<tr>
+<td>Encounter Resumed</td>
+<td>GM</td>
+<td>Actual resume, no start/phase cue</td>
+</tr>
+<tr>
+<td>Encounter Completed</td>
+<td>GM</td>
+<td>Actual completion</td>
+</tr>
+<tr>
+<td>Encounter Abandoned</td>
+<td>GM</td>
+<td>Actual abandonment instead of completion</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Walkthrough:</strong> activate an encounter, enter the next phase, complete an objective, trigger an event, suspend and resume. Each committed change produces its configured cue. Initial activation does not produce Phase Changed, resuming does not repeat Started or Phase Changed, and previewing the phase is silent. Return to an earlier phase to hear Phase Changed again. A tracker that triggers an event uses only Event Triggered.</p>
+<p>If no sound plays, preview the configured file and check Foundry's Interface volume and mute settings. An unavailable file produces a warning. No bundled audio files were added in this release. The GM should test actual recipient audio and artwork popouts in a live multi-client Foundry world.</p>
 <h2>Current roster and sound workflow</h2>
 <p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.</p>
 <h2>Reset Encounter Console</h2>
@@ -809,7 +930,9 @@
 <p>Installed and custom definitions and documents, party roster, exact-name exclusions, settings, audio, integration, chat and awards are preserved. The standalone expedition day returns to 1; linked time remains under Adventure Console authority and is never reset by this action. Use Reset Eligibility instead to change the availability of an individual resolved encounter.</p>
 <p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Pending-Actions">Pending Actions</a> for outstanding requests, contextual controls, private reminders and day-advance protection.</p>
 <p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Unified-Interface-and-Time">Unified Console Interface and Time</a> for synchronized controls, current counters and interface conventions; <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Session-Notes">Session Notes</a> for timestamped GM notes.</p>
-<p><strong>Help and Documentation</strong> displays the installed module version on the right, even when collapsed. Each question mark opens its relevant manual chapter.</p><hr><h1>Pending Actions</h1>
+<p><strong>Help and Documentation</strong> displays the installed module version on the right, even when collapsed. Each question mark opens its relevant manual chapter.</p>
+<h2>Encounter Theme Icons</h2>
+<p>Combat — swords; Exploration — compass; Investigation — magnifying glass; Puzzles — puzzle piece; Mystical — sparkling wand; Stealth — footprints; Hazards — warning triangle; Corruption — skull; Negotiation — handshake; Social — speech bubbles; Moral Dilemma — scales; Survival — campground; Ecological Horror — tree. Legacy Pursuit uses a running figure. Hover over each icon for its full theme name.</p><hr><h1>Pending Actions</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Pending Actions</p>
 <p>The GM-only <strong>Pending Actions</strong> section is above the tabs, below Region and Habitat / Expedition Context. Expand it to see <strong>Awaiting GM</strong> and <strong>Awaiting Players</strong>. Each group and category remembers its collapsed state on this client. The amber header indicates outstanding actions; a neutral header shows 0 Pending when nothing needs attention.</p>
 <p><img alt="Example of the expanded Pending Actions section, rendered from the console interface" src="modules/symbaroum-encounter-console/docs/wiki/images/pending-actions.png" /></p>
@@ -1538,7 +1661,7 @@
 <p><strong>Example:</strong> Arastor and Boru are player-owned, Party is player-owned, and Guide is a GM-owned NPC. With Party on the exclusion list, Automatic Party includes Arastor and Boru, excludes Party, and removes Guide if previously added. Add Party or Guide manually when you intend them to take part. An Active NPC with usable attributes can participate in searches, tests and rewards, subject to the same eligibility rules. A reward assigned to an NPC without a token goes to its world Actor sheet, not a scene-token copy.</p>
 <p>When Encounter integration is enabled, Adventure's roster and statuses are authoritative. Encounter's standalone roster is saved separately and restored when integration is disabled. Existing active encounter participants remain a snapshot until the GM explicitly changes that encounter.</p>
 <h2>2. Discovery sounds and player receipt sounds are different</h2>
-<p>Configure <strong>GM Tools → Sound Settings</strong>: select the audio file, audience, volume and preview it. Empty file, None or zero volume is silent. The same compact controls appear in both consoles, with only the relevant events. Discovery and receipt cues are distinct.</p>
+<p>Configure <strong>GM Tools → Sound Settings</strong> using the master and individual enable controls, files, five audiences, volume and local previews. See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools#sound-settings">Sound Settings and trigger rules</a> for the complete event list, including currency awards, repeated identification attempts and privacy rules.</p>
 <table>
 <thead>
 <tr>
