@@ -19,18 +19,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Assemble collection and guide
+      - name: Assemble module and guide
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python -m pip install markdown openpyxl playwright jsonschema
           if ! command -v magick && ! command -v convert; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
-          bash tools/extract-art.sh
-          python tools/sync-true-values.py
-          python tools/build-collection.py
-          python tools/materialize-identity-art.py
-          python tools/refresh-workbook-metadata.py
-          python tools/audit-next-collection.py
           python tools/check-workbook.py collection/Symbaroum-Encounter-Collection.xlsx collection/encounters
           python tools/import-association-worksheet.py 'collection/Symbaroum Encounter Item Identity Associations.xlsx' --check
+          mkdir -p "$RUNNER_TEMP/sound-pack"
+          curl --fail --location --retry 3 --output "$RUNNER_TEMP/sound-pack/Sound-Collection.zip" https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/sound-collection-v1.0.0/Sound-Collection.zip
+          unzip -q "$RUNNER_TEMP/sound-pack/Sound-Collection.zip" -d .
+          python tools/verify-sound-pack.py
           python -m playwright install --with-deps chromium
           python tools/capture-v113.py
           python tools/capture-v114.py
@@ -62,7 +62,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add encounters/bridge.json encounters/stillroot.json encounters/caravan.json collection/encounters collection/index.json "collection/Symbaroum Encounter Item Identity Associations.xlsx" docs/wiki/images docs/user-manual.html docs/pending-actions.html docs/help assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
+          git add scripts/sound-events.mjs encounters/bridge.json encounters/stillroot.json encounters/caravan.json collection/encounters collection/index.json "collection/Symbaroum Encounter Item Identity Associations.xlsx" docs/wiki/images docs/user-manual.html docs/pending-actions.html docs/help assets/identity-mundane collection/Symbaroum-Encounter-Collection.xlsx
           git diff --cached --quiet || git commit -m "Refresh illustrated stable GM handbook and catalog"
           git fetch origin main
           git merge --no-edit origin/main
@@ -76,7 +76,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="$(cat docs/RELEASE-1.1.22.md)"
+          notes="$(cat docs/RELEASE-1.1.23.md)"
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
@@ -95,6 +95,17 @@ jobs:
           cmp dist/module.json "$verification/module.json"
           cmp "dist/$archive" "$verification/$archive"
           echo "Verified $tag as latest regular release; manifest and module archive match." >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish independent Sound Collection and rename Encounters Collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view sound-collection-v1.0.0 >/dev/null 2>&1; then
+            python -m zipfile -c "$RUNNER_TEMP/Sound Collection.zip" "Console Sounds"
+            gh release create sound-collection-v1.0.0 "$RUNNER_TEMP/Sound Collection.zip" --target "$(git rev-parse HEAD)" --title "Sound Collection 1.0.0" --notes "318 bundled MP3 files and default sound mapping spreadsheet for both Symbaroum consoles." --latest=false
+          fi
+          gh release edit collection-v2.1.0 --title "Encounters Collection 2.1.0" --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "v$(node -p 'require("./module.json").version')"
       - name: Publish illustrated GitHub Wiki
         env:
           GH_TOKEN: ${{ github.token }}

@@ -7,7 +7,7 @@ Open **GM Tools → Reset and Maintenance** for Repair Content (missing document
 ## Update or install adventures
 
 1. Back up your world and update Encounter Console through the normal manifest.
-2. Download [Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0). Extract the outer ZIP and select the individual packages under **Library → Import → Import Packages**.
+2. Download [Encounters Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0). Extract the outer ZIP and select the individual packages under **Library → Import → Import Packages**.
 3. Choose an import option in the compact dialog. Hover over an option for details; the text below changes with your selection.
 4. Start Import and wait for the GM-only Import Summary.
 
@@ -60,3 +60,4 @@ In an existing world with 43 older encounters and The Barge of Reed Names active
 Open **GM Tools → Reset and Maintenance → Refresh GM Guides**. Confirm the action. Managed GM-only journals are sorted and refreshed; appended notes remain, rewritten or ambiguous pages stay intact, and custom pages remain after the generated sequence. Active/suspended encounters are skipped. The action also applies narrow recognized edition-2 text corrections to unchanged managed fields, including Ulmo's obsolete Sixth Sense reference and the contradictory Unfallen Leaf sale price. See [GM Guides](GM-Guides.md).
 
 [← Previous: Currency](Currency.md) · [Next: GM Guides →](GM-Guides.md)
+

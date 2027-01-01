@@ -1,6 +1,6 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.22](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.23](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
 
@@ -127,11 +127,11 @@ flowchart TD
 
 Tabs: **Active Encounter · Library · History · Encounter Editor · GM Tools**. The Library displays compact status filters; the active encounter is shown in the green banner only when one exists. Choose **Open Library** from an empty Active Encounter tab. The default window width is 620 px; you can resize it.
 
-## Extended Encounter Collection
+## Extended Encounters Collection
 
 New actor builds use original encounter-specific biographies and tactics with published ability names and native rule references where possible. At import, compatible world Items take priority over installed compendium Items. Fallback templates are marked (EC); original homebrew is marked separately. The intended Veteran build and Experienced reductions appear in GM scaling guidance.
 
-The core module retains three samples. Download [Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0), extract the ZIP, and select its individual packages in **Library → Import → Import Packages**. Choose **Overwrite All** for complete revisions without permanent archived copies, or **Overwrite All and Archive** to retain previous versions. Customizations to overwritten managed documents may be lost; back up first. Active/suspended and identical packages are skipped. Edition 2.1.0 adds 175 distinct phase illustrations while retaining all 43 covers. To receive the artwork, import all 43 packages, including the three samples. Refresh GM Guides updates the journal layout and supported errata but does not import new artwork. See [Content Maintenance](docs/wiki/Content-Maintenance.md) and [GM Guides](docs/wiki/GM-Guides.md).
+The core module retains three samples. Download [Encounters Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0), extract the ZIP, and select its individual packages in **Library → Import → Import Packages**. Choose **Overwrite All** for complete revisions without permanent archived copies, or **Overwrite All and Archive** to retain previous versions. Customizations to overwritten managed documents may be lost; back up first. Active/suspended and identical packages are skipped. Edition 2.1.0 adds 175 distinct phase illustrations while retaining all 43 covers. To receive the artwork, import all 43 packages, including the three samples. Refresh GM Guides updates the journal layout and supported errata but does not import new artwork. See [Content Maintenance](docs/wiki/Content-Maintenance.md) and [GM Guides](docs/wiki/GM-Guides.md).
 
 
 ## Documentation
@@ -163,28 +163,19 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.23 — Bundled Sound Collection and gameplay refinements
+
+- Bundled 318 optional MP3s and spreadsheet-defined defaults in **Console Sounds**; master and per-event enable switches default on, with existing selections preserved.
+- Restore Default Sounds, file browsing and local previews; distinct Items Revealed cue.
+- Improved day cue sequencing, compound misfortune deduplication, receipt artwork and compact resizing.
+- [Sound Collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.0.0) · [Encounters Collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0).
+
 ### 1.1.22 — Stable window sizing and expanded sound events
 
 - Click-to-fit preserves width and top-left position; tab changes fit automatically by default (per-GM preference). Manual resizing stays available; expanding a section does not auto-resize.
 - Compact aligned Display Settings and 14px sound checkboxes, with dark enabled category names and muted disabled names.
 - 24 sound categories in gameplay order: three mutually exclusive day advances, Currency Removed, Item Claim Denied; SEEF JSON editor has independent vertical scrolling and wraps long lines.
 - Updated GM handbook, Wiki, walkthroughs, screenshots and regression checklist. Foundry v13 remains the supported core; Symbaroum 6.1.7 source reviewed.
-
-### 1.1.21 — Sound, artwork sharing and display controls
-
-- Compact Sound Settings: master and individual enable switches, all five audiences, scrollable list, and local preview even when automatic sounds are disabled.
-- 19 sound categories, with committed gameplay triggers and serialized playback followed by a 350 ms gap.
-- Targeted native artwork sharing, distinct action/theme icons with tooltips, compact display settings and click-to-fit resizing.
-- Updated handbook, native guides, wiki, and workflow examples.
-
-### 1.1.20 — Compact encounter management and activity history
-
-- Consistent compact Expedition Context, currency table alignment, and Session Notes with creation date and time.
-- Collapsible encounter master section with encounter-only expand/collapse controls; encounter-wide mechanics grouped above the current phase. Duplicate phase artwork is not shown in the active view.
-- Encounter-Specific Trackers display their current meaning, adjustment guidance and configured threshold; custom authors can define level labels. Encounters may have multiple trackers or none.
-- Compact activity history includes expedition day and real-world time for new entries, and records phases, trackers, objectives, events and reward/identification activity. Existing collection remains unchanged. Updated manuals, wiki and walkthroughs.
-
-
 
 ## Bug Reports & Suggestions
 

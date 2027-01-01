@@ -1,6 +1,6 @@
-# Encounter Collection — 43 Extended Encounters
+# Encounters Collection — 43 Extended Encounters
 
-[Home](Home.md) / Encounter Collection
+[Home](Home.md) / Encounters Collection
 
 
 [Home](Home.md) · [Library](Library.md) · [Encounter Editor](Encounter-Editor.md)
@@ -8,7 +8,7 @@
 The engine includes three core sample encounters. The optional collection contains those updated three and 40 additional original, homebrew extended encounters. Edition 2.1.0 retains 43 distinct encounter covers and provides 175 new, scene-specific phase illustrations. Each package contains the complete definition, unique phase art, portrait/token and reward art where applicable, native actor/item sources and generated GM journal definitions. No AI account is necessary.
 
 ## Install
-1. Download [Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.1.0/Symbaroum-Encounter-Collection.zip).
+1. Download [Encounters Collection 2.1.0](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/download/collection-v2.1.0/Symbaroum-Encounter-Collection.zip).
 2. Extract the outer ZIP. In Library open **Import → Import Packages** and select individual ZIP files in `packages/`, or open one in the Editor to validate and preview it.
 3. Confirm the selected packs. A progress bar shows processed packages and counts. Choose how each existing ID is handled; the GM-only Import Summary shows counts first; expand the result groups to see each package and conflict reason. Choose **Overwrite All** for the complete Edition 2.1.0 artwork update, including the three bundled samples. See [Content Maintenance](Content-Maintenance.md) for the existing-world walkthrough.
 4. Filter by Region, Habitat and Resistance. Open the GM Guide and actor sheets before starting.
@@ -100,3 +100,4 @@ Overwrite All skips active/suspended runs and identical packages. Matched docume
 ## Improved GM Guides
 
 Version 1.1.17 generates ordered native guide pages from the existing edition-2 packages; it applies targeted source errata when importing and when refreshing installed guides. See [GM Guides](GM-Guides.md).
+

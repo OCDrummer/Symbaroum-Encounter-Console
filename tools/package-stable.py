@@ -16,7 +16,7 @@ def archive(name,paths,prefix='',relative=Path('.')):
     if f.is_file() and not f.name.endswith('.inspect.ndjson'):z.write(f,prefix+f.relative_to(relative).as_posix())
  with zipfile.ZipFile(dist/name) as z:assert z.testzip() is None
 prefix=module['id']+'/' if adv else ''
-archive(name,['module.json','README.md','scripts','styles','assets','docs']+(['data'] if adv else ['schema','encounters']),prefix)
+archive(name,['module.json','README.md','scripts','styles','assets','docs','Console Sounds']+(['data'] if adv else ['schema','encounters']),prefix)
 with zipfile.ZipFile(dist/name) as z:
  assert z.read(prefix+'module.json')==manifest
  names=set(z.namelist());data=json.loads(z.read(prefix+('data/' if adv else 'encounters/')+'identity-associations.json'))
@@ -42,9 +42,7 @@ if adv:
  wb=list(Path('docs').glob('*.xlsx'))
 else:
  wb=list(Path('collection').glob('*.xlsx'))
- archive('Symbaroum-Encounter-Collection.zip',[Path('collection')/n for n in ['encounters','packages','artwork','index.json','Symbaroum-Encounter-Collection.xlsx']],relative=Path('collection'))
  archive('SEEF-Creation-Kit-1.2.zip',['schema','encounters','assets','docs/CREATION-BRIEF.md','docs/creation-kit.html','docs/wiki/Standard-Encounter-Format.md','docs/wiki/Creator-Guide.md'])
- for p in Path('collection/packages').glob('*.zip'):shutil.copyfile(p,dist/p.name)
 for p in wb:shutil.copyfile(p,dist/p.name.replace(' ','.'))
 (dist/'SHA256SUMS.txt').write_text(''.join(hashlib.file_digest(p.open('rb'),'sha256').hexdigest()+'  '+p.name+'\n' for p in sorted(dist.iterdir()) if p.is_file() and p.name!='SHA256SUMS.txt'))
 print('Stable package verified:',name)

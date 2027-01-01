@@ -34,6 +34,6 @@ For a finite contextual discovery, add a phase-scoped roll table with `findCateg
 
 ---
 
-[← Previous: Encounter Collection](Encounter-Collection.md) · [Next: Standard Encounter Format →](Standard-Encounter-Format.md)
+[← Previous: Encounters Collection](Encounter-Collection.md) · [Next: Standard Encounter Format →](Standard-Encounter-Format.md)
 
 For encounter-specific counters, author distinct meanings for each level and explain when +/− should be used. A definition may contain zero or many counters. Use distinct artwork for the encounter overview and each phase when preparing a new collection; use the same image only if intentionally appropriate, and the active console avoids a duplicate display. See [Standard Encounter Format](Standard-Encounter-Format.md).

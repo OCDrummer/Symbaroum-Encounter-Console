@@ -58,6 +58,7 @@ Want more? Download and extract the optional [43-encounter collection](Encounter
 
 ---
 
-[← Previous: Foundry Documents](Foundry-Documents.md) · [Next: Encounter Collection →](Encounter-Collection.md)
+[← Previous: Foundry Documents](Foundry-Documents.md) · [Next: Encounters Collection →](Encounter-Collection.md)
 
 The 1.1.20 software release retains the existing Edition 2 collection packages. The active console suppresses duplicate artwork display; replacements with new unique scene-specific artwork will be delivered separately.
+

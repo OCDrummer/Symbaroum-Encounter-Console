@@ -12,7 +12,7 @@ Run extended, multi-phase encounters without leaving Foundry. The console keeps 
 
 | I Want To… | Open |
 |---|---|
-| Import the 40 new encounters or browse the 43-entry collection | [Encounter Collection](Encounter-Collection.md) |
+| Import the 40 new encounters or browse the 43-entry collection | [Encounters Collection](Encounter-Collection.md) |
 | Run one of the three bundled encounters | [Bundled Encounters](Bundled-Encounters.md) |
 | Connect to Adventure Console | [Integration](Integration.md) |
 | Install, update or repair existing sample encounters | [Getting Started](Installation.md) |
@@ -58,7 +58,7 @@ The [43-entry collection](Encounter-Collection.md) contains these three improved
 
 ## Start with the Three Included Encounters
 
-[Three Bundled Encounters](Bundled-Encounters.md) walks through each of the original encounters. [Encounter Collection](Encounter-Collection.md) explains how to add the 40 optional encounters.
+[Three Bundled Encounters](Bundled-Encounters.md) walks through each of the original encounters. [Encounters Collection](Encounter-Collection.md) explains how to add the 40 optional encounters.
 
 - [Currency](Currency.md)
 - [Content Maintenance](Content-Maintenance.md)
