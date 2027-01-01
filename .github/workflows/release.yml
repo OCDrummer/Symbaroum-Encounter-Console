@@ -78,7 +78,7 @@ jobs:
           version=$(node -p 'require("./module.json").version')
           tag="v$version"
           title="Symbaroum Encounter Console $version"
-          notes="$(cat docs/RELEASE-1.1.24.md)"
+          notes="$(cat docs/RELEASE-1.1.25.md)"
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" dist/* --draft --target "$(git rev-parse HEAD)" --title "$title" --notes "$notes"
           elif [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
@@ -102,10 +102,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if ! gh release view sound-collection-v1.0.0 >/dev/null 2>&1; then
-            python -m zipfile -c "$RUNNER_TEMP/Sound Collection.zip" "Console Sounds"
-            gh release create sound-collection-v1.0.0 "$RUNNER_TEMP/Sound Collection.zip" --target "$(git rev-parse HEAD)" --title "Sound Collection 1.0.0" --notes "318 bundled MP3 files and default sound mapping spreadsheet for both Symbaroum consoles." --latest=false
+          python -m zipfile -c "$RUNNER_TEMP/Console Sounds.zip" "Console Sounds"
+          if ! gh release view sound-collection-v1.1.0 >/dev/null 2>&1; then
+            gh release create sound-collection-v1.1.0 "$RUNNER_TEMP/Console Sounds.zip#Console Sounds.zip" --target "$(git rev-parse HEAD)" --title "Console Sounds 1.1.0" --notes "326 bundled MP3 files and default sound mapping spreadsheet for both Symbaroum consoles." --latest=false
           fi
+          sound_dir=$(mktemp -d)
+          gh release download sound-collection-v1.1.0 --pattern '*.zip' --dir "$sound_dir"
+          unzip -q "$sound_dir/"*.zip -d "$sound_dir"
+          diff -r "Console Sounds" "$sound_dir/Console Sounds"
           gh release edit collection-v2.1.0 --title "Encounters Collection 2.1.0" --latest=false
           test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "v$(node -p 'require("./module.json").version')"
       - name: Publish illustrated GitHub Wiki

@@ -66,9 +66,9 @@ Sound cues are serialized on each recipient's client: the next cue starts after 
 
 ### Bundled Sound Collection
 
-The installation includes **Console Sounds** with 318 MP3s and **Consoles Sound Default Settings.xlsx**. In GM Tools → Sound Settings, click the folder icon beside an event to browse the module’s Console Sounds folder (or browse to your own audio). Hover over controls for their purpose. The path can be cleared with ×, previewed locally with ▶, and the audience and volume changed independently. Restore Default Sounds is a text-only button below the scroll list; confirm to replace the displayed event defaults without changing the master switch. Existing custom and deliberately empty paths survive upgrades.
+The installation includes **Console Sounds** with 326 MP3s and **Consoles Sound Default Settings.xlsx**. In GM Tools → Sound Settings, click the folder icon beside an event to browse the module’s Console Sounds folder (or browse to your own audio). Hover over controls for their purpose. The path can be cleared with ×, previewed locally with ▶, and the audience and volume changed independently. Restore Default Sounds is a text-only button below the scroll list; confirm to replace the displayed event defaults without changing the master switch. Existing custom and deliberately empty paths survive upgrades.
 
-The independent [Sound Collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.0.0) is available separately; both consoles already include it. The **Encounters Collection** is a separate download.
+The independent [Console Sounds.zip collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.1.0) is available separately; both consoles already include it. The **Encounters Collection** is a separate download.
 
 Committed day advancement plays its specific day cue first, followed by day-caused results; a separately completed manual day plays the advancement cue when actually completed. A compound misfortune plays its cue once; a failed Stationary Discreet test queues its failure before the resulting encounter. Items Revealed plays once for a successful single or bulk discovery reveal, not for identity reveal or inventory receipt. All cues wait for actual prior playback completion plus 350 ms.
 
@@ -81,8 +81,8 @@ The first three rows in each console are day advancement cues. The remaining sha
 | Travel Day Advanced | GM | Travel day successfully committed |
 | Search Day Advanced | GM | Search day successfully committed |
 | Downtime Day Advanced | GM | Downtime day successfully committed |
-| Find Discovered | GM | Ordinary find result |
-| Rare Treasure Discovered | GM | Rare find instead of ordinary discovery; hidden details remain private |
+| Find Discovered | GM | Ordinary find generation action (once, regardless of quantity) |
+| Rare Treasure Discovered | GM | Rare find generation action (once, instead of ordinary when mixed); hidden details remain private |
 | Items Revealed | All Players | Successful single or bulk discovery sharing |
 | Identification Requested | GM | New approval-required identification request |
 | Identification — Success | Player | New successful actual test, including another attempt on the same item |
@@ -140,3 +140,5 @@ See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for sync
 Combat — swords; Exploration — compass; Investigation — magnifying glass; Puzzles — puzzle piece; Mystical — sparkling wand; Stealth — footprints; Hazards — warning triangle; Corruption — skull; Negotiation — handshake; Social — speech bubbles; Moral Dilemma — scales; Survival — campground; Ecological Horror — tree. Legacy Pursuit uses a running figure. Hover over each icon for its full theme name.
 
 **Receipt sound troubleshooting:** Check that Enable Sounds and the applicable event are enabled, a playable file and nonzero volume are selected, and the audience is Player. An unrevealed rare item uses Item Received; a revealed rare item uses Rare Treasure Received. The player must be connected, own the recipient character, have clicked into Foundry to unlock audio, and have audible interface volume. The receipt sound plays automatically; the player need not click the card. GM-only preview tests the file on the GM’s client, not delivery to the player.
+
+**Worked example:** Generate three artifacts in one action: three result cards, one Rare Treasure Discovered cue. Generate another artifact separately: another cue. In Adventure Console, if Special Terrain triggers Vengeful Terrain, the combined card contains both rolls and only the Vengeful Terrain cue plays. The new Adventure-only setting follows Special Terrain; its default is `vengeful-terrain-encountered-3.mp3`. The Encounter Console continues to show its own 25 supported settings.
