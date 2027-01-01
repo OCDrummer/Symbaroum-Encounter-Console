@@ -1,21 +1,64 @@
 {
-  "as_of_utc": "2026-12-31",
-  "total": 82,
-  "latest_version": "v1.1.21",
-  "latest_downloads": 2,
+  "as_of_utc": "2027-01-01",
+  "total": 100,
+  "latest_version": "v1.1.26",
+  "latest_downloads": 3,
   "weekly_net_downloads": null,
   "history": {
     "2026-12-27": 25,
     "2026-12-28": 31,
     "2026-12-29": 46,
     "2026-12-30": 65,
-    "2026-12-31": 82
+    "2026-12-31": 82,
+    "2027-01-01": 100
   },
   "versions": [
     {
+      "version": "v1.1.26",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.25",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.24",
+      "prerelease": false,
+      "downloads": 4,
+      "package_found": true
+    },
+    {
+      "version": "v1.1.23",
+      "prerelease": false,
+      "downloads": 4,
+      "package_found": true
+    },
+    {
+      "version": "sound-collection-v1.1.0",
+      "prerelease": false,
+      "downloads": 0,
+      "package_found": false
+    },
+    {
+      "version": "sound-collection-v1.0.0",
+      "prerelease": false,
+      "downloads": 0,
+      "package_found": false
+    },
+    {
+      "version": "v1.1.22",
+      "prerelease": false,
+      "downloads": 3,
+      "package_found": true
+    },
+    {
       "version": "v1.1.21",
       "prerelease": false,
-      "downloads": 2,
+      "downloads": 3,
       "package_found": true
     },
     {

@@ -1,18 +1,25 @@
 # Module download statistics
 
-Last refreshed: **2026-12-31 (UTC)**
+Last refreshed: **2027-01-01 (UTC)**
 
 | Metric | Count |
 | --- | ---: |
-| Total module ZIP downloads | 82 |
-| Latest regular release (v1.1.21) | 2 |
+| Total module ZIP downloads | 100 |
+| Latest regular release (v1.1.26) | 3 |
 | Net downloads in the last 7 days | Not yet available |
 
 ## Downloads by version
 
 | Release | Module ZIP downloads |
 | --- | ---: |
-| v1.1.21 | 2 |
+| v1.1.26 | 3 |
+| v1.1.25 | 3 |
+| v1.1.24 | 4 |
+| v1.1.23 | 4 |
+| sound-collection-v1.1.0 | No matching ZIP |
+| sound-collection-v1.0.0 | No matching ZIP |
+| v1.1.22 | 3 |
+| v1.1.21 | 3 |
 | v1.1.20 | 3 |
 | v1.1.19 | 4 |
 | v1.1.18 | 3 |
