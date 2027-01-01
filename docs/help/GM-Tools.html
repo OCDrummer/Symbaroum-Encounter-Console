@@ -44,13 +44,17 @@
 <p>Use the arrows directly on each chat card. The console remembers individual cards and the latest expansion default per card type and section. No separate Card Management menu is required. Private GM roll placeholders stay hidden from players; ordinary player rolls are unaffected.</p>
 <h2>Display Settings</h2>
 <p>Three aligned checkbox rows: <strong>Show Encounter Theme Text</strong> (on), <strong>Expand Artwork by Default</strong> (on), and <strong>Auto-resize on Tab Change</strong> (on); then <strong>Reset Display Preferences</strong>. Hover over any control or the section help button to learn its purpose. Theme text can be hidden once you recognize the icons; tooltips remain. The artwork default applies to the console and new chat cards; individual remembered states take precedence. Reset is specific to the GM and console and changes presentation only: theme names and artwork on, GM Tools and Pending Actions collapsed, active encounter/current phase and Read Aloud/GM Guidance expanded, chat body and artwork open, Roll Details closed. The default width is 620px, with automatic content height within the screen. Adventure opens on Adventure; Encounter opens Active Encounter if active, otherwise Library. Clicking the lower-right resize handle without dragging fits the visible content, preserving width and top-left position; repeated clicks do not move the window. The height is capped by the available screen space. Auto-resize on Tab Change does this once when switching tabs; opening or closing sections does not change the window size. Disable it to retain your manually sized window on tab changes. Drag the handle for manual resizing. Reset turns automatic tab resizing back on.</p>
-<p><strong>Show Artwork to Players</strong> (image icon) is distinct from Reveal Item to Players (share nodes), Reveal True Identity (eye), Conceal True Identity (crossed eye), Open Journal Entry (book), and Open Item Sheet (external arrow). Click the artwork icon, select one, several or all connected players in the compact recipient selector, then choose Share Artwork (N). It opens an image popout, not a revealed item or journal; selection does not change ownership, identities, or chat visibility.</p>
+<p><strong>Show Artwork to Players</strong> (image icon) is distinct from Reveal Item to Players (share nodes), Reveal True Identity (eye), Conceal True Identity (crossed eye), Open Journal Entry (book), and Open Item Sheet (external arrow). Click the artwork icon, select one, several or all connected players in the compact recipient selector, then choose Share Artwork (N). The artwork icon switches to Hide Artwork from Players for the previously selected recipients. It opens an image popout, not a revealed item or journal; selection does not change ownership, identities, or chat visibility.</p>
 <p><img alt="Display Settings" src="modules/symbaroum-encounter-console/docs/wiki/images/Display_Settings.png" /></p>
 <p><img alt="Artwork Recipient Selection" src="modules/symbaroum-encounter-console/docs/wiki/images/Artwork_Recipients.png" /></p>
 <h2>Sound Settings</h2>
-<p><strong>Enable Sounds</strong> controls automatic playback globally. Each of the 24 rows also has an enable checkbox. Dark semibold names indicate enabled events; disabled names are gray. All checkboxes are 14 × 14 pixels; the file, audience and volume are retained. Scroll within the event list (approximately ten rows visible); the master switch stays above it. Select a sound using the folder, clear it with ×, choose the audience and set volume. The play button previews locally for the GM even if automatic playback is disabled. Unconfigured sound paths, 0% and None are silent. The five audience options are <strong>Player</strong> (active owner of the affected character; requesting player where applicable), <strong>GM</strong>, <strong>All Players</strong> (excludes GMs), <strong>Everyone</strong>, and <strong>None</strong>. When integrated, the Adventure Console settings are authoritative; standalone consoles use their own settings. Previous selections remain enabled unless explicitly disabled; new categories have no audio file assigned.</p>
+<p><strong>Enable Sounds</strong> controls automatic playback globally. Each of the 25 rows also has an enable checkbox. Dark semibold names indicate enabled events; disabled names are gray. All checkboxes are 14 × 14 pixels; the file, audience and volume are retained. Scroll within the event list (approximately ten rows visible); the master switch stays above it. Select a sound using the folder, clear it with ×, choose the audience and set volume. The play button previews locally for the GM even if automatic playback is disabled. Unconfigured sound paths, 0% and None are silent. The five audience options are <strong>Player</strong> (active owner of the affected character; requesting player where applicable), <strong>GM</strong>, <strong>All Players</strong> (excludes GMs), <strong>Everyone</strong>, and <strong>None</strong>. When integrated, the Adventure Console settings are authoritative; standalone consoles use their own settings. Existing custom and intentionally blank assignments are preserved on upgrades. New installations start with Enable Sounds and individual event switches checked, using the included spreadsheet defaults. New categories use the supplied mapping when specified; a blank mapping is silent. <strong>Restore Default Sounds</strong> below the scrollable list restores the displayed events’ default files, audiences, volumes and individual enable checkboxes after confirmation. The master Enable Sounds switch stays unchanged. When integrated, shared defaults also apply to the companion console; its unrelated event settings are unaffected.</p>
 <p>Sound cues are serialized on each recipient's client: the next cue starts after the prior sound finishes and a 350 ms gap. Independent actual results may therefore play sequentially. The gap does not substitute for waiting for playback completion.</p>
 <p><img alt="Sound Settings" src="modules/symbaroum-encounter-console/docs/wiki/images/v117-sound-settings.png" /></p>
+<h3>Bundled Sound Collection</h3>
+<p>The installation includes <strong>Console Sounds</strong> with 318 MP3s and <strong>Consoles Sound Default Settings.xlsx</strong>. In GM Tools → Sound Settings, click the folder icon beside an event to browse the module’s Console Sounds folder (or browse to your own audio). Hover over controls for their purpose. The path can be cleared with ×, previewed locally with ▶, and the audience and volume changed independently. Restore Default Sounds is a text-only button below the scroll list; confirm to replace the displayed event defaults without changing the master switch. Existing custom and deliberately empty paths survive upgrades.</p>
+<p>The independent <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.0.0">Sound Collection</a> is available separately; both consoles already include it. The <strong>Encounters Collection</strong> is a separate download.</p>
+<p>Committed day advancement plays its specific day cue first, followed by day-caused results; a separately completed manual day plays the advancement cue when actually completed. A compound misfortune plays its cue once; a failed Stationary Discreet test queues its failure before the resulting encounter. Items Revealed plays once for a successful single or bulk discovery reveal, not for identity reveal or inventory receipt. All cues wait for actual prior playback completion plus 350 ms.</p>
 <h3>Shared sound events (both consoles)</h3>
 <p>The first three rows in each console are day advancement cues. The remaining shared events follow console-specific gameplay events, in the order shown.</p>
 <table>
@@ -88,6 +92,11 @@
 <td>Rare find instead of ordinary discovery; hidden details remain private</td>
 </tr>
 <tr>
+<td>Items Revealed</td>
+<td>All Players</td>
+<td>Successful single or bulk discovery sharing</td>
+</tr>
+<tr>
 <td>Identification Requested</td>
 <td>GM</td>
 <td>New approval-required identification request</td>
@@ -120,12 +129,12 @@
 <tr>
 <td>Item Received</td>
 <td>Player</td>
-<td>Ordinary item receipt</td>
+<td>Ordinary item successfully added to the recipient’s character</td>
 </tr>
 <tr>
 <td>Rare Treasure Received</td>
 <td>Player</td>
-<td>Visible rare treasure receipt instead of ordinary receipt</td>
+<td>Visible rare treasure successfully added to the recipient’s character, instead of ordinary receipt</td>
 </tr>
 <tr>
 <td>Currency Received</td>
@@ -144,7 +153,7 @@
 </tr>
 </tbody>
 </table>
-<p>Only the committed day's type plays, never all three. A cancelled or blocked advancement, counter correction, standalone roll, pending day, or rerender is silent. When integrated, Adventure Console is the day authority; Encounter Console only delegates and does not produce a duplicate sound. Standalone Encounter Console advances downtime only; the other day settings synchronize when integrated. Related result sounds use the existing serialized queue. A new event has no default file; existing settings are preserved.</p>
+<p>Only the committed day's type plays, never all three. A cancelled or blocked advancement, counter correction, standalone roll, pending day, or rerender is silent. When integrated, Adventure Console is the day authority; Encounter Console only delegates and does not produce a duplicate sound. Standalone Encounter Console advances downtime only; the other day settings synchronize when integrated. Related result sounds use the existing serialized queue. New events use the spreadsheet default when specified; existing settings are preserved.</p>
 <h3>Encounter Console sound events</h3>
 <table>
 <thead>
@@ -198,7 +207,7 @@
 </tbody>
 </table>
 <p><strong>Walkthrough:</strong> activate an encounter, enter the next phase, complete an objective, trigger an event, suspend and resume. Each committed change produces its configured cue. Initial activation does not produce Phase Changed, resuming does not repeat Started or Phase Changed, and previewing the phase is silent. Return to an earlier phase to hear Phase Changed again. A tracker that triggers an event uses only Event Triggered.</p>
-<p>If no sound plays, preview the configured file and check Foundry's Interface volume and mute settings. An unavailable file produces a warning. No bundled audio files were added in this release. The GM should test actual recipient audio and artwork popouts in a live multi-client Foundry world.</p>
+<p>If no sound plays, preview the configured file and check Foundry's Interface volume and mute settings. An unavailable file produces a warning. The module includes the Sound Collection in Console Sounds. The GM should test actual recipient audio and artwork popouts in a live multi-client Foundry world.</p>
 <h2>Current roster and sound workflow</h2>
 <p>See <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Party-Discovery-and-Ownership">Party, discoveries and item ownership</a> for exact exclusion settings, standalone roster editing, token/actor mapping, receipt and discovery sounds.</p>
 <h2>Reset Encounter Console</h2>
@@ -209,3 +218,4 @@
 <p><strong>Help and Documentation</strong> displays the installed module version on the right, even when collapsed. Each question mark opens its relevant manual chapter.</p>
 <h2>Encounter Theme Icons</h2>
 <p>Combat — swords; Exploration — compass; Investigation — magnifying glass; Puzzles — puzzle piece; Mystical — sparkling wand; Stealth — footprints; Hazards — warning triangle; Corruption — skull; Negotiation — handshake; Social — speech bubbles; Moral Dilemma — scales; Survival — campground; Ecological Horror — tree. Legacy Pursuit uses a running figure. Hover over each icon for its full theme name.</p>
+<p><strong>Receipt sound troubleshooting:</strong> Check that Enable Sounds and the applicable event are enabled, a playable file and nonzero volume are selected, and the audience is Player. An unrevealed rare item uses Item Received; a revealed rare item uses Rare Treasure Received. The player must be connected, own the recipient character, have clicked into Foundry to unlock audio, and have audible interface volume. The receipt sound plays automatically; the player need not click the card. GM-only preview tests the file on the GM’s client, not delivery to the player.</p>
