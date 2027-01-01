@@ -1,5 +1,5 @@
 <div class="symbaroum-handbook"><h1>Encounter Console — GM Handbook</h1><h1>Symbaroum Encounter Console — GM Handbook</h1>
-<p><strong>Version 1.1.24 · Foundry VTT 13–14 · Symbaroum 1e</strong></p>
+<p><strong>Version 1.1.25 · Foundry VTT 13–14 · Symbaroum 1e</strong></p>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Installation#foundry-core-compatibility">Installation and core compatibility</a> · <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/GM-Tools#display-settings">Window resizing example</a></p>
 <p>Run extended, multi-phase encounters without leaving Foundry. The console keeps the narrative, objectives, events, native Foundry documents and encounter history together in one place. You decide what happens in the story; the console records the progress.</p>
 <blockquote>
@@ -816,8 +816,8 @@
 <p>Sound cues are serialized on each recipient's client: the next cue starts after the prior sound finishes and a 350 ms gap. Independent actual results may therefore play sequentially. The gap does not substitute for waiting for playback completion.</p>
 <p><img alt="Sound Settings" src="modules/symbaroum-encounter-console/docs/wiki/images/v117-sound-settings.png" /></p>
 <h3>Bundled Sound Collection</h3>
-<p>The installation includes <strong>Console Sounds</strong> with 318 MP3s and <strong>Consoles Sound Default Settings.xlsx</strong>. In GM Tools → Sound Settings, click the folder icon beside an event to browse the module’s Console Sounds folder (or browse to your own audio). Hover over controls for their purpose. The path can be cleared with ×, previewed locally with ▶, and the audience and volume changed independently. Restore Default Sounds is a text-only button below the scroll list; confirm to replace the displayed event defaults without changing the master switch. Existing custom and deliberately empty paths survive upgrades.</p>
-<p>The independent <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.0.0">Sound Collection</a> is available separately; both consoles already include it. The <strong>Encounters Collection</strong> is a separate download.</p>
+<p>The installation includes <strong>Console Sounds</strong> with 326 MP3s and <strong>Consoles Sound Default Settings.xlsx</strong>. In GM Tools → Sound Settings, click the folder icon beside an event to browse the module’s Console Sounds folder (or browse to your own audio). Hover over controls for their purpose. The path can be cleared with ×, previewed locally with ▶, and the audience and volume changed independently. Restore Default Sounds is a text-only button below the scroll list; confirm to replace the displayed event defaults without changing the master switch. Existing custom and deliberately empty paths survive upgrades.</p>
+<p>The independent <a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.1.0">Console Sounds.zip collection</a> is available separately; both consoles already include it. The <strong>Encounters Collection</strong> is a separate download.</p>
 <p>Committed day advancement plays its specific day cue first, followed by day-caused results; a separately completed manual day plays the advancement cue when actually completed. A compound misfortune plays its cue once; a failed Stationary Discreet test queues its failure before the resulting encounter. Items Revealed plays once for a successful single or bulk discovery reveal, not for identity reveal or inventory receipt. All cues wait for actual prior playback completion plus 350 ms.</p>
 <h3>Shared sound events (both consoles)</h3>
 <p>The first three rows in each console are day advancement cues. The remaining shared events follow console-specific gameplay events, in the order shown.</p>
@@ -848,12 +848,12 @@
 <tr>
 <td>Find Discovered</td>
 <td>GM</td>
-<td>Ordinary find result</td>
+<td>Ordinary find generation action (once, regardless of quantity)</td>
 </tr>
 <tr>
 <td>Rare Treasure Discovered</td>
 <td>GM</td>
-<td>Rare find instead of ordinary discovery; hidden details remain private</td>
+<td>Rare find generation action (once, instead of ordinary when mixed); hidden details remain private</td>
 </tr>
 <tr>
 <td>Items Revealed</td>
@@ -982,7 +982,8 @@
 <p><strong>Help and Documentation</strong> displays the installed module version on the right, even when collapsed. Each question mark opens its relevant manual chapter.</p>
 <h2>Encounter Theme Icons</h2>
 <p>Combat — swords; Exploration — compass; Investigation — magnifying glass; Puzzles — puzzle piece; Mystical — sparkling wand; Stealth — footprints; Hazards — warning triangle; Corruption — skull; Negotiation — handshake; Social — speech bubbles; Moral Dilemma — scales; Survival — campground; Ecological Horror — tree. Legacy Pursuit uses a running figure. Hover over each icon for its full theme name.</p>
-<p><strong>Receipt sound troubleshooting:</strong> Check that Enable Sounds and the applicable event are enabled, a playable file and nonzero volume are selected, and the audience is Player. An unrevealed rare item uses Item Received; a revealed rare item uses Rare Treasure Received. The player must be connected, own the recipient character, have clicked into Foundry to unlock audio, and have audible interface volume. The receipt sound plays automatically; the player need not click the card. GM-only preview tests the file on the GM’s client, not delivery to the player.</p><hr><h1>Pending Actions</h1>
+<p><strong>Receipt sound troubleshooting:</strong> Check that Enable Sounds and the applicable event are enabled, a playable file and nonzero volume are selected, and the audience is Player. An unrevealed rare item uses Item Received; a revealed rare item uses Rare Treasure Received. The player must be connected, own the recipient character, have clicked into Foundry to unlock audio, and have audible interface volume. The receipt sound plays automatically; the player need not click the card. GM-only preview tests the file on the GM’s client, not delivery to the player.</p>
+<p><strong>Worked example:</strong> Generate three artifacts in one action: three result cards, one Rare Treasure Discovered cue. Generate another artifact separately: another cue. In Adventure Console, if Special Terrain triggers Vengeful Terrain, the combined card contains both rolls and only the Vengeful Terrain cue plays. The new Adventure-only setting follows Special Terrain; its default is <code>vengeful-terrain-encountered-3.mp3</code>. The Encounter Console continues to show its own 25 supported settings.</p><hr><h1>Pending Actions</h1>
 <p><a href="https://github.com/OCDrummer/Symbaroum-Encounter-Console/wiki/Home">Home</a> / Pending Actions</p>
 <p>The GM-only <strong>Pending Actions</strong> section is above the tabs, below Region and Habitat / Expedition Context. Expand it to see <strong>Awaiting GM</strong> and <strong>Awaiting Players</strong>. Each group and category remembers its collapsed state on this client. The amber header indicates outstanding actions; a neutral header shows 0 Pending when nothing needs attention.</p>
 <p><img alt="Example of the expanded Pending Actions section, rendered from the console interface" src="modules/symbaroum-encounter-console/docs/wiki/images/pending-actions.png" /></p>
