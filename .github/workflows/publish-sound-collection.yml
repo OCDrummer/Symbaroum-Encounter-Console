@@ -1,0 +1,29 @@
+name: Publish verified Sound Collection
+on:
+  push:
+    branches: [sound-collection-v1.0.0-publication]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish independent collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat sound-collection-parts/part-* > "$RUNNER_TEMP/Sound-Collection.zip"
+          echo 'df1a231be675ac8c016b5a9fab17f62e955e563e2900285ef607a685248b6513  '"$RUNNER_TEMP/Sound-Collection.zip" | sha256sum -c -
+          python -c 'import sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert sum(n.endswith(".mp3") for n in z.namelist())==318; assert "Console Sounds/Consoles Sound Default Settings.xlsx" in z.namelist()' "$RUNNER_TEMP/Sound-Collection.zip"
+          old=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          if ! gh release view sound-collection-v1.0.0 >/dev/null 2>&1; then
+            gh release create sound-collection-v1.0.0 "$RUNNER_TEMP/Sound-Collection.zip" --target "$GITHUB_SHA" --title "Sound Collection 1.0.0" --notes "318 optional MP3 files in Console Sounds, with the authoritative two-tab default settings spreadsheet for Adventure Console and Encounter Console." --latest=false
+          fi
+          gh release edit collection-v2.1.0 --title "Encounters Collection 2.1.0" --latest=false
+          mkdir "$RUNNER_TEMP/verify-sound"
+          gh release download sound-collection-v1.0.0 --pattern Sound-Collection.zip --dir "$RUNNER_TEMP/verify-sound"
+          cmp "$RUNNER_TEMP/Sound-Collection.zip" "$RUNNER_TEMP/verify-sound/Sound-Collection.zip"
+          test "$(gh release view sound-collection-v1.0.0 --json isDraft,isPrerelease --jq '(.isDraft or .isPrerelease)')" = false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$old"
