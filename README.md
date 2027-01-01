@@ -1,6 +1,8 @@
 # Symbaroum Encounter Console
 
-**Current public release: [1.1.23](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
+**Current public release: [1.1.24](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13–14 · Symbaroum 1e
+
+**Compatibility:** Use these same module releases on Foundry v13 or v14. On v14, use Symbaroum 6.1.7 (or a compatible later system release); v13 does not require a core upgrade. Automated tests cover both API branches; the manifest retains v13 as the verified generation because a licensed live v14 world was not available for native runtime testing. Back up and test a copy of the world before a core upgrade.
 
 ### Install in Foundry VTT
 
@@ -21,6 +23,10 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 
 ### Current build highlights
+
+- Foundry v13/v14 compatibility boundary for native condition effects, table roll privacy and legacy console windows. Existing v13 behavior, module IDs and saved data formats are retained.
+- **Auto-resize to Content** refits visible tabs and sections, including Sound Settings, keeping width and top-left position. Drag either window shorter to scroll; taller drags stop at natural content or the viewport. Click the handle to refit.
+- Symbaroum 6.1.7 is required for Foundry v14. Automated API-contract and regression coverage; live Foundry v14 remains unverified. No world reset, content reimport or fresh console installation is required.
 
 - Consistent compact Expedition Context, currency table alignment, and Session Notes with creation date and time.
 - Collapsible encounter master section with encounter-only expand/collapse controls; encounter-wide mechanics grouped above the current phase. Duplicate phase artwork is not shown in the active view.
@@ -163,19 +169,18 @@ Read [the three bundled encounter walkthroughs](docs/wiki/Bundled-Encounters.md)
 
 ## Recent changes
 
+### 1.1.24 — Foundry v13/v14 support and bounded resizing
+
+- Foundry v13/v14 compatibility boundary for native condition effects, table roll privacy and legacy console windows. Existing v13 behavior, module IDs and saved data formats are retained.
+- **Auto-resize to Content** refits visible tabs and sections, including Sound Settings, keeping width and top-left position. Drag either window shorter to scroll; taller drags stop at natural content or the viewport. Click the handle to refit.
+- Symbaroum 6.1.7 is required for Foundry v14. Automated API-contract and regression coverage; live Foundry v14 remains unverified. No world reset, content reimport or fresh console installation is required.
+
 ### 1.1.23 — Bundled Sound Collection and gameplay refinements
 
 - Bundled 318 optional MP3s and spreadsheet-defined defaults in **Console Sounds**; master and per-event enable switches default on, with existing selections preserved.
 - Restore Default Sounds, file browsing and local previews; distinct Items Revealed cue.
 - Improved day cue sequencing, compound misfortune deduplication, receipt artwork and compact resizing.
 - [Sound Collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/sound-collection-v1.0.0) · [Encounters Collection](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/tag/collection-v2.1.0).
-
-### 1.1.22 — Stable window sizing and expanded sound events
-
-- Click-to-fit preserves width and top-left position; tab changes fit automatically by default (per-GM preference). Manual resizing stays available; expanding a section does not auto-resize.
-- Compact aligned Display Settings and 14px sound checkboxes, with dark enabled category names and muted disabled names.
-- 24 sound categories in gameplay order: three mutually exclusive day advances, Currency Removed, Item Claim Denied; SEEF JSON editor has independent vertical scrolling and wraps long lines.
-- Updated GM handbook, Wiki, walkthroughs, screenshots and regression checklist. Foundry v13 remains the supported core; Symbaroum 6.1.7 source reviewed.
 
 ## Bug Reports & Suggestions
 

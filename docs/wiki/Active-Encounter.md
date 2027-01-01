@@ -120,4 +120,4 @@ The encounter-wide overview groups events, objectives, encounter-specific tracke
 The active encounter has one scrolling body between the encounter heading and lifecycle controls. Expand or collapse the encounter as a whole or individual sections. Encounter and phase artwork remain separate, scene-specific illustrations; use the image icon to show a selected illustration to connected players. Theme text can be hidden in [Display Settings](GM-Tools.md#display-settings).
 
 
-Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize on Tab Change is enabled by default; section expansion does not automatically resize the window. See [GM Tools](GM-Tools.md#display-settings).
+Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize to Content is enabled by default; tab changes and section expansion or collapse refit the window. See [GM Tools](GM-Tools.md#display-settings).

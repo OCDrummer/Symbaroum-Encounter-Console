@@ -9,6 +9,12 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 **Wait until Foundry displays the installation completion messages before using the console.**
 
+## Foundry core compatibility
+
+Use the same stable manifest for Foundry 13 and 14. Leave an existing v13 world on v13 unless you intend to upgrade the core. For v14, install Symbaroum 6.1.7 or a later compatible system release. Both consoles automatically select the API for the running generation; no integration setting, reset or collection reimport is necessary. V14 is enabled and covered by automated API-contract tests; v13 remains the manifest's verified generation until native v14 runtime verification.
+
+Before moving a campaign to a new core generation, back up all User Data and test with a separate v14 installation and a copied world. For rollback use the original v13 backup, not a world already migrated by v14. After installation, wait for the Foundry completion messages. With both consoles enabled, verify integration, a day advance, a GM-only roll, and a linked condition on a test Actor before using the live campaign.
+
 1. Back up your Foundry world. Test in a disposable Symbaroum 1e world first.
 2. Setup → Add-on Modules → Install Module: paste https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest/download/module.json . Existing installations can use Update All. The latest-release manifest tracks published regular releases, not unreleased branch changes. The former main-branch URL remains an upgrade bridge; earlier version-pinned manifest URLs are redirected by replacing only their manifest assets. Historical ZIPs are unchanged. If Foundry caches the old manifest, paste the stable manifest URL again in Install Module; do not remove world data.
 3. Enable the module; reload as GM. Drag **Symbaroum Encounter Console** from Macros → Symbaroum Encounter Console to the hotbar.

@@ -85,4 +85,4 @@ Expand Activity Log for the newest actions first. New entries include expedition
 
 Example: `Day 5 · 20:15   Visibility: 1 → 2`. Opening or collapsing a section is not a story action.
 
-Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize on Tab Change is enabled by default; section expansion does not automatically resize the window. See [GM Tools](GM-Tools.md#display-settings).
+Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize to Content is enabled by default; tab changes and section expansion or collapse refit the window. See [GM Tools](GM-Tools.md#display-settings).

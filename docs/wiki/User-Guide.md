@@ -36,4 +36,4 @@ See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for sync
 
 For the compact encounter master, see [Active Encounter](Active-Encounter.md); for counter levels and adjustment hints, see [Events and Mechanics](Events-and-Mechanics.md). [History](History.md) explains the timestamped Activity Log. These software changes retain compatibility with the existing Edition 2 encounter collection.
 
-Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize on Tab Change is enabled by default; section expansion does not automatically resize the window. See [GM Tools](GM-Tools.md#display-settings).
+Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize to Content is enabled by default; tab changes and section expansion or collapse refit the window. See [GM Tools](GM-Tools.md#display-settings).
