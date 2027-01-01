@@ -83,3 +83,7 @@ For complete adventure journals and safe refresh, see [GM Guides](GM-Guides.md).
 
 
 See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.
+
+## Consolidated chat workflow
+
+[Follow the illustrated walkthrough](Consolidated-Chat-Cards.md) for compact GM cards, expandable details, original rolls, player visibility and the new day or phase workflow.

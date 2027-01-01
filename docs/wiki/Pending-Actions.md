@@ -51,3 +51,7 @@ New narrative events that fire without automatic state actions are added to Awai
 
 
 See [Unified Console Interface and Time](Unified-Interface-and-Time.md) for synchronized controls, current counters and interface conventions; [Session Notes](Session-Notes.md) for timestamped GM notes.
+
+### Consolidated chat workflow
+
+Completion does not grant undistributed rewards or resolve outstanding owner actions. Review the recovery ledger and Pending Actions before moving on. [Illustrated walkthrough](Consolidated-Chat-Cards.md).

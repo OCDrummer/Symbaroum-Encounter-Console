@@ -169,3 +169,7 @@ When the GM explicitly denies a pending claim, Item Claim Denied plays for the r
 On an item receipt, select the item name to open its actual owned Gear item; select the thumbnail to view its artwork at full size. The links respect current ownership and never open the hidden source item.
 
 Successful approved claims produce a single GM-authored Item Claim — Approved receipt after delivery, replacing the pending player card. An assignment initiated by the GM retains Item Received.
+
+### Consolidated chat workflow
+
+The phase card links available rewards and discoveries; use the normal recovery workflow. Owner requests, claim decisions and receipts keep their existing visibility and authority. [Illustrated walkthrough](Consolidated-Chat-Cards.md).

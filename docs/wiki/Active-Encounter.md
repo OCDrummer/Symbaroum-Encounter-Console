@@ -99,7 +99,7 @@ In an active encounter, open GM Background or Rewards and Final Consequences. A 
 
 ## First phase and narration
 
-Activating an encounter creates a single GM-only phase card with the encounter title, current phase, day, artwork, Opening — Read Aloud, and GM Guidance. Later phase changes update the current phase card as appropriate; use the narration action to publish only the **Scene Description** to players. The GM-only guidance and roll details are not shared. Read Aloud is the action, Scene Description is the player-facing card title.
+Activating an encounter creates a single GM-only phase card with the encounter overview and first phase, including the configured narration, guidance, actors, challenges, tracker controls and rewards. The title, phase name and segmented progress remain visible even when collapsed. Later phase changes update the current phase card as appropriate; use the narration action to publish only the **Scene Description** to players. The GM-only guidance and roll details are not shared. Read Aloud is the action, Scene Description is the player-facing card title.
 
 ---
 
@@ -121,3 +121,7 @@ The active encounter has one scrolling body between the encounter heading and li
 
 
 Use the lower-right window resize handle to fit visible content without moving the window. Auto-resize to Content is enabled by default; tab changes and section expansion or collapse refit the window. See [GM Tools](GM-Tools.md#display-settings).
+
+### Consolidated chat workflow
+
+The progress bar stays visible with the phase card collapsed; hover for the legend, move away, then hover again. Expand only the section you need. [Illustrated walkthrough](Consolidated-Chat-Cards.md).

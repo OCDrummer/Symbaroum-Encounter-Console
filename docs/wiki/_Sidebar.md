@@ -36,3 +36,5 @@
 
 - [Unified Console Interface and Time](Unified-Interface-and-Time.md)
 - [Session Notes](Session-Notes.md)
+
+- [Consolidated Chat Cards](Consolidated-Chat-Cards.md)

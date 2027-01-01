@@ -1,5 +1,13 @@
 # Build History
 
+## 1.1.26 — January 1, 2027
+
+- **Consolidated encounter phase cards:** one initial GM card includes the first phase and guidance; subsequent phases combine narration, actors, tests, objectives, trackers, rewards and consequences.
+- **Persistent progress:** thin green/gold/gray segments and phase count remain visible while collapsed; hover for the legend. Historical phase tracker controls cannot alter the active encounter.
+- **Compact conclusion:** final status, completed phase count, expedition-day context and reward distribution access without artwork. Player narration stays separate from private GM information.
+
+[Illustrated walkthrough](Consolidated-Chat-Cards.md).
+
 ### 1.1.25 — Console Sounds and discovery batching
 
 - Foundry VTT v13–v14 support retained; existing module IDs, campaign data and settings preserved.
@@ -40,6 +48,8 @@
 [Home](Home.md) / Build History
 
 Published releases, newest first. This list retains every public release; older build notes are preserved below where available.
+
+
 
 ## 1.1.20 — Compact encounter management and activity history
 

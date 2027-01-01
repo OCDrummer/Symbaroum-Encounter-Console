@@ -10,3 +10,7 @@ The console gives the GM control over the encounter library, results and awards.
 ---
 
 [← Previous: Standard Encounter Format](Standard-Encounter-Format.md)
+
+### Consolidated chat workflow
+
+The consolidated-card examples are browser-rendered fixtures using the actual release renderers, not screenshots from a licensed native Foundry session. The tooltip overlay tests the real payload at narrow widths; the actual native Foundry tooltip manager must still be checked in-world. [Illustrated walkthrough](Consolidated-Chat-Cards.md).
