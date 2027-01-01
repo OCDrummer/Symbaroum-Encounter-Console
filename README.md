@@ -1,5 +1,7 @@
 # Symbaroum Encounter Console
 
+The Encounter Console provides a structured environment for creating, importing, managing and running extended encounters featuring narrative developments, challenges, combat, exploration, meaningful decisions and rewards. It functions as both an encounter management tool and an expandable library of ready-to-run adventures.
+
 **Current public release: [1.1.18](https://github.com/OCDrummer/Symbaroum-Encounter-Console/releases/latest)** · Foundry VTT 13 · Symbaroum 1e
 
 ### Install in Foundry VTT
@@ -18,18 +20,12 @@ Content installation may take a little time. Keep Foundry VTT open and allow the
 
 **Wait until Foundry displays the installation completion messages before using the console.**
 
-
-
 ### Current build highlights
 
 - Compact import dialog with contextual warnings; **Overwrite All** replaces managed content without keeping whole archived revisions. Optional **Overwrite All and Archive** retains previous versions.
 - Matching native documents and guide pages retain UUIDs; active/suspended encounters and unchanged packages are skipped. Stage, validate and roll back failed replacements.
 - Ordered, readable GM Guides with cast, phase-specific tactics, clues, relevant equipment, powers, rewards, roll tables and GM-only apparent/true item identities.
 - **Refresh GM Guides** updates installed generated guides and retains appended notes or edited pages; no collection reimport required.
-
-## Symbaroum Encounter Console
-
-The Encounter Console provides a structured environment for creating, importing, managing and running extended encounters featuring narrative developments, challenges, combat, exploration, meaningful decisions and rewards. It functions as both an encounter management tool and an expandable library of ready-to-run adventures.
 
 ### Core capabilities
 
