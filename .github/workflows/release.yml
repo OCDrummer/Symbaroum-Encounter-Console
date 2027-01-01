@@ -50,6 +50,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/edition2"
           gh release download collection-v2.1.0 --pattern Symbaroum-Encounter-Collection.zip --dir "$RUNNER_TEMP/edition2"
           unzip -q "$RUNNER_TEMP/edition2/Symbaroum-Encounter-Collection.zip" -d "$RUNNER_TEMP/edition2"
+          mkdir -p collection/packages
+          cp "$RUNNER_TEMP/edition2/packages/"*.zip collection/packages/
           EC_COLLECTION_V2_DIR="$RUNNER_TEMP/edition2/encounters" npm test
           python -c 'import json,jsonschema,pathlib; s=json.load(open("schema/encounter.schema.json")); [jsonschema.validate(json.load(open(p)),s) for p in pathlib.Path("collection/encounters").glob("*.json")]'
           python tools/package-stable.py
